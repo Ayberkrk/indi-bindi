@@ -1,3 +1,4 @@
+import { kontrol, bildir } from './kontrol.js'
 import { sehirler, bul, durum, dinle, sinif, SINIFLAR, OLCUTLER, sayi, para, dolar, kurla, ORTANCA, gun, kacir, jeton, rastgele, sehreGit, sira, aylik, aylikKart } from './ortak.js'
 import { sehirDeseni, karoUrl } from './desen.js'
 import { ARAC, koltuk } from './cizim.js'
@@ -32,6 +33,8 @@ function bilet(s) {
       <p class="bilet-fiyat">${para(s.u, s.pb)}</p>
       <p>${L('Tek biniş, tam ücret', 'Single ride, full fare')}${s.ind != null ? `. ${kacir(s.indAd || L('İndirimli', 'Reduced'))}: <b>${para(s.ind, s.pb)}</b>` : ''}</p>
       <p class="bilet-kapsam">${temiz(s.kapsam)}</p>
+      ${kontrol(s)}
+      ${bildir(s)}
       ${s.bitis ? `<p class="bilet-uyari">${L(`Bu tarife ${gun(s.bitis)} tarihinde değişecektir.`, `This tariff will change on ${gun(s.bitis)}.`)}</p>` : ''}
     </div>
     <div class="bilet-kocan s-${sn.k}">
@@ -241,7 +244,7 @@ function komsu(s) {
   const l = [...yakin((x) => x.plaka), ...yakin((x) => !x.plaka)]
   return panel(
     'komsu',
-    `<h3>${L('Satın alma gücüne göre benzer şehirler', 'Cities with similar purchasing power fares')}</h3><div class="duraklar">${l.map((x) => `<button type="button" class="durak" data-id="${x.id}">${jeton(sinif(x, 'his'))}<b>${x.ad}</b><span>${x.plaka ?? x.ulke}</span><em>${para(x.u, x.pb)}</em></button>`).join('')}</div>`,
+    `<h3>${L('Satın alma gücüne göre benzer şehirler', 'Cities with similar purchasing power fares')}</h3><div class="duraklar">${l.map((x) => `<button type="button" class="durak" data-id="${x.id}">${jeton(sinif(x, 'his'))}<b>${x.ad}${kontrol(x, true)}</b><span>${x.plaka ?? x.ulke}</span><em>${para(x.u, x.pb)}</em></button>`).join('')}</div>`,
   )
 }
 

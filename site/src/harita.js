@@ -1,3 +1,4 @@
+import { kontrol } from './kontrol.js'
 import { geoProjectionMutator, geoMercator, geoMercatorRaw, geoEqualEarthRaw, geoPath, geoCentroid, geoContains } from 'd3-geo'
 import { feature } from 'topojson-client'
 import { sehirler, bul, durum, dinle, degistir, sinif, SINIFLAR, YOK, OLCUTLER, para, sehreGit, jeton, azHareket } from './ortak.js'
@@ -322,7 +323,7 @@ function yanCiz() {
   }
   const u = ulkeler.get(acik.iso)
   const l = [...u.sehir].filter(etkin).sort((a, b) => (b[durum.olcut] ?? -1) - (a[durum.olcut] ?? -1) || a.ad.localeCompare(b.ad, YEREL))
-  yan.innerHTML = `<h3>${u.ad}</h3><p>${L('Şehirler pahalıdan ucuza sıralanmıştır.', 'Cities are listed from highest to lowest fare.')}</p><div class="yan-liste">${l.map((s) => `<button type="button" class="durak" data-id="${s.id}"${s.id === durum.id ? ' aria-current="true"' : ''}>${jeton(sinif(s))}<b>${s.ad}</b><em>${para(s.u, s.pb)}</em></button>`).join('')}${l.length ? '' : `<p>${L('Bu fiyat grubunda şehir bulunmuyor.', 'There are no cities in this price group.')}</p>`}</div>`
+  yan.innerHTML = `<h3>${u.ad}</h3><p>${L('Şehirler pahalıdan ucuza sıralanmıştır.', 'Cities are listed from highest to lowest fare.')}</p><div class="yan-liste">${l.map((s) => `<button type="button" class="durak" data-id="${s.id}"${s.id === durum.id ? ' aria-current="true"' : ''}>${jeton(sinif(s))}<b>${s.ad}${kontrol(s, true)}</b><em>${para(s.u, s.pb)}</em></button>`).join('')}${l.length ? '' : `<p>${L('Bu fiyat grubunda şehir bulunmuyor.', 'There are no cities in this price group.')}</p>`}</div>`
 }
 yan.addEventListener('click', (e) => {
   const d = e.target.closest('.durak')
@@ -355,7 +356,7 @@ function kartCiz(s) {
   const sn = sinif(s)
   const bilgi = [L(`Satın alma gücüyle ${OLCUTLER.his.yaz(s.his)}`, `${OLCUTLER.his.yaz(s.his)} at purchasing power parity`), s.dk != null ? L(`${OLCUTLER.dk.yaz(s.dk)} çalışma süresi`, `${OLCUTLER.dk.yaz(s.dk)} of work`) : ''].filter(Boolean).join(', ')
   kart.hidden = false
-  kart.innerHTML = `<div><b>${s.ad}</b><span>${jeton(sn)} ${sn.ad}</span></div><strong>${para(s.u, s.pb)}</strong><p>${bilgi}</p><button type="button" class="dugme d-limon">${L('Ayrıntılı analiz', 'Full analysis')}</button>`
+  kart.innerHTML = `<div><b>${s.ad}${kontrol(s, true)}</b><span>${jeton(sn)} ${sn.ad}</span></div><strong>${para(s.u, s.pb)}</strong><p>${bilgi}</p><button type="button" class="dugme d-limon">${L('Ayrıntılı analiz', 'Full analysis')}</button>`
   kart.querySelector('button').onclick = () => sehreGit(s.id)
 }
 
@@ -442,7 +443,7 @@ function lejantCiz() {
   $('.olcut-acik').textContent = o.acik
   const [s1, s2, s3] = o.sinir.map(o.yaz)
   const aralik = L([`${s1} altı`, `${s1} ile ${s2} arası`, `${s2} ile ${s3} arası`, `${s3} ve üzeri`], [`Under ${s1}`, `${s1} to ${s2}`, `${s2} to ${s3}`, `${s3} and over`])
-  lejant.innerHTML = SINIFLAR.map((s, i) => `<button type="button" class="lej s-${s.k}" data-k="${s.k}" aria-pressed="${suzgec.has(s.k)}">${jeton(s)}<b>${s.ad}</b><span>${aralik[i]}</span><em>${sehirler.filter((x) => sinif(x) === s).length} ${L('şehir', 'cities')}</em></button>`).join('')
+  lejant.innerHTML = SINIFLAR.map((s, i) => `<button type="button" class="lej s-${s.k}" data-k="${s.k}" aria-pressed="${suzgec.has(s.k)}">${jeton(s)}<b>${s.ad}${kontrol(s, true)}</b><span>${aralik[i]}</span><em>${sehirler.filter((x) => sinif(x) === s).length} ${L('şehir', 'cities')}</em></button>`).join('')
 }
 lejant.onclick = (e) => {
   const k = e.target.closest('.lej')?.dataset.k

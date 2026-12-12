@@ -1,3 +1,4 @@
+import { kontrol, bildir } from './kontrol.js'
 import '@fontsource-variable/dynapuff/standard.css'
 import '@fontsource-variable/gabarito'
 import './stil.css'
@@ -24,8 +25,8 @@ const kayit = kaynak.sehirler
   .sort((a, b) => !!b.s.plaka - !!a.s.plaka || tr(a, b))
 liste.innerHTML = kayit
   .map(
-    ({ s, kademe, tarih, baglar }) => `<details id="${s.yol}"><summary><b>${s.ad}</b><span>${s.plaka ?? s.ulke}</span><em>${para(s.u, s.pb)}</em></summary>
-    <p>${tarih ? L(`${gun(tarih)} tarihinden beri geçerlidir.`, `In effect since ${gun(tarih)}.`) : L('Yürürlük tarihi bulunamamıştır.', 'The effective date could not be found.')} ${KADEME[kademe]}.</p>
+    ({ s, kademe, tarih, baglar }) => `<details id="${s.yol}"><summary><b>${s.ad}${kontrol(s, true)}</b><span>${s.plaka ?? s.ulke}</span><em>${para(s.u, s.pb)}</em></summary>
+    <p>${tarih ? L(`${gun(tarih)} tarihinden beri geçerlidir.`, `In effect since ${gun(tarih)}.`) : L('Yürürlük tarihi bulunamamıştır.', 'The effective date could not be found.')} ${KADEME[kademe]}. ${bildir(s)}</p>
     <dl>${baglar.map(([ad, l]) => `<div><dt>${baslik(ad)}</dt><dd>${l.map(bag).join('')}</dd></div>`).join('')}</dl></details>`,
   )
   .join('')

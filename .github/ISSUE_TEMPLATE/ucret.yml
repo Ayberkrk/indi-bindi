@@ -1,0 +1,44 @@
+name: Şehrimin ücreti değişti
+description: Toplu taşıma tarifesindeki değişikliği kaynak göstererek bildir.
+title: "[Tarife] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Teşekkürler! Mümkünse belediye, UKOME veya işletme duyurusunu paylaş. Bildirimler herkese açıktır. Kart numarası veya kişisel bilgi ekleme.
+  - type: input
+    id: sehir
+    attributes:
+      label: Şehir
+      placeholder: Şehir ve ülke
+    validations:
+      required: true
+  - type: input
+    id: ucret
+    attributes:
+      label: Yeni ücret
+      description: Para birimini de yaz.
+      placeholder: "Örnek: 30 TL"
+    validations:
+      required: true
+  - type: input
+    id: kaynak
+    attributes:
+      label: Kaynak bağlantısı
+      description: Değişikliği gösteren sayfanın veya kararın doğrudan bağlantısı
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: tarih
+    attributes:
+      label: Yürürlük tarihi
+      description: Yeni fiyatın uygulanmaya başladığı gün. Kaynakta yoksa “belirtilmemiş” yaz.
+      placeholder: YYYY-AA-GG
+    validations:
+      required: true
+  - type: textarea
+    id: kapsam
+    attributes:
+      label: Tarife kapsamı
+      description: Varsa hat, kart, yolcu türü, bölge, karar numarası ve PDF sayfası

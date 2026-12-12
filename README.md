@@ -53,3 +53,9 @@ Atıf bilgileri [CITATION.cff](CITATION.cff) dosyasındadır; GitHub'daki "Cite 
 Site kodu MIT lisanslıdır. Veri derlemesi ve belgeleri [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile paylaşılır. Tarife bilgileri ve istatistikler, belirtilen kaynakların kendi koşullarına tabidir. Harita sınırları Natural Earth (kamu malı) verisidir.
 
 Ayberk Korkmaz, [ORCID 0009-0009-0699-090X](https://orcid.org/0009-0009-0699-090X)
+
+## Tarife değişikliği bildir
+
+[Şehrimin ücreti değişti](https://github.com/Ayberkrk/indi-bindi/issues/new?template=ucret.yml) formuna şehri, yeni ücreti, kaynak bağlantısını ve yürürlük tarihini yazabilirsin. Şehir sayfasından açtığında şehir adı otomatik gelir. Kaynak ve bilet türü incelendikten sonra kayıt güncellenir.
+
+“Son kontrol” ana ücret kaynağının incelendiği günü gösterir. Tarifenin yürürlüğe girdiği tarih ve kanıt düzeyi ayrıca gösterilir. Yeni bildirimler ve site derlemeleri kontrol tarihini otomatik değiştirmez.
