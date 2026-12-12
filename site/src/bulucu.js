@@ -1,4 +1,3 @@
-import { kontrol } from './kontrol.js'
 import { sehirler, sade, sehreGit, sinif, jeton, para, dinle } from './ortak.js'
 import { L, YEREL } from './dil.js'
 
@@ -42,7 +41,7 @@ export function ara(metin) {
   return puanli.filter(([p]) => p < esik).sort((a, b) => a[0] - b[0] || tr(a[1], b[1])).map(([, s]) => s)
 }
 
-const dugme = (s) => `<button type="button" class="durak" data-id="${s.id}">${jeton(sinif(s))}<b>${s.ad}${kontrol(s, true)}</b><span>${s.plaka ?? s.ulke}</span><em>${para(s.u, s.pb)}</em></button>`
+const dugme = (s) => `<button type="button" class="durak" data-id="${s.id}">${jeton(sinif(s))}<b>${s.ad}</b><span>${s.plaka ?? s.ulke}</span><em>${para(s.u, s.pb)}</em></button>`
 
 function ciz() {
   const sonuc = ara(giris.value)

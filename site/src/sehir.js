@@ -244,7 +244,7 @@ function komsu(s) {
   const l = [...yakin((x) => x.plaka), ...yakin((x) => !x.plaka)]
   return panel(
     'komsu',
-    `<h3>${L('Satın alma gücüne göre benzer şehirler', 'Cities with similar purchasing power fares')}</h3><div class="duraklar">${l.map((x) => `<button type="button" class="durak" data-id="${x.id}">${jeton(sinif(x, 'his'))}<b>${x.ad}${kontrol(x, true)}</b><span>${x.plaka ?? x.ulke}</span><em>${para(x.u, x.pb)}</em></button>`).join('')}</div>`,
+    `<h3>${L('Satın alma gücüne göre benzer şehirler', 'Cities with similar purchasing power fares')}</h3><div class="duraklar">${l.map((x) => `<button type="button" class="durak" data-id="${x.id}">${jeton(sinif(x, 'his'))}<b>${x.ad}</b><span>${x.plaka ?? x.ulke}</span><em>${para(x.u, x.pb)}</em></button>`).join('')}</div>`,
   )
 }
 

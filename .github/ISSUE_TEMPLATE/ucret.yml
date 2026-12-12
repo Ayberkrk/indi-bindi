@@ -1,44 +1,46 @@
-name: Şehrimin ücreti değişti
-description: Toplu taşıma tarifesindeki değişikliği kaynak göstererek bildir.
+name: Şehrimin ücreti değişti / Report a fare change
+description: Toplu taşıma tarifesindeki değişikliği kaynak göstererek bildir. Report a public transport fare change with a source.
 title: "[Tarife] "
 body:
   - type: markdown
     attributes:
       value: |
-        Teşekkürler! Mümkünse belediye, UKOME veya işletme duyurusunu paylaş. Bildirimler herkese açıktır. Kart numarası veya kişisel bilgi ekleme.
+        Teşekkürler! Mümkünse belediye, UKOME veya işletme duyurusunu paylaş. Bildirimler herkese açıktır; kart numarası veya kişisel bilgi ekleme.
+
+        Thank you! Please link the municipality, council or operator announcement if possible. Reports are public; do not include card numbers or personal information.
   - type: input
     id: sehir
     attributes:
-      label: Şehir
-      placeholder: Şehir ve ülke
+      label: Şehir / City
+      placeholder: Şehir ve ülke / City and country
     validations:
       required: true
   - type: input
     id: ucret
     attributes:
-      label: Yeni ücret
-      description: Para birimini de yaz.
-      placeholder: "Örnek: 30 TL"
+      label: Yeni ücret / New fare
+      description: Para birimini de yaz. Include the currency.
+      placeholder: "Örnek / Example: 30 TL"
     validations:
       required: true
   - type: input
     id: kaynak
     attributes:
-      label: Kaynak bağlantısı
-      description: Değişikliği gösteren sayfanın veya kararın doğrudan bağlantısı
+      label: Kaynak bağlantısı / Source link
+      description: Değişikliği gösteren sayfanın veya kararın doğrudan bağlantısı. Direct link to the page or decision.
       placeholder: https://
     validations:
       required: true
   - type: input
     id: tarih
     attributes:
-      label: Yürürlük tarihi
-      description: Yeni fiyatın uygulanmaya başladığı gün. Kaynakta yoksa “belirtilmemiş” yaz.
-      placeholder: YYYY-AA-GG
+      label: Yürürlük tarihi / Effective date
+      description: Yeni fiyatın uygulanmaya başladığı gün. Kaynakta yoksa "belirtilmemiş" yaz. If the source gives no date, write "not stated".
+      placeholder: YYYY-AA-GG / YYYY-MM-DD
     validations:
       required: true
   - type: textarea
     id: kapsam
     attributes:
-      label: Tarife kapsamı
-      description: Varsa hat, kart, yolcu türü, bölge, karar numarası ve PDF sayfası
+      label: Tarife kapsamı / Tariff scope
+      description: Varsa hat, kart, yolcu türü, bölge, karar numarası ve PDF sayfası. Route, card, rider type, zone, decision number or PDF page, if any.

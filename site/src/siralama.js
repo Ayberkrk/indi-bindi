@@ -1,4 +1,3 @@
-import { kontrol } from './kontrol.js'
 import { sehirler, durum, dinle, sinif, OLCUTLER, para, dolar, sehreGit, jeton, azHareket } from './ortak.js'
 import { L, YEREL, kucuk } from './dil.js'
 
@@ -31,7 +30,7 @@ function ciz() {
   const goster = satir.slice(0, gos.length)
   if (ben && !goster.includes(ben)) goster.push(ben)
   ol.innerHTML = goster
-    .map(([s, n]) => `<li data-id="${s.id}" class="${s.id === durum.id ? 'ben' : ''}"><button type="button"><span class="sira-no">${n}</span><b>${s.ad}${kontrol(s, true)}</b><span class="yol"><i class="serit-${sinif(s).k}" style="width:${Math.max(4, (s[k] / enb) * 100)}%">${jeton(sinif(s))}</i></span><em>${o.yaz(s[k])}<small>${s.pb === 'USD' && o.yaz(s[k]) === dolar(s.u) ? '' : para(s.u, s.pb)}</small></em></button></li>`)
+    .map(([s, n]) => `<li data-id="${s.id}" class="${s.id === durum.id ? 'ben' : ''}"><button type="button"><span class="sira-no">${n}</span><b>${s.ad}</b><span class="yol"><i class="serit-${sinif(s).k}" style="width:${Math.max(4, (s[k] / enb) * 100)}%">${jeton(sinif(s))}</i></span><em>${o.yaz(s[k])}<small>${s.pb === 'USD' && o.yaz(s[k]) === dolar(s.u) ? '' : para(s.u, s.pb)}</small></em></button></li>`)
     .join('')
   if (eski.size && !azHareket.matches)
     for (const x of ol.children) {
