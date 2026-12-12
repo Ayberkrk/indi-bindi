@@ -61,20 +61,3 @@ Ayberk Korkmaz, [ORCID 0009-0009-0699-090X](https://orcid.org/0009-0009-0699-090
 [Şehrimin ücreti değişti](https://github.com/Ayberkrk/indi-bindi/issues/new?template=ucret.yml) formuna şehri, yeni ücreti, kaynak bağlantısını ve yürürlük tarihini yazabilirsin. Şehir sayfasından açtığında şehir adı otomatik gelir. Kaynak ve bilet türü incelendikten sonra kayıt güncellenir.
 
 “Son kontrol” ana ücret kaynağının incelendiği günü gösterir. Tarifenin yürürlüğe girdiği tarih ve kanıt düzeyi ayrıca gösterilir. Yeni bildirimler ve site derlemeleri kontrol tarihini otomatik değiştirmez.
-
-## 12 Aralık 2026 kaynak kontrolü
-
-[Şehir bazında inceleme kaydı (CSV)](veri/tarife_kontrol_2026-12-12.csv) Türkiye'deki 45 ikincil fiyatı ve yurt dışındaki 80 şehri kapsar. İnceleme ana ürünle sınırlıdır. Ek ücretler, haklar ve eski yıllar için bağımsız doğrulama anlamına gelmez. Arama dizininde görülebilen kurum içerikleri de taramaya dahildir.
-
-| Sonuç | Türkiye | Diğer | Açıklama |
-|---|---:|---:|---|
-| source_upgraded | 5 | 1 | Ana fiyatın kaynak kaydı değişti |
-| amount_match | 0 | 69 | Tutar eşleşti. Ürünün bütün şartları ve güncelliği ayrıca incelenmeli |
-| partial | 0 | 7 | Dönem, hat, ödeme biçimi veya hesap konusunda ek kontrol gerekli |
-| unresolved | 40 | 3 | Aranan kurumsal tarife satırı doğrulanamadı |
-
-Edirne, Erzincan, Kırşehir, Muğla, Aksaray ve Bangkok için kaynaklar yenilendi. Ana fiyatlar değişmedi. Edirne ve Kırşehir'de karar günleri yürürlük günü olarak kullanılmadı. Erzincan, Muğla ve Aksaray için tarihler hâlâ ikincil kaynaklı. Bangkok için işletme duyurusu fiyatı ve başlangıç gününü birlikte destekliyor.
-
-CSV'de **fare_url** kullanılan fiyat kaynağıdır. **evidence_or_lead** yalnızca incelenen ek bağlantıdır. Dosya açılamamış, başka bir tarifeye ait veya ikincil olabilir. **original_url** önceki kaynaktır. Son kontrol tarihi, erişim denemesinin de kaydını tutar.
-
-GitHub çalışma kopyası bu düzeltmeleri içerir. Zenodo 2.2.0 arşivi olduğu gibi korunmuştur. Düzeltmeleri kullanan çalışmalarda GitHub commit kimliğini de belirtin. Ham tabloları güncellerken CSV'de yalnızca source_upgraded satırlarını esas alın. Daha yeni tarifelerin üzerine eski kontrol sonuçlarını yazmayın.
