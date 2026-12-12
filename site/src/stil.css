@@ -299,6 +299,7 @@ h2 { font-size: clamp(2.1rem, 5vw, 3.7rem); }
 .kaynak-bas { position: relative; background: var(--limon); padding: 90px 0 56px; }
 .kaynak-bas h1 { font-size: clamp(2.6rem, 8vw, 6rem); margin-bottom: 16px; }
 .kaynak-bas p, .kaynak-ulke p { max-width: 68ch; }
+.kaynak-bas .kaynak-atif { margin-top: 14px; }
 .kaynak-sehir { background: #ffd3e8; padding-top: 56px; }
 .kaynak-sehir .plaka { margin: 20px 0 12px; max-width: 560px; }
 .kaynak-liste { columns: 3 320px; column-gap: 12px; margin-top: 18px; }
