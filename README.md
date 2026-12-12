@@ -1,0 +1,41 @@
+# İndi Bindi
+
+Türkiye'nin 81 ili ve dünyadan 80 şehir için toplu taşıma ücretlerini, satın alma gücü karşılaştırmalarını ve etkileşimli haritayı sunan web sitesi. Türkçe ve İngilizce kullanılabilir.
+
+**Site:** https://ayberkrk.github.io/indi-bindi/
+
+**Veri seti:** [veri/Kuresel_Ulasim_2_2.xlsx](veri/Kuresel_Ulasim_2_2.xlsx) (34 sayfa, 12 Aralık 2026 kesiti)
+
+*Public transport fares in 161 cities (81 provinces of Türkiye and 80 world cities), with purchasing power comparisons and an interactive map. Available in Turkish and [English](https://ayberkrk.github.io/indi-bindi/?lang=en). The full dataset is in the Excel file above.*
+
+## Klasörler
+
+- `site/`: web sitesinin tüm kodu
+- `veri/`: Excel veri seti
+
+## Çalıştırma
+
+```bash
+cd site
+npm install
+npm run dev
+```
+
+## Fiyat ölçütleri
+
+| Ölçüt | Ekonomik | Ortalama | Pahalı | Aşırı pahalı |
+|---|---|---|---|---|
+| Satın alma gücü (uluslararası dolar) | 1,40 altı | 1,40 ile 1,90 | 1,90 ile 2,90 | 2,90 ve üzeri |
+| Çalışma süresi (dakika) | 9 altı | 9 ile 14 | 14 ile 20 | 20 ve üzeri |
+| Gelire oranı (yüzde) | 1,2 altı | 1,2 ile 1,7 | 1,7 ile 2,5 | 2,5 ve üzeri |
+| Döviz kuru (ABD doları) | 0,50 altı | 0,50 ile 1 | 1 ile 2 | 2 ve üzeri |
+
+Ana ölçüt satın alma gücüdür: ücretler IMF'nin satın alma gücü paritesiyle uluslararası dolara çevrilir. Hesaplama yöntemi ve şehirlere göre kaynaklar sitedeki "Kaynaklar ve yöntem" sayfasındadır.
+
+`site/araclar/` klasöründeki betikler sitenin veri ve harita dosyalarını üretir. Girdi olarak kullandıkları CSV tabloları depoda yer almaz.
+
+## Lisans
+
+Site kodu MIT lisanslıdır. Tarife bilgileri ve istatistikler, belirtilen kaynakların kendi koşullarına tabidir. Harita sınırları Natural Earth (kamu malı) verisidir.
+
+Ayberk Korkmaz, [ORCID 0009-0009-0699-090X](https://orcid.org/0009-0009-0699-090X)
