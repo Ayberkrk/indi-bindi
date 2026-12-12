@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>
+    (function (d, l) {
+      try { l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('dil') } catch (e) {}
+      if (l !== 'tr' && l !== 'en') l = (navigator.languages || [navigator.language]).some(function (x) { return /^tr/i.test(x) }) ? 'tr' : 'en'
+      d.lang = l
+      if (l === 'en') d.className = 'bekle'
+    })(document.documentElement)
+  </script>
+  <style>.bekle body { visibility: hidden }</style>
+  <title data-en="Sources and methodology | İndi Bindi">Kaynaklar ve yöntem | İndi Bindi</title>
+  <meta name="description" content="161 şehrin ulaşım ücretlerinin geldiği sayfalar ve hesapların yöntemi." data-en-icerik="Sources of the public transport fares for 161 cities and the methodology behind the calculations.">
+  <meta name="theme-color" content="#3b0a45">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23f0127a'/%3E%3Ccircle cx='32' cy='32' r='23' fill='%23ffc60a'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%232a25c9'/%3E%3C/svg%3E">
+  <script type="module" src="/src/kaynaklar.js"></script>
+</head>
+<body class="kaynak-sayfa">
+  <nav class="serit" aria-label="Site" data-en-aria="Site">
+    <a class="serit-ad" href="./index.html">İndi Bindi</a>
+    <a class="serit-dil" href="?lang=en"></a>
+    <a class="serit-bul" href="./index.html" data-en="Back to site">Siteye dön</a>
+  </nav>
+  <main>
+    <header class="kaynak-bas">
+      <div class="puskul" aria-hidden="true"></div>
+      <div class="kap">
+        <h1 data-en="Sources and methodology">Kaynaklar ve yöntem</h1>
+        <p data-en="Fares for 81 provinces and 80 world cities were compiled from municipal tariffs, council decisions, operator websites and local news reports. Last reviewed on 12 December 2026. Tariffs change frequently; please verify the current fare with the operator before travelling.">81 il ve 80 dünya şehrine ait ücretler belediye tarifeleri, meclis kararları, işletme sayfaları ve yerel haberlerden derlenmiştir. Son inceleme tarihi 12 Aralık 2026’dır. Tarifeler sık değiştiğinden yolculuk öncesinde güncel ücretin ilgili işletmeden doğrulanması önerilir.</p>
+      </div>
+    </header>
+
+    <section class="kaynak-sehir">
+      <div class="kap">
+        <h2 data-en="Sources by city">Şehirlere göre kaynaklar</h2>
+        <label class="plaka plaka-ara"><span class="plaka-tr" aria-hidden="true">TR</span><input type="search" id="kaynak-ara" autocomplete="off" spellcheck="false" placeholder="Şehir, ülke veya plaka kodu" aria-label="Şehir, ülke veya plaka kodu" data-en-ph="City or country" data-en-aria="City or country"></label>
+        <p class="kaynak-sayi" role="status"></p>
+        <div class="kaynak-liste"></div>
+      </div>
+    </section>
+
+    <section class="yontem">
+      <div class="puskul" aria-hidden="true"></div>
+      <div class="kap">
+        <h2 data-en="Methodology">Hesaplama yöntemi</h2>
+        <div class="yontem-izgara">
+          <article>
+            <h3 data-en="Fare at purchasing power parity">Satın alma gücüne göre ücret</h3>
+            <p data-en="This is the main measure of the site. Exchange rates do not reflect differences in price levels between countries, so international institutions compare prices using purchasing power parities. The fare is divided by the parity of the country to give international dollars, where US prices are the reference. Eurostat applies the same approach with the EU average as its reference.">Sitenin ana ölçütüdür. Döviz kuru ülkeler arasındaki fiyat düzeyi farkını yansıtmadığından uluslararası kurumlar karşılaştırmalarda satın alma gücü paritesini kullanır. Bilet ücreti ülkenin paritesine bölünerek uluslararası dolara çevrilir ve ABD fiyatları esas alınır. Eurostat aynı yöntemi AB ortalamasını esas alarak uygular.</p>
+            <p data-en="Fares under $1.40 are classed as affordable, $1.40 to $1.90 as average, $1.90 to $2.90 as expensive, and $2.90 and over as very expensive. These limits were set for this site and are not an official classification.">$1,40 altı ekonomik, $1,40 ile $1,90 arası ortalama, $1,90 ile $2,90 arası pahalı, $2,90 ve üzeri aşırı pahalı olarak sınıflandırılır. Bu sınırlar site için belirlenmiştir, resmî bir sınıflandırma değildir.</p>
+            <p data-en="Parities are taken from the October 2026 IMF release. As no figure was published for Senegal, the World Bank consumption parity is used for Dakar.">Pariteler IMF’nin Ekim 2026 yayınından alınmıştır. Senegal için veri yayımlanmadığından Dakar’da Dünya Bankası’nın tüketim paritesi kullanılmıştır.</p>
+          </article>
+          <article>
+            <h3 data-en="Exchange rate and parity types">Döviz kuru ve parite türleri</h3>
+            <p data-en="The exchange rate measure shows the fare in US dollars at the current rate: under $0.50 is affordable, $0.50 to $1 average, $1 to $2 expensive, and $2 and over very expensive. The general parity covers the whole economy, while the consumer parity covers household consumption only.">Döviz kuru ölçütü, ücretin güncel kurla ABD doları karşılığıdır. $0,50 altı ekonomik, $0,50 ile $1 arası ortalama, $1 ile $2 arası pahalı, $2 ve üzeri aşırı pahalıdır. Genel parite ekonominin tamamını, tüketici paritesi yalnızca hanehalkı tüketimini kapsar.</p>
+            <p data-en="The consumer parity for Buenos Aires is not shown because it lags far behind inflation. The consumer parity for Taipei and the general parity for Dakar are not available.">Buenos Aires’in tüketici paritesi enflasyonun gerisinde kaldığı için gösterilmemektedir. Taipei’nin tüketici, Dakar’ın genel paritesi bulunmamaktadır.</p>
+          </article>
+          <article>
+            <h3 data-en="Share of income">Gelire oran</h3>
+            <p data-en="The purchasing power value of the fare is divided by daily GDP per capita. As this is a national average, it does not reflect income differences between cities. Under 1.2% is affordable, 1.2% to 1.7% average, 1.7% to 2.5% expensive, and 2.5% and over very expensive.">Biletin satın alma gücü değeri, ülkenin kişi başı günlük gelirine (GSYH) bölünür. Ülke ortalaması olduğundan şehirler arası gelir farkını yansıtmaz. Yüzde 1,2 altı ekonomik, 1,2 ile 1,7 arası ortalama, 1,7 ile 2,5 arası pahalı, 2,5 ve üzeri aşırı pahalıdır.</p>
+          </article>
+          <article>
+            <h3 data-en="Working time">Çalışma süresi</h3>
+            <p data-en="The minimum wage is net for Türkiye and gross for most other countries, so international comparisons are approximate. Under 9 minutes is affordable, 9 to 14 average, 14 to 20 expensive, and 20 minutes and over very expensive.">Asgari ücret Türkiye için net, çoğu ülke için brüttür. Bu nedenle ülkeler arası karşılaştırma yaklaşıktır. 9 dakika altı ekonomik, 9 ile 14 arası ortalama, 14 ile 20 arası pahalı, 20 dakika ve üzeri aşırı pahalıdır.</p>
+            <p data-en="The statutory minimum wage for Tbilisi has not been updated since 1999 and is not used. Average earnings data from before 2024 are excluded.">Tiflis’in yasal asgari ücreti 1999’dan beri güncellenmediği için kullanılmamıştır. Ortalama kazançta 2024 öncesi veriler kapsam dışıdır.</p>
+          </article>
+          <article>
+            <h3 data-en="Fare growth and inflation">Ücret artışı ve enflasyon</h3>
+            <p data-en="The fare in effect on 12 December 2025 is compared with the current fare. The comparison is not shown for cities where intermediate changes may be missing.">12 Aralık 2025’te geçerli olan ücret güncel ücretle karşılaştırılır. Ara artışların eksik olabileceği şehirlerde bu karşılaştırma gösterilmez.</p>
+          </article>
+          <article>
+            <h3 data-en="Scope and limitations">Kapsam ve sınırlılıklar</h3>
+            <p data-en="The most common single-ride product was selected for each city; not all routes and zones are covered. The 80 world cities do not represent the global population. A second verification against official sources is still pending for some cities outside Türkiye.">Her şehir için en yaygın tek biniş ürünü seçilmiştir; tüm hat ve bölgeler kapsanmaz. 80 dünya şehri küresel nüfusu temsil etmez. Bazı yabancı şehirlerin resmî kaynaktan ikinci doğrulaması henüz tamamlanmamıştır.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="kaynak-ulke">
+      <div class="puskul" aria-hidden="true"></div>
+      <div class="kap">
+        <h2 data-en="Economic data">Ekonomik veriler</h2>
+        <p><span data-en="Purchasing power and income per capita:">Satın alma gücü ve kişi başı gelir:</span> <a href="https://www.imf.org/external/datamapper/PPPEX@WEO/OEMDC/ADVEC/WEOWORLD" target="_blank" rel="noopener">IMF World Economic Outlook</a>. <span data-en="Consumer parity:">Tüketici paritesi:</span> <a href="https://data.worldbank.org/indicator/PA.NUS.PRVT.PP" target="_blank" rel="noopener" data-en="World Bank">Dünya Bankası</a>. <span data-en="Map boundaries and city locations:">Harita sınırları ve şehir konumları:</span> <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>.</p>
+        <div class="ulke-liste"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

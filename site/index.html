@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>
+    (function (d, l) {
+      try { l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('dil') } catch (e) {}
+      if (l !== 'tr' && l !== 'en') l = (navigator.languages || [navigator.language]).some(function (x) { return /^tr/i.test(x) }) ? 'tr' : 'en'
+      d.lang = l
+      if (l === 'en') d.className = 'bekle'
+    })(document.documentElement)
+  </script>
+  <style>.bekle body { visibility: hidden }</style>
+  <title data-en="İndi Bindi: public transport fares in 161 cities">İndi Bindi: 161 şehirde toplu taşıma ücretleri</title>
+  <meta name="description" content="Türkiye’nin 81 ili ve dünyadan 80 şehir için toplu taşıma ücretleri, satın alma gücü karşılaştırması ve etkileşimli harita." data-en-icerik="Public transport fares, purchasing power comparisons and an interactive map for all 81 provinces of Türkiye and 80 cities worldwide.">
+  <meta name="theme-color" content="#2a25c9">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23f0127a'/%3E%3Ccircle cx='32' cy='32' r='23' fill='%23ffc60a'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%232a25c9'/%3E%3C/svg%3E">
+  <script type="module" src="/src/ana.js"></script>
+</head>
+<body>
+  <a class="atla" href="#sehir" data-en="Skip to content">İçeriğe geç</a>
+
+  <nav class="serit" aria-label="Bölümler" data-en-aria="Sections">
+    <a class="serit-ad" href="#giris">İndi Bindi</a>
+    <div class="serit-bag">
+    <a href="#sehir" data-en="City">Şehir</a>
+    <a href="#harita" data-en="Map">Harita</a>
+    <a href="#siralama" data-en="Ranking">Sıralama</a>
+    <a href="#butce" data-en="Budget">Bütçe</a>
+    </div>
+    <a class="serit-dil" href="?lang=en"></a>
+    <button type="button" class="serit-bul" data-bul data-en="Find city">Şehir bul</button>
+  </nav>
+
+  <main>
+    <header id="giris" class="giris">
+      <div class="duvar" aria-hidden="true"></div>
+      <h1 class="baslik" aria-label="İndi Bindi"></h1>
+      <div class="otobus">
+        <div class="otobus-cizim" aria-hidden="true"></div>
+        <div class="tabela" aria-live="polite"><div class="tabela-rulo"></div></div>
+        <div class="cam">
+          <p data-en="Public transport fares in 161 cities">161 şehirde toplu taşıma ücretleri</p>
+          <div class="cam-dugme">
+            <button type="button" class="dugme d-limon" id="in" data-en="View city">Şehri incele</button>
+            <button type="button" class="dugme d-cam" id="cevir" data-en="Another city">Başka bir şehir</button>
+          </div>
+        </div>
+        <button type="button" class="plaka" data-bul>
+          <span class="plaka-tr" aria-hidden="true">TR</span>
+          <span class="plaka-yazi" data-en="Enter a city name">Şehir veya plaka girin</span>
+        </button>
+      </div>
+    </header>
+
+    <section id="sehir" class="sehir" aria-label="Şehir analizi" data-en-aria="City analysis"></section>
+
+    <section id="harita" class="harita">
+      <div class="puskul" aria-hidden="true"></div>
+      <div class="kap">
+        <div class="harita-ust">
+          <h2 data-en="Fares on the world map">Dünya haritasında ücretler</h2>
+          <div class="olcut" role="radiogroup" aria-label="Fiyat ölçütü" data-en-aria="Price measure"></div>
+          <p class="olcut-acik"></p>
+        </div>
+        <div class="harita-govde">
+          <div class="harita-cerceve">
+            <canvas class="harita-tuval" role="img" aria-label="Dünya haritası. Ülkeler yandaki listeden de seçilebilir." data-en-aria="World map. Countries can also be selected from the list."></canvas>
+            <div class="harita-nabiz" aria-hidden="true"></div>
+            <div class="harita-ipucu" aria-hidden="true"></div>
+            <button type="button" class="dugme d-limon harita-geri" data-en="Back to world map" hidden>Dünya haritasına dön</button>
+            <div class="harita-yakin"><button type="button" aria-label="Yakınlaştır" data-en-aria="Zoom in">+</button><button type="button" aria-label="Uzaklaştır" data-en-aria="Zoom out">−</button></div>
+            <div class="harita-kart" aria-live="polite" hidden></div>
+            <p class="harita-not" role="status"></p>
+          </div>
+          <div class="harita-yan"></div>
+        </div>
+        <div class="lejant"></div>
+      </div>
+    </section>
+
+    <section id="siralama" class="siralama">
+      <div class="puskul" aria-hidden="true"></div>
+      <div class="kap"></div>
+    </section>
+
+    <section id="butce" class="butce">
+      <div class="puskul" aria-hidden="true"></div>
+      <div class="kap"></div>
+    </section>
+  </main>
+
+  <footer class="son">
+    <div class="puskul" aria-hidden="true"></div>
+    <a class="dugme d-limon" href="./kaynaklar.html" data-en="Sources and methodology">Kaynaklar ve yöntem</a>
+  </footer>
+
+  <dialog class="bulucu" aria-label="Şehir bul" data-en-aria="Find city">
+    <div class="bulucu-ust">
+      <label class="plaka plaka-ara">
+        <span class="plaka-tr" aria-hidden="true">TR</span>
+        <input type="search" id="ara" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="Şehir veya plaka kodu" aria-label="Şehir veya plaka kodu" data-en-ph="City or country" data-en-aria="City or country">
+      </label>
+      <button type="button" class="dugme d-cam" id="kapat" data-en="Close">Kapat</button>
+    </div>
+    <div class="bulucu-liste"></div>
+  </dialog>
+</body>
+</html>
