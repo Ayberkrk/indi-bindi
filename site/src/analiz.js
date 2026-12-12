@@ -395,7 +395,7 @@ govde.innerHTML = `
       <label class="secim"><span>${L('Tablo', 'Table')}</span><select id="an-tablo-sec">${Object.entries(TABLO).map(([k, ad]) => `<option value="${k}">${ad} (${sayi(A.tablo[k])})</option>`).join('')}</select></label>
       <input type="search" id="an-tablo-ara" autocomplete="off" placeholder="${L('Tabloda ara', 'Search in table')}" aria-label="${L('Tabloda ara', 'Search in table')}">
       <button type="button" class="dugme d-koyu" id="an-tablo-indir">${L('CSV indir', 'Download CSV')}</button>
-      <a class="dugme d-limon" href="https://github.com/Ayberkrk/indi-bindi/raw/main/veri/Kuresel_Ulasim_2_2.xlsx">${L('Excel dosyası', 'Excel file')}</a>
+      <a class="dugme d-limon" href="https://github.com/Ayberkrk/indi-bindi/raw/main/veri/Global_Transit_Fare_Atlas_GTFA.xlsx">${L('Excel dosyası', 'Excel file')}</a>
     </div>
     <p class="an-tablo-sayi" role="status"></p>
     <div id="an-tablo"></div>

@@ -4,9 +4,9 @@ Türkiye'nin 81 ili ve dünyadan 80 şehir için toplu taşıma ücretlerini, sa
 
 **Site:** https://ayberkrk.github.io/indi-bindi/
 
-**Veri seti:** [veri/Kuresel_Ulasim_2_2.xlsx](veri/Kuresel_Ulasim_2_2.xlsx) (34 sayfa, 12 Aralık 2026 kesiti)
+**Veri seti:** [Global Transit Fare Atlas (GTFA)](veri/Global_Transit_Fare_Atlas_GTFA.xlsx), sürüm 2.2 (26 sayfa, 12 Aralık 2026 kesiti). Her sütunun açıklaması, birimi ve kod değerleri dosyadaki Sözlük sayfasındadır.
 
-*Public transport fares in 161 cities (81 provinces of Türkiye and 80 world cities), with purchasing power comparisons and an interactive map. Available in Turkish and [English](https://ayberkrk.github.io/indi-bindi/?lang=en). The full dataset is in the Excel file above.*
+*Public transport fares in 161 cities (81 provinces of Türkiye and 80 world cities), with purchasing power comparisons and an interactive map. Available in Turkish and [English](https://ayberkrk.github.io/indi-bindi/?lang=en). The full dataset, Global Transit Fare Atlas (GTFA), is in the Excel file above; the Sözlük sheet documents every column in Turkish and English.*
 
 ## Dünya geneli analiz
 
