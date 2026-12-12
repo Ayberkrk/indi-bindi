@@ -1,5 +1,7 @@
 # İndi Bindi
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25134323.svg)](https://doi.org/10.5281/zenodo.25134323)
+
 Türkiye'nin 81 ili ve dünyadan 80 şehir için toplu taşıma ücretlerini, satın alma gücü karşılaştırmalarını ve etkileşimli haritayı sunan web sitesi. Türkçe ve İngilizce kullanılabilir.
 
 **Site:** https://ayberkrk.github.io/indi-bindi/
@@ -42,9 +44,9 @@ Ana ölçüt satın alma gücüdür: ücretler IMF'nin satın alma gücü parite
 
 Bu veri setini kullanırsanız lütfen şöyle atıf yapın:
 
-> Korkmaz, A. (2026). *Global Transit Fare Atlas (GTFA): Public Transport Fares in 161 Cities* (Sürüm 2.2.0) [Veri seti]. https://github.com/Ayberkrk/indi-bindi
+> Korkmaz, A. (2026). *Global Transit Fare Atlas (GTFA): Public Transport Fares in 161 Cities* (Sürüm 2.2.0) [Veri seti]. Zenodo. https://doi.org/10.5281/zenodo.25134323
 
-Atıf bilgileri [CITATION.cff](CITATION.cff) dosyasındadır; GitHub'daki "Cite this repository" düğmesi APA ve BibTeX biçimlerini verir. Bir şehrin ücretini kullanırken o şehrin kaynağını (Excel'deki Belge sütunu) da belirtmeniz önerilir.
+Bu DOI her zaman en güncel sürüme yönlendirir; yalnız 2.2.0 sürümüne atıf için https://doi.org/10.5281/zenodo.25134324 kullanılabilir. Atıf bilgileri [CITATION.cff](CITATION.cff) dosyasındadır; GitHub'daki "Cite this repository" düğmesi APA ve BibTeX biçimlerini verir. Bir şehrin ücretini kullanırken o şehrin kaynağını (Excel'deki Belge sütunu) da belirtmeniz önerilir.
 
 *If you use this dataset, please cite it as above. Citation metadata is in [CITATION.cff](CITATION.cff).*
 

@@ -7,6 +7,14 @@ type: dataset
 version: 2.2.0
 date-released: 2026-12-12
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25134323
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25134323
+    description: "Concept DOI, resolves to the latest version"
+  - type: doi
+    value: 10.5281/zenodo.25134324
+    description: "Version 2.2.0"
 url: "https://ayberkrk.github.io/indi-bindi/"
 repository-code: "https://github.com/Ayberkrk/indi-bindi"
 authors:
