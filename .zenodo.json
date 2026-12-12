@@ -1,0 +1,49 @@
+{
+  "title": "Global Transit Fare Atlas (GTFA): Public Transport Fares in 161 Cities",
+  "upload_type": "dataset",
+  "version": "2.2.0",
+  "publication_date": "2026-12-12",
+  "language": "tur",
+  "description": "<p>The Global Transit Fare Atlas (GTFA) is a source-documented dataset of urban public transport fares in <strong>161 cities</strong>: all 81 provinces of Türkiye and 80 cities in 56 other economies, with a reference cross-section date of 12 December 2026.</p><p>For every city the dataset gives the standard adult single fare and a second rider class, together with the evidence status and source of each value. It also covers fare products and rules (passes, transfers, caps), distance-based fares, rider concessions (students, people aged 65 and over, people with disabilities), payment channels and card costs, special services, a 2015-2026 tariff history and annual panel, population and harmonised urban boundaries, transit infrastructure and ridership, and affordability indicators based on IMF purchasing power parities, exchange rates, minimum wages, average earnings and household income.</p><p>The data are distributed as one Excel workbook (<code>veri/Global_Transit_Fare_Atlas_GTFA.xlsx</code>, 26 sheets). The <em>Sözlük</em> sheet documents every column in Turkish and English with its field name, unit and coded values. An interactive website based on the dataset is available at <a href=\"https://ayberkrk.github.io/indi-bindi/\">https://ayberkrk.github.io/indi-bindi/</a>.</p><p><em>Licensing:</em> the compilation and documentation are released under CC BY 4.0 and the website code under MIT. Tariff facts and third-party statistics remain subject to the terms of their providers, listed in the <em>Atıf</em> sheet. No third-party documents are redistributed.</p>",
+  "creators": [
+    {
+      "name": "Korkmaz, Ayberk",
+      "affiliation": "Eskişehir Osmangazi University",
+      "orcid": "0009-0009-0699-090X"
+    }
+  ],
+  "keywords": [
+    "public transport",
+    "transit fares",
+    "urban mobility",
+    "affordability",
+    "purchasing power parity",
+    "fare policy",
+    "rider concessions",
+    "Türkiye",
+    "global cities",
+    "open data"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://ayberkrk.github.io/indi-bindi/",
+      "relation": "isSupplementedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/Ayberkrk/indi-bindi",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "references": [
+    "International Monetary Fund (2026). World Economic Outlook Database, October 2026. https://www.imf.org/en/Publications/WEO",
+    "United Nations, Department of Economic and Social Affairs, Population Division (2025). World Urbanization Prospects 2025. https://population.un.org/wup/",
+    "Türkiye İstatistik Kurumu (2026). Adrese Dayalı Nüfus Kayıt Sistemi Sonuçları, 2025. https://veriportali.tuik.gov.tr/",
+    "Eurostat (2026). Minimum wage statistics, January 2026. https://ec.europa.eu/eurostat/",
+    "International Labour Organization. ILOSTAT wages and minimum wage statistics. https://ilostat.ilo.org/topics/wages/",
+    "World Bank. World Development Indicators, private consumption PPP. https://data.worldbank.org/"
+  ]
+}

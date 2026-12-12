@@ -38,8 +38,18 @@ Ana ölçüt satın alma gücüdür: ücretler IMF'nin satın alma gücü parite
 
 `site/araclar/` klasöründeki betikler sitenin veri ve harita dosyalarını üretir. Girdi olarak kullandıkları CSV tabloları depoda yer almaz.
 
+## Atıf
+
+Bu veri setini kullanırsanız lütfen şöyle atıf yapın:
+
+> Korkmaz, A. (2026). *Global Transit Fare Atlas (GTFA): Public Transport Fares in 161 Cities* (Sürüm 2.2.0) [Veri seti]. https://github.com/Ayberkrk/indi-bindi
+
+Atıf bilgileri [CITATION.cff](CITATION.cff) dosyasındadır; GitHub'daki "Cite this repository" düğmesi APA ve BibTeX biçimlerini verir. Bir şehrin ücretini kullanırken o şehrin kaynağını (Excel'deki Belge sütunu) da belirtmeniz önerilir.
+
+*If you use this dataset, please cite it as above. Citation metadata is in [CITATION.cff](CITATION.cff).*
+
 ## Lisans
 
-Site kodu MIT lisanslıdır. Tarife bilgileri ve istatistikler, belirtilen kaynakların kendi koşullarına tabidir. Harita sınırları Natural Earth (kamu malı) verisidir.
+Site kodu MIT lisanslıdır. Veri derlemesi ve belgeleri [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile paylaşılır. Tarife bilgileri ve istatistikler, belirtilen kaynakların kendi koşullarına tabidir. Harita sınırları Natural Earth (kamu malı) verisidir.
 
 Ayberk Korkmaz, [ORCID 0009-0009-0699-090X](https://orcid.org/0009-0009-0699-090X)
