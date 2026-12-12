@@ -10,6 +10,12 @@ Türkiye'nin 81 ili ve dünyadan 80 şehir için toplu taşıma ücretlerini, sa
 
 *Public transport fares in 161 cities (81 provinces of Türkiye and 80 world cities), with purchasing power comparisons and an interactive map. Available in Turkish and [English](https://ayberkrk.github.io/indi-bindi/?lang=en). The full dataset, Global Transit Fare Atlas (GTFA), is in the Excel file above; the Sözlük sheet documents every column in Turkish and English.*
 
+## 12 Aralık 2026 tarihli düzeltmeler
+
+Excel 2.2 kesitini kullanırken [alan bazında düzeltmeleri](veri/tarife_duzeltmeleri_2026-12-12.csv) dikkate alın. Sitede Karaman için öğrenci ücreti 2,50 TL ve indirim oranı %50 olarak düzeltildi. Kırıkkale için 5 Ağustos komisyon raporunun tarihi olduğu için yürürlük günü boş bırakıldı. Karaman’ın 2027 tarifesi ayrı tutuldu.
+
+[Şehir bazında kaynak kontrolü](veri/tarife_kontrol_2026-12-12.csv)
+
 ## Dünya geneli analiz
 
 [Analiz sayfası](https://ayberkrk.github.io/indi-bindi/analiz.html) veri setinin tamamını grafik ve tablolarla sunar: ağırlıkları değiştirilebilen genel şehir sıralaması, ülke karşılaştırması, gelire göre yük, yolcu hakları, abonman ve aktarma, ödeme, ulaşım ağı, ücret geçmişi ve veri kalitesi. Tüm tablolar sayfada aranabilir ve CSV olarak indirilebilir.
