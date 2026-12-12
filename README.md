@@ -8,6 +8,10 @@ Türkiye'nin 81 ili ve dünyadan 80 şehir için toplu taşıma ücretlerini, sa
 
 *Public transport fares in 161 cities (81 provinces of Türkiye and 80 world cities), with purchasing power comparisons and an interactive map. Available in Turkish and [English](https://ayberkrk.github.io/indi-bindi/?lang=en). The full dataset is in the Excel file above.*
 
+## Dünya geneli analiz
+
+[Analiz sayfası](https://ayberkrk.github.io/indi-bindi/analiz.html) veri setinin tamamını grafik ve tablolarla sunar: ağırlıkları değiştirilebilen genel şehir sıralaması, ülke karşılaştırması, gelire göre yük, yolcu hakları, abonman ve aktarma, ödeme, ulaşım ağı, ücret geçmişi ve veri kalitesi. Tüm tablolar sayfada aranabilir ve CSV olarak indirilebilir.
+
 ## Klasörler
 
 - `site/`: web sitesinin tüm kodu

@@ -274,7 +274,7 @@ h2 { font-size: clamp(2.1rem, 5vw, 3.7rem); }
 .yarisci .dugme { margin-top: 8px; }
 .yaris-sonuc { margin-top: 40px; font: 600 clamp(1.4rem, 3vw, 2.2rem) / 1.2 var(--tatli); max-width: 30ch; }
 
-.son { background: var(--lacivert); display: grid; place-items: center; padding: 84px 0 40px; }
+.son { background: var(--lacivert); display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; padding: 84px 0 40px; }
 .son .puskul { background: repeating-linear-gradient(90deg, var(--pembe) 0 46px, var(--limon) 46px 92px, #ffd3e8 92px 138px, var(--turkuaz) 138px 184px); }
 .son .dugme { text-decoration: none; }
 

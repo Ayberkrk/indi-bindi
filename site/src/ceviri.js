@@ -115,8 +115,9 @@ const KURAL = [
   ['Cívica Öğrenci', 'Cívica student fare: COP 1,600 (58.1% below the adult fare of COP 3,820).'],
 ]
 
-const parca = (t) => t.split(' • ').map((x) => PARCA[x] ?? x).join(', ')
-function kural(t) {
+export const grup = (t) => GRUP[t] ?? t
+export const parca = (t) => t.split(' • ').map((x) => PARCA[x] ?? x).join(', ')
+export function kural(t) {
   const m = t.replace(/^İndirimli tek/, 'İndirimli indirimli tek').match(/^(.+?) indirimli tek biniş tarifesi \((.+)\)\.$/)
   if (m) return `${GRUP[m[1]]} single-ride fare (${parca(m[2])}).`
   if (t.startsWith('4736') && !t.includes('%40')) {
@@ -125,7 +126,7 @@ function kural(t) {
   }
   return KURAL.find(([b]) => t.startsWith(b))?.[1] ?? t
 }
-const sure = (t) => t.replace(/dk/g, 'min').replace('raylı', 'rail').replace('otobüs-tramvay', 'bus-tram').replace('otobüs/tren', 'bus/train').replace('tren-tren', 'train-train')
+export const sure = (t) => t.replace(/dk/g, 'min').replace('raylı', 'rail').replace('otobüs-tramvay', 'bus-tram').replace('otobüs/tren', 'bus/train').replace('tren-tren', 'train-train')
 
 export const ulkeAdi = (t) => ULKE[t] ?? t
 export const baslik = (t) => BASLIK[t] ?? t

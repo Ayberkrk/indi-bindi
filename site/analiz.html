@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>
+    (function (d, l) {
+      try { l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('dil') } catch (e) {}
+      if (l !== 'tr' && l !== 'en') l = (navigator.languages || [navigator.language]).some(function (x) { return /^tr/i.test(x) }) ? 'tr' : 'en'
+      d.lang = l
+      if (l === 'en') d.className = 'bekle'
+    })(document.documentElement)
+  </script>
+  <style>.bekle body { visibility: hidden }</style>
+  <title data-en="Worldwide analysis | İndi Bindi">Dünya geneli analiz | İndi Bindi</title>
+  <meta name="description" content="161 şehirde toplu taşıma: genel sıralama, ücretler, gelire göre yük, yolcu hakları, abonman, ulaşım ağı ve tüm veri tabloları." data-en-icerik="Public transport in 161 cities: overall ranking, fares, affordability, passenger entitlements, passes, networks and all data tables.">
+  <meta name="theme-color" content="#3b0a45">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%23f0127a'/%3E%3Ccircle cx='32' cy='32' r='23' fill='%23ffc60a'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%232a25c9'/%3E%3C/svg%3E">
+  <script type="module" src="/src/analiz.js"></script>
+</head>
+<body class="kaynak-sayfa analiz">
+  <nav class="serit" aria-label="Site" data-en-aria="Site">
+    <a class="serit-ad" href="./index.html">İndi Bindi</a>
+    <a class="serit-dil" href="?lang=en"></a>
+    <a class="serit-bul" href="./index.html" data-en="Back to site">Siteye dön</a>
+  </nav>
+  <main>
+    <header class="kaynak-bas">
+      <div class="puskul" aria-hidden="true"></div>
+      <div class="kap">
+        <h1 data-en="Worldwide analysis">Dünya geneli analiz</h1>
+        <p data-en="This page analyses the full data set: fares, affordability, passenger entitlements, passes, payment, networks and fare history for 81 Turkish provinces and 80 world cities. Monetary comparisons are in international dollars at purchasing power parity unless stated otherwise. Each chart states how many cities it covers and can be opened as a table.">Bu sayfa veri setinin tamamını inceler: 81 il ve 80 dünya şehri için ücretler, ödenebilirlik, yolcu hakları, abonmanlar, ödeme, ulaşım ağı ve ücret geçmişi. Parasal karşılaştırmalar, aksi belirtilmedikçe satın alma gücüne göre uluslararası dolarladır. Her grafikte kaç şehri kapsadığı yazılıdır ve grafik tablo olarak da açılabilir.</p>
+        <dl class="an-ozet"></dl>
+        <nav class="an-icindekiler" aria-label="Sayfa bölümleri" data-en-aria="Page sections"></nav>
+      </div>
+    </header>
+    <div class="an-ayar">
+      <div class="kap">
+        <div class="olcut" role="group" aria-label="Kapsam" data-en-aria="Scope">
+          <button type="button" data-kapsam="" aria-pressed="true" data-en="All">Tümü</button>
+          <button type="button" data-kapsam="T" aria-pressed="false">Türkiye</button>
+          <button type="button" data-kapsam="G" aria-pressed="false" data-en="World">Dünya</button>
+        </div>
+        <label class="secim"><span data-en="City to highlight">Vurgulanacak şehir</span><select id="an-sehir"></select></label>
+        <p class="an-secili" role="status"></p>
+      </div>
+    </div>
+    <div class="an-govde"></div>
+  </main>
+</body>
+</html>

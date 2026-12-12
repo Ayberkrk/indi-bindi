@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "veri": "python3 araclar/veri_hazirla.py"
+    "veri": "python3 araclar/veri_hazirla.py && python3 araclar/analiz_hazirla.py"
   },
   "dependencies": {
     "@fontsource-variable/dynapuff": "^5.3.1",
