@@ -1,0 +1,27 @@
+﻿Sheet,Rows,Columns,Description
+Cities,288,14,"Selected standard adult single fare, second rider class, scope and evidence status for 288 cities. Main table."
+Comparison,288,14,Fares compared by purchasing power (PPP) and minimum wage.
+Distance,83,12,Sample 5 km and 10 km fares with calculation traces for distance and zone tariffs.
+Modes,1152,12,"Bus, metro, tram and ferry availability, operator and transfer information per city."
+Rider concessions,501,12,"Student, teacher, senior, disabled and companion concessions."
+Payment and card,185,12,Fares by payment channel and card acquisition costs.
+Special services,70,8,"Airport, night, peak, weekend and express fares."
+Fare change,89,11,Nominal change between two dated fare observations.
+Tariff events,512,14,Each documented tariff change 2015-2026 as a separate row.
+Tariff panel,3456,14,Annual panel 2015-2026: fare valid on a fixed reference day per city and year.
+Fare products,501,13,Every product and rider class as a separate row; main and alternative products.
+Rules,218,11,"Pass, transfer, cap and bundle rules."
+Population,288,9,"Population, area and density."
+Harmonised geography,288,20,Province totals harmonised with urban core and service area populations.
+Infrastructure,288,29,"Rail network, routes and stops, ridership, modal share and subsidies."
+Economy,83,11,"Country-level PPP factor, GDP per capita and minimum wage."
+Affordability,288,32,"Affordability by exchange rate, GDP PPP, consumption PPP, minimum wage, earnings and household income."
+Macro series,83,36,"Country-level CPI, exchange rate, consumption PPP and income series with sources."
+Verification log,478,11,Log of source checks during compilation.
+Sources,1197,4,"Source codes (S001 etc.), domains and crawl dates."
+Additional evidence,47,4,Secondary sources for dates and fares.
+Methodology,13,3,Methodology and limitations.
+Attribution,14,8,Terms of use and suggested citations for third-party sources.
+Sheets,26,6,List of sheets in this file.
+Dictionary,333,7,"Field name, unit, definition and coded values for every column."
+Open distribution,11,6,Licences and redistribution decisions for components.

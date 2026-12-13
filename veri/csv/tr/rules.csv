@@ -1,0 +1,219 @@
+﻿Kod,Şehir,Kural,Yolcu,Tutar,Para,Süre,Kota / kademe,Koşul,Kaynak,Belge
+T01,Adana,Abonman,Öğrenci,887.5,TRY,Aylık,75,Adana belediye otobüsleri ve hafif raylı sistem (metro) hatlarında toplam 75 binişlik abonman paketi (ÖHO/dolmuş hariç).,S001,adana.bel.tr
+T01,Adana,Aktarma,Tam,23,TRY,60 dk,1,"Adana Büyükşehir Belediye Meclisi aktarma düzenlemesi: Kentkart ile ilk binişten sonraki 60 dk (1 saat) içinde yapılan ikinci binişte %50 indirim (belediye otobüsü/metro 46,00 -> 23,00 TRY; ÖHO 49,00 -> 24,50 TRY).",S001,adana.bel.tr
+T03,Afyonkarahisar,Aktarma,Tam,15,TRY,,,Kartlı biniş,S003,afyon.bel.tr
+T06,Ankara,Abonman,Öğrenci,650,TRY,Aylık,Sınırsız,EGO kapsamı ve öğrenci uygunluğu kontrol edilmeli,S006,ego.gov.tr
+T06,Ankara,Aktarma,Tam,20,TRY,75 dk,2,"İstisnai hatlar hariç, uygun Başkent Kart",S006,ego.gov.tr
+T06,Ankara,Aktarma,Öğrenci,12,TRY,75 dk,2,"İndirimli (Öğrenci) Başkent Kart ile 75 dk içinde en fazla 2 aktarma (Öğretmen aktarma 15,00 TRY).",S006,ego.gov.tr
+T07,Antalya,Aktarma,Tam,0,TRY,5–60 dk,1,"AntalyaKart ile ilk binişten 5 dk sonra başlamak üzere 60 dk içinde 1 kez ücretsiz aktarma (tramvay hatları arası 5–120 dk). İlk 5 dk koruma süresi içinde, aynı hat/varyantta (örn. VL13–VL13A), banka/kredi kartında (50 TRY) ve Kullan-At bilette (46 TRY) aktarma geçersizdir.",S007,antalyakart.com.tr
+T15,Burdur,Aktarma,Tam,25,TRY,60 dk,,50 TL üzerinden %50 indirim varsayımı,S015,burdur.bel.tr
+T16,Bursa,Abonman,Tam,4125,TRY,30 gün,100,Kişiselleştirilmiş Tam BursaKart abonman • 30 gün / 100 biniş hakkı (1 Ekim 2026 tarifesi).,S016,burulas.com.tr
+T16,Bursa,Abonman,Öğrenci,1140,TRY,30 gün,100,"Öğrenci BursaKart abonman • 30 gün / 100 biniş hakkı (~11,40 TRY/biniş; 1 Ekim 2026 tarifesi).",S016,burulas.com.tr
+T16,Bursa,Aktarma,Tam,21.5,TRY,90 dk,3,"BursaKart ile ilk binişten itibaren 90 dk içinde en fazla 3 aktarma; BursaRay–T1/T2/T3–entegre otobüs geçişlerinde Aktarma İndirimi 1 (Tam 21,50 TRY, Öğrenci 15,00 TRY) veya hat kombinasyonuna göre Aktarma İndirimi 0 (Tam 37,50 TRY, Öğrenci 26,50 TRY) uygulanır.",S016,burulas.com.tr
+T20,Denizli,Abonman,Tam,1320,TRY,30 gün,,Denizli Kart • sınırsız,S171,portal.denizliulasim.com.tr
+T20,Denizli,Abonman,Öğrenci,800,TRY,30 gün,,Denizli Kart • sınırsız,S171,portal.denizliulasim.com.tr
+T23,Elazığ,Aktarma,Tam,0,TRY,0–30 dk,,Belediye tarifesi,S023,elazig.bel.tr
+T23,Elazığ,Aktarma,Tam,19,TRY,31–60 dk,,Belediye tarifesi,S023,elazig.bel.tr
+T26,Eskişehir,Abonman,Öğrenci,500,TRY,Aylık,,1 Haziran 2026 sonrası,S026,eskisehir.bel.tr
+T26,Eskişehir,Aktarma,Tam,2.5,TRY,,,ESKART,S026,eskisehir.bel.tr
+T27,Gaziantep,Aktarma,Tam,0,TRY,1–90 dk,,"Gaziantep Kart ile ilk binişten 1 dk sonra başlamak üzere 90 dk içinde Belediye Otobüsü, Tramvay, Gaziray ve B74 Ring arası geçişler ücretsiz (0 TRY). Özel Halk Otobüsüne/ÖHO arası geçişlerde 2. biniş ücretinin %60'ı (27,00 TRY) alınır. Aynı hat, aynı tramvay istasyonu, 3 binişlik bilet, S06–S07 ve kırsal hatlar hariç.",S027,gaziulas.com.tr
+T34,İstanbul,Abonman,Tam,3628,TRY,Aylık,180,Mavi Kart • standart hatta her biniş 1 limit,S034,tuhim.ibb.gov.tr
+T34,İstanbul,Abonman,Öğrenci 30+,3265,TRY,Aylık,200,"30 yaş üstü öğrenci İstanbulkart aylık abonman • 200 geçiş hakkı (tek biniş 41,58 TRY).",S034,tuhim.ibb.gov.tr
+T34,İstanbul,Abonman,İndirimli,653,TRY,Aylık,200,30+ öğrenci ayrı sınıf,S034,tuhim.ibb.gov.tr
+T34,İstanbul,Abonman,İndirimli 2 (Öğretmen/Sosyal),2256,TRY,Aylık,200,"Öğretmen ve 60–64 yaş Sosyal Kart aylık abonman • 200 geçiş hakkı (tek biniş 33,08 TRY).",S034,tuhim.ibb.gov.tr
+T34,İstanbul,Aktarma 1,Tam,34.4,TRY,,,"İETT standart elektronik bilet, özel hatlar hariç",S034,tuhim.ibb.gov.tr
+T34,İstanbul,Aktarma 2,Tam,26.42,TRY,,,"İETT standart elektronik bilet, özel hatlar hariç",S034,tuhim.ibb.gov.tr
+T34,İstanbul,Aktarma 3,Tam,17.18,TRY,,,"İETT standart elektronik bilet, özel hatlar hariç",S034,tuhim.ibb.gov.tr
+T34,İstanbul,Aktarma 4,Tam,17.18,TRY,,,"İETT standart elektronik bilet, özel hatlar hariç",S034,tuhim.ibb.gov.tr
+T34,İstanbul,Aktarma 5,Tam,17.18,TRY,,,"İETT standart elektronik bilet, özel hatlar hariç",S034,tuhim.ibb.gov.tr
+T35,İzmir,Aktarma,Tam,0,TRY,90 dk,Sınırsız,"A tarifesi uygun kartlar • kredi kartı, genç abonman ve Bilet 35 hariç",S035,izmirimkart.com.tr
+T35,İzmir,İndirimli Saat,Tam,17.5,TRY,"05:00–07:00, 19:00–20:00",,"Halk Taşıt saatlerinde (05:00–07:00 ve 19:00–20:00) standart tarife üzerinden %50 indirim (Tam 35,00 -> 17,50 TRY; Genç 17,50 -> 8,75 TRY). Havalimanı, Baykuş gece hatları, Bilet 35 ve kontörlü/abonman kartlar hariç.",S035,izmirimkart.com.tr
+T38,Kayseri,Abonman,Tam,1900,TRY,Aylık,50,Kontaksız • normal şehir içi,S039,kayseriulasim.com
+T38,Kayseri,Abonman,Tam,2200,TRY,Aylık,100,Kontaksız • normal şehir içi,S039,kayseriulasim.com
+T38,Kayseri,Abonman,İndirimli,780,TRY,Aylık,150,Uygun kart,S039,kayseriulasim.com
+T41,Kocaeli,Aktarma,Tam,21,TRY,90 dk,,"Kocaelikart ile 90 dk içinde belediye otobüsleri ve deniz ulaşımı arasında %50 indirimli aktarma (42,00 TRY indi-bindi üzerinden 21,00 TRY); 200/250/265 nolu hatlarda ise ilk biniş tutarının düşüldüğü tamamlayıcı aktarma uygulanır.",S207,kocaeli.bel.tr
+T42,Konya,Abonman,Tam,2170,TRY,,,Geçerlilik ve kota teyit edilmeli,S043,konyakart.konya.bel.tr
+T42,Konya,Abonman,Öğrenci,565,TRY,30 gün,Sınırsız,Kişiselleştirilmiş İndirimli/Öğrenci Konyakart ile 30 gün boyunca Konya merkez otobüs ve tramvay hatlarında sınırsız biniş (1 Kasım 2026 tarifesi).,S043,konyakart.konya.bel.tr
+T42,Konya,Aktarma,Tam,0,TRY,60 dk,,"Konyakart ile 60 dk içinde otobüs–tramvay aktarma hatlarında ikinci ve ilave binişler ücretsiz (0 TRY); diğer hatlarda 60 dk içinde ikinci biniş %40 indirimli (35,00 -> 21,00 TRY). Banka kartı ve NFC hariç.",S043,konyakart.konya.bel.tr
+T55,Samsun,Paket,Öğrenci,600,TRY,45 gün,50,Öğrenci ürünü,S056,samulas.com.tr
+T73,Şırnak,Abonman,Öğrenci,600,TRY,Aylık,Sınırsız,Örgün öğretim,S076,sirnak.bel.tr
+G01,Londra,Aktarma,Tam,0,GBP,60 dk,Sınırsız,"TfL Hopper Fare: ilk ücretli otobüs/tramvay dokunuşundan (£1.85) itibaren 60 dk içinde aynı temassız kart, mobil cihaz veya Oyster kartla sınırsız ücretsiz otobüs/tramvay aktarması.",S237,tfl.gov.uk
+G01,Londra,Tavan,Tam,5.55,GBP,Gün,,"Otobüs ve tramvay, PAYG",S085,london.gov.uk
+G01,Londra,Tavan,Tam,8.9,GBP,Gün (04:30–04:29),Sınırsız,"TfL Zone 1–2 günlük PAYG tavanı (Anytime Peak/Off-peak; aynı Oyster veya temassız kart/cihazla Tube, DLR, Overground, Elizabeth line, otobüs ve tramvay).",S085,london.gov.uk
+G01,Londra,Tavan,Tam,44.7,GBP,7 gün (Pzt–Paz),Sınırsız,TfL Zone 1–2 haftalık (Pazartesi–Pazar) PAYG tavanı.,S085,london.gov.uk
+G03,Paris,Abonman,Tam,90.8,EUR,Takvim ayı,,"Navigo • 1–5, istisnai hatlar hariç",S172,iledefrance-mobilites.fr
+G03,Paris,Aktarma,Tam,0,EUR,120 dk (raylı) / 90 dk (otobüs-tramvay),Sınırsız,"Ticket Metro-Train-RER (€2,55): 120 dk içinde turnike dışına çıkmadan raylı hatlar arası ücretsiz aktarma (otobüs/tramvaya aktarma yok). Ticket Bus-Tram (€2,05): 90 dk içinde otobüs/tramvay/Tzen/C1 arası ücretsiz aktarma (raylı hatta aktarma yok).",S087,iledefrance-mobilites.fr
+G04,Berlin,Abonman,Tam,113,EUR,Ay,,BVG AB • tek aylık,S173,bvg.de
+G04,Berlin,Aktarma,Tam,0,EUR,120 dk,Sınırsız,"BVG/VBB Einzelfahrausweis (AB €4,00 / ABC €5,00): validasyondan itibaren 120 dk boyunca tek yönde sınırsız aktarma; gidiş-dönüş ve dairesel dönüş yolculuğu yasaktır.",S213,bvg.de
+G07,Madrid,Abonman,Tam,32.7,EUR,30 gün,Sınırsız,"CRTM Abono Transportes Zona A Normal (26–64 yaş, %40 sübvansiyonlu tarife; Abono Joven 15–25 yaş tüm bölgeler €10,00; 65+ ve ≤14 yaş ücretsiz). Kişisel Tarjeta de Transporte Público gerektirir.",S238,metromadrid.es
+G09,Roma,Abonman,Tam,35,EUR,Takvim ayı,Sınırsız,"Metrebus Roma Kişisel Aylık Abonman (€35,00; Zone A içi sınırsız; paylaşılamayan kişisel kart gerektirir. Paylaşılabilir anonim aylık kart €53,00).",S239,atac.roma.it
+G09,Roma,Aktarma,Tam,0,EUR,100 dk,Sınırsız (yüzey) / 1 metro girişi,"ATAC BIT (€1,50): İlk validasyondan itibaren 100 dk içinde otobüs/tramvayda her binişte okutarak sınırsız aktarma; metroda ise yalnızca tek giriş hakkı (turnike dışına çıkıldığında metro hakkı biter, 100 dk içinde otobüsle devam edilebilir).",S093,atac.roma.it
+G11,Amsterdam,Abonman,Tam,129,EUR,Ay,Sınırsız,"GVB Vrij aylık abonelik (19+ yaş yetişkin €129,00/ay; OVpay üzerinden tüm GVB tramvay, otobüs, metro ve gece otobüslerinde sınırsız).",S240,gvb.nl
+G11,Amsterdam,Tavan,Tam,10.5,EUR,Gün,Sınırsız,"OVpay 'GVB Max' günlük fiyat tavanı (€10,50/gün): aynı temassız banka kartı, mobil cüzdan veya OV-pas ile GVB gündüz hatlarında otomatik tavan (gece otobüsleri ve diğer işletmeciler hariç). Alternatif 24 saatlik GVB Day Ticket €10,00.",S240,gvb.nl
+G12,Brüksel,Abonman,Tam,56,EUR,Ay,,STIB-MIVB ağı,S174,stib-mivb.be
+G12,Brüksel,Aktarma,Tam,0,EUR,60 dk,,"Aynı temassız ödeme aracı, her binişte okutma",S096,stib-mivb.be
+G12,Brüksel,Tavan,Tam,8.5,EUR,Gün,,Aynı banka kartı,S096,stib-mivb.be
+G13,Viyana,Abonman,Tam,65.2,EUR,31 gün,Sınırsız,"31 Tage WIEN (2026): dijital WienMobil €65,20 (basılı/kağıt €75,00); Kernzone Wien içinde kesintisiz sınırsız seyahat.",S241,wienerlinien.at
+G13,Viyana,Abonman,Tam,461,EUR,Yıl,Sınırsız,"Wiener Linien Jahreskarte (1 Ocak 2026 tarifesi): dijital €461,00 / fiziksel kart €467,00 (önceki €365 tarifesinden güncellendi; Youth/Senior/Disability €300,00).",S241,wienerlinien.at
+G13,Viyana,Aktarma,Tam,0,EUR,80 dk,Sınırsız,"Wiener Linien Einzelfahrschein (€3,20 basılı): validasyondan itibaren 80 dk içinde Kernzone Wien içinde kesintisiz ve tek yönde sınırsız aktarma; yolculuk duraklatılamaz (alışveriş/ara verme veya dönüş yolculuğu yasak).",S097,tramwm.wienerlinien.at
+G14,Zürih,Abonman,Tam,88,CHF,Ay,Sınırsız,"ZVV NetworkPass / Monatsabo Zone 110 (1–2 bölge, 2. sınıf): Kişisel CHF 88,00 / Transferable CHF 101,00 / Genç (6–24,99 yaş) CHF 64,00.",S098,zvv.ch
+G14,Zürih,Aktarma,Tam,0,CHF,60 dk,Sınırsız,"ZVV Zone 110 (çift bölge sayılır = 1–2 bölge bileti, CHF 4,70): 60 dk boyunca ZVV tramvay, otobüs, S-Bahn ve vapurlarda sınırsız aktarma ve dönüş dahil.",S098,zvv.ch
+G16,Stockholm,Abonman,Tam,1060,SEK,30 gün,,SL yetişkin,S175,sl.se
+G16,Stockholm,Abonman,Öğrenci,650,SEK,30 gün,,SL • uygun öğrenciler,S175,sl.se
+G17,Oslo,Abonman,Tam,495,NOK,30 gün,Sınırsız,"Ruter Zone 1 30-Day Ticket (1 Kasım 2026 sübvansiyon indirimi sonrası NOK 655 -> NOK 495; Öğrenci NOK 293, Yaşlı NOK 281).",S101,ruter.no
+G17,Oslo,Aktarma,Tam,0,NOK,60 dk,Sınırsız,"Ruter Zone 1 tek bilet (NOK 46,00): 60 dk boyunca tüm modlarda sınırsız ücretsiz aktarma (eklenen her bölge için +30 dk süre eklenir).",S101,ruter.no
+G18,Helsinki,Abonman,Tam,73.9,EUR,30 gün,,AB tek seferlik sezon bileti,S176,hsl.fi
+G19,Varşova,Abonman,Tam,110,PLN,30 gün,,Kişiye özel • yalnız 1. bölge,S177,warszawa19115.pl
+G25,New York,Aktarma,Tam,0,USD,120 dk,1,"MTA OMNY: ilk ücretli dokunuştan ($3,00) itibaren 120 dk içinde aynı kart veya mobil cihazla metro–yerel otobüs veya otobüs–otobüs ücretsiz aktarma (ücretsiz aktarmalar 7 günlük tavan sayacına eklenmez).",S109,omny.info
+G25,New York,Tavan,Tam,35,USD,7 gün,,OMNY • aynı kart veya cihaz,S109,omny.info
+G26,Boston,Abonman,Tam,90,USD,Takvim ayı,Sınırsız,"MBTA Monthly LinkPass ($90,00/ay): metro (Red, Orange, Blue, Green, Mattapan) ve yerel otobüs/Silver Line hatlarında takvim ayı boyunca sınırsız.",S242,mbta.com
+G26,Boston,Aktarma,Tam,0,USD,120 dk,Sınırsız,"MBTA 120 dk aktarma kuralı: aynı CharlieCard veya temassız banka kartı ile 2 saat içinde sınırsız aktarmada yalnızca zincirdeki en yüksek ücretli mod ödenir (örn. $1,70 otobüsten $2,40 metroya geçişte yalnızca +$0,70 fark ödenir). Nakit ve değer yüklü CharlieTicket hariç.",S110,mbta.com
+G28,Chicago,Abonman,Tam,75,USD,30 gün,Sınırsız,"30-Day CTA/Pace Pass: CTA otobüs, CTA 'L' metro ve Pace sabit hat otobüslerinde 30 gün sınırsız ($75,00 tam; $35,00 indirimli).",S112,transitchicago.com
+G28,Chicago,Aktarma,Tam,0,USD,120 dk,2,CTA Ventra / temassız kart / mobil cüzdan PAYG: ilk binişten itibaren 120 dk içinde en fazla 2 ek aktarma ücretsiz (nakit ödemede aktarma hakkı yok).,S112,transitchicago.com
+G29,San Francisco,Abonman,Tam,86,USD,Ay,,Clipper M • Muni,S178,sfmta.com
+G29,San Francisco,Abonman,Tam,104,USD,Ay,,A • Muni ve şehir içi BART,S178,sfmta.com
+G30,Los Angeles,Aktarma,Tam,0,USD,120 dk,,Gidiş dönüş hariç,S114,metro.net
+G30,Los Angeles,Tavan,Tam,5,USD,Gün,,Aynı TAP,S114,metro.net
+G30,Los Angeles,Tavan,Tam,18,USD,7 gün,,Aynı TAP,S114,metro.net
+G31,Seattle,Abonman,Tam,108,USD,Ay,,ORCA • 3 USD yolculuk düzeyi,S115,kingcounty.gov
+G32,Toronto,Tavan,Tam,155.1,CAD,Takvim ayı,47,"Aynı kart • 47 × 3,30 CAD, 1 Eylül 2026 sonrası",S181,ttc.ca
+G33,Montréal,Abonman,Tam,110,CAD,Ay,,Tüm modlar • A bölgesi,S179,stm.info
+G34,Vancouver,Abonman,Tam,117.2,CAD,Ay,,Compass • 1 bölge,S180,translink.ca
+G38,Buenos Aires,Biniş kademesi,Tam,1509.6,ARS,Ay,21–30,Kayıtlı SUBE • aralıktaki her bir biniş,S122,entedelaciudad.gov.ar
+G38,Buenos Aires,Biniş kademesi,Tam,1320.9,ARS,Ay,31–40,Kayıtlı SUBE • aralıktaki her bir biniş,S122,entedelaciudad.gov.ar
+G38,Buenos Aires,Biniş kademesi,Tam,1132.2,ARS,Ay,41+,Kayıtlı SUBE • aralıktaki her bir biniş,S122,entedelaciudad.gov.ar
+G44,Seul,Abonman,Tam,62000,KRW,30 gün,Sınırsız,Seoul Climate Card (기후동행카드) 30 günlük Seul metro ve belediye otobüsleri sınırsız geçiş (62.000 KRW; Ttareungi bisiklet dahil 65.000 KRW; Genç 19–39 yaş 55.000 / 58.000 KRW).,S128,english.seoul.go.kr
+G44,Seul,Aktarma,Tam,0,KRW,30 dk (07:00–21:00) / 60 dk (21:00–07:00),4,"T-money entegre aktarma indirimi: iniş okutmasından sonra gündüz 30 dk, gece (21:00–07:00) 60 dk içinde en fazla 4 aktarma (toplam 5 biniş) mesafe bazlı tek yolculuk olarak birleştirilir. Aynı otobüs numarası veya aynı metro istasyonuna tekrar giriş hariç.",S128,english.seoul.go.kr
+G46,Singapur,Abonman,Tam,128,SGD,Ay,Sınırsız,"Adult Monthly Travel Card (SGD 128,00): Singapur vatandaşları ve PR sahipleri için temel otobüs ve MRT/LRT hatlarında aylık sınırsız biniş.",S130,ptc.gov.sg
+G46,Singapur,Aktarma,Tam,0,SGD,45 dk (otobüs/tren) / 15 dk (tren-tren),5,"SimplyGo Distance Fares: iniş okutmasından sonra 45 dk (belirlenmiş istasyon dışı tren-tren aktarmalarında 15 dk) içinde, toplam yolculuk süresi 2 saati aşmamak kaydıyla en fazla 5 aktarmada toplam kümülatif mesafe tek yolculuk gibi ücretlendirilir. Aynı otobüs hattı veya aynı istasyona dönüş hariç.",S130,ptc.gov.sg
+G58,Doha,Günlük bilet,Tam,6,QAR,Gün,,Standart Doha Metro • 2023 belgesi,S170,qr.com.qa
+G60,Tel Aviv,Aktarma,Tam,0,ILS,90 dk,,Şehir içinde otobüsler arası,S144,ravkavonline.co.il
+G68,Sidney,Aktarma,Tam,1.3,AUD,60 dk,,"İndirim sonrası örnek ikinci biniş (3.30 AUD + -2.00) • Opal Transfer Discount: farklı modlar arası (örn. otobüs -> tren) aktarmalarda önceki tap-off'tan sonraki 60 dk içinde yetişkin ücretinden AUD 2,00 indirim düşülür (ikinci biniş 2 AUD altındaysa 0 AUD ödenir). Aynı mod içinde 60 dk içi aktarmalar tek mesafe yolculuğu olarak birleştirilir.",S152,transportnsw.info
+G68,Sidney,Tavan,Tam,50,AUD,7 gün (Pzt–Paz),Sınırsız,"Opal haftalık tavan (Pazartesi–Pazar) AUD 50,00; günlük tavan Pzt–Per AUD 19,30, Cuma/Hafta sonu/Resmi tatil AUD 9,65 (Sydney Airport istasyon erişim ücreti tavan dışı).",S152,transportnsw.info
+G81,Birmingham,Günlük bilet,Tam,5.5,GBP,1 gün,Sınırsız,28 Haziran 2026 itibarıyla yetişkin günlük otobüs bileti £5.50 (çocuk £2.80).,S816,westmidlandsbus.co.uk
+G81,Birmingham,Abonman,Tam,67,GBP,1 ay (Direct Debit),Sınırsız,nBus çoklu operatör aylık Direct Debit £67.00 (4 haftalık £73.00).,S817,tfwm.org.uk
+G82,Edinburgh,Tavan,Tam,5.7,GBP,1 gün,Otomatik,TapTapCap temassız banka kartıyla günlük tavan £5.70 (haftalık £26.50).,S820,lothianbuses.com
+G82,Edinburgh,Günlük bilet,Tam,6,GBP,1 gün,Sınırsız,City Day Ticket (otobüs + şehir içi tramvay) £6.00.,S820,lothianbuses.com
+G83,Glasgow,Tavan,Tam,3.4,GBP,1 gün,Otomatik,SPT Subway Smartcard ve temassız banka kartı günlük tavanı £3.40 (2. binişten itibaren avantajlı).,S824,spt.co.uk
+G84,Liverpool,Günlük bilet,Genç,2.2,GBP,1 gün,Sınırsız,MyTicket: 18 yaş altı gün boyu sınırsız otobüs £2.20.,S828,eyeonsouthport.co.uk
+G85,Bristol,Günlük bilet,Tam,6.8,GBP,1 gün,Sınırsız,Bristol Zone yetişkin günlük bilet ve Tap On Tap Off günlük tavanı £6.80.,S833,firstbus.co.uk
+G86,Leeds,Günlük bilet,Tam,6,GBP,1 gün,Sınırsız,MCard DaySaver tüm West Yorkshire otobüslerinde günlük £6.00 tavan.,S835,firstbus.co.uk
+G88,Marsilya,Günlük bilet,Tam,6.7,EUR,24 saat,Sınırsız,Pass 24h RTM €6.70.,S842,rtm.fr
+G88,Marsilya,Abonman,Tam,45.7,EUR,Takvim ayı,Sınırsız,Pass Permanent Zone Bleue €45.70/ay (taahhütsüz 30 günlük €56.50).,S842,rtm.fr
+G89,Toulouse,Günlük bilet,Tam,7.2,EUR,24 saat,Sınırsız,Ticket 1 Jour sınırsız €7.20.,S845,libetoulouse.fr
+G89,Toulouse,Abonman,Tam,59,EUR,31 gün,Sınırsız,26–64 yaş 31 günlük abonman €59.00 (yıllık taksitli €52.10/ay).,S844,lejournaltoulousain.fr
+G90,Lille,Günlük bilet,Tam,5.7,EUR,24 saat,Sınırsız,Pass 1 Jour (24 saat sınırsız) €5.70.,S847,mobilille.fr
+G90,Lille,Abonman,Tam,67,EUR,Takvim ayı,Sınırsız,"26-64 yaş Tout Public aylık abonman 67,00 € (1 Ağustos 2026 tarifesi).",S847,mobilille.fr
+G92,Frankfurt,Abonman,Tam,63,EUR,Takvim ayı,Sınırsız,Deutschlandticket tüm Almanya yerel ulaşımında €63.00/ay (Frankfurt şehir içi klasik aylık kart €115.70).,S854,vgf-ffm.de
+G96,Leipzig,Günlük bilet,Tam,10,EUR,24 saat,Sınırsız,"24-Stunden-Karte Plus (1 kişi) 10,00 € (1 Ağustos 2026 itibarıyla).",S861,l-iz.de
+G98,Lahey,Günlük bilet,Tam,8.6,EUR,1 gün,Sınırsız,HTM Dagkaart €8.60 (3 günlük €22.00; çocuk günlük €1.50).,S867,htm.nl
+G99,Anvers,Paket,Tam,22,EUR,10 biniş (her biri 60 dk),10 biniş,10-rittenkaart (Lijnkaart) €22.00 (biniş başı €2.20).,S869,delijn.be
+G99,Anvers,Günlük bilet,Tam,9,EUR,1 gün,Sınırsız,Dagticket €9.00.,S869,delijn.be
+G99,Anvers,Abonman,Tam,62,EUR,1 ay,Sınırsız,Omnipas (25–64 yaş) 1 aylık €62.00 (yıllık €499.00).,S869,delijn.be
+G100,Cenevre,Günlük bilet,Tam,10,CHF,Saat 05:00'e kadar,Sınırsız,Carte journalière Tout Genève CHF 10.00 (saat 09:00 sonrası CHF 8.00; hafta sonu 2 kişi geçerli).,S872,unireso.com
+G100,Cenevre,Abonman,Tam,70,CHF,1 ay,Sınırsız,Tout Genève yetişkin aylık abonmanı CHF 70.00.,S872,unireso.com
+G102,Graz,Günlük bilet,Tam,7.2,EUR,24 saat,Sınırsız,"24-Stunden-Karte Zone 101 €7.20 (indirimli €4.50, çocuk/engelli €3.60).",S880,holding-graz.at
+G102,Graz,Abonman,Tam,69,EUR,1 ay,Sınırsız,Monatskarte Zone 101 €69.00 (yıllık KlimaTicket Steiermark Classic Graz ikametlilere €432.00).,S880,holding-graz.at
+G104,Reykjavik,Abonman,Tam,12000,ISK,30 gün,Sınırsız,Yetişkin 30 günlük Klapp abonmanı 12.000 ISK.,S887,straeto.is
+G106,Sevilla,Abonman,Tam,21.2,EUR,30 gün,Sınırsız,TUSSAM Tarjeta 30 Días €21.20 with 40% subsidy valid through 2026-12-31 (unsubsidized €35.30).,S892,sevillasecreta.co
+G106,Sevilla,Aktarma,Tam,0.46,EUR,60 dk,Sınırsız,TUSSAM Tarjeta Multiviaje with transfer: €0.46 per trip (€0.76 base) allowing transfers within 60 min; €0.41 without transfer (€0.69 base).,S893,andaluciainformacion.es
+G110,Torino,Aktarma,Tam,1.9,EUR,100 dk,Sınırsız yüzey + 1 metro,City 100 (€1.90 digital / €2.00 paper): unlimited GTT urban/first-belt bus and tram transfers + 1 metro entry within 100 min.,S901,gtt.to.it
+G112,Bologna,Aktarma,Tam,2.3,EUR,75 dk,Sınırsız,TPER urban single ticket (€2.30 from 2025-03-01): 75-min unlimited transfers on Bologna urban buses and trolleybuses.,S908,tper.it
+G112,Bologna,Paket,Tam,19,EUR,10 biniş,10,City Pass 10-trip carnet €19.00 (€1.90/trip; shareable).,S908,tper.it
+G112,Bologna,Günlük bilet,Tam,9,EUR,24 saat,Sınırsız,24-hour urban ticket €9.00; Tap&Go contactless payments automatically cap at daily pass price.,S908,tper.it
+G113,Porto,Aktarma,Tam,1.4,EUR,60 dk,Sınırsız,"Andante Z2 (€1.40): unlimited transfers within 60 min across Metro do Porto, STCP buses, and CP urban rail in 2 zones.",S910,andante.pt
+G113,Porto,Paket,Tam,14,EUR,10+1 biniş,11,Loading 10 identical Z2 trips onto Andante Azul grants 11th trip free (€14.00 for 11 rides).,S910,andante.pt
+G113,Porto,Günlük bilet,Tam,5.35,EUR,24 saat,Sınırsız,Andante 24 (Z2) €5.35 for 24 hours unlimited travel.,S910,andante.pt
+G114,Selanik,Paket,Tam,5.8,EUR,10+1 biniş,11,10+1 ticket bundle €5.80 (reduced €2.90).,S912,oseth.com.gr
+G114,Selanik,Günlük bilet,Tam,2.5,EUR,24 saat,Sınırsız,24-hour day pass €2.50.,S912,oseth.com.gr
+G115,Kraków,Aktarma,Tam,6,PLN,30 dk,Sınırsız,KMK 30-min ticket (6.00 PLN from 2026-03-02): unlimited transfers across trams and buses in Zones I+II+III within 30 min (or 1 ride without time limit).,S914,ztp.krakow.pl
+G116,Gdańsk,Aktarma,Tam,6,PLN,75 dk,Sınırsız,75-min transfer ticket 6.00 PLN (reduced 3.00 PLN) allows unlimited ZTM Gdańsk bus and tram transfers.,S917,ztm.gda.pl
+G116,Gdańsk,Günlük bilet,Tam,22,PLN,24 saat,Sınırsız,24-hour ZTM Gdańsk ticket 22.00 PLN (reduced 11.00 PLN).,S917,ztm.gda.pl
+G117,Brno,Aktarma,Tam,25,CZK,60 dk,Sınırsız,"IDS JMK Zones 100+101 60-min ticket (25 CZK): unlimited transfers across DPMB trams, trolleybuses, buses, and city rail.",S919,dpmb.cz
+G118,Göteborg,Aktarma,Tam,38,SEK,90 dk,Sınırsız,"Zone A single ticket (38 SEK from 2026-06-09): unlimited transfers within 90 min across trams, buses, trains, and ferries in Zone A.",S921,vasttrafik.se
+G119,Bergen,Aktarma,Tam,51,NOK,60 dk,Sınırsız,Skyss Zone A single ticket (51 NOK from 2026-11-01): unlimited transfers between Skyss buses and Bybanen light rail within 60 min.,S924,skyss.no
+G120,Bükreş,Aktarma,Tam,3,RON,90 dk,Sınırsız (yüzey),"STB 90-min surface ticket (3.00 RON): unlimited transfers on STB buses, trams, and trolleybuses; Metrorex requires separate 5.00 RON ticket or 7.00 RON 120-min integrated ticket.",S926,stb.ro
+G120,Bükreş,Paket,Tam,25,RON,10 biniş,10,STB 10-trip surface package 25.00 RON.,S926,stb.ro
+G120,Bükreş,Günlük bilet,Tam,8,RON,24 saat,Sınırsız (yüzey),STB 24-hour surface pass 8.00 RON; Metrorex 24-hour pass 12.00 RON; Integrated STB+Metrorex 24-hour pass 18.00 RON.,S926,stb.ro
+G121,Sofya,Aktarma,Tam,0.8,EUR,30 dk,Sınırsız,"30 Plus ticket (€0.80 from 2026-01-01): unlimited transfers across metro, trams, buses, and trolleybuses within 30 min (60 Plus €1.10).",S928,novinite.com
+G121,Sofya,Tavan,Tam,2,EUR,Günlük,2.00 EUR tavan,Contactless bank card tap-to-pay charges €0.80/ride and caps automatically at the €2.00 daily pass limit.,S928,novinite.com
+G121,Sofya,Abonman,Tam,25.5,EUR,Aylık,Sınırsız,Regular monthly all-lines pass €25.50 (annual €185.00).,S930,bntnews.bg
+G122,Belgrad,Abonman,Tam,0,RSD,Sürekli,Sınırsız,"Universal zero-fare policy active since 2025-01-01 across all regular GSP buses, trams, trolleybuses, night buses, and BG Voz; no tickets or validation required.",S933,beograd.rs
+G123,Zagreb,Aktarma,Tam,0.53,EUR,30 dk,Sınırsız,"ZET Zone 1 30-min ticket (€0.53 kiosk/app from 2023-01-01 EUR conversion): unlimited tram and bus transfers within 30 min (60-min €0.93, 90-min €1.33).",S936,zet.hr
+G124,Bratislava,Aktarma,Tam,1.09,EUR,30 dk,Sınırsız,"IDS BK Zones 100+101 30-min ticket (€1.09 electronic / €1.20 paper from 2025-06-01): unlimited transfers across DPB trams, buses, trolleybuses, and regional trains (60-min €1.60 electronic / €1.80 paper).",S939,idsbk.sk
+G125,Ljubljana,Aktarma,Tam,1.5,EUR,90 dk,Sınırsız,LPP Zone 1 (€1.50 from 2025-10-01): free unlimited transfers between LPP city buses within 90 min.,S943,lpp.si
+G126,Tallinn,Aktarma,Tam,2,EUR,60 dk,Sınırsız,"Non-resident 1-hour ticket (€2.00 from 2023-05-01): unlimited transfers across buses, trams, and trolleybuses within 60 min; registered Tallinn residents travel free (0 EUR).",S947,visittallinn.ee
+G126,Tallinn,Tavan,Tam,5.5,EUR,24 saat,5.50 EUR tavan,Contactless bank card tap-to-pay automatically caps at €5.50 (24-hour day ticket) after 3 rides in one day.,S947,visittallinn.ee
+G126,Tallinn,Abonman,Tam,30,EUR,30 gün,Sınırsız,"Non-resident 30-day pass €30.00 (3-day €9.00, 5-day €11.00); free for Tallinn residents.",S947,visittallinn.ee
+G128,Vilnius,Aktarma,Tam,1,EUR,30 dk,Sınırsız,JUDU 30-min ticket (€1.00 from 2025-07-01): unlimited transfers across Vilnius buses and trolleybuses within 30 min (60-min €1.25).,S951,judu.lt
+G128,Vilnius,Abonman,Tam,38,EUR,30 gün,Sınırsız,30-day full pass €38.00 (€35.00 weekdays-only; 90-day €110.00; 365-day €342.00).,S951,judu.lt
+G130,Atlanta,Aktarma,Tam,0,USD,180 dk,4,Aynı kart veya cihazla 3 saat içinde 4 ücretsiz otobüs-metro aktarması.,S958,itsmarta.com
+G131,Miami,Günlük bilet,Tam,5.65,USD,1 gün,,1-Day Pass $5.65 (ertesi gün 02:00'ye kadar geçerli).,S961,miamidade.gov
+G131,Miami,Abonman,Tam,112.5,USD,1 ay,,1-Month Pass $112.50 (7-Day Pass $29.25).,S961,miamidade.gov
+G132,Dallas,Tavan,Tam,6,USD,1 gün,,GoPass app / kayıtlı GoPass Tap ile günlük tavan $6.00 (Day Pass).,S964,dartdaily.dart.org
+G132,Dallas,Abonman,Tam,126,USD,31 gün,,Yerel 31-Day Pass $126.00 (Bölgesel $192.00; 2026-03-01 düzenlemesi).,S964,dartdaily.dart.org
+G135,Minneapolis,Aktarma,Tam,0,USD,150 dk,,İlk binişten itibaren 2.5 saat boyunca yerel otobüs ve hafif raylı arası ücretsiz aktarma.,S976,web.archive.org
+G136,Portland,Aktarma,Tam,0,USD,150 dk,,"2.5 saatlik bilet ($2.80) tüm TriMet otobüs, MAX, WES ve Streetcar hatlarında sınırsız aktarma sağlar.",S979,trimet.org
+G136,Portland,Tavan,Tam,5.6,USD,1 gün,,Hop/temassız kartla günde 2 biniş sonrası $5.60 günlük tavan; takvim ayında $100.00 aylık tavan.,S979,trimet.org
+G137,Phoenix,Tavan,Tam,4,USD,1 gün,,"Copper Card / Smart Fare ile günlük $4.00, haftalık $20.00, aylık $64.00 otomatik tavan.",S982,web.archive.org
+G140,Baltimore,Günlük bilet,Tam,4.6,USD,1 gün,,Day Pass $4.60 (7-Day $22.00; 31-Day $77.00).,S991,mta.maryland.gov
+G141,Pittsburgh,Aktarma,Tam,0,USD,180 dk,,ConnectCard veya Ready2Ride uygulamasıyla 3 saat boyunca ücretsiz sınırsız aktarma.,S995,web.archive.org
+G142,Salt Lake City,Tavan,Tam,5,USD,1 gün,,"FAREPAY ile yerel günlük $5.00, haftalık (Paz–Cts) $20.00 tavan.",S998,web.archive.org
+G145,Edmonton,Aktarma,Tam,0,CAD,90 dk,,Arc kartı veya temassız kartla 90 dakika boyunca sınırsız otobüs/LRT aktarması.,S1009,edmonton.ca
+G145,Edmonton,Tavan,Tam,10.5,CAD,1 gün,,Arc / temassız kartla günlük CAD 10.50 ve aylık CAD 102.00 otomatik tavan.,S1009,edmonton.ca
+G146,Winnipeg,Günlük bilet,Tam,11.45,CAD,24 saat,,"24-Hour e-Pass CAD 11.45 (5-Day CAD 27.90, 7-Day CAD 31.00).",S1014,web.archive.org
+G146,Winnipeg,Abonman,Tam,119.35,CAD,1 ay,,Monthly e-Pass CAD 119.35 (28-Day CAD 110.05).,S1014,web.archive.org
+G147,Québec,Paket,Tam,67,CAD,,20,Lot de 20 billets CAD 67.00 (birim CAD 3.35).,S1015,rtcquebec.ca
+G147,Québec,Günlük bilet,Tam,10.5,CAD,1 gün,,"1-Day Pass CAD 10.50 (5 ardışık gün CAD 34.75, hafta sonu CAD 19.00).",S1015,rtcquebec.ca
+G147,Québec,Abonman,Tam,102.5,CAD,1 ay,,Mensuel Général CAD 102.50 (90 gün CAD 276.75; Métropolitain CAD 115.00).,S1015,rtcquebec.ca
+G148,Guadalajara,Aktarma,Tam,0,MXN,,,Mi Tren L1/L2/L3 arası aktarma ücretsiz; Mi Tren–Mi Macro–Mi Transporte arası 15 dk içinde %50 indirimli (MXN 5.50).,S1018,siteur.gob.mx
+G151,Querétaro,Aktarma,Tam,5.5,MXN,,,"Genel kartla her aktarma 5,50 MXN.",S1026,tvazteca.com
+G160,Valparaíso,İndirimli Saat,Tam,510,CLP,Yoğun saat dışı,,"Fuera de Punta (yoğun saat dışı) 1 bölge CLP 510, 2 bölge CLP 930, 3 bölge CLP 1,290.",S1050,efe.cl
+G175,Nagoya,Günlük bilet,Tam,760,JPY,24 saat,Sınırsız,Subway All-Lines 24-Hour Ticket ¥760 (Otobüs+Metro 1 Günlük ¥870; Hafta sonu/tatil Donichi Eco Kippu ¥620).,S1094,kotsu.city.nagoya.jp
+G175,Nagoya,İndirimli Saat,Tam,620,JPY,1 gün (Hafta sonu/Tatil/Her ayın 8'i),Sınırsız,"Donichi Eco Kippu ile hafta sonları, resmi tatiller ve ayın 8. gününde tüm metro ve otobüslerde sınırsız biniş.",S1094,kotsu.city.nagoya.jp
+G176,Sapporo,Günlük bilet,Tam,830,JPY,1 gün,Sınırsız,Hafta içi Subway 1-Day Ticket ¥830 (Çocuk ¥420). Temassız banka kartı günlük tavanı da hafta içi ¥830.,S1099,city.sapporo.jp
+G176,Sapporo,İndirimli Saat,Tam,520,JPY,1 gün (Hafta sonu/Tatil/29 Ara-3 Oca),Sınırsız,Donichika Ticket hafta sonları ve resmi tatillerde tüm metrolarda ¥520; temassız kart hafta sonu günlük tavanı da ¥520.,S1100,city.sapporo.jp
+G176,Sapporo,Tavan,Tam,830,JPY,1 gün,Sınırsız,"Metro turnikelerinde temassız banka kartı ile günlük ücret tavanı hafta içi ¥830, hafta sonu/tatil ¥520.",S1101,city.sapporo.jp
+G177,Fukuoka,Günlük bilet,Tam,640,JPY,1 gün,Sınırsız,Fukuoka City Subway 1-Day Pass ¥640 (Çocuk/Engelli ¥320); tüm 3 metro hattında sınırsız.,S1105,subway.city.fukuoka.lg.jp
+G177,Fukuoka,Tavan,Tam,640,JPY,1 gün,Sınırsız,Temassız kredi/banka kartı (Visa/Mastercard/JCB vb.) ile turnikeden geçişte otomatik ¥640 günlük ücret tavanı.,S1106,subway.city.fukuoka.lg.jp
+G178,Kyoto,Günlük bilet,Tam,1100,JPY,1 gün,Sınırsız,"Subway & Bus 1-Day Pass ¥1,100 (Metro-only 1-Day Pass ¥800; eski otobüs-only günlük kart kaldırıldı).",S1110,city.kyoto.lg.jp
+G183,Guangzhou,Günlük bilet,Tam,20,CNY,24 saat,Sınırsız,Guangzhou Metro 1-Day Pass ¥20 (3-Day Pass ¥50).,S1122,cs.gzmtr.com
+G184,Shenzhen,Aktarma,Tam,,CNY,90 dk,Sınırlı,ShenzhenTong kartı ile otobüs–metro aktarmalarında ¥0.40 indirim.,S1125,sz.gov.cn
+G187,Wuhan,Günlük bilet,Tam,18,CNY,24 saat,Sınırsız,"1-Day Pass ¥18, 3-Day Pass ¥45, 7-Day Pass ¥90 (uygulama/istasyonlardan).",S1130,fgw.wuhan.gov.cn
+G191,Pune,Günlük bilet,Tam,70,INR,1 gün,Sınırsız,PMPML Pune & Pimpri-Chinchwad şehir içi Günlük Paso ₹70 (PMRDA alanı ₹115).,S1136,english.lokshahi.com
+G191,Pune,Abonman,Tam,1500,INR,1 ay,Sınırsız,"PMPML şehir içi Aylık Paso ₹1,500.",S1136,english.lokshahi.com
+G192,Hanoi,Günlük bilet,Tam,40000,VND,1 gün,Sınırsız,Hanoi Metro 1 günlük bilet ₫40.000 (1 Ağustos 2025'ten önce ₫30.000); haftalık bilet ₫160.000.,S1140,vietnamnews.vn
+G192,Hanoi,Abonman,Tam,700000,VND,1 ay,Sınırsız,"Çok hatlı birleşik aylık bilet, tek hat aylık biletin 2,5 katıdır (₫700.000). Tek hat aylık bilet ₫280.000, öncelikli yolcu ₫140.000.",S1142,en.vcci.com.vn
+G193,Ho Chi Minh City,Günlük bilet,Tam,40000,VND,1 gün,Sınırsız,"Metro Hat 1 1-Day Pass ₫40,000 (3-Day Pass ₫90,000).",S1144,hochiminhcitymetro.com
+G193,Ho Chi Minh City,Abonman,Tam,300000,VND,1 ay,Sınırsız,"Metro Hat 1 Aylık Paso ₫300,000 (Öğrenci ₫150,000).",S1144,hochiminhcitymetro.com
+G196,Adelaide,Aktarma,Tam,0,AUD,120 dk,Sınırsız,"İlk okutmadan itibaren 2 saat içinde tüm otobüs, tren ve tramvaylar arasında sınırsız aktarma.",S1148,adelaidemetro.com.au
+G196,Adelaide,İndirimli Saat,Tam,2.7,AUD,"Hafta içi 09:01–14:59, Pazar & Resmi Tatil",Sınırsız,Off-Peak tarife $2.70 (1 Ekim 2026 itibarıyla).,S1147,adelaidemetro.com.au
+G196,Adelaide,Günlük bilet,Tam,12.9,AUD,Ertesi gün 04:00'a kadar,Sınırsız,Daytrip Pass $12.90 (3-Day Visitor Pass $29.90).,S1147,adelaidemetro.com.au
+G196,Adelaide,Abonman,Tam,123,AUD,28 gün,Sınırsız,28-Day Pass $123.00 (14-Day Pass $74.20).,S1147,adelaidemetro.com.au
+G197,Christchurch,Tavan,Tam,6,NZD,1 gün / 1 hafta,Sınırsız,"Motu Move / aynı temassız kartla günlük tavan $6.00 (2 biniş), haftalık (Pzt–Paz) tavan $30.00.",S1151,metroinfo.co.nz
+G198,Abu Dabi,Aktarma,Tam,0,AED,60 dk,2,Son iniş dokunuşundan itibaren 60 dakika içinde ters yöne olmamak şartıyla en fazla 2 ücretsiz aktarma (3 otobüs).,S1154,admobility.gov.ae
+G198,Abu Dabi,Tavan,Tam,5,AED,Tek yön,1,Standart şehir/banliyö otobüslerinde tek yolculuk azami tavan ücreti AED 5.00 (60 km üzeri).,S1154,admobility.gov.ae
+G199,Cidde,Günlük bilet,Tam,10,SAR,1 gün,5,Jeddah Buses uygulamasında günlük paket SAR 10.00 (5 binişe kadar).,S1157,argaam.com
+G199,Cidde,Abonman,Tam,60,SAR,7 gün,35,Jeddah Buses uygulamasında haftalık paket SAR 60.00 (35 binişe kadar).,S1157,argaam.com
+G199,Cidde,Abonman,Tam,240,SAR,30 gün,175,Jeddah Buses uygulamasında aylık paket SAR 240.00 (175 binişe kadar).,S1157,argaam.com
+G200,Kudüs,Aktarma,Tam,0,ILS,90 dk,Sınırsız,15 km yarıçapı içinde otobüs ve hafif raylı sistem arasında 90 dakika boyunca sınırsız ücretsiz aktarma.,S1160,web.archive.org
+G200,Kudüs,Tavan,Tam,17.5,ILS,1 gün,Sınırsız,15 km'ye kadar günlük harcama tavanı 17.50 ILS (15–40 km arası 29.00 ILS).,S1160,web.archive.org
+G200,Kudüs,Abonman,Tam,315,ILS,1 ay,Sınırsız,Ulusal Hofshee Hodshee aylık otobüs ve hafif raylı abonmanı 315.00 ILS (225 km'ye kadar).,S1160,web.archive.org
+G202,Rabat,Aktarma,Tam,0,MAD,60 dk,1,Tramvay tek bileti 1 saat geçerlidir ve Hat 1 ile Hat 2 arasında bir aktarmaya izin verir.,S1162,tram-way.ma
+G202,Rabat,Abonman,Tam,270,MAD,1 ay,Sınırsız,Irtiyah Tout Public aylık tramvay abonmanı 270 MAD (Alsa Bölge 1 otobüs aylık abonmanı 260 MAD).,S1164,tram-way.ma
+G206,Manama,Tavan,Tam,0.7,BHD,1 gün,Sınırsız,GO Card günlük ücret tavanı 0.700 BHD (700 fils).,S1170,mtt.gov.bh
+G206,Manama,Abonman,Tam,3,BHD,7 gün,Sınırsız,GO Haftalık sınırsız geçiş paketi 3.000 BHD.,S1170,mtt.gov.bh
+G206,Manama,Abonman,Tam,12,BHD,28 gün,Sınırsız,GO Aylık (28 gün) sınırsız geçiş paketi 12.000 BHD.,S1170,mtt.gov.bh
+G207,Kiev,Paket,Tam,1250,UAH,Süresiz biniş paketi,50,50 binişlik Kyiv Smart Card / Kyiv Digital yüklemesinde biniş başı 25.00 UAH (10–19 binişte 28.90 UAH).,S1174,web.archive.org
+G207,Kiev,Aktarma,Tam,60,UAH,90 dk,Sınırsız,90 dakikalık entegre aktarma bileti 60.00 UAH (metro ve kara ulaşımı arasında sınırsız aktarma).,S1174,web.archive.org
+G207,Kiev,Abonman,Tam,3656,UAH,1 ay,Sınırsız,"Tüm belediye modlarını kapsayan aylık sınırsız abonman 3,656 UAH.",S1174,web.archive.org
+G208,Moskova,Aktarma,Tam,112,RUB,90 dk,Sınırsız kara + 1 metro/MCC/MCD,Troika '90 Dakika' tarifesi 112 RUB (90 dakika içinde metro/MCC/MCD + sınırsız kara ulaşımı aktarması).,S1176,interfax.ru
+G208,Moskova,Günlük bilet,Tam,415,RUB,1 gün,Sınırsız,Edinyi 1 günlük sınırsız geçiş bileti 415 RUB (3 günlük 800 RUB).,S1176,interfax.ru
+G208,Moskova,Abonman,Tam,3460,RUB,30 gün,Sınırsız,"Edinyi 30 günlük Merkez Bölge sınırsız abonmanı 3,460 RUB.",S1176,interfax.ru
+G209,Sankt-Peterburg,Aktarma,Tam,14,RUB,60 dk,Sınırsız kara,"Podorozhnik ile 1 saatlik kara taşımacılığı aktarma tarifesi: 1. biniş 65 RUB, 2. biniş 14 RUB, 3. ve sonraki binişler ücretsiz.",S1179,fontanka.ru
+G209,Sankt-Peterburg,Abonman,Tam,4938,RUB,1 ay,Sınırsız,"Yetişkin tüm modlar aylık birleşik abonman ~4,938 RUB.",S1179,fontanka.ru
+G212,Taşkent,Aktarma,Tam,1500,UZS,60 dk,Sınırsız,"ATTO kartıyla 60 dakika içinde 1. biniş 2,500 UZS, 2. biniş (aktarma) 1,500 UZS, 3. ve sonraki otobüs aktarmaları ücretsizdir.",S1185,gov.uz
+G215,Durban,Günlük bilet,Tam,17.5,ZAR,1 gün,Sınırsız,People Mover günlük nakit bilet R17.50 (10 günlük Muvo paketi R155.00).,S1187,durban.gov.za
+G215,Durban,Paket,Tam,65,ZAR,10 biniş,10,Muvo Card 10 biniş paketi R65.00 (R6.50/biniş); 20 biniş R130.00; 40 biniş R260.00.,S1187,durban.gov.za
+G216,Pretoria,Aktarma,Tam,0,ZAR,30 dk,Sınırsız,A Re Yeng ve Tshwane Bus arasında ilk iniş dokunuşundan itibaren 30 dakika içinde yapılan aktarmalar tek sürekli yolculuk sayılır.,S1188,areyeng.co.za
+G216,Pretoria,Tavan,Tam,36.5,ZAR,Tek yön,1,48 km üzeri (Band 7) azami tek biniş ücreti 1 Temmuz 2026 itibarıyla R36.50'dir.,S1188,areyeng.co.za

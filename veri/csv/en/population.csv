@@ -1,0 +1,289 @@
+﻿city_id,city,area_name,population,area_km2,density_km2,reference_year,area_type,source_url
+T01,Adana,Adana,2283609,13844,165,2025,Province,veriportali.tuik.gov.tr
+T02,Adıyaman,Adıyaman,617821,7337,84.2,2025,Province,veriportali.tuik.gov.tr
+T03,Afyonkarahisar,Afyonkarahisar,751808,14016,53.6,2025,Province,veriportali.tuik.gov.tr
+T04,Ağrı,Ağrı,491489,11099,44.3,2025,Province,veriportali.tuik.gov.tr
+T05,Amasya,Amasya,342242,5628,60.8,2025,Province,veriportali.tuik.gov.tr
+T06,Ankara,Ankara,5910320,25632,230.6,2025,Province,veriportali.tuik.gov.tr
+T07,Antalya,Antalya,2777677,20177,137.7,2025,Province,veriportali.tuik.gov.tr
+T08,Artvin,Artvin,167531,7393,22.7,2025,Province,veriportali.tuik.gov.tr
+T09,Aydın,Aydın,1172107,8116,144.4,2025,Province,veriportali.tuik.gov.tr
+T10,Balıkesir,Balıkesir,1284517,14583,88.1,2025,Province,veriportali.tuik.gov.tr
+T11,Bilecik,Bilecik,228995,4179,54.8,2025,Province,veriportali.tuik.gov.tr
+T12,Bingöl,Bingöl,282299,8003,35.3,2025,Province,veriportali.tuik.gov.tr
+T13,Bitlis,Bitlis,360423,8294,43.5,2025,Province,veriportali.tuik.gov.tr
+T14,Bolu,Bolu,327173,8313,39.4,2025,Province,veriportali.tuik.gov.tr
+T15,Burdur,Burdur,277226,7175,38.6,2025,Province,veriportali.tuik.gov.tr
+T16,Bursa,Bursa,3263011,10813,301.8,2025,Province,veriportali.tuik.gov.tr
+T17,Çanakkale,Çanakkale,573976,9817,58.5,2025,Province,veriportali.tuik.gov.tr
+T18,Çankırı,Çankırı,200549,7542,26.6,2025,Province,veriportali.tuik.gov.tr
+T19,Çorum,Çorum,519590,12428,41.8,2025,Province,veriportali.tuik.gov.tr
+T20,Denizli,Denizli,1060975,12134,87.4,2025,Province,veriportali.tuik.gov.tr
+T21,Diyarbakır,Diyarbakır,1852356,15101,122.7,2025,Province,veriportali.tuik.gov.tr
+T22,Edirne,Edirne,422438,6145,68.7,2025,Province,veriportali.tuik.gov.tr
+T23,Elazığ,Elazığ,605678,9383,64.6,2025,Province,veriportali.tuik.gov.tr
+T24,Erzincan,Erzincan,239625,11815,20.3,2025,Province,veriportali.tuik.gov.tr
+T25,Erzurum,Erzurum,736877,25006,29.5,2025,Province,veriportali.tuik.gov.tr
+T26,Eskişehir,Eskişehir,927956,13960,66.5,2025,Province,veriportali.tuik.gov.tr
+T27,Gaziantep,Gaziantep,2222415,6803,326.7,2025,Province,veriportali.tuik.gov.tr
+T28,Giresun,Giresun,455074,6972,65.3,2025,Province,veriportali.tuik.gov.tr
+T29,Gümüşhane,Gümüşhane,138807,6668,20.8,2025,Province,veriportali.tuik.gov.tr
+T30,Hakkâri,Hakkâri,279681,7095,39.4,2025,Province,veriportali.tuik.gov.tr
+T31,Hatay,Hatay,1577531,5524,285.6,2025,Province,veriportali.tuik.gov.tr
+T32,Isparta,Isparta,445303,8946,49.8,2025,Province,veriportali.tuik.gov.tr
+T33,Mersin,Mersin,1956428,16010,122.2,2025,Province,veriportali.tuik.gov.tr
+T34,Istanbul,Istanbul,15754053,5461,2884.8,2025,Province,veriportali.tuik.gov.tr
+T35,Izmir,Izmir,4504185,11891,378.8,2025,Province,veriportali.tuik.gov.tr
+T36,Kars,Kars,268991,10193,26.4,2025,Province,veriportali.tuik.gov.tr
+T37,Kastamonu,Kastamonu,379934,13064,29.1,2025,Province,veriportali.tuik.gov.tr
+T38,Kayseri,Kayseri,1458991,16970,86,2025,Province,veriportali.tuik.gov.tr
+T39,Kırklareli,Kırklareli,379595,6459,58.8,2025,Province,veriportali.tuik.gov.tr
+T40,Kırşehir,Kırşehir,242777,6584,36.9,2025,Province,veriportali.tuik.gov.tr
+T41,Kocaeli,Kocaeli,2161171,3397,636.2,2025,Province,veriportali.tuik.gov.tr
+T42,Konya,Konya,2343409,40838,57.4,2025,Province,veriportali.tuik.gov.tr
+T43,Kütahya,Kütahya,570478,11634,49,2025,Province,veriportali.tuik.gov.tr
+T44,Malatya,Malatya,755854,12259,61.7,2025,Province,veriportali.tuik.gov.tr
+T45,Manisa,Manisa,1477756,13339,110.8,2025,Province,veriportali.tuik.gov.tr
+T46,Kahramanmaraş,Kahramanmaraş,1146278,14520,78.9,2025,Province,veriportali.tuik.gov.tr
+T47,Mardin,Mardin,903576,8780,102.9,2025,Province,veriportali.tuik.gov.tr
+T48,Muğla,Muğla,1099547,12654,86.9,2025,Province,veriportali.tuik.gov.tr
+T49,Muş,Muş,389127,8718,44.6,2025,Province,veriportali.tuik.gov.tr
+T50,Nevşehir,Nevşehir,320150,5485,58.4,2025,Province,veriportali.tuik.gov.tr
+T51,Niğde,Niğde,374492,7234,51.8,2025,Province,veriportali.tuik.gov.tr
+T52,Ordu,Ordu,768087,5914,129.9,2025,Province,veriportali.tuik.gov.tr
+T53,Rize,Rize,346947,3835,90.5,2025,Province,veriportali.tuik.gov.tr
+T54,Sakarya,Sakarya,1123693,4824,232.9,2025,Province,veriportali.tuik.gov.tr
+T55,Samsun,Samsun,1392403,9725,143.2,2025,Province,veriportali.tuik.gov.tr
+T56,Siirt,Siirt,332369,5717,58.1,2025,Province,veriportali.tuik.gov.tr
+T57,Sinop,Sinop,225848,5717,39.5,2025,Province,veriportali.tuik.gov.tr
+T58,Sivas,Sivas,631401,28164,22.4,2025,Province,veriportali.tuik.gov.tr
+T59,Tekirdağ,Tekirdağ,1208441,6190,195.2,2025,Province,veriportali.tuik.gov.tr
+T60,Tokat,Tokat,614141,10042,61.2,2025,Province,veriportali.tuik.gov.tr
+T61,Trabzon,Trabzon,823323,4628,177.9,2025,Province,veriportali.tuik.gov.tr
+T62,Tunceli,Tunceli,85083,7582,11.2,2025,Province,veriportali.tuik.gov.tr
+T63,Şanlıurfa,Şanlıurfa,2265800,19242,117.8,2025,Province,veriportali.tuik.gov.tr
+T64,Uşak,Uşak,374405,5555,67.4,2025,Province,veriportali.tuik.gov.tr
+T65,Van,Van,1112013,20921,53.2,2025,Province,veriportali.tuik.gov.tr
+T66,Yozgat,Yozgat,413208,13690,30.2,2025,Province,veriportali.tuik.gov.tr
+T67,Zonguldak,Zonguldak,585203,3342,175.1,2025,Province,veriportali.tuik.gov.tr
+T68,Aksaray,Aksaray,441136,7659,57.6,2025,Province,veriportali.tuik.gov.tr
+T69,Bayburt,Bayburt,82836,3746,22.1,2025,Province,veriportali.tuik.gov.tr
+T70,Karaman,Karaman,262355,8678,30.2,2025,Province,veriportali.tuik.gov.tr
+T71,Kırıkkale,Kırıkkale,282830,4791,59,2025,Province,veriportali.tuik.gov.tr
+T72,Batman,Batman,662626,4477,148,2025,Province,veriportali.tuik.gov.tr
+T73,Şırnak,Şırnak,573666,7078,81,2025,Province,veriportali.tuik.gov.tr
+T74,Bartın,Bartın,206663,2330,88.7,2025,Province,veriportali.tuik.gov.tr
+T75,Ardahan,Ardahan,90392,4934,18.3,2025,Province,veriportali.tuik.gov.tr
+T76,Iğdır,Iğdır,205071,3664,56,2025,Province,veriportali.tuik.gov.tr
+T77,Yalova,Yalova,311635,798,390.5,2025,Province,veriportali.tuik.gov.tr
+T78,Karabük,Karabük,249614,4142,60.3,2025,Province,veriportali.tuik.gov.tr
+T79,Kilis,Kilis,157363,1412,111.4,2025,Province,veriportali.tuik.gov.tr
+T80,Osmaniye,Osmaniye,564123,3320,169.9,2025,Province,veriportali.tuik.gov.tr
+T81,Düzce,Düzce,415622,2492,166.8,2025,Province,veriportali.tuik.gov.tr
+G01,London,London,10486502,1648,6362,2026,Kentsel alan,worldometers.info
+G02,Manchester,Manchester,2541887,742,3428,2026,Kentsel alan,worldometers.info
+G03,Paris,Paris,9380592,1381,6793,2026,Kentsel alan,worldometers.info
+G04,Berlin,Berlin,3549560,686,5177,2026,Kentsel alan,worldometers.info
+G05,Hamburg,Hamburg,1754304,479,3665,2026,Kentsel alan,worldometers.info
+G06,Munich,Munich,1816478,345,5259,2026,Kentsel alan,worldometers.info
+G07,Madrid,Madrid,5591755,646,8659,2026,Kentsel alan,worldometers.info
+G08,Barcelona,Barcelona,3996022,456,8771,2026,Kentsel alan,worldometers.info
+G09,Rome,Roma (Rome),2373579,403,5890,2026,Kentsel alan,worldometers.info
+G10,Milan,Milan,2595301,492,5275,2026,Kentsel alan,worldometers.info
+G11,Amsterdam,Amsterdam,1243191,293,4246,2026,Kentsel alan,worldometers.info
+G12,Brussels,Bruxelles (Brussels),1406939,214,6574,2026,Kentsel alan,worldometers.info
+G13,Vienna,Wien (Vienna),2031120,322,6312,2026,Kentsel alan,worldometers.info
+G14,Zurich,Zurich,692416,183,3788,2026,Kentsel alan,worldometers.info
+G15,Copenhagen,København (Copenhagen),1232264,292,4220,2026,Kentsel alan,worldometers.info
+G16,Stockholm,Stockholm,1515492,344,4411,2026,Kentsel alan,worldometers.info
+G17,Oslo,Oslo,878052,250,3515,2026,Kentsel alan,worldometers.info
+G18,Helsinki,Helsinki (Helsingfors),1014318,379,2676,2026,Kentsel alan,worldometers.info
+G19,Warsaw,Warszawa (Warsaw),1877052,401,4686,2026,Kentsel alan,worldometers.info
+G20,Prague,Praha (Prague),1196162,261,4583,2026,Kentsel alan,worldometers.info
+G21,Lisbon,Lisboa (Lisbon),1917759,387,4955,2026,Kentsel alan,worldometers.info
+G22,Athens,Athína (Athens),3103680,404,7682,2026,Kentsel alan,worldometers.info
+G23,Budapest,Budapest,1604489,332,4833,2026,Kentsel alan,worldometers.info
+G24,Dublin,Dublin,1150185,304,3786,2026,Kentsel alan,worldometers.info
+G25,New York,New York City,13902818,2691,5167,2026,Kentsel alan,worldometers.info
+G26,Boston,Boston,1640163,472,3475,2026,Kentsel alan,worldometers.info
+G27,Washington DC,"Washington, D.C.",3294317,1192,2764,2026,Kentsel alan,worldometers.info
+G28,Chicago,Chicago,3680163,932,3950,2026,Kentsel alan,worldometers.info
+G29,San Francisco,San Francisco,3174725,917,3461,2026,Kentsel alan,worldometers.info
+G30,Los Angeles,Los Angeles,12806288,3713,3449,2026,Kentsel alan,worldometers.info
+G31,Seattle,Seattle,1416644,635,2232,2026,Kentsel alan,worldometers.info
+G32,Toronto,Toronto,5539951,1369,4046,2026,Kentsel alan,worldometers.info
+G33,Montréal,Montreal,2676158,710,3770,2026,Kentsel alan,worldometers.info
+G34,Vancouver,Vancouver,1719014,473,3634,2026,Kentsel alan,worldometers.info
+G35,Mexico City,Ciudad de México (Mexico City),17753192,2098,8463,2026,Kentsel alan,worldometers.info
+G36,São Paulo,São Paulo,18957600,2049,9251,2026,Kentsel alan,worldometers.info
+G37,Rio de Janeiro,Rio de Janeiro,9508383,1261,7538,2026,Kentsel alan,worldometers.info
+G38,Buenos Aires,Buenos Aires,14038483,2165,6483,2026,Kentsel alan,worldometers.info
+G39,Santiago,Santiago,6751278,806,8374,2026,Kentsel alan,worldometers.info
+G40,Bogotá,Bogotá,10738472,543,19769,2026,Kentsel alan,worldometers.info
+G41,Lima,Lima,10693197,1038,10304,2026,Kentsel alan,worldometers.info
+G42,Tokyo,Tōkyō (Tokyo),33338852,5148,6476,2026,Kentsel alan,worldometers.info
+G43,Osaka,Osaka,12853431,2225,5778,2026,Kentsel alan,worldometers.info
+G44,Seoul,Seoul,22517764,2256,9980,2026,Kentsel alan,worldometers.info
+G45,Hong Kong,Tamar (Hong Kong),4731419,219,21644,2026,Kentsel alan,worldometers.info
+G46,Singapore,Singapore,4963998,367,13526,2026,Kentsel alan,worldometers.info
+G47,Taipei,Taipei,9120152,937,9733,2026,Kentsel alan,worldometers.info
+G48,Beijing,Beijing,17127344,1741,9840,2026,Kentsel alan,worldometers.info
+G49,Shanghai,Shanghai,29906570,3157,9474,2026,Kentsel alan,worldometers.info
+G50,Delhi,New Delhi,30446254,2110,14430,2026,Kentsel alan,worldometers.info
+G51,Mumbai,Mumbai,20385414,748,27239,2026,Kentsel alan,worldometers.info
+G52,Bengaluru,Bengaluru,13261056,653,20314,2026,Kentsel alan,worldometers.info
+G53,Bangkok,Krung Thep Maha Nakhon (Bangkok),18338825,2671,6866,2026,Kentsel alan,worldometers.info
+G54,Kuala Lumpur,Kuala Lumpur,8565445,1360,6298,2026,Kentsel alan,worldometers.info
+G55,Jakarta,Jakarta,42459070,4931,8610,2026,Kentsel alan,worldometers.info
+G56,Manila,Manila,24893838,2455,10140,2026,Kentsel alan,worldometers.info
+G57,Dubai,Dubai,5356637,913,5865,2026,Kentsel alan,worldometers.info
+G58,Doha,Ad-Dawhah (Doha),2221780,388,5726,2026,Kentsel alan,worldometers.info
+G59,Riyadh,Ar-Riyāḑ (Riyadh),7024249,1104,6363,2026,Kentsel alan,worldometers.info
+G60,Tel Aviv,Tel Aviv,2676126,338,7913,2026,Kentsel alan,worldometers.info
+G61,Tbilisi,Tbilisi,907997,112,8093,2026,Kentsel alan,worldometers.info
+G62,Baku,Baku,1986444,349,5698,2026,Kentsel alan,worldometers.info
+G63,Cape Town,Cape Town,4585729,723,6344,2026,Kentsel alan,worldometers.info
+G64,Johannesburg,Johannesburg,7173199,1459,4917,2026,Kentsel alan,worldometers.info
+G65,Cairo,Al-Qahirah (Cairo),25889876,1671,15496,2026,Kentsel alan,worldometers.info
+G66,Casablanca,Casablanca,4487289,413,10876,2026,Kentsel alan,worldometers.info
+G67,Nairobi,Nairobi,6244748,649,9628,2026,Kentsel alan,worldometers.info
+G68,Sydney,Sydney,4175163,1321,3160,2026,Kentsel alan,worldometers.info
+G69,Melbourne,Melbourne,3662000,1361,2691,2026,Kentsel alan,worldometers.info
+G70,Brisbane,Brisbane,1079164,460,2344,2026,Kentsel alan,worldometers.info
+G71,Perth,Perth,1113828,576,1935,2026,Kentsel alan,worldometers.info
+G72,Auckland,Auckland,1131168,405,2792,2026,Kentsel alan,worldometers.info
+G73,Wellington,Wellington,148669,70,2124,2026,Kentsel alan,worldometers.info
+G74,Tunis,Tunis,2478891,438,5660,2026,Kentsel alan,worldometers.info
+G75,Lagos,Lagos,12956639,1238,10466,2026,Kentsel alan,worldometers.info
+G76,Addis Ababa,Ādīs Ᾱbeba (Addis Ababa),6888446,502,13733,2026,Kentsel alan,worldometers.info
+G77,Dakar,Dakar,3921430,286,13731,2026,Kentsel alan,worldometers.info
+G78,Accra,Accra,5667516,1124,5042,2026,Kentsel alan,worldometers.info
+G79,Panama City,Ciudad de Panamá (Panama City),1540128,281,5473,2026,Kentsel alan,worldometers.info
+G80,Medellín,Medellín,3359504,234,14345,2026,Kentsel alan,worldometers.info
+G81,Birmingham,Birmingham City Council,2643320,672,3934,2026,Kentsel alan,worldometers.info
+G82,Edinburgh,City of Edinburgh Council,522664,131,3990,2026,Kentsel alan,worldometers.info
+G83,Glasgow,Glasgow City Council,972041,297,3273,2026,Kentsel alan,worldometers.info
+G84,Liverpool,Liverpool City Council,1230203,369,3334,2026,Kentsel alan,worldometers.info
+G85,Bristol,Bristol City Council,617050,133,4639,2026,Kentsel alan,worldometers.info
+G86,Leeds,Leeds City Council,1069849,324,3302,2026,Kentsel alan,worldometers.info
+G87,Lyon,Ville de Lyon (Commune),1205927,242,4983,2026,Kentsel alan,worldometers.info
+G88,Marseille,Ville de Marseille (Commune),903223,173,5221,2026,Kentsel alan,worldometers.info
+G89,Toulouse,Ville de Toulouse (Commune),644510,188,3428,2026,Kentsel alan,worldometers.info
+G90,Lille,Ville de Lille (Commune),891086,211,4223,2026,Kentsel alan,worldometers.info
+G91,Bordeaux,Ville de Bordeaux (Commune),633764,183,3463,2026,Kentsel alan,worldometers.info
+G92,Frankfurt,Stadt Frankfurt am Main,899044,192,4683,2026,Kentsel alan,worldometers.info
+G93,Cologne,Stadt Köln,1121742,285,3936,2026,Kentsel alan,worldometers.info
+G94,Stuttgart,Landeshauptstadt Stuttgart,897563,247,3634,2026,Kentsel alan,worldometers.info
+G95,Düsseldorf,Landeshauptstadt Düsseldorf,904750,241,3754,2026,Kentsel alan,worldometers.info
+G96,Leipzig,Stadt Leipzig,538146,164,3281,2026,Kentsel alan,worldometers.info
+G97,Rotterdam,Gemeente Rotterdam,1028121,312,3295,2026,Kentsel alan,worldometers.info
+G98,The Hague,Den Haag (Urban Center / Haaglanden),900919,175,5148,2026,Kentsel alan,worldometers.info
+G99,Antwerp,Stad Antwerpen,652939,220,2968,2026,Kentsel alan,worldometers.info
+G100,Geneva,Ville de Genève,437769,79,5541,2026,Kentsel alan,worldometers.info
+G101,Basel,Stadt Basel,334113,90,3712,2026,Kentsel alan,worldometers.info
+G102,Graz,Stadt Graz,297947,74,4026,2026,Kentsel alan,worldometers.info
+G103,Luxembourg,Ville de Luxembourg (Commune),158233,39,4057,2026,Kentsel alan,worldometers.info
+G104,Reykjavik,Reykjavíkurborg (Municipality),220459,88,2505,2026,Kentsel alan,worldometers.info
+G105,Valencia,Municipi de València,1391625,210,6627,2026,Kentsel alan,worldometers.info
+G106,Seville,Municipio de Sevilla,697348,79,8827,2026,Kentsel alan,worldometers.info
+G107,Bilbao,Municipio de Bilbao,738560,93,7942,2026,Kentsel alan,worldometers.info
+G110,Turin,Comune di Torino,1146759,159,7212,2026,Kentsel alan,worldometers.info
+G111,Florence,Comune di Firenze,430158,84,5121,2026,Kentsel alan,worldometers.info
+G112,Bologna,Comune di Bologna,443223,90,4925,2026,Kentsel alan,worldometers.info
+G113,Porto,Município do Porto,975147,282,3458,2026,Kentsel alan,worldometers.info
+G114,Thessaloniki,Dimos Thessalonikis (core) / Greater Thessaloniki,751242,96,7825,2026,Kentsel alan,worldometers.info
+G115,Kraków,Gmina Miejska Kraków,696072,172,4047,2026,Kentsel alan,worldometers.info
+G116,Gdańsk,Gmina Miasta Gdańska,384027,106,3623,2026,Kentsel alan,worldometers.info
+G117,Brno,Statutární město Brno,309451,78,3967,2026,Kentsel alan,worldometers.info
+G118,Gothenburg,Göteborgs kommun,567239,168,3376,2026,Kentsel alan,worldometers.info
+G119,Bergen,Bergen kommune,135629,48,2826,2026,Kentsel alan,worldometers.info
+G120,Bucharest,Municipiul București,1903867,240,7933,2026,Kentsel alan,worldometers.info
+G121,Sofia,Stolichna Obshtina (Capital City),1063522,197,5399,2026,Kentsel alan,worldometers.info
+G122,Belgrade,Belgrade Urban Settlement,1118314,191,5855,2026,Kentsel alan,worldometers.info
+G123,Zagreb,Grad Zagreb,621645,144,4317,2026,Kentsel alan,worldometers.info
+G124,Bratislava,Hlavné mesto SR Bratislava,287496,72,3993,2026,Kentsel alan,worldometers.info
+G125,Ljubljana,Ljubljana Urban Settlement (Mestna občina ~302.8k / 275 km²),246354,65,3790,2026,Kentsel alan,worldometers.info
+G126,Tallinn,Tallinna linn,437017,119,3672,2026,Kentsel alan,worldometers.info
+G128,Vilnius,Vilniaus miesto savivaldybė,335746,82,4094,2026,Kentsel alan,worldometers.info
+G129,Philadelphia,City of Philadelphia,2233549,591,3779,2026,Kentsel alan,worldometers.info
+G130,Atlanta,City of Atlanta,467960,202,2317,2026,Kentsel alan,worldometers.info
+G131,Miami,City of Miami,2931554,1021,2871,2026,Kentsel alan,worldometers.info
+G132,Dallas,City of Dallas,1529065,652,2345,2026,Kentsel alan,worldometers.info
+G133,Houston,City of Houston,4020455,1595,2521,2026,Kentsel alan,worldometers.info
+G134,Denver,City and County of Denver,2285419,974,2346,2026,Kentsel alan,worldometers.info
+G135,Minneapolis,City of Minneapolis,1110296,498,2230,2026,Kentsel alan,worldometers.info
+G136,Portland,City of Portland,1405336,566,2483,2026,Kentsel alan,worldometers.info
+G137,Phoenix,City of Phoenix,2001114,779,2569,2026,Kentsel alan,worldometers.info
+G138,San Diego,City of San Diego,1933365,693,2790,2026,Kentsel alan,worldometers.info
+G139,Austin,City of Austin,1543466,625,2470,2026,Kentsel alan,worldometers.info
+G140,Baltimore,City of Baltimore,1150285,422,2726,2026,Kentsel alan,worldometers.info
+G141,Pittsburgh,City of Pittsburgh,384613,168,2289,2026,Kentsel alan,worldometers.info
+G142,Salt Lake City,Salt Lake City,548863,229,2397,2026,Kentsel alan,worldometers.info
+G143,Ottawa,City of Ottawa,608713,198,3074,2026,Kentsel alan,worldometers.info
+G144,Calgary,City of Calgary,1215748,390,3117,2026,Kentsel alan,worldometers.info
+G145,Edmonton,City of Edmonton,993669,334,2975,2026,Kentsel alan,worldometers.info
+G146,Winnipeg,City of Winnipeg,681179,225,3027,2026,Kentsel alan,worldometers.info
+G147,Quebec City,Ville de Québec,492311,202,2437,2026,Kentsel alan,worldometers.info
+G148,Guadalajara,Municipio de Guadalajara,4148305,593,6995,2026,Kentsel alan,worldometers.info
+G149,Monterrey,Municipio de Monterrey,3957801,644,6146,2026,Kentsel alan,worldometers.info
+G150,Puebla,Municipio de Puebla,1952948,366,5336,2026,Kentsel alan,worldometers.info
+G151,Querétaro,Zona Metropolitana de Querétaro,885131,163,5430,2026,Kentsel alan,worldometers.info
+G152,Belo Horizonte,Município de Belo Horizonte,4164500,590,7058,2026,Kentsel alan,worldometers.info
+G153,Curitiba,Município de Curitiba,2477697,554,4472,2026,Kentsel alan,worldometers.info
+G154,Porto Alegre,Município de Porto Alegre,1753989,337,5205,2026,Kentsel alan,worldometers.info
+G155,Salvador,Município de Salvador,3134366,319,9826,2026,Kentsel alan,worldometers.info
+G156,Brasília,Distrito Federal (Brasília),1534519,234,6558,2026,Kentsel alan,worldometers.info
+G157,Recife,Município de Recife,3698932,494,7488,2026,Kentsel alan,worldometers.info
+G158,Córdoba,Departamento Capital / Ciudad de Córdoba,1465758,323,4538,2026,Kentsel alan,worldometers.info
+G159,Rosario,Departamento Rosario,1154128,199,5800,2026,Kentsel alan,worldometers.info
+G160,Valparaíso,Comuna de Valparaíso,865708,155,5585,2026,Kentsel alan,worldometers.info
+G161,Cali,Distrito Especial de Santiago de Cali,2710754,188,14419,2026,Kentsel alan,worldometers.info
+G162,Barranquilla,Distrito Especial de Barranquilla,2232775,167,13370,2026,Kentsel alan,worldometers.info
+G163,Arequipa,Provincia de Arequipa,986051,168,5869,2026,Kentsel alan,worldometers.info
+G164,Montevideo,Departamento de Montevideo,1239481,231,5366,2026,Kentsel alan,worldometers.info
+G165,Quito,Distrito Metropolitano de Quito (DMQ),2557064,387,6607,2026,Kentsel alan,worldometers.info
+G166,Guayaquil,Cantón Guayaquil,3187080,314,10150,2026,Kentsel alan,worldometers.info
+G167,San José,Cantón Central de San José,2175934,486,4477,2026,Kentsel alan,worldometers.info
+G168,Santo Domingo,Distrito Nacional (Santo Domingo de Guzmán),4638389,521,8903,2026,Kentsel alan,worldometers.info
+G169,La Paz,Municipio de La Paz,2042056,294,6946,2026,Kentsel alan,worldometers.info
+G170,Asunción,Distrito Capital de Asunción,1314539,393,3345,2026,Kentsel alan,worldometers.info
+G171,Guatemala City,Municipio de Guatemala,2861001,462,6193,2026,Kentsel alan,worldometers.info
+G172,Fortaleza,Município de Fortaleza,3255151,409,7959,2026,Kentsel alan,worldometers.info
+G173,Manaus,Município de Manaus,2303296,265,8692,2026,Kentsel alan,worldometers.info
+G174,Mérida,Municipio de Mérida,850664,182,4674,2026,Kentsel alan,worldometers.info
+G175,Nagoya,Nagoya-shi (City of Nagoya),7116860,1975,3603,2026,Kentsel alan,worldometers.info
+G176,Sapporo,Sapporo-shi (City of Sapporo),1956655,346,5655,2026,Kentsel alan,worldometers.info
+G177,Fukuoka,Fukuoka-shi (City of Fukuoka),2213968,449,4931,2026,Kentsel alan,worldometers.info
+G178,Kyoto,Kyōto-shi (City of Kyoto),1431713,827.8,1730,2025,Administrative city boundary,citypopulation.de
+G179,Busan,Busan Metropolitan City,3248254,361,8998,2026,Kentsel alan,worldometers.info
+G180,Incheon,Incheon Metropolitan City,3093590,1062.6,2911,2025,Administrative city boundary,citypopulation.de
+G181,Kaohsiung,Kaohsiung City (Gaoxiong Shi),2170102,374,5802,2026,Kentsel alan,worldometers.info
+G182,Taichung,Taichung City (Taizhong Shi),2264177,309,7327,2026,Kentsel alan,worldometers.info
+G183,Guangzhou,Guangzhou Shi,27739195,4570,6070,2026,Kentsel alan,worldometers.info
+G184,Shenzhen,Shenzhen Shi,13957317,1470,9495,2026,Kentsel alan,worldometers.info
+G185,Chengdu,Chengdu Shi,6107666,865,7061,2026,Kentsel alan,worldometers.info
+G186,Hangzhou,Hangzhou Shi,7627713,1635,4665,2026,Kentsel alan,worldometers.info
+G187,Wuhan,Wuhan Shi,7317134,710,10306,2026,Kentsel alan,worldometers.info
+G189,Chennai,Greater Chennai Corporation,11192733,1061,10549,2026,Kentsel alan,worldometers.info
+G190,Hyderabad,Greater Hyderabad Municipal Corporation (GHMC),9216127,889,10367,2026,Kentsel alan,worldometers.info
+G191,Pune,Pune Municipal Corporation (PMC - 2011 census boundary),6871873,588,11687,2026,Kentsel alan,worldometers.info
+G192,Hanoi,Thành phố Hà Nội (Hanoi Municipality),5064339,870,5821,2026,Kentsel alan,worldometers.info
+G193,Ho Chi Minh City,Thành phố Hồ Chí Minh (Ho Chi Minh City),14213778,1559,9117,2026,Kentsel alan,worldometers.info
+G196,Adelaide,Adelaide Major Urban Area (ABS),883038,430,2054,2026,Kentsel alan,worldometers.info
+G197,Christchurch,Christchurch City,261160,108,2418,2026,Kentsel alan,worldometers.info
+G198,Abu Dhabi,Abu Dhabi City Municipality,1035846,254,4078,2026,Kentsel alan,worldometers.info
+G199,Jeddah,Jeddah Governorate,4351700,703,6190,2026,Kentsel alan,worldometers.info
+G200,Jerusalem,Jerusalem Municipality,931042,74,12582,2026,Kentsel alan,worldometers.info
+G202,Rabat,Commune de Rabat,2090755,204,10249,2026,Kentsel alan,worldometers.info
+G205,Kuwait City,Kuwait City Urban Agglomeration,4315600,530,8143,2026,Kentsel alan,worldometers.info
+G206,Manama,Manama / Capital Governorate,1561858,329,4747,2026,Kentsel alan,worldometers.info
+G207,Kyiv,City of Kyiv (Special Status Municipality),2630590,406,6479,2026,Kentsel alan,worldometers.info
+G208,Moscow,Federal City of Moscow,14571370,1565,9311,2026,Kentsel alan,worldometers.info
+G209,Saint Petersburg,Federal City of Saint Petersburg,4734157,509,9301,2026,Kentsel alan,worldometers.info
+G210,Almaty,Almaty City (Republican Significance),2418762,349,6931,2026,Kentsel alan,worldometers.info
+G211,Astana,Astana City (Republican Significance),1068256,161,6635,2026,Kentsel alan,worldometers.info
+G212,Tashkent,Tashkent City,3998612,612,6534,2026,Kentsel alan,worldometers.info
+G215,Durban,eThekwini Metropolitan Municipality (Durban),3179346,724,4391,2026,Kentsel alan,worldometers.info
+G216,Pretoria,Pretoria / City of Tshwane Metropolitan Municipality,1862152,430,4331,2026,Kentsel alan,worldometers.info
+G217,Dar es Salaam,Dar es Salaam Region,8009189,924,8668,2026,Kentsel alan,worldometers.info
+G218,Kigali,City of Kigali (3 Districts),1519860,291,5223,2026,Kentsel alan,worldometers.info

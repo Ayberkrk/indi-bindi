@@ -6,15 +6,14 @@ Türkiye'nin 81 ili ve dünyadan 207 şehir için toplu taşıma ücretlerini, s
 
 **Site:** https://ayberkrk.github.io/indi-bindi/
 
-**Veri seti:** [Global Transit Fare Atlas (GTFA)](veri/Global_Transit_Fare_Atlas_GTFA.xlsx), sürüm 3.0 (26 sayfa, 13 Aralık 2026 kesiti). Her sütunun açıklaması, birimi ve kod değerleri dosyadaki Sözlük sayfasındadır.
+**Veri seti:** [Global Transit Fare Atlas (GTFA)](veri/Global_Transit_Fare_Atlas_GTFA.xlsx), sürüm 3.0. İngilizce sürümü: [Global_Transit_Fare_Atlas_GTFA_EN.xlsx](veri/Global_Transit_Fare_Atlas_GTFA_EN.xlsx). Her iki sürümün sayfaları CSV olarak da var: [veri/csv/tr](veri/csv/tr), [veri/csv/en](veri/csv/en) (26 sayfa, 13 Aralık 2026 kesiti). Her sütunun açıklaması, birimi ve kod değerleri dosyadaki Sözlük sayfasındadır.
 
-*Public transport fares in 288 cities (81 provinces of Türkiye and 207 world cities), with purchasing power comparisons and an interactive map. Available in Turkish and [English](https://ayberkrk.github.io/indi-bindi/?lang=en). The full dataset, Global Transit Fare Atlas (GTFA), is in the Excel file above; the Sözlük sheet documents every column in Turkish and English.*
+*Public transport fares in 288 cities (81 provinces of Türkiye and 207 world cities), with purchasing power comparisons and an interactive map. Available in Turkish and [English](https://ayberkrk.github.io/indi-bindi/?lang=en). The full dataset, Global Transit Fare Atlas (GTFA), is in the Excel file above, with an [English edition](veri/Global_Transit_Fare_Atlas_GTFA_EN.xlsx); the Sözlük sheet documents every column in Turkish and English.*
 
 ## 12 Aralık 2026 tarihli düzeltmeler
 
-Excel 2.2 kesitini kullanırken [alan bazında düzeltmeleri](veri/tarife_duzeltmeleri_2026-12-12.csv) dikkate alın. Sürüm 3.0 bu düzeltmeleri içerir. Sitede Karaman için öğrenci ücreti 2,50 TL ve indirim oranı %50 olarak düzeltildi. Kırıkkale için 5 Ağustos komisyon raporunun tarihi olduğu için yürürlük günü boş bırakıldı. Karaman’ın 2027 tarifesi ayrı tutuldu.
+Excel 2.2 kesitini kullanırken [kaynak kontrollerindeki](veri/tarife_kontrolleri.csv) alan bazında düzeltmeleri dikkate alın. Sürüm 3.0 bu düzeltmeleri içerir. Sitede Karaman için öğrenci ücreti 2,50 TL ve indirim oranı %50 olarak düzeltildi. Kırıkkale için 5 Ağustos komisyon raporunun tarihi olduğu için yürürlük günü boş bırakıldı. Karaman’ın 2027 tarifesi ayrı tutuldu.
 
-[Şehir bazında kaynak kontrolü](veri/tarife_kontrol_2026-12-12.csv)
 
 ## Dünya geneli analiz
 
@@ -23,7 +22,7 @@ Excel 2.2 kesitini kullanırken [alan bazında düzeltmeleri](veri/tarife_duzelt
 ## Klasörler
 
 - `site/`: web sitesinin tüm kodu
-- `veri/`: Excel veri seti
+- `veri/`: Excel veri seti (Türkçe ve İngilizce), aynı sayfaların CSV dosyaları ve kaynak kontrolleri
 
 ## Çalıştırma
 
@@ -70,7 +69,7 @@ Ayberk Korkmaz, [ORCID 0009-0009-0699-090X](https://orcid.org/0009-0009-0699-090
 
 ## 13 Aralık 2026 kaynak kontrolü (sürüm 3.0)
 
-[Şehir bazında inceleme kaydı (CSV)](veri/tarife_kontrol_2026-12-13.csv) sürüm 3.0 için aday olan 139 yeni şehrin ana ücretini, ikinci ücretini ve yan tablolarını kapsar. Her şehirde kaynak sayfası açılıp tutar okunmuştur. Resmî sayfası otomatik erişime kapalı şehirlerde iki bağımsız güncel kaynak kullanılmış ve kanıt düzeyi `C` olarak işaretlenmiştir.
+Bütün kaynak kontrolleri ve düzeltmeler tek dosyada durur: [tarife_kontrolleri.csv](veri/tarife_kontrolleri.csv). Her satırda kontrol günü, sürüm (`release`), alan, sonuç, önceki ve yeni değer, açılan kaynaklar ve not bulunur. Sürüm 3.0 kontrolü aday olan 139 yeni şehrin ana ücretini, ikinci ücretini ve yan tablolarını kapsar. Her şehirde kaynak sayfası açılıp tutar okunmuştur. Resmî sayfası otomatik erişime kapalı şehirlerde iki bağımsız güncel kaynak kullanılmış ve kanıt düzeyi `C` olarak işaretlenmiştir.
 
 | Sonuç | Şehir | Açıklama |
 |---|---:|---|

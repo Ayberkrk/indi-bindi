@@ -1,0 +1,12 @@
+﻿Bileşen / Kaynak,Kategori,Lisans / Koşul,Açık Ayna,Dağıtım Kararı,Kapsam Etkisi ve Not
+Derleme ve doğrulama kodu (bu dosyaya dahil değildir),Yazılım,MIT,yes,include_full,Derleme ve doğrulama betikleri MIT lisanslıdır; bu dosyada yalnız veri tabloları bulunur.
+"Belgelendirme ve şema (Yöntem, Sayfalar ve Sözlük sayfaları)",Dokümantasyon,CC-BY-4.0,yes,include_full,Özgün yöntem notları ve sözlük açık dağıtıma dahildir.
+UN DESA WUP 2025 Kentsel Alan Nüfusu,Nüfus (Küresel),CC-BY-3.0-IGO,yes_with_attribution,include_with_citation,BM kentsel alan nüfusları atıfla dağıtılabilir.
+"IMF WEO Ekim 2026 (PPPEX, PPPPC, TÜFE)",Makroekonomi,IMF Free Terms,yes_with_attribution,include_with_citation,IMF kullanım ve kaynak gösterme şartlarıyla dahil edilir.
+TÜİK ADNKS 2025 ve ÇSGB 2026 Asgari Ücret,Nüfus & Ücret (TR),Resmî Kamu Verisi,yes_with_attribution,include_with_citation,Kaynak gösterilerek paylaşılır; TÜİK koşulları diğer verilere genişletilmez.
+Eurostat (Ocak 2026) ve ILOSTAT / Ulusal İşgücü Serileri,Ücret & Kazanç,EC Reuse / Public Official,yes_with_attribution,include_with_citation,Atıf zorunluluğu korunarak dahil edilir.
+World Bank WDI / ICP (Tüketim SGP ve Tarihsel SGP),Makroekonomi,CC-BY-4.0,yes_with_attribution,include_with_citation,World Bank açık veri lisansıyla dahil edilir.
+HGM 81 İl Yüzölçümü ve Türetilmiş Yoğunluk,Coğrafya (TR),"HGM ücretsiz yayın, kaynak gösterilir",yes_with_attribution,include_with_citation,81 ilin alanı HGM tablosuyla birebir aynıdır; yoğunluk TÜİK nüfusundan hesaplanır.
+Worldometer Şehir Aynası Tabloları,Coğrafya (Küresel),Third-Party Terms,review_required,exclude_in_strict_open_mirror,Hariç tutulursa 205 küresel Worldometer aynası dışarıda kalır; UN DESA WUP birincil kaynağı korunur.
+"İkincil Basın / Derleme Kaynakları (Tier C, 70 şehir)",Tarife (Tier C),Secondary Reporting,review_required,exclude_in_strict_open_mirror,"Sıkı açık aynada hariç tutulursa 218 kurumsal şehir / 72 ekonomi kalır (BGR, BOL, CRI, ETH, GHA, GTM, KAZ, PRY, RUS, URY, VNM düşer)."
+"Belediye ve İşletme Tarife Kayıtları (Tier A/B, 218 şehir)",Tarife (Tier A/B),Varies by Operator,facts_and_links_only,include_facts_and_urls_no_pdfs,Olgusal fiyatlar ve bağlantılar indekslenir; üçüncü taraf PDF belgelerinin kopyaları dağıtılamaz.

@@ -1,0 +1,12 @@
+﻿artifact_or_source,category,license_or_terms,redistributable_in_open_mirror,open_subset_action,coverage_impact_note_tr
+Build and verification code (not included in this file),Software,MIT,yes,include_full,Derleme ve doğrulama betikleri MIT lisanslıdır; bu dosyada yalnız veri tabloları bulunur.
+"Documentation and schema (Method, Sheets and Glossary sheets)",Dokümantasyon,CC-BY-4.0,yes,include_full,Özgün yöntem notları ve sözlük açık dağıtıma dahildir.
+UN DESA WUP 2025 Urban Area Population,Population (Global),CC-BY-3.0-IGO,yes_with_attribution,include_with_citation,BM kentsel alan nüfusları atıfla dağıtılabilir.
+"IMF WEO Ekim 2026 (PPPEX, PPPPC, TÜFE)",Makroekonomi,IMF Free Terms,yes_with_attribution,include_with_citation,IMF kullanım ve kaynak gösterme şartlarıyla dahil edilir.
+TurkStat ADNKS 2025 and ÇSGB 2026 Minimum Wage,Population & Fare (TR),Official Public Data,yes_with_attribution,include_with_citation,Kaynak gösterilerek paylaşılır; TÜİK koşulları diğer verilere genişletilmez.
+Eurostat (January 2026) and ILOSTAT / National Labour Series,Fare & Earnings,EC Reuse / Public Official,yes_with_attribution,include_with_citation,Atıf zorunluluğu korunarak dahil edilir.
+World Bank WDI / ICP (Consumption PPP and Historical PPP),Makroekonomi,CC-BY-4.0,yes_with_attribution,include_with_citation,World Bank açık veri lisansıyla dahil edilir.
+GDM 81 Provinces Surface Area and Derived Density,Geography (TR),"GDM free publication, source credited",yes_with_attribution,include_with_citation,81 ilin alanı HGM tablosuyla birebir aynıdır; yoğunluk TÜİK nüfusundan hesaplanır.
+Worldometer City Mirror Tables,Geography (Global),Third-Party Terms,review_required,exclude_in_strict_open_mirror,Hariç tutulursa 205 küresel Worldometer aynası dışarıda kalır; UN DESA WUP birincil kaynağı korunur.
+"Secondary Press / Compilation Sources (Tier C, 70 cities)",Fare (Tier C),Secondary Reporting,review_required,exclude_in_strict_open_mirror,"Sıkı açık aynada hariç tutulursa 218 kurumsal şehir / 72 ekonomi kalır (BGR, BOL, CRI, ETH, GHA, GTM, KAZ, PRY, RUS, URY, VNM düşer)."
+"Municipal and Operator Fare Records (Tier A/B, 218 cities)",Fare (Tier A/B),Varies by Operator,facts_and_links_only,include_facts_and_urls_no_pdfs,Olgusal fiyatlar ve bağlantılar indekslenir; üçüncü taraf PDF belgelerinin kopyaları dağıtılamaz.

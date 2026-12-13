@@ -1,0 +1,186 @@
+﻿Kod,Şehir,Kanal,Ücret,Para,Kart bedeli,Depozito,İlk yükleme,Yenileme,İlk gün ek,Belge,Not
+T01,Adana,cash,70,TRY,0,0,0,0,0,adana.bel.tr,Dolmuş/minibüse nakit biniş 70.0 TRY (elektronik kartla 50.0 TRY).
+T01,Adana,transit_card,46,TRY,,0,,0,,adana.bel.tr,"Adana Kentkart belediye otobüsü ve metro 46.0 TRY (özel halk otobüsü 49.0 TRY, dolmuş kartı 50.0 TRY). Kişiselleştirilmiş öğrenci kartı 70.0 TRY, öğretmen/65+ 100.0 TRY, abonman öğrenci 200.0 TRY, vizeleme 0 TRY; anonim yetişkin kart ücreti Ekim 2026 tarihli PDF'de belirtilmemiştir."
+T06,Ankara,bank_card,46,TRY,0,0,0,0,0,ego.gov.tr,Temassız kredi/banka kartı 46.0 TRY (BaskentKart'a göre 6.0 TRY banka/komisyon ilavesini içerir).
+T06,Ankara,mobile_qr,45,TRY,0,0,0,0,0,ego.gov.tr,EGO toplu taşımasında mobil NFC ile biniş 45.0 TRY.
+T06,Ankara,transit_card,40,TRY,113,0,0,,113,ego.gov.tr,BaskentKart kart ücreti 113.0 TRY; kayıp/hasar halinde yenileme 226.0 TRY. Standart EGO otobüs/metro/Ankaray ücreti 40.0 TRY (2026-08-23).
+T07,Antalya,bank_card,50,TRY,0,0,0,0,0,antalyakart.com.tr,Temassız kredi/banka kartı ücreti 50.0 TRY; ücretsiz aktarma yoktur.
+T07,Antalya,single_ticket,46,TRY,0,0,0,0,0,antalyakart.com.tr,Kullan-At tek biniş kullanımlık bileti 46.0 TRY; aktarma veya indirim yoktur.
+T07,Antalya,transit_card,42,TRY,100,0,0,,100,antalyakart.com.tr,Fiziksel anonim AntalyaKart ücreti 100.0 TRY (kişiselleştirilmiş kart 200.0 TRY). Standart ücret 42.0 TRY.
+T16,Bursa,mobile_qr,100,TRY,0,0,0,0,0,burulas.com.tr,BURULAS ağında tek kullanımlık QR (Karekod) bileti 100.0 TRY.
+T16,Bursa,transit_card,40.75,TRY,150,0,0,0,150,burulas.com.tr,"Boş anonim BursaKart ücreti 150.0 TRY (kişiselleştirilmiş 350.0 TRY, indirimli kart türleri 190-350 TRY, yıllık vizeleme 200.0 TRY, kayıp yenileme 50.0 TRY). Temel ücret T1-T3 tramvay 40.75 TRY'yi yansıtmaktadır (BursaRay 50.0 TRY, kısa mesafe otobüs 47.0 TRY)."
+T20,Denizli,transit_card,35,TRY,150,0,0,,150,denizliulasim.com.tr,Denizli Kart card fee 150.0 TRY; standard sivil boarding 35.0 TRY (2026-11-01).
+T26,Eskişehir,bank_card,42,TRY,0,0,0,0,0,eskisehir.bel.tr,Aktarma indirimi olmaksızın temassız banka/kredi kartı 42.0 TRY.
+T26,Eskişehir,mobile_qr,40,TRY,0,0,0,0,0,eskisehir.bel.tr,Sanal Eskart 40.0 TRY (56.0 TRY olan kullanımlık tek kullanımlık QR Bilet'ten farklıdır).
+T26,Eskişehir,single_ticket,56,TRY,0,0,0,0,0,eskisehir.bel.tr,"Disposable QR Bilet 56.0 TRY (2-ride 120 TRY, 3-ride 180 TRY, 4-ride 224 TRY, 5-ride 280 TRY); no transfer."
+T26,Eskişehir,transit_card,40,TRY,,0,,,,eskisehir.bel.tr,Tam Eskart 40.0 TRY (2026-03-02). İndirimli Eskart başvuru ücreti 80.0 TRY; anonim Tam Eskart fiziksel kart ücreti meclis kararında belirtilmemiştir.
+T27,Gaziantep,bank_card,48.15,TRY,0,0,0,0,0,gaziulas.com.tr,Temassız kredi/banka kartı 48.15 TRY (45.0 TRY üzerine banka/sistem komisyonunu içerir).
+T27,Gaziantep,transit_card,45,TRY,,0,,,,gaziulas.com.tr,Gaziantep Kart ile şehir içi otobüs/tramvay/Gaziray yetişkin ücreti 45.0 TRY; fiziksel kart edinim ücreti ücret tarifesinde belirtilmemiştir.
+T33,Mersin,transit_card,43,TRY,,0,,,,mersin.bel.tr,"Mersin 33 Kart ile belediye otobüsü yetişkin ücreti 43.0 TRY (öğrenci 30.0 TRY, öğretmen 41.0 TRY); boş kart ücreti özet duyuruda yayımlanmamıştır."
+T34,İstanbul,bank_card,65,TRY,0,0,0,0,0,istanbulkart.istanbul,"Turnike/validatörlerde temassız kredi/banka kartı, aktarma indirimi olmaksızın tek kullanımlık bilet ücreti (65.0 TRY) üzerinden tahsil edilir."
+T34,İstanbul,mobile_qr,46.2,TRY,0,0,0,0,0,istanbulkart.istanbul,"Istanbulkart Mobil uygulaması ile QR biniş, standart elektronik ücreti (46.20 TRY) tahsil eder ve kart edinim ücreti sıfırdır."
+T34,İstanbul,single_ticket,65,TRY,0,0,0,0,0,istanbulkart.istanbul,"BIRgec / SMS QR tek kullanımlık bilet 65.0 TRY (IKIgec 120.0 TRY, UCgec 185.0 TRY); aktarma hakkı yoktur."
+T34,İstanbul,transit_card,46.2,TRY,165,0,0,0,165,istanbulkart.istanbul,Anonim Istanbulkart kart ücreti 165.0 TRY (iade edilmez); kişiselleştirilmiş/Mavi/öğrenci kart ücreti 140.0 TRY; öğrenci yıllık vizeleme 65.0 TRY. Standart IETT/metro ücreti 46.20 TRY (2026-07-20 UKOME tarifesi).
+T35,İzmir,bank_card,39,TRY,0,0,0,0,0,izmirimkart.com.tr,"Tarife A'da temassız kredi/banka kartı 39.0 TRY'dir; 90 dakikalık ücretsiz aktarma uygulanmaz, ancak uygun hatlarda Halk Tasit %50 yoğun olmayan saat indirimi geçerlidir."
+T35,İzmir,single_ticket,70,TRY,0,0,70,0,0,izmirimkart.com.tr,"Bilet 35 kullanımlık elektronik bilet en az 2 biniş paketi olarak 140.0 TRY'ye satılır (bilet ücreti dahil biniş başına 70.0 TRY; 3 biniş 205 TRY, 5 biniş 310 TRY, 10 biniş 540 TRY); 35 gün geçerlidir, aktarma yoktur."
+T35,İzmir,transit_card,35,TRY,200,0,0,,200,izmirimkart.com.tr,Izmirim Kart (hem hamiline hem kişiselleştirilmiş/yenileme) kart ücreti 200.0 TRY. Merkez Tarife A standart ücreti 35.0 TRY (2026-04-01).
+T38,Kayseri,transit_card,48,TRY,,0,,,,kayseriulasim.com,"Kart38 temassız standart ücreti 48.0 TRY (2026-10-17). Kayıp/hasar halinde ikinci üretim, temel kart maliyetine 90.0 TRY ek ücret getirir."
+T41,Kocaeli,transit_card,42,TRY,70,0,0,,70,kocaeli.bel.tr,Standart anonim Kocaelikart (Kentkart) düzenleme ücreti 70.0 TRY; Izmit kısa mesafe yetişkin ücreti 42.0 TRY.
+T42,Konya,bank_card,35,TRY,0,0,0,0,0,konyakart.konya.bel.tr,Temassız banka kartı anlaşmalı bankalarla 35.0 TRY; anlaşmalı olmayan bankalarla 38.0 TRY.
+T42,Konya,transit_card,35,TRY,,0,,,,konyakart.konya.bel.tr,Konyakart standart şehir içi ücreti 35.0 TRY (2026-11-01). Öğrenci ilk kart ücreti 70.0 TRY (yenileme 100.0 TRY); anonim yetişkin kart ücreti Konyakart portalında doğrulanmamıştır.
+T54,Sakarya,transit_card,40,TRY,0,0,100,0,0,ulasim.sakarya.bel.tr,"Tam Kart54 standart kart ücreti 100.0 TRY'dir (vizeleme 40.0 TRY); her ikisi de 100.0 TRY ilk bakiye yüklemesi halinde 2026-12-31 tarihine kadar alınmaz; fare_local, şehir referans minibüs tarifesi 40.0 TRY'yi yansıtmaktadır."
+T55,Samsun,transit_card,34.5,TRY,110,0,0,70,110,samulas.com.tr,"Tam Samkart satış ücreti 110.0 TRY (kişiselleştirme 120.0 TRY, yıllık vizeleme 70.0 TRY, kayıp yenileme 150.0 TRY). Şehir içi otobüs ücreti 34.50 TRY (raylı sistem 1-24 istasyon 30.0 TRY)."
+T61,Trabzon,transit_card,35,TRY,,0,5,,,trabzon.bel.tr,"Trabzon Kart / AKUS Ortahisar şehir içi otobüs 35.0 TRY (2026-10-19); minimum online top-up 5.0 TRY (max 1,500 TRY); physical card fee not specified."
+G01,Londra,bank_card,1.85,GBP,0,0,0,0,0,content.tfl.gov.uk,"Temassız banka kartı / mobil cihaz, 10.50 GBP Oyster ücretini önler ve aynı PAYG ücretlerini günlük/haftalık üst sınırları uygular."
+G01,Londra,single_ticket,7,GBP,0,0,0,0,0,content.tfl.gov.uk,Kağıt nakit tek bilet (Zones 1-6 Tube/raylı sistem sabit ücret) 7.00 GBP; Londra otobüslerinde nakit kabul edilmez.
+G01,Londra,transit_card,1.85,GBP,10.5,0,0,0,10.5,tfl.gov.uk,Oyster kart iade edilmez satın alma ücreti 10.50 GBP; otobüs ve tramvay Hopper PAYG 1.85 GBP (günlük otobüs/tramvay üst sınırı 5.55 GBP).
+G03,Paris,transit_card,2.55,EUR,2,0,0,0,2,iledefrance-mobilites.fr,Navigo Easy kartı 2.00 EUR'dur (haftalık/aylık abonelikler için Navigo Decouverte 5.00 EUR'dur). Metro-Train-RER standart tek bilet 2.55 EUR.
+G04,Berlin,bank_card,4,EUR,0,0,0,0,0,bvg.de,BVG otobüslerinde nakit ödeme kaldırılmıştır; temassız banka kartı / mobil cüzdan araç içinde standart 4.00 EUR AB ücretiyle kabul edilir.
+G04,Berlin,single_ticket,4,EUR,0,0,0,0,0,bvg.de,"BVG Einzelfahrschein Zone AB 4.00 EUR (120 dakika geçerli, tek yön)."
+G06,Münih,single_ticket,4.2,EUR,0,0,0,0,0,mvv-muenchen.de,MVV Tek Bilet Zone M 4.20 EUR (2026-01-01).
+G07,Madrid,transit_card,1.5,EUR,2.5,0,0,0,2.5,crtm.es,"Tarjeta Multi temassız kart ücreti 2.50 EUR (Metro Zone A ve 10 yolculuk Metrobús için gereklidir); EMT otobüs tek bilet 1.50 EUR, Metro Zone A tek bilet 2026'da mesafeye göre 1.50-2.00 EUR."
+G09,Roma,bank_card,1.5,EUR,0,0,0,0,0,atac.roma.it,ATAC Tap & Go temassız banka kartı / akıllı cihaz ile 100 dakikalık yolculuk başına 1.50 EUR.
+G09,Roma,single_ticket,1.5,EUR,0,0,0,0,0,atac.roma.it,ATAC BIT kağıt bilet 1.50 EUR (100 dakika geçerlilik).
+G11,Amsterdam,bank_card,3.4,EUR,0,0,0,0,0,gvb.nl,"OVpay temassız banka kartı / mobil cüzdan 7.50 EUR kart ücretini önler (mesafeye dayalı ücret, 10.00 EUR GVB günlük üst sınır; 3.40 EUR, kullanımlık 1 saatlik GVB bileti referansıdır)."
+G11,Amsterdam,transit_card,3.4,EUR,7.5,0,0,0,7.5,gvb.nl,Anonim OV-chipkaart iade edilmez satın alma ücreti 7.50 EUR (OVpay/OV-pas lehine kademeli olarak kaldırılmaktadır); referans ücret GVB 1 saatlik bilet 3.40 EUR'yu yansıtmaktadır (OV-chipkaart giriş/çıkış kaydı mesafeye dayalı fiyatlandırma kullanır).
+G12,Brüksel,bank_card,2.4,EUR,0,0,0,0,0,stib-mivb.be,"STIB temassız banka kartı 2.40 EUR (60 dakika ücretsiz aktarma, 8.50 EUR günlük üst sınır)."
+G12,Brüksel,transit_card,2.4,EUR,6,0,0,0,6,stib-mivb.be,MOBIB kart düzenleme ücreti 6.00 EUR (dönemlik abonelikler / çok yolculuklu Brupass için gereklidir); tek biniş 2.40 EUR.
+G13,Viyana,mobile_qr,3,EUR,0,0,0,0,0,tramwm.wienerlinien.at,WienMobil uygulaması / çevrimiçi mağaza dijital tek bileti 3.00 EUR'ya indirimlidir (Viyana merkez bölgesinde 80 dakika geçerli).
+G13,Viyana,single_ticket,3.2,EUR,0,0,0,0,0,tramwm.wienerlinien.at,Wiener Linien kağıt tek bilet (Einzelfahrt) 2026-01-01 itibarıyla 3.20 EUR.
+G14,Zürih,single_ticket,4.7,CHF,0,0,0,0,0,zvv.ch,ZVV 1-2 Zone 2. sınıf tek bilet 4.70 CHF (kağıt bilet makinesi veya ZVV/SBB uygulaması).
+G14,Zürih,transit_card,4.7,CHF,0,0,0,0,0,zvv.ch,"SwissPass kartı, seyahat kartı/abonelik ile ücretsiz verilir ve ücretsiz olarak otomatik yenilenir; kayıp/hasar halinde yenileme ücreti 30.0 CHF."
+G16,Stockholm,bank_card,43,SEK,0,0,0,0,0,sl.se,Temassız banka kartı / SL App aynı 43.0 SEK tek bilet ücretini uygular ve kart edinim ücreti sıfırdır.
+G16,Stockholm,transit_card,43,SEK,50,0,0,0,50,sl.se,Yeşil SL akıllı kart 50.0 SEK'tir; 75 dakikalık yetişkin tek yolculuk 43.0 SEK.
+G17,Oslo,mobile_qr,46,NOK,0,0,0,0,0,ruter.no,Ruter App Zone 1 tek bilet 46.0 NOK; otobüs/vapurda nakit satın alımlarda araç içi ek ücret uygulanır.
+G17,Oslo,transit_card,46,NOK,50,0,0,0,50,ruter.no,Ruter fiziksel seyahat kartı (Reisekort) 50.0 NOK'tur; Zone 1 tek bilet 46.0 NOK (2026-01-25).
+G25,New York,bank_card,3,USD,0,0,0,0,0,omny.info,OMNY temassız banka kartı / Apple Pay / Google Pay 2.00 USD kart ücretini önler ve 35.00 USD 7 günlük kayan üst sınırı içerir.
+G25,New York,transit_card,3,USD,2,0,0,0,2,mta.info,Fiziksel OMNY kartı satın alma ücreti 2.00 USD'ye yükseltilmiştir (1.00 USD tanıtım ücretinden); metro ve yerel otobüs ücreti 3.00 USD (2026-01-04).
+G26,Boston,bank_card,1.7,USD,0,0,0,0,0,mbta.com,MBTA Tap to Ride temassız banka kartı / mobil cüzdan aynı 1.70 USD yerel otobüs (2.40 USD metro) temel ücretini uygular.
+G26,Boston,transit_card,1.7,USD,0,0,0,0,0,mbta.com,MBTA plastik CharlieCard ücretsizdir; yerel otobüs ücreti 1.70 USD (metro 2.40 USD).
+G28,Chicago,bank_card,2.5,USD,0,0,0,0,0,transitchicago.com,CTA L treninde temassız banka kartı PAYG 2.50 USD (CTA otobüsünde 2.25 USD).
+G28,Chicago,cash,2.5,USD,0,0,0,0,0,transitchicago.com,"CTA otobüsüne nakit biniş 2.50 USD (Ventra'ya göre 0.25 USD ek ücret; bozuk para tutarı tam olmalı, aktarma yok)."
+G28,Chicago,transit_card,2.25,USD,5,0,0,0,5,transitchicago.com,"Ventra kartı peşin 5.00 USD'dir (90 gün içinde kayıt yaptırılırsa ulaşım değeri olarak dönüştürülür/iade edilir; kayıtsız satın alımda ek 5.00 USD alınır). CTA otobüs 2.25 USD, CTA L treni 2.50 USD."
+G29,San Francisco,cash,3,USD,0,0,0,0,0,sfmta.com,Muni araç içi nakit / tek bilet 3.00 USD (2026'da Clipper'a göre 0.15 USD ek ücret).
+G29,San Francisco,mobile_qr,2.85,USD,0,0,0,0,0,sfmta.com,"Apple/Google Wallet'taki dijital Clipper, 3.00 USD fiziksel kart ücretini önler; Muni ücreti 2.85 USD."
+G29,San Francisco,transit_card,2.85,USD,3,0,0,0,3,sfmta.com,Fiziksel Clipper kart ücreti 3.00 USD; Muni Clipper tek bilet ücreti 2.85 USD (2027-01-04 tarihinde 3.00 USD'ye eşitlenmesi planlanmaktadır).
+G30,Los Angeles,bank_card,1.75,USD,0,0,0,0,0,metro.net,"Temassız banka kartı / mobil TAP 1.75 USD, 5.00 USD günlük üst sınır ve 18.00 USD 7 günlük üst sınır ile."
+G30,Los Angeles,transit_card,1.75,USD,2,0,0,0,2,metro.net,"Fiziksel TAP kart ücreti 2.00 USD; LA Metro temel ücreti 1.75 USD, 120 dakika ücretsiz aktarma ile."
+G32,Toronto,bank_card,3.3,CAD,0,0,0,0,0,ttc.ca,"Temassız kredi/banka kartı okutma 3.30 CAD, Eylül 2026 itibarıyla aylık ücret üst sınırı ile (47 biniş = 155.10 CAD)."
+G32,Toronto,cash,3.35,CAD,0,0,0,0,0,ttc.ca,TTC yetişkin nakit ücreti 3.35 CAD (PRESTO/temassıza göre 0.05 CAD fazla).
+G32,Toronto,transit_card,3.3,CAD,4,0,0,0,4,ttc.ca,Fiziksel PRESTO kart ücreti 4.00 CAD (Apple/Google Wallet'taki dijital PRESTO 0 CAD); TTC yetişkin ücreti 3.30 CAD.
+G33,Montréal,transit_card,3.75,CAD,6,0,0,0,6,stm.info,Standart fotoğrafsız OPUS kart düzenleme ücreti 6.00 CAD (fotoğraflı indirimli OPUS 15.00 CAD); Zone A tek yolculuk 3.75 CAD.
+G34,Vancouver,bank_card,3.5,CAD,0,0,0,0,0,translink.ca,"Temassız banka kartı ile okutarak ödeme, 2.85 CAD Compass Stored Value ücreti yerine 1-Zone nakit/tek bilet ücreti (3.50 CAD) üzerinden tahsil edilir."
+G34,Vancouver,cash,3.5,CAD,0,0,0,0,0,translink.ca,TransLink 1-Zone nakit / tek bilet ücreti 3.50 CAD (2026-07-01).
+G34,Vancouver,transit_card,2.85,CAD,0,6,0,0,0,translink.ca,Compass Card için 6.00 CAD iade edilebilir depozito gerekir (first_day_extra_local iade edilebilir depozitoyu hariç tutar); 1-Zone Stored Value yetişkin ücreti 2.85 CAD.
+G42,Tokyo,single_ticket,180,JPY,0,0,0,0,0,tokyometro.jp,Tokyo Metro kağıt tek bilet (1-6 km) 180 JPY (IC kart ücretinden 2 JPY fazla).
+G42,Tokyo,transit_card,178,JPY,0,500,1500,0,0,jreast.co.jp,"Normal Suica/PASMO için 500 JPY iade edilebilir depozito vardır (tipik ilk satın alma 2,000 JPY = 500 JPY depozito + 1,500 JPY yüklü değer); Welcome Suica'da depozito 0'dır ve 28 gün içinde sona erer. Tokyo Metro 1-6 km IC ücreti 178 JPY."
+G44,Seul,single_ticket,1650,KRW,0,500,0,0,0,english.seoul.go.kr,"Tek yolculuk metro bileti 1,650 KRW'dir (T-money'ye göre 100 KRW ek ücret) ve ayrıca çıkış makinelerinde geri alınan 500 KRW iade edilebilir depozito içerir."
+G44,Seul,transit_card,1550,KRW,3000,0,0,0,3000,english.seoul.go.kr,"T-money fiziksel kartın iade edilmez maliyeti genellikle 3,000-4,000 KRW'dir (Climate Card fiziksel kart 3,000 KRW + kısa süreli bilet 5,000-20,000 KRW). Metro temel 10 km kart ücreti 1,550 KRW (2025-06-28)."
+G45,Hong Kong,transit_card,3.3,HKD,0,50,,0,0,octopus.com.hk,Standart On-Loan Octopus kartı için 50.0 HKD iade edilebilir depozito gerekir (turistlere satılan Octopus kartlarında iade edilmez satın alma ücretleri vardır); referans yetişkin tramvay ücreti 3.30 HKD (https://www.hktramways.com/en/schedules-fares).
+G46,Singapur,cash,2.1,SGD,0,0,0,0,0,ptc.gov.sg,Standart otobüs nakit ücreti <=3.2 km için 2.10 SGD'dir (kart/SimplyGo'dan 0.82 SGD yüksek).
+G46,Singapur,transit_card,1.28,SGD,5,0,5,0,5,ptc.gov.sg,Yetişkin EZ-Link / SimplyGo kart satın alımı 10.00 SGD'dir (5.00 SGD iade edilmez kart ücreti + 5.00 SGD yüklü değer); standart otobüs <=3.2 km kart ücreti 1.28 SGD.
+G57,Dubai,single_ticket,4,AED,2,0,0,0,2,rta.ae,"Nol Red kağıt bilet, 2.00 AED bilet ortamı ücreti artı 1 bölgelik yolculuk için 4.00 AED'dir (2 bölge 6.00 AED, >2 bölge 8.50 AED)."
+G57,Dubai,transit_card,3,AED,6,0,19,0,6,rta.ae,Nol Silver Card peşin 25.0 AED'dir (6.0 AED iade edilmez kart ücreti + 19.0 AED ilk e-cüzdan kredisi); 1 bölgelik Silver ücreti 3.00 AED.
+G68,Sidney,bank_card,3.3,AUD,0,0,0,0,0,transportnsw.info,"Temassız Visa/Mastercard/Amex veya mobil cüzdan aynı Opal ücretlerini, yoğun olmayan saat indirimlerini ve günlük/haftalık üst sınırları alır."
+G68,Sidney,transit_card,3.3,AUD,0,0,,0,0,transportnsw.info,Yetişkin Opal kartında kart düzenleme ücreti yoktur (satın alma sırasında asgari ilk yükleme gerekir); yoğun saat otobüs 0-3 km ücreti 3.30 AUD.
+G69,Melbourne,bank_card,2.85,AUD,0,0,0,0,0,transport.vic.gov.au,"Temassız tap-and-go banka kartı ve mobil cüzdan, metropoliten trenlerde, tramvaylarda ve otobüslerde kabul edilir."
+G69,Melbourne,transit_card,2.85,AUD,6,0,0,0,6,transport.vic.gov.au,Fiziksel tam ücretli myki kartı 6.00 AUD'dir ve iade edilmez (indirimli 3.00 AUD); geçici %50 ücret indirimi (2026-06-01 ile 2027-01-01 arası) Zones 1+2 2 saatlik ücreti 5.70 AUD'den 2.85 AUD'ye düşürür.
+G83,Glasgow,transit_card,1.8,GBP,0,0,0,0,0,spt.co.uk,"SPT Subway Smartcard tek biniş £1.80, günlük tavan £3.40."
+G83,Glasgow,single_ticket,1.85,GBP,0,0,0,0,0,spt.co.uk,Tek kullanımlık kağıt bilet £1.85 (günlük kağıt £4.45).
+G88,Marsilya,transit_card,1.6,EUR,0,0,0,0,0,rtm.fr,Lacarte / 10'lu paket (€16.00) ile biniş başına €1.60.
+G88,Marsilya,cash,2.5,EUR,0,0,0,0,0,rtm.fr,Otobüs içinde sürücüden alım €2.50.
+G89,Toulouse,single_ticket,1.9,EUR,0,0,0,0,0,libetoulouse.fr,Billet 1 déplacement €1.90.
+G91,Bordeaux,cash,2.1,EUR,0,0,0,0,0,infotbm.com,Otobüs içinde sürücüden alım €2.10.
+G92,Frankfurt,single_ticket,3.8,EUR,0,0,0,0,0,rmv.de,Otomat veya araç içi Einzelfahrkarte €3.80.
+G92,Frankfurt,mobile_qr,3.8,EUR,0,0,0,0,0,rmv.de,RMVgo uygulaması mobil bilet.
+G93,Köln,single_ticket,4,EUR,0,0,0,0,0,vrs.de,Otomat / satış noktası EinzelTicket €4.00.
+G94,Stuttgart,single_ticket,3.7,EUR,0,0,0,0,0,ssb-ag.de,Otomat / sürücüden alım €3.70.
+G94,Stuttgart,mobile_qr,3.45,EUR,0,0,0,0,0,ssb-ag.de,VVS Mobil / SSB Move HandyTicket indirimli €3.45 (çocuk €1.67).
+G95,Düsseldorf,single_ticket,3.8,EUR,0,0,0,0,0,vrr.de,Bilet otomatı veya araç içi EinzelTicket €3.80.
+G99,Anvers,transit_card,2.2,EUR,10,0,0,0,10,delijn.be,MOBIB kartı yönetim ücreti €10.00; 10-rittenkaart Lijnkaart ile €2.20/biniş.
+G100,Cenevre,single_ticket,3,CHF,0,0,0,0,0,unireso.com,Durak otomatı / SMS / uygulama CHF 3.00 (3 durağa kadar kısa mesafe Saut de puce CHF 2.00).
+G101,Basel,single_ticket,4.5,CHF,0,0,0,0,0,tnw.ch,Otomat / TNW Tickets / SBB Mobile CHF 4.50.
+G102,Graz,single_ticket,3.3,EUR,0,0,0,0,0,holding-graz.at,Tramvay/otobüs otomatları ve satış noktaları €3.30.
+G103,Lüksemburg,single_ticket,0,EUR,0,0,0,0,0,mobiliteit.lu,2. sınıf toplu taşımada bilet ve ödeme gerekmez (€0.00). Sadece CFL 1. sınıf 2 saatlik €3.00 / günlük €6.00'dır.
+G104,Reykjavik,bank_card,690,ISK,0,0,0,0,0,straeto.is,Araç içi temassız banka kartı/telefon 690 ISK (günlük 3 biniş / haftalık 9 biniş tavanı).
+G105,Valensiya,single_ticket,2,EUR,0,0,0,0,0,elperiodic.com,EMT València single bus ticket €2.00.
+G106,Sevilla,single_ticket,1.4,EUR,0,0,0,0,0,sevillasecreta.co,TUSSAM Billete Univiaje €1.40 (excluded from state discount).
+G107,Bilbao,single_ticket,1.7,EUR,0,0,0,0,0,ctb.eus,Bilbobus occasional single ticket €1.70 (Metro Bilbao 1-zone €2.00).
+G110,Torino,mobile_qr,1.9,EUR,0,0,0,0,0,gtt.to.it,TO Move app digital City 100 ticket €1.90.
+G110,Torino,single_ticket,2,EUR,0,0,0,0,0,gtt.to.it,Chip-on-paper City 100 ticket €2.00 at tobacconists/machines.
+G111,Floransa,single_ticket,2,EUR,0,0,0,0,0,lanazione.it,Urbano Capoluogo paper/app ticket €2.00 (SMS €2.40 + operator fee).
+G112,Bologna,single_ticket,2.3,EUR,0,0,0,0,0,tper.it,TPER urban ticket €2.30 at retailers/Roger app (€2.50 onboard coin machine).
+G112,Bologna,bank_card,2.3,EUR,0,0,0,0,0,tper.it,Onboard EMV Tap&Go €2.30 with daily best-fare capping at €9.00.
+G113,Porto,transit_card,1.4,EUR,0.6,0,1.4,0,0.6,andante.pt,Andante Azul reloadable paper card (€0.60 card fee) + €1.40 Z2 single trip.
+G114,Selanik,single_ticket,0.6,EUR,0,0,0,0,0,oseth.com.gr,Single ticket €0.60 at station machines/kiosks.
+G115,Kraków,single_ticket,6,PLN,0,0,0,0,0,ztp.krakow.pl,30-min / single-ride ticket 6.00 PLN (15-min short ticket 4.00 PLN; 60-min 8.00 PLN; 90-min 9.00 PLN).
+G116,Gdańsk,single_ticket,6,PLN,0,0,0,0,0,ztm.gda.pl,Single-ride ZTM paper/app/FALA ticket 4.80 PLN.
+G117,Brno,bank_card,25,CZK,0,0,0,0,0,dpmb.cz,Beep & Go contactless EMV card onboard: 25 CZK for 60 min (20 CZK if tapped out within 15 min).
+G117,Brno,single_ticket,25,CZK,0,0,0,0,0,dpmb.cz,Paper / mobile 60-min ticket 25 CZK.
+G122,Belgrad,single_ticket,0,RSD,0,0,0,0,0,beograd.rs,No ticket or payment required on regular municipal network (0 RSD); only A1 airport minibus and E-express minibuses remain paid.
+G123,Zagreb,single_ticket,0.53,EUR,0,0,0,0,0,zet.hr,Pre-purchased paper kiosk ticket €0.53 for 30 min (€0.80 from driver).
+G124,Bratislava,mobile_qr,1.09,EUR,0,0,0,0,0,idsbk.sk,IDS BK mobile app €1.09 (30-min Zones 100+101).
+G124,Bratislava,single_ticket,1.2,EUR,0,0,0,0,0,idsbk.sk,Paper single ticket €1.20 (30-min Zones 100+101).
+G137,Phoenix,transit_card,2,USD,4,0,0,0,4,web.archive.org,Ağustos 2024'te devreye alınan Copper Card ücreti $4.00; ücretsiz aktarma yok ancak günlük $4.00 tavan uygulanır.
+G140,Baltimore,cash,2,USD,0,0,0,0,0,mta.maryland.gov,Otobüs ve istasyon makinelerinde nakit geçerlidir.
+G141,Pittsburgh,transit_card,2.75,USD,0,0,0,0,0,web.archive.org,ConnectCard akıllı kartı ile 3 saatlik ücretsiz aktarma.
+G141,Pittsburgh,mobile_qr,2.75,USD,0,0,0,0,0,web.archive.org,Ready2Ride / READYFARE mobil QR bileti $2.75.
+G143,Ottawa,transit_card,4.1,CAD,4,0,0,0,4,web.archive.org,Yeni PRESTO kart satın alma ücreti CAD 4.00.
+G143,Ottawa,bank_card,4.1,CAD,0,0,0,0,0,web.archive.org,O-Payment ile temassız kredi/banka kartı ve mobil cüzdan CAD 4.10.
+G143,Ottawa,cash,4.15,CAD,0,0,0,0,0,web.archive.org,Otobüste ve bilet makinelerinde nakit CAD 4.15.
+G144,Calgary,cash,4,CAD,0,0,0,0,0,calgary.ca,Otobüste nakit ve istasyon otomatlarında bilet CAD 4.00.
+G145,Edmonton,transit_card,3,CAD,6,0,0,0,6,edmonton.ca,Arc akıllı kart satın alma ücreti CAD 6.00; 90 dk biniş CAD 3.00.
+G145,Edmonton,bank_card,3,CAD,0,0,0,0,0,edmonton.ca,Temassız banka/kredi kartı ve mobil cüzdan ile CAD 3.00 (kart ücreti yok).
+G145,Edmonton,cash,3.75,CAD,0,0,0,0,0,edmonton.ca,Otobüste nakit ve kağıt Arc bileti CAD 3.75.
+G146,Winnipeg,transit_card,3.1,CAD,5,0,0,0,5,web.archive.org,Peggo akıllı kart satın alma ücreti CAD 5.00; e-Cash tek biniş CAD 3.10.
+G146,Winnipeg,single_ticket,3.1,CAD,0,0,0,0,0,web.archive.org,5'li veya 10'lu kağıt bilet destesinde birim ücret CAD 3.10.
+G146,Winnipeg,cash,3.45,CAD,0,0,0,0,0,web.archive.org,Otobüste nakit tek biniş CAD 3.45.
+G147,Québec,transit_card,3.85,CAD,0,0,0,0,0,rtcquebec.ca,OPUS kartı üzerine yüklenen tek bilet CAD 3.85.
+G147,Québec,cash,4,CAD,0,0,0,0,0,rtcquebec.ca,Araç içi tam nakit ödeme CAD 4.00 (dondurulmuş).
+G148,Guadalajara,transit_card,11,MXN,30,0,0,0,30,siteur.gob.mx,Mi Movilidad plastik kart ücreti MXN 30.00.
+G148,Guadalajara,cash,11,MXN,0,0,0,0,0,siteur.gob.mx,Otobüste tam para nakit veya istasyonda tek binişlik bilet MXN 11.00.
+G149,Monterrey,transit_card,10.9,MXN,20,0,0,0,20,metrorrey.mx,Nakit gişelerde kaldırılmıştır; fiziksel Me Muevo kartı MXN 20.00.
+G161,Cali,transit_card,3500,COP,0,0,0,0,0,metrocali.gov.co,"Tarjeta MIO ile COP 3,500."
+G164,Montevideo,transit_card,52,UYU,0,0,100,0,0,montevideo.com.uy,Tarjeta STM ile UYU 52 (asgari yükleme UYU 100).
+G164,Montevideo,cash,64,UYU,0,0,0,0,0,montevideo.com.uy,Araç içi nakit ödeme UYU 64 (STM kartına göre UYU 12 daha pahalı).
+G173,Manaus,transit_card,5,BRL,0,0,0,0,0,manaus.am.gov.br,PassaFácil Comum / Vale-Transporte BRL 5.00; CadÚnico Sosyal kart BRL 4.50.
+G173,Manaus,cash,5,BRL,0,0,0,0,0,manaus.am.gov.br,Nakit biniş BRL 5.00.
+G175,Nagoya,single_ticket,210,JPY,0,0,0,0,0,kotsu.city.nagoya.jp,İstasyon bilet makinelerinden nakit tek binişlik bilet.
+G175,Nagoya,cash,210,JPY,0,0,0,0,0,kotsu.city.nagoya.jp,Şehir otobüslerinde nakit ödeme kutusu mevcuttur.
+G176,Sapporo,single_ticket,210,JPY,0,0,0,0,0,city.sapporo.jp,İstasyon makinelerinden nakit tek binişlik kağıt bilet.
+G177,Fukuoka,single_ticket,210,JPY,0,0,0,0,0,subway.city.fukuoka.lg.jp,İstasyon makinelerinden nakit tek binişlik bilet.
+G178,Kyoto,transit_card,230,JPY,0,500,1500,0,500,city.kyoto.lg.jp,"ICOCA, PiTaPa, Suica, PASMO vb. ulusal IC kartlar geçerlidir (yeni kartta ¥500 depozito)."
+G178,Kyoto,single_ticket,220,JPY,0,0,0,0,0,www2.city.kyoto.lg.jp,Metro istasyon makinelerinde nakit tek biniş bileti (¥220–¥360).
+G178,Kyoto,cash,230,JPY,0,0,0,0,0,city.kyoto.lg.jp,Şehir otobüslerinde biniş/inişte nakit ödeme kutusu mevcuttur.
+G180,Incheon,transit_card,1550,KRW,3000,0,0,0,3000,hankyung.com,"T-money kartı (boş kart ücreti ~₩3,000 iadesiz)."
+G180,Incheon,single_ticket,1650,KRW,0,500,0,0,500,hankyung.com,"Tek kullanımlık bilet ₩1,650 + ₩500 iade edilebilir kart depozitosu."
+G184,Shenzhen,transit_card,1.9,CNY,0,20,0,0,20,sz.gov.cn,ShenzhenTong kartı ¥20 iade edilebilir depozito; metroda %5 indirim sağlar.
+G184,Shenzhen,bank_card,2,CNY,0,0,0,0,0,sz.gov.cn,"Tüm metro turnikelerinde temassız Visa, Mastercard, Amex, JCB, UnionPay ve e-CNY geçerli."
+G184,Shenzhen,mobile_qr,2,CNY,0,0,0,0,0,sz.gov.cn,"WeChat Pay, Alipay ve UnionPay QR kodları."
+G187,Wuhan,transit_card,1.8,CNY,20,0,0,0,20,fgw.wuhan.gov.cn,"Wuhantong akıllı kartı (~¥20–¥25); metroda %10, otobüste %20 indirim."
+G192,Hanoi,transit_card,8595,VND,0,0,0,0,0,tapchicongthuong.vn,ThevegiaothongHN entegre akıllı kart ve sanal kart platformu.
+G192,Hanoi,mobile_qr,8595,VND,0,0,0,0,0,tapchicongthuong.vn,Hanoi Metro / birleşik ulaşım uygulaması QR biletleri.
+G192,Hanoi,cash,9000,VND,0,0,0,0,0,tapchicongthuong.vn,Otobüs içinde muavine ve metro gişelerinde nakit ödeme.
+G193,Ho Chi Minh City,cash,7000,VND,0,0,0,0,0,hochiminhcitymetro.com,"Nakit/gişe tek biniş biletleri ₫7,000–₫20,000."
+G196,Adelaide,bank_card,4.75,AUD,0,0,0,0,0,adelaidemetro.com.au,Temassız banka/kredi kartı ve akıllı telefon Tap & Pay.
+G196,Adelaide,mobile_qr,4.75,AUD,0,0,0,0,0,adelaidemetro.com.au,Adelaide Metro Buy & Go mobil uygulaması.
+G196,Adelaide,single_ticket,6.8,AUD,0,0,0,0,0,adelaidemetro.com.au,"Tek binişlik kağıt/Singletrip uygulama bileti yoğun saat $6.80, dışı $4.50."
+G197,Christchurch,bank_card,3,NZD,0,0,0,0,0,metroinfo.co.nz,23 Kas 2026 itibarıyla eski Metrocard ve nakit kaldırıldı; temassız banka kartı/Apple-Google Pay doğrudan geçerli.
+G197,Christchurch,transit_card,3,NZD,0,0,0,0,0,metroinfo.co.nz,Ön ödemeli Motu Move ulusal ulaşım kartı.
+G198,Abu Dabi,transit_card,2,AED,10,0,0,0,10,admobility.gov.ae,Anonim Hafilat kart ücreti AED 10; kişiselleştirilmiş Emirates ID bağlantılı kart ücretsizdir. Nakit kabul edilmez.
+G199,Cidde,mobile_qr,3.45,SAR,0,0,0,0,0,argaam.com,Jeddah Buses mobil uygulaması üzerinden QR kod biletleme.
+G199,Cidde,bank_card,3.45,SAR,0,0,0,0,0,argaam.com,"Visa, Mastercard ve Mada temassız banka kartı doğrudan geçerlidir."
+G200,Kudüs,mobile_qr,8,ILS,0,0,0,0,0,web.archive.org,"Moovit, Rav-Pass, Pango ve Cello uygulamaları ile QR/konum doğrulama."
+G202,Rabat,single_ticket,7,MAD,0,0,0,0,0,tram-way.ma,İstasyon otomatları ve gişelerden tek binişlik tramvay bileti 7.00 MAD.
+G202,Rabat,mobile_qr,7,MAD,0,0,0,0,0,tram-way.ma,Tramway mobil uygulaması ile dijital bilet 7.00 MAD.
+G206,Manama,cash,0.3,BHD,0,0,0,0,0,mtt.gov.bh,Sürücüye tam nakit ödeme ile tek binişlik kağıt bilet 0.300 BHD.
+G207,Kiev,transit_card,25,UAH,0,0,1250,0,0,web.archive.org,Kyiv Smart Card ile 50 biniş paketi alındığında birim biniş 25.00 UAH'a düşer.
+G208,Moskova,bank_card,83,RUB,0,0,0,0,0,msk1.ru,Rusya çıkışlı temassız banka kartı (Mir vb.) ile tek biniş 83 RUB.
+G208,Moskova,single_ticket,90,RUB,0,0,0,0,0,msk1.ru,Tek/iki binişlik kağıt Edinyi bileti 90 RUB (2 biniş 180 RUB).
+G209,Sankt-Peterburg,bank_card,95,RUB,0,0,0,0,0,fontanka.ru,"Misafir / yerel banka kartı metroda 95 RUB, kara taşımacılığında 88 RUB."
+G209,Sankt-Peterburg,single_ticket,95,RUB,0,0,0,0,0,fontanka.ru,Tek binişlik metro jetonu 95 RUB.
+G212,Taşkent,transit_card,2500,UZS,0,0,0,0,0,gov.uz,"ATTO ulaşım kartı ile biniş 2,500 UZS ve 60 dk aktarma indirimi geçerlidir."
+G212,Taşkent,bank_card,2500,UZS,0,0,0,0,0,gov.uz,"Temassız banka kartı ile biniş 2,500 UZS."
+G212,Taşkent,single_ticket,3000,UZS,0,0,0,0,0,gov.uz,"Kiosk/gişeden alınan tek kullanımlık QR bilet 3,000 UZS (araç içi nakit kaldırılmıştır)."
+G215,Durban,cash,7,ZAR,0,0,0,0,0,durban.gov.za,People Mover araçlarında nakit tek biniş R7.00.
+G216,Pretoria,transit_card,14,ZAR,30,0,0,0,30,areyeng.co.za,Yalnızca Connector akıllı kart geçerlidir (yeni kart ücreti R30.00–R65.00 arası pakete göre değişir; nakit kabul edilmez).

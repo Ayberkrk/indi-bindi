@@ -1,0 +1,14 @@
+﻿No,Başlık,Açıklama
+1,Kapsam,"Her yer için bir örnek standart yetişkin ürünü seçildi. Ortak tarife yoksa mod, hat, mesafe veya bölge örneği kullanıldı. Kent ortalaması ve en düşük fiyat iddiası yoktur."
+2,Araştırma kesiti,13 Aralık 2026 • Sürüm 3.0. 81 Türkiye ili ve 207 yurt dışı şehri (83 ekonomi). Seçim olasılıklı örnekleme dayanmıyor. Doğrulama değişiklikleri Doğrulama sayfasında izlenir.
+3,Ana fiyat,"Seçili fiyatlar Şehirler sayfasındadır. Kanıt durumu sütunu kurumsal tarihli, tarihi haberden alınan, tarih eksik, ikincil ve dönemsel kayıtları ayırır. İkinci yolcu sınıfı ayrıca değerlendirilir."
+4,Tarih,"Aday, tarih eksik veya dönemsel fiyatlar kent sıralamasına dahil edilmemeli. Bu kayıtlar Şehirler sayfasındaki Kanıt durumu sütunuyla ayrılır."
+5,Hesap,"44 biniş varsayımı: hafta içi 22 gün, sabah ve akşam birer bağımsız normal yolculuk. 44 × tam düz çarpımdır; tavan, paket ve aktarmalar uygulanmaz."
+6,Abonman,"Kurallar sayfasındaki abonman, tavan ve paket ürünleri süre ve kota/kademe ile verilir. Boş kota sınırsız anlamına gelmez."
+7,Nüfus,"Türkiye için TÜİK ADNKS 2025 il nüfusu ve Harita Genel Müdürlüğü il yüzölçümleri. Diğer şehirlerde BM WUP 2025 revizyonu, 2026 kentsel alan tahmini Worldometer üzerinden. Kyoto ve Incheon bu tabloda ayrı yer almadığı için idari kent sınırıyla verildi. Coğrafi sınırlar eşdeğer değildir."
+8,Satın alma gücü,IMF WEO Ekim 2026 verileri kullanıldı. Senegal için IMF WEO 2026 projeksiyonu yayımlanmadığından boş bırakıldı. 2026 öncesi veya dönemsel kayıtlar Karşılaştırma sayfasındaki Dönem-SGP sütununda 1 ile işaretlendi.
+9,Gelir,Türkiye net ücret; Eurostat ve ILOSTAT/ulusal kaynaklı veriler brüt aylıktır. Yasal ulusal asgari ücreti olmayan 14 ve yalnızca eyalet/bölge düzeyli 12 ekonomi wage_status ile ayrıldı.
+10,Kaynak kalitesi,"A ana kurumsal belge, B kurumsal tarama veya arama dizini, C ikincil. Kontrol kayıtları Doğrulama sayfasında, Durum sütununda verified (doğrulandı) veya checked_unresolved (kontrol edildi, çözülemedi) olarak tutulur."
+11,Paylaşım,"Bu bir araştırma derlemesidir. Harici belgeler, kullanım koşulları ve atıf yükümlülükleri Atıf sayfasında kaynak bazında izlenir. Üçüncü taraf PDF kopyaları dağıtılmaz."
+12,Eksikler,Boş değerler sıfır değildir; nedenleri ayrı sütunlarda kodlanır.
+13,Sözlük,"Her sütunun İngilizce alan adı, birimi, Türkçe ve İngilizce açıklaması ve kodlu değerlerin anlamı Sözlük sayfasındadır. Sayfaların listesi Sayfalar sayfasındadır."

@@ -1,0 +1,1153 @@
+﻿city_id,city,country,currency,mode,status,operator,integrated_fare,transfer_right,adult_fare_local,source_url,note_tr
+T01,Adana,Türkiye,TRY,bus,available,Adana Büyükşehir Belediyesi / Özel Halk Otobüsleri & Dolmuşlar,1,,46,adana.bel.tr,"Ana tablo ürünü: Merkez • belediye otobüsü ve hafif raylı sistem, kart."
+T01,Adana,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T01,Adana,Türkiye,TRY,metro,available,Adana Metro (Adana Metropolitan Municipality),1,,46,adana.bel.tr,Tek hatlı hafif raylı metro sistemi (M1 Hastane–Akıncılar); belediye otobüsü ile aynı Kentkart tarifesi (46 TL).
+T01,Adana,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T02,Adıyaman,Türkiye,TRY,bus,available,Adıyaman Municipality Public Transport,0,,35,otobus.adiyaman.bel.tr,Ana tablo ürünü: Tam kart.
+T02,Adıyaman,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T02,Adıyaman,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T02,Adıyaman,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T03,Afyonkarahisar,Türkiye,TRY,bus,available,Afyonkarahisar Municipality / Private Public Buses,0,1,30,afyon.bel.tr,Ana tablo ürünü: Tam kart.
+T03,Afyonkarahisar,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T03,Afyonkarahisar,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T03,Afyonkarahisar,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T04,Ağrı,Türkiye,TRY,bus,available,Ağrı Municipality / Intracity Public Buses,0,,23,ajans04.net,Ana tablo ürünü: Şehir içi.
+T04,Ağrı,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T04,Ağrı,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T04,Ağrı,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T05,Amasya,Türkiye,TRY,bus,available,Amasya Municipality / Intracity Public Buses,0,,39,objektifamasya.com,Ana tablo ürünü: Tam biniş.
+T05,Amasya,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T05,Amasya,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T05,Amasya,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T06,Ankara,Türkiye,TRY,bus,available,EGO General Directorate & Private Public Buses,1,1,40,ego.gov.tr,Ana tablo ürünü: Başkent Kart • merkez.
+T06,Ankara,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T06,Ankara,Türkiye,TRY,metro,available,EGO General Directorate (Ankara Metro & Ankaray),1,1,40,ego.gov.tr,M1–M4 metro ve A1 Ankaray hatları; Başkent Kart ile 75 dk içinde 2 aktarma hakkı.
+T06,Ankara,Türkiye,TRY,tram,no_service,,,,,,Şehir içi raylı sistem M1–M4 metro ve A1 Ankaray hafif metro olarak sınıflandırılmıştır; ayrı bir cadde tramvayı ağı yoktur.
+T07,Antalya,Türkiye,TRY,bus,available,Antalya Metropolitan Municipality / Antalya Ulaşım A.Ş. & Private Public Buses,1,,42,antalyakart.com.tr,Ana tablo ürünü: AntalyaKart.
+T07,Antalya,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T07,Antalya,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T07,Antalya,Türkiye,TRY,tram,available,Antalya Ulaşım A.Ş. (Antray & Nostalgic Tram),1,1,42,antalyakart.com.tr,Antray (T1/T3) ve Nostaljik Tramvay (T2); AntalyaKart ile entegre.
+T08,Artvin,Türkiye,TRY,bus,available,Artvin Municipality Public Buses & Dolmuş Cooperative,0,,40,gundemartvin.com,Ana tablo ürünü: Dolmuş • tam yol. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T08,Artvin,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T08,Artvin,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T08,Artvin,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T09,Aydın,Türkiye,TRY,bus,available,Aydın Metropolitan Municipality (Yellow Buses) & Private Public Buses,0,,40,aydinpost.com,Ana tablo ürünü: Şehir içi.
+T09,Aydın,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T09,Aydın,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T09,Aydın,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T10,Balıkesir,Türkiye,TRY,bus,available,Balıkesir Public Transport (BTT),0,,40,balikesir.bel.tr,"Ana tablo ürünü: BTT • merkez K3, K4, K5, K6 ve K8 örnekleri."
+T10,Balıkesir,Türkiye,TRY,ferry,available,GESTAŞ / BADO (Balıkesir Sea Bus),0,0,,gdu.com.tr,Güney Marmara adalar (Avşa/Marmara/Erdek) GESTAŞ hatları ve dönemsel BADO deniz otobüsü; BTT şehir içi otobüs kartından ayrı tarife.
+T10,Balıkesir,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T10,Balıkesir,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T11,Bilecik,Türkiye,TRY,bus,available,Bilecik Municipality / Private Public Buses,0,,40,bilecikolay.com,Ana tablo ürünü: Özel halk otobüsü • akıllı kart.
+T11,Bilecik,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T11,Bilecik,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T11,Bilecik,Türkiye,TRY,tram,no_service,,,,,,Bilecik merkezde raylı tramvay yoktur (Bozüyük ilçesinde belediyeye ait lastik tekerlekli kılavuzlu BozTram nostaljik ring aracı bulunmaktadır).
+T12,Bingöl,Türkiye,TRY,bus,available,Bingöl Municipality / Intracity Public Buses,0,,35,bingolkenthaber.com,Ana tablo ürünü: Şehir içi.
+T12,Bingöl,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T12,Bingöl,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T12,Bingöl,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T13,Bitlis,Türkiye,TRY,bus,available,Bitlis Municipality / Private Public Buses,0,,32,bitlispostasi.com,Ana tablo ürünü: Halk otobüsü.
+T13,Bitlis,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T13,Bitlis,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T13,Bitlis,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T14,Bolu,Türkiye,TRY,bus,available,Bolu Municipality / Bolu Kart Private Public Buses,0,,44,bolukart.com.tr,Ana tablo ürünü: Kart.
+T14,Bolu,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T14,Bolu,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T14,Bolu,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T15,Burdur,Türkiye,TRY,bus,available,Burdur Municipality / Private Public Buses,0,1,50,burdur.bel.tr,Ana tablo ürünü: İndi bindi.
+T15,Burdur,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T15,Burdur,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T15,Burdur,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T16,Bursa,Türkiye,TRY,bus,available,BURULAŞ & Private Public Buses,1,,47,burulas.com.tr,Ana tablo ürünü: T1–T3 tramvay.
+T16,Bursa,Türkiye,TRY,ferry,no_service,,,,,,BUDO (Mudanya–İstanbul) şehirlerarası deniz otobüsü hattıdır; Bursa şehir içi toplu taşıma vapuru yoktur.
+T16,Bursa,Türkiye,TRY,metro,available,BURULAŞ (BursaRay),1,1,50,burulas.com.tr,BursaRay hafif metro ağı; BursaKart ile entegre.
+T16,Bursa,Türkiye,TRY,tram,available,BURULAŞ (T1-T3 Tram),1,1,40.75,burulas.com.tr,"T1, T2 ve T3 tramvay hatları; BursaKart ile entegre."
+T17,Çanakkale,Türkiye,TRY,bus,available,Çanakkale Municipality Transport Services,0,,42,canakkaleyorum.com,Ana tablo ürünü: Şehir içi • kart.
+T17,Çanakkale,Türkiye,TRY,ferry,available,GESTAŞ Maritime Transport,0,0,40,gdu.com.tr,Çanakkale Boğazı (Çanakkale–Eceabat yaya 40 TL) ve adalar hatları; Çanakkale Kart otobüs tarifesinden ayrı.
+T17,Çanakkale,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T17,Çanakkale,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T18,Çankırı,Türkiye,TRY,bus,available,Çankırı Municipality Public Buses,0,,20,sozcu18.com,Ana tablo ürünü: Merkez • belediye otobüsü.
+T18,Çankırı,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T18,Çankırı,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T18,Çankırı,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T19,Çorum,Türkiye,TRY,bus,available,Çorum Municipality Public Transport,0,,35.3,ulasim.corum.bel.tr,Ana tablo ürünü: Akıllı kart • şehir içi.
+T19,Çorum,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T19,Çorum,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T19,Çorum,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T20,Denizli,Türkiye,TRY,bus,available,Denizli Metropolitan Municipality Transport Inc.,0,,35,denizliulasim.com.tr,Ana tablo ürünü: Sivil biniş.
+T20,Denizli,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T20,Denizli,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T20,Denizli,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T21,Diyarbakır,Türkiye,TRY,bus,available,Diyarbakır Büyükşehir Belediyesi & Özel Halk Otobüsleri,0,1,28,ekonomim.com,Ana tablo ürünü: Şehir içi.
+T21,Diyarbakır,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T21,Diyarbakır,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T21,Diyarbakır,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T22,Edirne,Türkiye,TRY,bus,available,Edirne Public Transport System (ETUS),0,,42,adminulasim.edirne.bel.tr,Ana tablo ürünü: ETUS • indi bindi.
+T22,Edirne,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T22,Edirne,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T22,Edirne,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T23,Elazığ,Türkiye,TRY,bus,available,Elazığ Municipality Transport Services,0,1,23,elazig.bel.tr,Ana tablo ürünü: Belediye otobüsü.
+T23,Elazığ,Türkiye,TRY,ferry,no_service,,,,,,Elazığ–Tunceli (Pertek) feribotu Keban Barajı üzerinden il dışı karayolu bağlantısı sağlar; şehir içi toplu taşıma vapuru değildir.
+T23,Elazığ,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T23,Elazığ,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T24,Erzincan,Türkiye,TRY,bus,available,Erzincan Municipality / Private Public Buses,0,,37,erzincankenticiulasim.com.tr,Ana tablo ürünü: Halk otobüsü • elektronik ödeme hariç.
+T24,Erzincan,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T24,Erzincan,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T24,Erzincan,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T25,Erzurum,Türkiye,TRY,bus,available,Erzurum Metropolitan Municipality Transport Department,0,,35,erzurumlular.com.tr,Ana tablo ürünü: Erzurum Kart.
+T25,Erzurum,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T25,Erzurum,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T25,Erzurum,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T26,Eskişehir,Türkiye,TRY,bus,available,Eskişehir Metropolitan Municipality,1,1,40,eskisehir.bel.tr,Ana tablo ürünü: ESKART • otobüs ve tramvay.
+T26,Eskişehir,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T26,Eskişehir,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T26,Eskişehir,Türkiye,TRY,tram,available,ESTRAM (Eskişehir Metropolitan Municipality),1,1,40,eskisehir.bel.tr,"ESTRAM tramvay ağı; ESKART ile entegre ve indirimli aktarma (2,50 TL)."
+T27,Gaziantep,Türkiye,TRY,bus,available,Gaziantep Metropolitan Municipality / Gaziulaş & Private Public Buses,1,,45,gaziulas.com.tr,Ana tablo ürünü: Gaziantep Kart • şehir içi özel halk otobüsü.
+T27,Gaziantep,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T27,Gaziantep,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T27,Gaziantep,Türkiye,TRY,tram,available,Gaziulaş (Gaziantep Tram),1,1,45,gaziulas.com.tr,T1–T2 tramvay hatları; Gaziantep Kart ile entegre.
+T28,Giresun,Türkiye,TRY,bus,available,Giresun Municipality / Dolmuş and Public Buses,0,,35,giresun.bel.tr,Ana tablo ürünü: Dolmuş. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T28,Giresun,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T28,Giresun,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T28,Giresun,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T29,Gümüşhane,Türkiye,TRY,bus,available,Gümüşhane Municipality Public Buses & Dolmuş Cooperative,0,,30,gumuskoza.com.tr,Ana tablo ürünü: Dolmuş • uzun mesafe. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T29,Gümüşhane,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T29,Gümüşhane,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T29,Gümüşhane,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T30,Hakkâri,Türkiye,TRY,bus,available,Hakkâri Municipality Public Transport,0,,20,hakkariilsesigazetesi.com,Ana tablo ürünü: Belediye otobüsü.
+T30,Hakkâri,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T30,Hakkâri,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T30,Hakkâri,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T31,Hatay,Türkiye,TRY,bus,available,Hatay Metropolitan Municipality & Cooperative Minibuses/Buses,0,,37.5,hataybizimmedya.com,Ana tablo ürünü: Antakya • kısa mesafe. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T31,Hatay,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T31,Hatay,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T31,Hatay,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T32,Isparta,Türkiye,TRY,bus,available,Isparta Private Public Bus Cooperative,0,,40,ispartahalkotobusleri.com,Ana tablo ürünü: Tam bilet.
+T32,Isparta,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T32,Isparta,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T32,Isparta,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T33,Mersin,Türkiye,TRY,bus,available,Mersin Büyükşehir Belediyesi & Özel Halk Otobüsleri,0,,43,mersingazetesi.com,Ana tablo ürünü: Belediye otobüsü.
+T33,Mersin,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T33,Mersin,Türkiye,TRY,metro,no_service,,,,,,Mersin Metrosu (Mezitli–Gar M1) yapım aşamasındadır; Aralık 2026 itibarıyla işletmede değildir.
+T33,Mersin,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T34,Istanbul,Türkiye,TRY,bus,available,İETT & İstanbul Otobüs A.Ş. / Private Public Buses,1,1,46.2,tuhim.ibb.gov.tr,Ana tablo ürünü: İstanbulkart • standart İETT.
+T34,Istanbul,Türkiye,TRY,ferry,available,Şehir Hatları / İDO / Turyol / Dentur,1,1,65.21,sehirhatlari.istanbul,"İstanbulkart ile entegre şehir içi vapur ve motor hatları (merkez hatlar 65,21 TL; aktarma kademesine dahil)."
+T34,Istanbul,Türkiye,TRY,metro,available,Metro İstanbul (İBB),1,1,46.2,tuhim.ibb.gov.tr,M1–M11 metro hatları; İstanbulkart ile entegre aktarma kademeli sistem (M11 TCDD/UAB ortak tarife uyumlu).
+T34,Istanbul,Türkiye,TRY,tram,available,Metro İstanbul (T1/T4/T5/T3) & İETT (T2),1,1,46.2,tuhim.ibb.gov.tr,İstanbul tramvay ve nostaljik tramvay hatları; İstanbulkart aktarma sistemine dahil.
+T35,Izmir,Türkiye,TRY,bus,available,ESHOT & İZULAŞ (İzmir Metropolitan Municipality),1,1,35,izmirimkart.com.tr,"Ana tablo ürünü: İzmirim Kart • merkez A, normal saat."
+T35,Izmir,Türkiye,TRY,ferry,available,İZDENİZ (İzmir Metropolitan Municipality),1,1,35,izdeniz.com.tr,İzmir Körfezi yolcu vapurları; İzmirim Kart ile entegre ve 90 dk ücretsiz aktarmaya dahil.
+T35,Izmir,Türkiye,TRY,metro,available,İzmir Metro Inc.,1,1,35,izmirimkart.com.tr,M1 metro hattı; İzmirim Kart ile 90 dk ücretsiz aktarma kapsamındadır.
+T35,Izmir,Türkiye,TRY,tram,available,Tram İzmir (İzmir Metro Inc.),1,1,35,izmirimkart.com.tr,"Karşıyaka, Konak ve Çiğli tramvay hatları; İzmirim Kart 90 dk ücretsiz aktarmaya dahil."
+T36,Kars,Türkiye,TRY,bus,available,Kars Municipality & Intracity Dolmuş Cooperative,0,,45,yerel-haberler.haberturk.com,Ana tablo ürünü: Dolmuş. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T36,Kars,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T36,Kars,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T36,Kars,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T37,Kastamonu,Türkiye,TRY,bus,available,Kastamonu Municipality (Yellow Bus / Private Public Bus),0,,36,sariotobus.com,Ana tablo ürünü: YuvamKart.
+T37,Kastamonu,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T37,Kastamonu,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T37,Kastamonu,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T38,Kayseri,Türkiye,TRY,bus,available,Kayseri Metropolitan Municipality / Kayseri Ulaşım A.Ş. & Private Public Buses,1,,48,kayseriulasim.com,"Ana tablo ürünü: Kayseri • kontaksız tam, normal saat."
+T38,Kayseri,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T38,Kayseri,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T38,Kayseri,Türkiye,TRY,tram,available,Kayseri Ulaşım A.Ş. (Kayseray),1,1,48,kayseriulasim.com,Kayseray tramvay hatları; Kart38 ile entegre.
+T39,Kırklareli,Türkiye,TRY,bus,available,Kırklareli Municipality / 39 Kart Minibus-Bus Operation,0,,39,kirklareli.bel.tr,Ana tablo ürünü: 39 Kart • indi bindi.
+T39,Kırklareli,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T39,Kırklareli,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T39,Kırklareli,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T40,Kırşehir,Türkiye,TRY,bus,available,Kırşehir Municipality Public Transport,0,,32,kirsehir.bel.tr,Ana tablo ürünü: Otobüs.
+T40,Kırşehir,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T40,Kırşehir,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T40,Kırşehir,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T41,Kocaeli,Türkiye,TRY,bus,available,Kocaeli Metropolitan Municipality (UlaşımPark) & Private Public Buses,1,,42,kocaeli.bel.tr,Ana tablo ürünü: İzmit • indi bindi.
+T41,Kocaeli,Türkiye,TRY,ferry,available,Kocaeli Metropolitan Municipality Maritime Transport (UlaşımPark),1,1,50.5,kocaeli.bel.tr,"İzmit Körfezi vapur hatları; KocaeliKart ile entegre (2026 tam 50,50 TL)."
+T41,Kocaeli,Türkiye,TRY,metro,no_service,,,,,,Gebze–Darıca OSB Metrosu yapım aşamasındadır (2027 hedefli); Aralık 2026 itibarıyla işletmede değildir.
+T41,Kocaeli,Türkiye,TRY,tram,available,UlaşımPark (Akçaray),1,1,36,kocaeli.bel.tr,İzmit Akçaray tramvay hattı; KocaeliKart ile entegre (2026 yılı tam tarife 36 TL).
+T42,Konya,Türkiye,TRY,bus,available,Konya Metropolitan Municipality (ATUS),1,,35,konyakart.konya.bel.tr,Ana tablo ürünü: Konyakart • şehir içi.
+T42,Konya,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T42,Konya,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T42,Konya,Türkiye,TRY,tram,available,Konya Metropolitan Municipality (ATUS Tram),1,1,35,konyakart.konya.bel.tr,Konya tramvay ağı; Konyakart ile entegre.
+T43,Kütahya,Türkiye,TRY,bus,available,Kütahya Municipality / Private Public Buses,0,,38,dumlupinargazetesi.com,Ana tablo ürünü: Şehir içi.
+T43,Kütahya,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T43,Kütahya,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T43,Kütahya,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T44,Malatya,Türkiye,TRY,bus,available,MOTAŞ (Malatya Metropolitan Municipality),0,,35,motas.com.tr,Ana tablo ürünü: Şehir içi.
+T44,Malatya,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T44,Malatya,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T44,Malatya,Türkiye,TRY,tram,no_service,,,,,,Malatya'da lastik tekerlekli elektrikli Trambüs (troleybüs) işletilmektedir; raylı tramvay hattı yoktur.
+T45,Manisa,Türkiye,TRY,bus,available,Manisa Metropolitan Municipality (MANULAŞ),0,,30,manisa.bel.tr,Ana tablo ürünü: Manisa Kart • şehir içi tüm hatlar; mahalle hatlarında ilk 10 km.
+T45,Manisa,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T45,Manisa,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T45,Manisa,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T46,Kahramanmaraş,Türkiye,TRY,bus,available,Kahramanmaraş Metropolitan Municipality,0,,38,kahramanmaras.bel.tr,Ana tablo ürünü: Tam bilet.
+T46,Kahramanmaraş,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T46,Kahramanmaraş,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T46,Kahramanmaraş,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T47,Mardin,Türkiye,TRY,bus,available,Mardin Metropolitan Municipality,0,,34,mardin360.com,Ana tablo ürünü: Mardin Kart.
+T47,Mardin,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T47,Mardin,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T47,Mardin,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T48,Muğla,Türkiye,TRY,bus,available,MUTTAŞ (Muğla Büyükşehir Belediyesi),1,,50,muttas.com.tr,Ana tablo ürünü: 0–10 km.
+T48,Muğla,Türkiye,TRY,ferry,available,MUTTAŞ Deniz Otobüsü,1,,,muttas.com.tr,"Muğla Büyükşehir Belediyesi deniz otobüsü/feribot hatları (Bodrum–Datça, dönemsel Güllük/Fethiye); Muğla Kart geçerli."
+T48,Muğla,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T48,Muğla,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T49,Muş,Türkiye,TRY,bus,available,Muş Municipality / Intracity Transport Cooperative,0,,28,haber49.net,Ana tablo ürünü: Şehir içi.
+T49,Muş,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T49,Muş,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T49,Muş,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T50,Nevşehir,Türkiye,TRY,bus,available,Nevşehir Municipality / Private Public Buses (NevKart),0,,37,nevkart.com.tr,Ana tablo ürünü: Halk otobüsü.
+T50,Nevşehir,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T50,Nevşehir,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T50,Nevşehir,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T51,Niğde,Türkiye,TRY,bus,available,Niğde Municipality / Private Public Buses,0,,30,nigde.bel.tr,Ana tablo ürünü: Şehir içi • kart.
+T51,Niğde,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T51,Niğde,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T51,Niğde,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T52,Ordu,Türkiye,TRY,bus,available,Ordu Metropolitan Municipality & Dolmuş Cooperatives (Ordum Kart),0,,42,orduyorum.com,Ana tablo ürünü: Altınordu • kartlı dolmuş. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T52,Ordu,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T52,Ordu,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T52,Ordu,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T53,Rize,Türkiye,TRY,bus,available,Rize Municipality & Intracity Minibus/Dolmuş Lines,0,,40,rizetakip.com.tr,Ana tablo ürünü: Dolmuş. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T53,Rize,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T53,Rize,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T53,Rize,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T54,Sakarya,Türkiye,TRY,bus,available,Sakarya Metropolitan Municipality (SBB) & Private Public Buses/Minibuses,0,,40,sakaryapostasi.com,Ana tablo ürünü: Minibüs. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T54,Sakarya,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T54,Sakarya,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T54,Sakarya,Türkiye,TRY,tram,no_service,,,,,,Adapazarı–Serdivan tramvay hattı yapım aşamasındadır (Aralık 2026 itibarıyla işletmede değil).
+T55,Samsun,Türkiye,TRY,bus,available,SAMULAŞ (Samsun Büyükşehir Belediyesi),1,,34.5,samulas.com.tr,Ana tablo ürünü: Kent içi otobüs • ring hariç.
+T55,Samsun,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T55,Samsun,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T55,Samsun,Türkiye,TRY,tram,available,SAMULAŞ (Samsun Hafif Raylı Sistem),1,1,30,samulas.com.tr,"SAMULAŞ tramvay hattı; 1–24 istasyon tam Samkart 30,00 TL (1–42 istasyon 39,00 TL)."
+T56,Siirt,Türkiye,TRY,bus,available,Siirt Municipality Public Buses,0,,25,siirttesonsoz.com,Ana tablo ürünü: Halk otobüsü.
+T56,Siirt,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T56,Siirt,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T56,Siirt,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T57,Sinop,Türkiye,TRY,bus,available,Sinop Municipality Private Public Buses & Dolmuş Lines,0,,35,ajanssinop.com,Ana tablo ürünü: Dolmuş. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T57,Sinop,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T57,Sinop,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T57,Sinop,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T58,Sivas,Türkiye,TRY,bus,available,Sivas Municipality / Private Public Buses,0,,40,ulasim.sivas.bel.tr,Ana tablo ürünü: Şehir içi • ring hariç.
+T58,Sivas,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T58,Sivas,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T58,Sivas,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T59,Tekirdağ,Türkiye,TRY,bus,available,Tekirdağ Metropolitan Municipality (TEKULAŞ),0,,39,tekirdag.bel.tr,"Ana tablo ürünü: Şehir içi • indi bindi, ilk 3 km."
+T59,Tekirdağ,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T59,Tekirdağ,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T59,Tekirdağ,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T60,Tokat,Türkiye,TRY,bus,available,Tokat Municipality / Private Public Buses,0,,40,tokathaber.com.tr,Ana tablo ürünü: Halk otobüsü.
+T60,Tokat,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T60,Tokat,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T60,Tokat,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T61,Trabzon,Türkiye,TRY,bus,available,Trabzon Büyükşehir Belediyesi (TULAŞ),0,,35,trabzon.bel.tr,Ana tablo ürünü: Belediye otobüsü • Ortahisar içi.
+T61,Trabzon,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T61,Trabzon,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T61,Trabzon,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T62,Tunceli,Türkiye,TRY,bus,available,Tunceli Municipality Public Transport,0,,20,tunceli.bel.tr,Ana tablo ürünü: Belediye otobüsü.
+T62,Tunceli,Türkiye,TRY,ferry,no_service,,,,,,Tunceli–Elazığ (Pertek) feribotu Keban Barajı geçişidir; şehir içi toplu taşıma vapuru yoktur.
+T62,Tunceli,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T62,Tunceli,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T63,Şanlıurfa,Türkiye,TRY,bus,available,Şanlıurfa Metropolitan Municipality (BELSAN / UrfaKart),0,,30,m.hur24.com,Ana tablo ürünü: Şehir içi.
+T63,Şanlıurfa,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T63,Şanlıurfa,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T63,Şanlıurfa,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T64,Uşak,Türkiye,TRY,bus,available,Uşak Municipality / Private Public Buses (Uşak Kart),0,,35,usakhabergazetesi.com.tr,Ana tablo ürünü: Uşak Kart • şehir içi.
+T64,Uşak,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T64,Uşak,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T64,Uşak,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T65,Van,Türkiye,TRY,bus,available,Van Metropolitan Municipality (Belvan Kart),0,,35,bolgegazetesivan.com,Ana tablo ürünü: Belediye otobüsü.
+T65,Van,Türkiye,TRY,ferry,no_service,,,,,,Van Gölü üzerinde dönemsel turistik Akdamar deniz otobüsü seferleri dışında düzenli günlük şehir içi vapur toplu taşıması yoktur.
+T65,Van,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T65,Van,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T66,Yozgat,Türkiye,TRY,bus,available,Yozgat Municipality Public Transport,0,,41,ankahaber.net,Ana tablo ürünü: Şehir içi.
+T66,Yozgat,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T66,Yozgat,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T66,Yozgat,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T67,Zonguldak,Türkiye,TRY,bus,available,Zonguldak Municipality / Private Public Buses,0,,35,kanalbzonguldak.com.tr,Ana tablo ürünü: Halk otobüsü • Kırat hariç.
+T67,Zonguldak,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T67,Zonguldak,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T67,Zonguldak,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T68,Aksaray,Türkiye,TRY,bus,available,Aksaray Municipality (Kart68),0,,30,aksaray.bel.tr,Ana tablo ürünü: Kart68.
+T68,Aksaray,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T68,Aksaray,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T68,Aksaray,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T69,Bayburt,Türkiye,TRY,bus,available,Bayburt Municipality Public Buses & Dolmuş Lines,0,,18,bayburtpostasi.com.tr,Ana tablo ürünü: Dolmuş • Ocak 2025 haberi. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T69,Bayburt,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T69,Bayburt,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T69,Bayburt,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T70,Karaman,Türkiye,TRY,bus,available,Karaman Municipality Public Transport,0,,5,e-karaman.com,Ana tablo ürünü: Belediye otobüsü.
+T70,Karaman,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T70,Karaman,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T70,Karaman,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T71,Kırıkkale,Türkiye,TRY,bus,available,Kırıkkale Municipality Public Transport,0,,27,medya71.com,Ana tablo ürünü: Belediye otobüsü • tek biniş kart.
+T71,Kırıkkale,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T71,Kırıkkale,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T71,Kırıkkale,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T72,Batman,Türkiye,TRY,bus,available,Batman Municipality Public Transport,0,,26,batmanrehbergazetesi.com,Ana tablo ürünü: Belediye otobüsü.
+T72,Batman,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T72,Batman,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T72,Batman,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T73,Şırnak,Türkiye,TRY,bus,available,Şırnak Municipality (Şehri Nuh Kart),0,,25,sirnak.bel.tr,Ana tablo ürünü: Şehri Nuh Kart • meclis gündem 4.
+T73,Şırnak,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T73,Şırnak,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T73,Şırnak,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T74,Bartın,Türkiye,TRY,bus,available,Bartın Municipality Private Public Buses,0,,35,bartinpostasi.net,Ana tablo ürünü: Özel halk otobüsü.
+T74,Bartın,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T74,Bartın,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T74,Bartın,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T75,Ardahan,Türkiye,TRY,bus,available,Ardahan Municipality Public Buses & Dolmuşes,0,,45,ardahanhaber.com.tr,Ana tablo ürünü: Dolmuş • Ekim 2025 haberi. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T75,Ardahan,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T75,Ardahan,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T75,Ardahan,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T76,Iğdır,Türkiye,TRY,bus,available,Iğdır Municipality / Intracity Dolmuş and Buses,0,,25,yesiligdir.com,Ana tablo ürünü: Dolmuş • 2025 tarifesi. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T76,Iğdır,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T76,Iğdır,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T76,Iğdır,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T77,Yalova,Türkiye,TRY,bus,available,Yalova Municipality Private Public Buses & Minibus Cooperatives,0,,50,haberci.com.tr,Ana tablo ürünü: Minibüs • indi bindi. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T77,Yalova,Türkiye,TRY,ferry,no_service,,,,,,Yalova iskelelerinden İstanbul'a çalışan İDO/Turyol seferleri şehirlerarasıdır; şehir içi toplu taşıma vapuru yoktur.
+T77,Yalova,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T77,Yalova,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T78,Karabük,Türkiye,TRY,bus,available,Karabük Municipality Private Public Buses,0,,35.5,karabuk.bel.tr,Ana tablo ürünü: Özel halk otobüsü • şehir içi kısa mesafe.
+T78,Karabük,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T78,Karabük,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T78,Karabük,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T79,Kilis,Türkiye,TRY,bus,available,Kilis Municipality Private Public Buses (Kart79),0,,35,kart79.com.tr,Ana tablo ürünü: Özel halk otobüsü • kart.
+T79,Kilis,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T79,Kilis,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T79,Kilis,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T80,Osmaniye,Türkiye,TRY,bus,available,Osmaniye Municipality Public Buses & Kentkart Minibuses,0,,35,sabirgazetesi.com,Ana tablo ürünü: Kentkart • merkez. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T80,Osmaniye,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T80,Osmaniye,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T80,Osmaniye,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+T81,Düzce,Türkiye,TRY,bus,available,Düzce Municipality Transport Inc.,0,,42,duzcelife.com,Ana tablo ürünü: Tam kart.
+T81,Düzce,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
+T81,Düzce,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
+T81,Düzce,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
+G01,London,United Kingdom,GBP,bus,available,London Buses (TfL),1,1,1.85,london.gov.uk,PAYG £1.85; 60 dk içinde ücretsiz Hopper otobüs/tramvay aktarması.
+G01,London,United Kingdom,GBP,ferry,available,Uber Boat by Thames Clippers,1,0,,thamesclippers.com,Oyster/temassız kart geçerli ancak ayrı nehir tarifesi uygulanır.
+G01,London,United Kingdom,GBP,metro,available,London Underground / DLR / Overground / Elizabeth line (TfL),1,1,,tfl.gov.uk,Bölge bazlı PAYG; günlük/haftalık TfL tavanına dahil.
+G01,London,United Kingdom,GBP,tram,available,London Trams (TfL),1,1,1.85,tfl.gov.uk,Güney Londra (Croydon) tramvay ağı; otobüsle aynı PAYG £1.85 ve 60 dk Hopper aktarma hakkı.
+G02,Manchester,United Kingdom,GBP,bus,available,Bee Network (TfGM),1,1,,tfgm.com,Greater Manchester otobüs ağı; Bee Network Hopper/tavan entegrasyonu.
+G02,Manchester,United Kingdom,GBP,ferry,no_service,,,,,,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G02,Manchester,United Kingdom,GBP,metro,no_service,,,,,,Ağır yeraltı metrosu yoktur; kent içi raylı ulaşım Metrolink hafif raylı/tramvay ağıyla sağlanır.
+G02,Manchester,United Kingdom,GBP,tram,available,Metrolink (TfGM),1,,1.4,tfgm.com,Birleşik Krallık'ın en geniş hafif raylı/tramvay ağı; tek bölge £1.40.
+G03,Paris,France,EUR,bus,available,RATP / Optile (Île-de-France Mobilités),1,1,,iledefrance-mobilites.fr,IDFM tek bilet/Navigo entegrasyonu.
+G03,Paris,France,EUR,ferry,no_service,,,,,,Seine üzerindeki Batobus ticari turistik hizmettir; IDFM toplu taşıma ağına entegre şehir içi vapur yoktur.
+G03,Paris,France,EUR,metro,available,RATP Métro & RER (IDFM),1,1,2.55,iledefrance-mobilites.fr,Metro–Train–RER standart bilet €2.55; IDFM Navigo ile tüm modlarda entegre.
+G03,Paris,France,EUR,tram,available,RATP / SNCF / Keolis Tramway (IDFM T1–T14),1,1,,iledefrance-mobilites.fr,Paris çevresi ve banliyö tramvay hatları; IDFM tarife entegrasyonuna dahil.
+G04,Berlin,Germany,EUR,bus,available,BVG Bus & MetroBus (VBB),1,1,4,vbb.de,VBB AB bölgesi €4.00 tek bilet ile 120 dk tek yön aktarma.
+G04,Berlin,Germany,EUR,ferry,available,BVG Fähre (F10–F24),1,1,4,bvg.de,Wannsee ve Spree geçişli BVG vapur hatları VBB AB biletiyle entegre (€4.00).
+G04,Berlin,Germany,EUR,metro,available,BVG U-Bahn & S-Bahn Berlin (VBB),1,1,4,vbb.de,U-Bahn ve S-Bahn tüm VBB AB modlarıyla entegre (€4.00).
+G04,Berlin,Germany,EUR,tram,available,BVG Tram & MetroTram (VBB),1,1,4,vbb.de,Ağırlıklı olarak Doğu Berlin'de hizmet veren tramvay ağı; VBB AB €4.00.
+G05,Hamburg,Germany,EUR,bus,available,HOCHBAHN / VHH (HVV),1,1,4.1,hvv.de,HVV Hamburg AB tek bilet €4.10; tüm modlar arası aktarmalı.
+G05,Hamburg,Germany,EUR,ferry,available,HADAG Elbe Ferries (HVV),1,1,4.1,hvv.de,Elbe Nehri ve liman vapurları HVV AB tarifesine tamamen entegredir (€4.10).
+G05,Hamburg,Germany,EUR,metro,available,HOCHBAHN U-Bahn & S-Bahn Hamburg (HVV),1,1,4.1,hvv.de,U-Bahn ve S-Bahn; HVV AB €4.10.
+G05,Hamburg,Germany,EUR,tram,no_service,,,,,,Hamburg'un tarihi tramvay ağı 1978'de kapatılmıştır.
+G06,Munich,Germany,EUR,bus,available,MVG / MVV,1,1,4.2,mvv-muenchen.de,MVV Zone M €4.20; 120 dk tek yön aktarma.
+G06,Munich,Germany,EUR,ferry,no_service,,,,,,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G06,Munich,Germany,EUR,metro,available,MVG U-Bahn & S-Bahn München (MVV),1,1,4.2,mvv-muenchen.de,U-Bahn ve S-Bahn; MVV Zone M €4.20.
+G06,Munich,Germany,EUR,tram,available,MVG Tram (MVV),1,1,4.2,mvv-muenchen.de,Münih tramvay ağı MVV Zone M tarifesine entegredir (€4.20).
+G07,Madrid,Spain,EUR,bus,available,EMT Madrid (CRTM),1,0,1.5,emtmadrid.es,EMT tek bilet €1.50 (tekli bilette ücretsiz aktarma yok; CRTM abonmanlarında entegre).
+G07,Madrid,Spain,EUR,ferry,no_service,,,,,,Madrid iç kesimde yer aldığından deniz/nehir toplu taşıması yoktur.
+G07,Madrid,Spain,EUR,metro,available,Metro de Madrid (CRTM),1,0,,emtmadrid.es,CRTM kart/abonman ile entegre; tekli bilet mesafe/bölge bazlı.
+G07,Madrid,Spain,EUR,tram,available,Metro Ligero de Madrid (CRTM ML1–ML3),1,0,,emtmadrid.es,CRTM bölgesel tarife entegrasyonu.
+G08,Barcelona,Spain,EUR,bus,available,TMB / AMB (ATM),1,1,2.9,tmb.cat,Tek bilet €2.90; T-casual/T-usual gibi ATM kartlarında 75 dk entegre aktarma.
+G08,Barcelona,Spain,EUR,ferry,available,Bus Nàutic Port Vell (Alsa),0,0,,tmb.cat,Port Vell (Drassanes–Llevant) elektrikli deniz dolmuşu; ayrı bilet gerektirir.
+G08,Barcelona,Spain,EUR,metro,available,TMB Metro (ATM),1,1,2.9,tmb.cat,1 bölge €2.90; ATM kartlarında otobüs ve tramvayla entegre.
+G08,Barcelona,Spain,EUR,tram,available,TRAM Barcelona (ATM),1,1,,tmb.cat,Trambaix ve Trambesòs ağları ATM sistemine entegredir.
+G09,Rome,Italy,EUR,bus,available,ATAC Roma,1,1,1.5,atac.roma.it,"BIT 100 dk €1.50 bileti otobüs, metro ve tramvayda geçerlidir."
+G09,Rome,Italy,EUR,ferry,no_service,,,,,,Tiber Nehri'nde düzenli şehir içi toplu taşıma vapur hattı yoktur.
+G09,Rome,Italy,EUR,metro,available,ATAC Metro A/B/C,1,1,1.5,atac.roma.it,BIT 100 dk €1.50 içinde bir metro girişi + sınırsız otobüs/tramvay.
+G09,Rome,Italy,EUR,tram,available,ATAC Tram,1,1,1.5,atac.roma.it,Roma tramvay hatları BIT €1.50 ile entegredir.
+G10,Milan,Italy,EUR,bus,available,ATM Milano (STIBM),1,1,2.2,trenord.it,"STIBM Mi1–Mi3 €2.20 bileti 90 dk boyunca otobüs, metro ve tramvayda geçerlidir."
+G10,Milan,Italy,EUR,ferry,no_service,,,,,,Milano'da şehir içi toplu taşıma vapur hattı yoktur.
+G10,Milan,Italy,EUR,metro,available,ATM Metro M1–M5 (STIBM),1,1,2.2,trenord.it,STIBM Mi1–Mi3 €2.20.
+G10,Milan,Italy,EUR,tram,available,ATM Tram (STIBM),1,1,2.2,trenord.it,Kapsamlı şehir içi tramvay ağı; STIBM €2.20 ile entegre.
+G11,Amsterdam,Netherlands,EUR,bus,available,GVB Amsterdam,1,1,3.4,gvb.nl,GVB 1 saatlik bilet €3.40 tüm GVB modlarında 60 dk sınırsız aktarma sağlar.
+G11,Amsterdam,Netherlands,EUR,ferry,available,GVB Veren (IJ Ferries),1,1,0,gvb.nl,IJ kanalı üzerindeki GVB belediye vapurları yaya ve bisikletliler için ücretsizdir.
+G11,Amsterdam,Netherlands,EUR,metro,available,GVB Metro,1,1,3.4,gvb.nl,5 metro hattı; GVB €3.40 saatlik bilet ve OVpay ile entegre.
+G11,Amsterdam,Netherlands,EUR,tram,available,GVB Tram,1,1,3.4,gvb.nl,Amsterdam tramvay ağı GVB €3.40 ile entegre.
+G12,Brussels,Belgium,EUR,bus,available,STIB-MIVB,1,1,2.4,stib-mivb.be,Temassız banka kartı €2.40; 60 dk içinde ücretsiz aktarma.
+G12,Brussels,Belgium,EUR,ferry,no_service,,,,,,STIB-MIVB ağına entegre şehir içi toplu taşıma vapuru yoktur.
+G12,Brussels,Belgium,EUR,metro,available,STIB-MIVB Metro,1,1,2.4,stib-mivb.be,STIB €2.40; 60 dk ücretsiz aktarma ve günlük €8.50 tavan.
+G12,Brussels,Belgium,EUR,tram,available,STIB-MIVB Tram,1,1,2.4,stib-mivb.be,Dünyanın en büyük tramvay ağlarından biri; STIB €2.40.
+G13,Vienna,Austria,EUR,bus,available,Wiener Linien (VOR),1,1,3.2,tramwm.wienerlinien.at,Tek yolculuk €3.20; tek yönde ücretsiz aktarma hakkı.
+G13,Vienna,Austria,EUR,ferry,no_service,,,,,,Tuna Nehri üzerinde Wiener Linien ağına entegre günlük şehir içi vapur yoktur.
+G13,Vienna,Austria,EUR,metro,available,Wiener Linien U-Bahn (VOR),1,1,3.2,tramwm.wienerlinien.at,U1–U6 hatları; Wiener Linien €3.20 tek bilet ile entegre.
+G13,Vienna,Austria,EUR,tram,available,Wiener Linien Straßenbahn (VOR),1,1,3.2,tramwm.wienerlinien.at,Geniş tramvay ağı; Wiener Linien €3.20 tek bilet ile entegre.
+G14,Zurich,Switzerland,CHF,bus,available,VBZ / ZVV,1,1,4.7,zvv.ch,ZVV Zone 110 (1–2 bölge) CHF 4.70; süre içinde sınırsız aktarma.
+G14,Zurich,Switzerland,CHF,ferry,available,ZSG Zürichsee-Schifffahrtsgesellschaft (ZVV),1,1,4.7,zvv.ch,Zürih Gölü ve Limmat tekneleri ZVV bölge biletine entegredir.
+G14,Zurich,Switzerland,CHF,metro,no_service,,,,,,Zürih'te yeraltı metrosu yoktur; ağır raylı ulaşım S-Bahn banliyö trenleriyle sağlanır.
+G14,Zurich,Switzerland,CHF,tram,available,VBZ Tram (ZVV),1,1,4.7,zvv.ch,Ana omurgayı oluşturan tramvay ağı; ZVV CHF 4.70.
+G15,Copenhagen,Denmark,DKK,bus,available,Movia (DOT),1,1,24,publictransport.dk,DOT bölge bileti DKK 24.00; tüm modlar arası entegre.
+G15,Copenhagen,Denmark,DKK,ferry,available,Movia Havnebusser (DOT),1,1,24,publictransport.dk,Elektrikli liman otobüsleri (991/992) DOT tek biletiyle entegredir (DKK 24.00).
+G15,Copenhagen,Denmark,DKK,metro,available,Metroselskabet (DOT),1,1,24,publictransport.dk,7/24 sürücüsüz metro; DOT DKK 24.00.
+G15,Copenhagen,Denmark,DKK,tram,available,Hovedstadens Letbane (DOT),1,1,24,publictransport.dk,Ring 3 hafif raylı/tramvay hattının tamamı 22 Ağustos 2026'da hizmete açıldı; DOT entegre.
+G16,Stockholm,Sweden,SEK,bus,available,SL (Storstockholms Lokaltrafik),1,1,43,sl.se,SL 75 dk tek bilet SEK 43.00; tüm modlarda geçerli.
+G16,Stockholm,Sweden,SEK,ferry,available,SL Pendelbåt,1,1,43,sl.se,SL şehir içi yolcu vapurları standart SL 75 dk biletiyle (SEK 43.00) entegredir.
+G16,Stockholm,Sweden,SEK,metro,available,SL Tunnelbana,1,1,43,sl.se,Stockholm metrosu; SL 75 dk SEK 43.00.
+G16,Stockholm,Sweden,SEK,tram,available,SL Spårväg / Tvärbanan,1,1,43,sl.se,Tramvay ve hafif raylı hatlar SL 75 dk SEK 43.00 kapsamında entegre.
+G17,Oslo,Norway,NOK,bus,available,Ruter,1,1,46,ruter.no,Ruter Zone 1 NOK 46.00; 60 dk sınırsız aktarma.
+G17,Oslo,Norway,NOK,ferry,available,Ruter Bygdøy / Oslofjord Ferries,1,1,46,ruter.no,İç Oslofjord adalar vapurları Ruter Zone 1 biletiyle entegredir (NOK 46.00).
+G17,Oslo,Norway,NOK,metro,available,Sporveien T-bane (Ruter),1,1,46,ruter.no,Oslo T-bane metrosu; Ruter Zone 1 NOK 46.00.
+G17,Oslo,Norway,NOK,tram,available,Sporveien Trikk (Ruter),1,1,46,ruter.no,Oslo tramvayı; Ruter Zone 1 NOK 46.00.
+G18,Helsinki,Finland,EUR,bus,available,HSL,1,1,3.3,hsl.fi,HSL AB uygulama tek bileti €3.30; 80 dk aktarmalı.
+G18,Helsinki,Finland,EUR,ferry,available,HSL Suomenlinna Ferry,1,1,3.3,hsl.fi,Suomenlinna deniz vapuru HSL AB biletiyle entegredir (€3.30).
+G18,Helsinki,Finland,EUR,metro,available,HSL / Kaupunkiliikenne Metro,1,1,3.3,hsl.fi,Helsinki Metrosu; HSL AB €3.30.
+G18,Helsinki,Finland,EUR,tram,available,HSL / Kaupunkiliikenne Tram & Raide-Jokeri 15,1,1,3.3,hsl.fi,Şehir içi tramvay ve hafif raylı hat 15; HSL AB €3.30.
+G19,Warsaw,Poland,PLN,bus,available,MZA / ZTM (WTP Warszawa),1,1,3.4,warszawa19115.pl,20 dk bilet PLN 3.40; tüm ZTM modlarında süre içi aktarmalı.
+G19,Warsaw,Poland,PLN,ferry,available,WTP / ZTM Vistula Seasonal Ferries,1,0,0,warszawa19115.pl,Vistül Nehri mevsimlik ZTM vapurları (Mayıs–Eylül) ücretsiz hizmet verir.
+G19,Warsaw,Poland,PLN,metro,available,Metro Warszawskie (WTP),1,1,3.4,warszawa19115.pl,M1 ve M2 hatları; WTP ZTM biletiyle entegre.
+G19,Warsaw,Poland,PLN,tram,available,Tramwaje Warszawskie (WTP),1,1,3.4,warszawa19115.pl,Varşova tramvay ağı; WTP ZTM biletiyle entegre.
+G20,Prague,Czechia,CZK,bus,available,DPP / PID,1,1,36,pid.cz,PID Lítačka 30 dk CZK 36.00; tüm modlar arası entegre.
+G20,Prague,Czechia,CZK,ferry,available,PID Ferries (P1–P6),1,1,36,pid.cz,"Vltava Nehri vapurları (P1–P2 yıl boyu, P3–P6 sezonluk) PID biletlerine tamamen entegredir."
+G20,Prague,Czechia,CZK,metro,available,DPP Metro (PID),1,1,36,pid.cz,"A, B, C metro hatları; PID 30 dk CZK 36.00."
+G20,Prague,Czechia,CZK,tram,available,DPP Tram (PID),1,1,36,pid.cz,Geniş tramvay ağı; PID 30 dk CZK 36.00.
+G21,Lisbon,Portugal,EUR,bus,available,Carris,1,,1.9,metrolisboa.pt,Carris/Metro €1.90; Navegante abonmanlarda tam entegre.
+G21,Lisbon,Portugal,EUR,ferry,available,Transtejo & Soflusa,1,,,metrolisboa.pt,"Tejo Nehri banliyö vapurları; Navegante kartına entegre, ayrı nehir tarifesi."
+G21,Lisbon,Portugal,EUR,metro,available,Metropolitano de Lisboa,1,,1.9,metrolisboa.pt,4 metro hattı; Carris ile €1.90.
+G21,Lisbon,Portugal,EUR,tram,available,Carris Eléctricos,1,,1.9,metrolisboa.pt,"Tarihi ve modern tramvay hatları (E15, E28 vb.); Navegante ile €1.90."
+G22,Athens,Greece,EUR,bus,available,OSY / OASA,1,1,1.2,oasa.gr,OASA 90 dk €1.20 tüm şehir içi modlarda geçerli.
+G22,Athens,Greece,EUR,ferry,no_service,,,,,,OASA şehir içi toplu taşıma vapuru yoktur; Pire limanı ada/şehirlerarası hatlar içindir.
+G22,Athens,Greece,EUR,metro,available,STASY Metro (OASA),1,1,1.2,oasa.gr,OASA 90 dk €1.20.
+G22,Athens,Greece,EUR,tram,available,STASY Tram (OASA),1,1,1.2,oasa.gr,Atina tramvayı OASA 90 dk €1.20 ile entegre.
+G23,Budapest,Hungary,HUF,bus,available,BKK Budapest,1,0,500,bkk.hu,Önceden alınan tek bilet HUF 500.0; tekli bilette otobüs–tramvay aktarması için transfer bileti gerekir.
+G23,Budapest,Hungary,HUF,ferry,no_service,,,,,,Düzenli BKK şehir içi toplu taşıma tekne hatları askıya alınmış/kaldırılmıştır.
+G23,Budapest,Hungary,HUF,metro,available,BKK Metro (M1–M4),1,1,500,bkk.hu,Tek bilet HUF 500.0 metro hatları kendi arasında ücretsiz aktarmalıdır.
+G23,Budapest,Hungary,HUF,tram,available,BKK Tram,1,0,500,bkk.hu,"Budapeşte tramvayı BKK abonmanlarında entegre, tekli bilette tek binişliktir."
+G24,Dublin,Ireland,EUR,bus,available,Dublin Bus / Go-Ahead Ireland (TFI),1,1,2,transportforireland.ie,"TFI 90 dk Leap €2.00; otobüs, Luas ve DART arası aktarmalı."
+G24,Dublin,Ireland,EUR,ferry,no_service,,,,,,TFI şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G24,Dublin,Ireland,EUR,metro,no_service,,,,,,Metro yoktur (MetroLink planlama aşamasında); raylı sistem Luas tramvay ve DART banliyö treninden oluşur.
+G24,Dublin,Ireland,EUR,tram,available,Luas (TFI),1,1,2,transportforireland.ie,Kırmızı ve Yeşil Luas hatları; TFI 90 dk Leap €2.00.
+G25,New York,United States,USD,bus,available,MTA New York City Transit,1,1,3,omny.info,OMNY $3.00; 120 dk içinde metro/yerel otobüs arası ücretsiz aktarma ve 7 günlük $35 tavan.
+G25,New York,United States,USD,ferry,available,NYC Ferry & Staten Island Ferry,0,0,,ferry.nyc,Staten Island Ferry ücretsizdir; NYC Ferry ayrı biletle çalışır (OMNY/MTA ile entegre değil).
+G25,New York,United States,USD,metro,available,MTA NYC Subway,1,1,3,omny.info,OMNY $3.00; 24 saat kesintisiz metro ağı.
+G25,New York,United States,USD,tram,available,Roosevelt Island Tramway (RIOC),1,1,3,omny.info,Manhattan–Roosevelt Adası teleferik/hava tramvayı OMNY $3.00 ve aktarma sistemine entegredir.
+G26,Boston,United States,USD,bus,available,MBTA Bus,1,1,1.7,mbta.com,MBTA yerel otobüs $1.70; CharlieCard ile aktarma avantajı.
+G26,Boston,United States,USD,ferry,available,MBTA Ferry,1,0,,mbta.com,Boston Limanı banliyö vapurları MBTA tarafından işletilir (ayrı bölge tarifesi).
+G26,Boston,United States,USD,metro,available,MBTA Subway (Red / Orange / Blue),1,1,,mbta.com,MBTA metro hatları otobüs ve Green Line ile entegre.
+G26,Boston,United States,USD,tram,available,MBTA Green Line & Mattapan Trolley,1,1,,mbta.com,Hafif raylı/cadde tramvayı hatları; MBTA metro tarifesi uygulanır.
+G27,Washington DC,United States,USD,bus,available,WMATA Metrobus,1,1,2.25,wmata.com,Metrobus $2.25; SmarTrip ile otobüsten otobüse/metroya aktarma.
+G27,Washington DC,United States,USD,ferry,available,Potomac Water Taxi,0,0,,wmata.com,Potomac Nehri su taksisi/feribotu (WMATA SmarTrip dışı özel tarife).
+G27,Washington DC,United States,USD,metro,available,WMATA Metrorail,1,1,,wmata.com,Mesafe bazlı Metrorail tarifesi; SmarTrip ile Metrobus aktarma indirimi.
+G27,Washington DC,United States,USD,tram,available,DC Streetcar (DDOT),0,0,0,wmata.com,H Street / Benning Road hattında ücretsiz hizmet veren tramvay.
+G28,Chicago,United States,USD,bus,available,CTA Bus,1,1,2.5,transitchicago.com,CTA otobüs nakit $2.50 (Ventra $2.25); Ventra ile 120 dk içinde 2 aktarma.
+G28,Chicago,United States,USD,ferry,available,Chicago Water Taxi,0,0,,transitchicago.com,Chicago Nehri üzerinde mevsimlik nehir taksisi (CTA'dan ayrı tarife).
+G28,Chicago,United States,USD,metro,available,CTA 'L' (Rapid Transit),1,1,,transitchicago.com,8 rapid transit hattı; Ventra ile otobüslerle entegre.
+G28,Chicago,United States,USD,tram,no_service,,,,,,Şikago'da aktif şehir içi tramvay hattı yoktur.
+G29,San Francisco,United States,USD,bus,available,SFMTA Muni,1,1,2.85,sfmta.com,Clipper ile $2.85; 120 dk boyunca Muni içi sınırsız aktarma.
+G29,San Francisco,United States,USD,ferry,available,San Francisco Bay Ferry & Golden Gate Ferry,1,1,,sanfranciscobayferry.com,Clipper kartı geçerli olup aktarma indirimi uygulanır.
+G29,San Francisco,United States,USD,metro,available,SFMTA Muni Metro & BART,1,1,2.85,sfmta.com,Muni Metro hafif metrosu $2.85 (Clipper); BART bölgesel metrosu ayrı mesafe tarifeli.
+G29,San Francisco,United States,USD,tram,available,Muni F-Market Streetcar & Cable Cars,1,1,2.85,sfmta.com,F-Market tarihi tramvayı $2.85 Muni tarifesine dahil (Cable Car özel tarifeli).
+G30,Los Angeles,United States,USD,bus,available,LA Metro Bus,1,1,1.75,metro.net,"Normal TAP $1.75; 120 dk ücretsiz tek yön aktarma, $5 günlük tavan."
+G30,Los Angeles,United States,USD,ferry,no_service,,,,,,LA Metro ağına entegre şehir içi yolcu vapuru yoktur (Catalina seferleri ada/turistik hatlardır).
+G30,Los Angeles,United States,USD,metro,available,LA Metro Rail (B & D Lines),1,1,1.75,metro.net,Ağır metro hatları B ve D; TAP $1.75.
+G30,Los Angeles,United States,USD,tram,available,"LA Metro Light Rail (A, C, E, K Lines)",1,1,1.75,metro.net,Cadde/hafif raylı hatlar; TAP $1.75.
+G31,Seattle,United States,USD,bus,available,King County Metro,1,1,3,kingcounty.gov,Yetişkin $3.00; ORCA ile 120 dk entegre aktarma.
+G31,Seattle,United States,USD,ferry,available,King County Water Taxi & Washington State Ferries,1,1,,kingcounty.gov,ORCA kartı kabul edilir; otobüs/raylı sistemle aktarma kredisi mevcuttur.
+G31,Seattle,United States,USD,metro,no_service,,,,,,Ağır yeraltı metrosu yoktur; kent içi raylı sistem Link Light Rail hafif raylı ağıdır.
+G31,Seattle,United States,USD,tram,available,Sound Transit Link Light Rail & Seattle Streetcar,1,1,,kingcounty.gov,Link Light Rail (1/2 Line) ve Seattle Streetcar; ORCA ile entegre.
+G32,Toronto,Canada,CAD,bus,available,TTC Bus,1,1,3.3,ttc.ca,TTC banka kartı/PRESTO CAD 3.30; 120 dk ücretsiz aktarma ve 47 yolculuk aylık tavan.
+G32,Toronto,Canada,CAD,ferry,available,City of Toronto Island Ferries,0,0,,toronto.ca,"Toronto Adaları belediye vapuru; TTC bileti geçersiz, ayrı bilet gerektirir."
+G32,Toronto,Canada,CAD,metro,available,TTC Subway,1,1,3.3,ttc.ca,TTC metrosu; CAD 3.30.
+G32,Toronto,Canada,CAD,tram,available,TTC Streetcar,1,1,3.3,ttc.ca,Kuzey Amerika'nın en büyük tramvay ağı; TTC CAD 3.30.
+G33,Montréal,Canada,CAD,bus,available,STM Bus,1,1,3.75,stm.info,Zone A tek yolculuk CAD 3.75; 120 dk aktarma.
+G33,Montréal,Canada,CAD,ferry,available,Navettes fluviales (ARTM),1,,,stm.info,St. Lawrence Nehri üzerinde ARTM tarifesine dahil mevsimlik/banliyö tekne hatları.
+G33,Montréal,Canada,CAD,metro,available,STM Metro & REM,1,1,3.75,stm.info,STM metrosu ve REM hafif metrosu Zone A CAD 3.75 ile entegre.
+G33,Montréal,Canada,CAD,tram,no_service,,,,,,Montreal'de aktif tramvay hattı yoktur.
+G34,Vancouver,Canada,CAD,bus,available,Coast Mountain Bus Company (TransLink),1,1,3.5,translink.ca,1 bölge nakit CAD 3.50; Compass ile 90 dk tüm modlarda aktarma.
+G34,Vancouver,Canada,CAD,ferry,available,TransLink SeaBus,1,1,3.5,translink.ca,Downtown–North Vancouver SeaBus yolcu vapuru TransLink 1–2 bölge tarifesine entegredir.
+G34,Vancouver,Canada,CAD,metro,available,SkyTrain (TransLink),1,1,3.5,translink.ca,Tam otomatik sürücüsüz metro; 1 bölge CAD 3.50.
+G34,Vancouver,Canada,CAD,tram,no_service,,,,,,Vancouver'da aktif tramvay hattı yoktur (troleybüs ve SkyTrain işletilir).
+G35,Mexico City,Mexico,MXN,bus,available,Metrobús / RTP / STE (SEMOVI),1,0,6,mexicocity.cdmx.gob.mx,Metrobús MXN 6.00; Tarjeta MI ortak kartıyla ödeme yapılır ancak modlar arası ücretsiz aktarma sınırlıdır.
+G35,Mexico City,Mexico,MXN,ferry,no_service,,,,,,Şehir içi toplu taşıma vapuru bulunmamaktadır.
+G35,Mexico City,Mexico,MXN,metro,available,STC Metro CDMX,1,1,5,metro.cdmx.gob.mx,Metro standart biniş MXN 5.00; kendi metro hatları arasında ücretsiz aktarma.
+G35,Mexico City,Mexico,MXN,tram,available,STE Tren Ligero,1,0,,mexicocity.cdmx.gob.mx,Güney Mexico City hafif raylı/tramvay hattı; Tarjeta MI ile ödeme.
+G36,São Paulo,Brazil,BRL,bus,available,SPTrans,1,1,5.3,sptrans.com.br,SPTrans hafta içi BRL 5.30 (pazar ücretsiz); Bilhete Único ile aktarma.
+G36,São Paulo,Brazil,BRL,ferry,no_service,,,,,,São Paulo kent içi düzenli toplu taşıma vapuru yoktur.
+G36,São Paulo,Brazil,BRL,metro,available,Metrô São Paulo / ViaQuatro / ViaMobilidade,1,1,,sptrans.com.br,Bilhete Único ile otobüs–metro entegrasyonu mevcuttur.
+G36,São Paulo,Brazil,BRL,tram,no_service,,,,,,São Paulo belediye sınırlarında aktif VLT/tramvay yoktur (Santos bölgesindeki VLT ayrı metropol alanıdır).
+G37,Rio de Janeiro,Brazil,BRL,bus,available,RioÔnibus / BRT Mobi-Rio,1,1,,agetransp.rj.gov.br,Riocard / Jaé ve Bilhete Único Carioca ile aktarma entegrasyonu.
+G37,Rio de Janeiro,Brazil,BRL,ferry,available,CCR Barcas,1,,,agetransp.rj.gov.br,Guanabara Körfezi (Rio–Niterói / Paquetá) yolcu vapurları.
+G37,Rio de Janeiro,Brazil,BRL,metro,available,MetrôRio,1,1,7.9,agetransp.rj.gov.br,MetrôRio efektif tarife BRL 7.90.
+G37,Rio de Janeiro,Brazil,BRL,tram,available,VLT Carioca,1,,,agetransp.rj.gov.br,Merkez ve liman bölgesinde modern hafif raylı/tramvay ağı; Riocard/Jaé geçerli.
+G38,Buenos Aires,Argentina,ARS,bus,available,Colectivos (SUBE),1,1,,entedelaciudad.gov.ar,Kayıtlı SUBE ile Red SUBE 120 dk kademeli aktarma indirimi.
+G38,Buenos Aires,Argentina,ARS,ferry,no_service,,,,,,Şehir içi toplu taşıma vapuru yoktur (Buquebus uluslararası Uruguay seferidir).
+G38,Buenos Aires,Argentina,ARS,metro,available,Subte (Emova),1,1,1887,entedelaciudad.gov.ar,Subte ilk 20 yolculuk ARS 1887.0; aylık biniş kademeli indirim.
+G38,Buenos Aires,Argentina,ARS,tram,available,Premetro Line E2 (Emova),1,1,,entedelaciudad.gov.ar,Subte Line E ile bağlantılı hafif raylı/tramvay hattı; SUBE entegre.
+G39,Santiago,Chile,CLP,bus,available,Red Metropolitana de Movilidad,1,1,795,red.cl,Otobüs normal tarife CLP 795.0; Bip! ile 120 dk aktarma.
+G39,Santiago,Chile,CLP,ferry,no_service,,,,,,İç kesimde yer aldığından şehir içi vapur yoktur.
+G39,Santiago,Chile,CLP,metro,available,Metro de Santiago,1,1,735,red.cl,Düşük saat CLP 735.0; Bip! ile otobüslerle entegre 120 dk aktarma.
+G39,Santiago,Chile,CLP,tram,no_service,,,,,,Santiago'da aktif cadde tramvayı yoktur.
+G40,Bogotá,Colombia,COP,bus,available,TransMilenio / SITP,1,1,3550,transmilenio.gov.co,TransMilenio COP 3550.0; TuLlave kartı ile 110 dk aktarma.
+G40,Bogotá,Colombia,COP,ferry,no_service,,,,,,Yüksek rakımlı iç kesim şehri olduğundan vapur yoktur.
+G40,Bogotá,Colombia,COP,metro,no_service,,,,,,Bogotá Metrosu Hat 1 yapım aşamasındadır (ticari açılış 2028 hedefli).
+G40,Bogotá,Colombia,COP,tram,no_service,,,,,,Bogotá'da aktif tramvay hattı yoktur.
+G41,Lima,Peru,PEN,bus,available,ATU (Metropolitano & Corredores),0,0,,lineauno.pe,Metropolitano BRT ve koridor otobüsleri metro ile tam tarife entegrasyonuna sahip değildir.
+G41,Lima,Peru,PEN,ferry,no_service,,,,,,Şehir içi yolcu vapuru toplu taşıma ağı yoktur.
+G41,Lima,Peru,PEN,metro,available,Metro de Lima (Lines 1 & 2),0,0,1.5,lineauno.pe,Hat 1 PEN 1.50.
+G41,Lima,Peru,PEN,tram,no_service,,,,,,Aktif şehir içi tramvay yoktur (tarihi ağ 1965'te kapandı).
+G42,Tokyo,Japan,JPY,bus,available,Toei Bus & Private Operators,1,0,,kotsu.metro.tokyo.jp,Suica/PASMO IC kartı tüm işletmelerde geçerli ancak ücretsiz aktarma yoktur.
+G42,Tokyo,Japan,JPY,ferry,available,Tokyo Cruise Ship / Tokyo Water Taxi / Municipal Island Ferries,0,0,,kotsu.metro.tokyo.jp,Sumida Nehri ve Tokyo Körfezi/adalar yolcu tekneleri ayrı tarifelidir.
+G42,Tokyo,Japan,JPY,metro,available,Tokyo Metro & Toei Subway,1,1,180,tokyometro.jp,Tokyo Metro 1–6 km JPY 180.0 (IC 178); Tokyo Metro–Toei arası aktarma indirimi mevcut.
+G42,Tokyo,Japan,JPY,tram,available,Toei Toden Arakawa (Tokyo Sakura Tram) & Tokyu Setagaya,1,0,170,kotsu.metro.tokyo.jp,Toden Arakawa sabit JPY 170 (IC JPY 168); Suica/PASMO geçerli.
+G43,Osaka,Japan,JPY,bus,available,Osaka City Bus,1,1,,subway.osakametro.co.jp,ICOCA/PiTaPa ile Osaka Metro aktarma indirimi uygulanır.
+G43,Osaka,Japan,JPY,ferry,available,Osaka Municipal Ferry Lines (Watasen),1,0,0,subway.osakametro.co.jp,Osaka Belediyesi tarafından işletilen nehir geçiş vapurları ücretsizdir.
+G43,Osaka,Japan,JPY,metro,available,Osaka Metro,1,1,190,subway.osakametro.co.jp,İlk 3 km JPY 190.0; otobüsle IC aktarma indirimi.
+G43,Osaka,Japan,JPY,tram,available,Hankai Tramway,1,0,240,hankai.co.jp,Osaka–Sakai sabit JPY 240.0; IC kart geçerli.
+G44,Seoul,South Korea,KRW,bus,available,Seoul Bus,1,1,,english.seoul.go.kr,T-money ve Climate Card ile metroyla entegre mesafe bazlı ücretsiz aktarma.
+G44,Seoul,South Korea,KRW,ferry,available,Hangang River Bus,1,1,,english.seoul.go.kr,Han Nehri düzenli toplu taşıma tekne hattı; T-money/Climate Card entegreli.
+G44,Seoul,South Korea,KRW,metro,available,Seoul Metro / Korail,1,1,1550,english.seoul.go.kr,İlk 10 km kart KRW 1550.0; T-money ile otobüs arası ücretsiz aktarma.
+G44,Seoul,South Korea,KRW,tram,no_service,,,,,,Seul'de işletmede olan cadde tramvayı bulunmamaktadır.
+G45,Hong Kong,China,HKD,bus,available,KMB / Citybus,1,1,,hktramways.com,Octopus kartıyla entegre; aynı operatör/güzergâh bazlı aktarma indirimleri.
+G45,Hong Kong,China,HKD,ferry,available,Star Ferry / Sun Ferry / HKKF,1,0,2.7,starferry.com.hk,Star Ferry üst güverte HKD 2.70; Octopus geçerli.
+G45,Hong Kong,China,HKD,metro,available,MTR Corporation,1,1,,mtr.com.hk,Octopus ile mesafe bazlı tarife; MTR içi aktarmalı.
+G45,Hong Kong,China,HKD,tram,available,Hong Kong Tramways,1,0,3.3,hktramways.com,Yetişkin sabit HKD 3.30; Octopus geçerli.
+G46,Singapore,Singapore,SGD,bus,available,SBS Transit / SMRT / Tower Transit / Go-Ahead (PTC),1,1,1.28,ptc.gov.sg,"İlk 3,2 km kart SGD 1.28; SimplyGo ile mesafe bazlı ücretsiz aktarma."
+G46,Singapore,Singapore,SGD,ferry,available,Changi Point–Pulau Ubin / Marina South Pier Public Ferries,0,0,,ptc.gov.sg,Pulau Ubin ve Güney Adalar kamu feribotları SimplyGo ana tarifesinden ayrı ücretlendirilir.
+G46,Singapore,Singapore,SGD,metro,available,SMRT / SBS Transit MRT & LRT (PTC),1,1,,ptc.gov.sg,SimplyGo ile otobüslerle tam mesafe entegrasyonu.
+G46,Singapore,Singapore,SGD,tram,no_service,,,,,,Cadde tramvayı yoktur (mahalle içi otomatik LRT hatları MRT/LRT kapsamında).
+G47,Taipei,Taiwan,TWD,bus,available,Taipei Joint Bus,1,1,,m.metro.taipei,EasyCard ile Taipei Metro arası aktarma indirimi.
+G47,Taipei,Taiwan,TWD,ferry,available,Tamsui River Blue Highway Ferries,1,0,,m.metro.taipei,Tamsui Nehri yolcu vapurları; EasyCard geçerli.
+G47,Taipei,Taiwan,TWD,metro,available,Taipei Metro (TRTC),1,1,20,m.metro.taipei,Tek bilet alt sınırı TWD 20.0.
+G47,Taipei,Taiwan,TWD,tram,no_service,,,,,,Taipei City sınırlarında tramvay yoktur (Danhai/Ankeng hafif raylıları New Taipei City bölgesindedir).
+G48,Beijing,China,CNY,bus,available,Beijing Public Transport,1,0,,english.beijing.gov.cn,Yikatong kartı geçerli; metroyla ücretsiz aktarma bulunmaz.
+G48,Beijing,China,CNY,ferry,no_service,,,,,,Şehir içi düzenli toplu taşıma vapuru yoktur (yalnızca park gezi tekneleri mevcuttur).
+G48,Beijing,China,CNY,metro,available,Beijing Subway / BJMTR,1,1,3,english.beijing.gov.cn,İlk 6 km CNY 3.00; metro ağı içi ücretsiz aktarma.
+G48,Beijing,China,CNY,tram,available,Xijiao Line & Yizhuang T1,1,,,english.beijing.gov.cn,Modern banliyö tramvay hatları; Yikatong entegreli.
+G49,Shanghai,China,CNY,bus,available,Shanghai Jiushi Bus,1,1,,english.shanghai.gov.cn,Şanghay toplu taşıma kartı ile otobüs–metro aktarma indirimi.
+G49,Shanghai,China,CNY,ferry,available,Shanghai Ferry (Huangpu River),1,,,english.shanghai.gov.cn,Huangpu Nehri geçişli belediye yolcu vapurları; ulaşım kartıyla entegre.
+G49,Shanghai,China,CNY,metro,available,Shanghai Metro,1,1,3,english.shanghai.gov.cn,İlk 4 km CNY 3.00.
+G49,Shanghai,China,CNY,tram,available,Songjiang Tram & Zhangjiang Tram,1,,,english.shanghai.gov.cn,Dış ilçelerde modern tramvay hatları.
+G50,Delhi,India,INR,bus,available,DTC / DIMTS,0,0,5,delhitourism.gov.in,İlk 4 km INR 5.00; Delhi Metro ile entegre aktarma yoktur.
+G50,Delhi,India,INR,ferry,no_service,,,,,,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G50,Delhi,India,INR,metro,available,Delhi Metro (DMRC),0,0,,delhitourism.gov.in,Ayrı NCMC/Metro kartı ve mesafe bazlı tarife.
+G50,Delhi,India,INR,tram,no_service,,,,,,Delhi'de aktif tramvay yoktur.
+G51,Mumbai,India,INR,bus,available,BEST Undertaking,1,0,10,mcgm.gov.in,Klimasız ilk 5 km INR 10.00; Chalo/NCMC kısmi entegrasyon.
+G51,Mumbai,India,INR,ferry,available,Mumbai Coastal / Ro-Ro / Water Taxi,0,0,,mcgm.gov.in,Kıyı ve körfez yolcu/Ro-Ro feribotları ayrı biletle çalışır.
+G51,Mumbai,India,INR,metro,available,Mumbai Metro (MMRCL / MMRDA / MMOPL),0,0,,mcgm.gov.in,Hat bazlı ayrı işletmeler; otobüsle ücretsiz aktarma yok.
+G51,Mumbai,India,INR,tram,no_service,,,,,,Tarihi tramvay ağı 1964'te kapatılmıştır.
+G52,Bengaluru,India,INR,bus,available,BMTC,0,0,10,mybmtc.karnataka.gov.in,BMTC asgari ücret INR 10.00.
+G52,Bengaluru,India,INR,ferry,no_service,,,,,,İç kesim şehri olduğundan vapur hattı yoktur.
+G52,Bengaluru,India,INR,metro,available,BMRCL Namma Metro,0,0,,mybmtc.karnataka.gov.in,"Ayrı mesafe bazlı metro tarifesi (NCMC destekli, ayrı ücret)."
+G52,Bengaluru,India,INR,tram,no_service,,,,,,Bengaluru'da tramvay hattı yoktur.
+G53,Bangkok,Thailand,THB,bus,available,BMTA & Thai Smile Bus,0,0,,nationthailand.com,Otobüsler metro/BTS ile tam tarife entegrasyonuna sahip değildir.
+G53,Bangkok,Thailand,THB,ferry,available,Chao Phraya Express Boat & Khlong Saen Saep Boat,0,0,,nationthailand.com,Nehir ve kanal yolcu tekneleri raylı sistemden ayrı biletle çalışır.
+G53,Bangkok,Thailand,THB,metro,available,BEM MRT & BTS Skytrain,0,0,17,metro.bemplc.co.th,MRT Blue Line asgari THB 17.00; MRT ile BTS ayrı bilet sistemlerine sahiptir.
+G53,Bangkok,Thailand,THB,tram,no_service,,,,,,Tarihi tramvaylar 1968'de kapatılmıştır.
+G54,Kuala Lumpur,Malaysia,MYR,bus,available,Rapid Bus (Prasarana),1,0,1,myrapid.com.my,LRT/MRT besleme otobüsü MYR 1.00; Touch 'n Go / My50 entegreli.
+G54,Kuala Lumpur,Malaysia,MYR,ferry,no_service,,,,,,Şehir içi yolcu vapuru ağı bulunmamaktadır.
+G54,Kuala Lumpur,Malaysia,MYR,metro,available,Rapid Rail (MRT / LRT / Monorail),1,1,,myrapid.com.my,Rapid Rail ücretli alanları içi aktarmalı; My50 sınırsız kart tüm Rapid ağında geçerli.
+G54,Kuala Lumpur,Malaysia,MYR,tram,no_service,,,,,,Kuala Lumpur merkezde raylı tramvay yoktur.
+G55,Jakarta,Indonesia,IDR,bus,available,Transjakarta (BRT & Mikrotrans),1,1,3500,jakarta.go.id,"Transjakarta sabit IDR 3500.0; durak içi ücretsiz aktarma, JakLingko entegrasyonu."
+G55,Jakarta,Indonesia,IDR,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G55,Jakarta,Indonesia,IDR,metro,available,MRT Jakarta & LRT Jakarta / Jabodebek,1,,,jakarta.go.id,JakLingko tavan/entegrasyon çerçevesinde mesafe bazlı.
+G55,Jakarta,Indonesia,IDR,tram,no_service,,,,,,Tarihi tramvay ağı 1962'de kapatılmıştır.
+G56,Manila,Philippines,PHP,bus,available,EDSA Carousel & City Buses,0,0,,ppp.gov.ph,Otobüs ve raylı sistem ayrı ücretlendirilir.
+G56,Manila,Philippines,PHP,ferry,available,MMDA Pasig River Ferry Service,0,0,0,mmda.gov.ph,MMDA tarafından işletilen ücretsiz şehir içi nehir vapuru.
+G56,Manila,Philippines,PHP,metro,available,LRT-1 / LRT-2 / MRT-3,0,0,20,ppp.gov.ph,LRT-1 PHP 20.00; Beep kartı tüm hatlarda geçse de hat değişiminde ayrı ücret kesilir.
+G56,Manila,Philippines,PHP,tram,no_service,,,,,,Aktif tramvay ağı bulunmamaktadır.
+G57,Dubai,United Arab Emirates,AED,bus,available,RTA Dubai Bus,1,1,4,rta.ae,Nol Red 1 bölge AED 4.00; Nol kartıyla 30 dk içinde aktarma hakkı.
+G57,Dubai,United Arab Emirates,AED,ferry,available,RTA Marine Transport (Abra / Water Bus / Dubai Ferry),1,0,,rta.ae,Nol kart kabul edilmekle birlikte deniz hatları kendi sabit tarifesine tabidir.
+G57,Dubai,United Arab Emirates,AED,metro,available,RTA Dubai Metro,1,1,4,rta.ae,Nol Red 1 bölge AED 4.00; otobüs ve tramvayla entegre.
+G57,Dubai,United Arab Emirates,AED,tram,available,RTA Dubai Tram,1,1,4,rta.ae,Dubai Marina tramvayı; Nol tarifesine entegre (1 bölge AED 4.00).
+G58,Doha,Qatar,QAR,bus,available,Mowasalat (Karwa),1,,,visitqatar.com,Karwa Smartcard ve Sila entegrasyonu; Metrolink besleme otobüsleri metro yolcularına ücretsiz.
+G58,Doha,Qatar,QAR,ferry,available,MOT Water Taxi / Ferry (Lusail–Pearl–Corniche),0,0,,visitqatar.com,Kıyı su taksisi ve feribot terminalleri ayrı deniz tarifesiyle işler.
+G58,Doha,Qatar,QAR,metro,available,Qatar Rail (Doha Metro),1,1,2,visitqatar.com,Tek yön QAR 2.00; Lusail Tram ve Metrolink ile aktarmalı.
+G58,Doha,Qatar,QAR,tram,available,Lusail Tram (Qatar Rail),1,1,2,qr.com.qa,Doha Metro ile entegre QAR 2.00 tarifesi.
+G59,Riyadh,Saudi Arabia,SAR,bus,available,Riyadh Bus (RCRC),1,1,4,rcrc.gov.sa,Standart 2 saatlik bilet SAR 4.00; otobüs ve metro arası ücretsiz aktarma.
+G59,Riyadh,Saudi Arabia,SAR,ferry,no_service,,,,,,İç kesimde yer aldığından deniz/nehir vapuru yoktur.
+G59,Riyadh,Saudi Arabia,SAR,metro,available,Riyadh Metro (RCRC / RATP Dev & CAMCO / FS-Alstom),1,1,4,rcrc.gov.sa,6 hatlı sürücüsüz metro (2024 sonu itibarıyla açıldı); 2 saatlik SAR 4.00.
+G59,Riyadh,Saudi Arabia,SAR,tram,no_service,,,,,,Riyad'da cadde tramvayı ağı yoktur.
+G60,Tel Aviv,Israel,ILS,bus,available,Dan / Egged / Kavim / Metropoline,1,1,8,ravkavonline.co.il,Rav-Kav şehir içi ILS 8.00; 90 dk içinde otobüs ve hafif raylı arası aktarma.
+G60,Tel Aviv,Israel,ILS,ferry,no_service,,,,,,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G60,Tel Aviv,Israel,ILS,metro,no_service,,,,,,Tel Aviv ağır metrosu planlama/inşaat aşamasındadır; mevcut raylı hat hafif raylı/tramvaydır.
+G60,Tel Aviv,Israel,ILS,tram,available,Dankal Red Line LRT (Tevel Metro),1,1,8,ravkavonline.co.il,Ağustos 2023'te açılan hafif raylı/tramvay hattı; Rav-Kav 90 dk aktarma kapsamına dahil.
+G61,Tbilisi,Georgia,GEL,bus,available,Tbilisi Transport Company (TTC),1,1,1,ttc.com.ge,"GEL 1.00 bilet 90 dk boyunca otobüs, metro ve teleferikte sınırsız aktarma sağlar."
+G61,Tbilisi,Georgia,GEL,ferry,no_service,,,,,,Şehir içi toplu taşıma vapuru yoktur.
+G61,Tbilisi,Georgia,GEL,metro,available,Tbilisi Metro (TTC),1,1,1,ttc.com.ge,GEL 1.00; 90 dk entegre aktarma.
+G61,Tbilisi,Georgia,GEL,tram,no_service,,,,,,Tiflis tramvay ağı 2006'da kapatılmıştır.
+G62,Baku,Azerbaijan,AZN,bus,available,BakuBus / AYNA,1,0,,mincom.gov.az,BakıKart ile ödeme; modlar arası ücretsiz aktarma yoktur.
+G62,Baku,Azerbaijan,AZN,ferry,no_service,,,,,,Şehir içi toplu taşıma yolcu vapuru yoktur (Hazar geçişleri uluslararası yük/yolcu hatlarıdır).
+G62,Baku,Azerbaijan,AZN,metro,available,Baku Metro,1,0,0.6,mincom.gov.az,AZN 0.60; BakıKart entegreli.
+G62,Baku,Azerbaijan,AZN,tram,no_service,,,,,,Bakü tramvay ağı 2004'te kapatılmıştır.
+G63,Cape Town,South Africa,ZAR,bus,available,MyCiTi & Golden Arrow,0,0,19.5,myciti.org.za,MyCiTi zirve 0–5 km ZAR 19.50; Metrorail ile tam tarife entegrasyonu yok.
+G63,Cape Town,South Africa,ZAR,ferry,no_service,,,,,,Robben Island teknesi turistik/müze hattıdır; şehir içi toplu taşıma vapuru yoktur.
+G63,Cape Town,South Africa,ZAR,metro,no_service,,,,,,Yeraltı metrosu yoktur; raylı ulaşım Metrorail banliyö trenleriyle sağlanır.
+G63,Cape Town,South Africa,ZAR,tram,no_service,,,,,,Aktif tramvay hattı yoktur.
+G64,Johannesburg,South Africa,ZAR,bus,available,Rea Vaya BRT & Metrobus,0,0,11.5,reavaya.org.za,Rea Vaya zirve <5 km ZAR 11.50.
+G64,Johannesburg,South Africa,ZAR,ferry,no_service,,,,,,İç kesimde yer aldığından vapur hattı yoktur.
+G64,Johannesburg,South Africa,ZAR,metro,no_service,,,,,,Şehir içi yeraltı metrosu yoktur (Gautrain ve Metrorail bölgesel/banliyö trenleridir).
+G64,Johannesburg,South Africa,ZAR,tram,no_service,,,,,,Tarihi tramvaylar 1961'de kapatılmıştır.
+G65,Cairo,Egypt,EGP,bus,available,Cairo Transport Authority (CTA) / Mwasalat Misr,0,0,,sis.gov.eg,Otobüs ve metro ayrı bilet sistemlerine sahiptir.
+G65,Cairo,Egypt,EGP,ferry,available,Nile River Bus (Nile National River Transport),0,0,,sis.gov.eg,Nil Nehri üzerinde kamu nehir otobüsü seferleri (ayrı bilet).
+G65,Cairo,Egypt,EGP,metro,available,Cairo Metro (NAT / RATP Dev),0,0,10,sis.gov.eg,9 istasyona kadar EGP 10.00.
+G65,Cairo,Egypt,EGP,tram,no_service,,,,,,Heliopolis ve Helwan tramvay hatları 2019 itibarıyla tamamen kapatılmıştır.
+G66,Casablanca,Morocco,MAD,bus,available,Casabus (Alsa),0,0,,casatramway.ma,Casabus ile Casa Tramway/Busway ayrı tarife yapısına sahiptir.
+G66,Casablanca,Morocco,MAD,ferry,no_service,,,,,,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G66,Casablanca,Morocco,MAD,metro,no_service,,,,,,Kazablanka'da metro hattı yoktur.
+G66,Casablanca,Morocco,MAD,tram,available,Casa Tramway,1,,8,casatramway.ma,T1–T4 tramvay hatları MAD 8.00 (Casa Busway ile entegre).
+G67,Nairobi,Kenya,KES,bus,available,Matatu Kooperatifleri / Kenya Bus Service / Super Metro,0,0,,krc.co.ke,Ana veri tablosundaki Kenya Railways banliyö treni KES 50.0'ten ayrı özel/kooperatif otobüs ve minibüs ağı.
+G67,Nairobi,Kenya,KES,ferry,no_service,,,,,,İç kesimde yer aldığından vapur hattı yoktur.
+G67,Nairobi,Kenya,KES,metro,no_service,,,,,,Nairobi'de metro hattı yoktur (banliyö treni işletilmektedir).
+G67,Nairobi,Kenya,KES,tram,no_service,,,,,,Tramvay hattı bulunmamaktadır.
+G68,Sydney,Australia,AUD,bus,available,Transport for NSW (Opal),1,1,3.3,transportnsw.info,Opal otobüs 0–3 km zirve AUD 3.30; 60 dk modlar arası $2 aktarma indirimi.
+G68,Sydney,Australia,AUD,ferry,available,Sydney Ferries (TfNSW Opal),1,1,,transportnsw.info,Opal ile entegre; 60 dk aktarma indirimi ve haftalık $50 tavanına dahil.
+G68,Sydney,Australia,AUD,metro,available,Sydney Metro & Sydney Trains (TfNSW Opal),1,1,,transportnsw.info,Opal ağına dahil (ayrı mesafe skalası); 60 dk aktarma indirimi.
+G68,Sydney,Australia,AUD,tram,available,Sydney Light Rail (TfNSW Opal),1,1,,transportnsw.info,Opal ağına dahil; otobüsle aynı mesafe skalası.
+G69,Melbourne,Australia,AUD,bus,available,PTV (Myki),1,1,2.85,gazette.vic.gov.au,Myki Zone 1+2 geçici %50 indirimli AUD 2.85 (normal 5.70); 2 saat sınırsız aktarma.
+G69,Melbourne,Australia,AUD,ferry,no_service,,,,,,Port Phillip vapurları Myki toplu taşıma tarife sistemine entegre değildir.
+G69,Melbourne,Australia,AUD,metro,available,Metro Trains Melbourne (PTV Myki),1,1,2.85,gazette.vic.gov.au,Myki Zone 1+2 AUD 2.85 (geçici indirimli); 2 saat aktarma.
+G69,Melbourne,Australia,AUD,tram,available,Yarra Trams (PTV Myki),1,1,2.85,gazette.vic.gov.au,Dünyanın en büyük tramvay ağı; Myki Zone 1+2 AUD 2.85 (şehir merkezi Free Tram Zone dahil).
+G70,Brisbane,Australia,AUD,bus,available,Translink / Brisbane City Council,1,1,0.5,translink.com.au,Tüm Translink modlarında sabit AUD 0.50 (Brisbane Metro elektrikli körüklü otobüsleri dahil).
+G70,Brisbane,Australia,AUD,ferry,available,Translink CityCat & KittyCat,1,1,0.5,translink.com.au,Brisbane Nehri CityCat vapurları Translink AUD 0.50 sabit tarifesine tamamen entegredir.
+G70,Brisbane,Australia,AUD,metro,no_service,,,,,,'Brisbane Metro' özel şeritli elektrikli körüklü otobüs (BRT) sistemidir; raylı metro değildir (ağır raylı QR City Network banliyö trenidir).
+G70,Brisbane,Australia,AUD,tram,no_service,,,,,,Brisbane şehir merkezindeki tramvaylar 1969'da kapatılmıştır (Gold Coast G:link ayrı şehirdir).
+G71,Perth,Australia,AUD,bus,available,Transperth,1,1,3.5,transperth.wa.gov.au,Nakit 1 bölge AUD 3.50; SmartRider ile süre içi ücretsiz aktarma.
+G71,Perth,Australia,AUD,ferry,available,Transperth Ferry,1,1,3.5,transperth.wa.gov.au,Swan Nehri (Elizabeth Quay–South Perth) vapuru Transperth tarifesine entegredir (AUD 3.50).
+G71,Perth,Australia,AUD,metro,no_service,,,,,,Yeraltı metrosu yoktur; raylı ulaşım Transperth banliyö trenleriyle sağlanır.
+G71,Perth,Australia,AUD,tram,no_service,,,,,,Perth'te aktif tramvay hattı yoktur.
+G72,Auckland,New Zealand,NZD,bus,available,Auckland Transport (AT HOP),1,1,3,at.govt.nz,AT HOP 1 bölge NZD 3.00; 4 saat pencerede 5 binişe kadar aktarmalı.
+G72,Auckland,New Zealand,NZD,ferry,available,AT Ferries / Fullers,1,1,,at.govt.nz,Belirlenen banliyö vapur hatlarında AT HOP ve aktarma entegrasyonu geçerlidir.
+G72,Auckland,New Zealand,NZD,metro,no_service,,,,,,Yeraltı metrosu yoktur; AT Metro banliyö tren ağı işletilmektedir.
+G72,Auckland,New Zealand,NZD,tram,no_service,,,,,,Yalnızca Wynyard Quarter kısa turistik tarihi tramvay döngüsü vardır.
+G73,Wellington,New Zealand,NZD,bus,available,Metlink,1,1,2.12,metlink.org.nz,Snapper 1 bölge zirve NZD 2.12; otobüs ve trenlerde entegre aktarma.
+G73,Wellington,New Zealand,NZD,ferry,available,East by West Harbour Ferry (Metlink),0,0,,metlink.org.nz,Snapper kartı vapurda geçerli değildir; ayrı bilet/bölge tarifesi uygulanır.
+G73,Wellington,New Zealand,NZD,metro,no_service,,,,,,Yeraltı metrosu yoktur; Metlink banliyö trenleri çalışır.
+G73,Wellington,New Zealand,NZD,tram,no_service,,,,,,Tramvay ağı yoktur (yalnızca Wellington Cable Car füniküleri mevcuttur).
+G74,Tunis,Tunisia,TND,bus,available,TRANSTU,0,0,0.5,transtu.tn,1–3 kesim TND 0.50; hat/mod bazlı ayrı bilet.
+G74,Tunis,Tunisia,TND,ferry,no_service,,,,,,TRANSTU şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G74,Tunis,Tunisia,TND,metro,no_service,,,,,,Tunus'taki 'Métro léger' ağır metro değil hafif raylı/tramvay sistemidir.
+G74,Tunis,Tunisia,TND,tram,available,TRANSTU Métro léger,0,0,0.5,transtu.tn,Hafif raylı/tramvay ağı; 1–3 kesim TND 0.50.
+G75,Lagos,Nigeria,NGN,bus,available,LAMATA BRT,1,0,450,lamata-ng.com,Ikorodu–Mile 12 BRT NGN 450.0; Cowry Card ortak ödeme kartı.
+G75,Lagos,Nigeria,NGN,ferry,available,LAGFERRY,1,0,,lamata-ng.com,"Lagos Lagünü yolcu vapurları Cowry Card kabul eder, ayrı hat tarifeli."
+G75,Lagos,Nigeria,NGN,metro,available,LAMATA Lagos Rail Mass Transit (Blue & Red Lines),1,0,,lamata-ng.com,Cowry Card ile ödeme yapılır; ayrı hat/mesafe tarifesi.
+G75,Lagos,Nigeria,NGN,tram,no_service,,,,,,Lagos'ta tramvay hattı yoktur.
+G76,Addis Ababa,Ethiopia,ETB,bus,available,Anbessa & Sheger City Bus,0,0,10,wahidbusinessnews.com,"İlk 7,5 km ETB 10.0; hafif raylı ile tam tarife entegrasyonu yoktur."
+G76,Addis Ababa,Ethiopia,ETB,ferry,no_service,,,,,,İç kesim şehri olduğundan vapur hattı yoktur.
+G76,Addis Ababa,Ethiopia,ETB,metro,no_service,,,,,,Yeraltı ağır metrosu yoktur; raylı sistem hafif raylı/tramvaydır.
+G76,Addis Ababa,Ethiopia,ETB,tram,available,Addis Ababa Light Rail (ERC),0,0,,wahidbusinessnews.com,Mavi ve Yeşil hafif raylı hatları; ayrı bilet tarifesi.
+G77,Dakar,Senegal,XOF,bus,available,SunuBRT & Dakar Dem Dikk,0,0,400,sunubrt.sn,BRT 1 bölge XOF 400.0 (TER banliyö treniyle ayrı ücretlendirme).
+G77,Dakar,Senegal,XOF,ferry,available,SONAPAD (Dakar–Gorée Maritime Liaison),0,0,,sunubrt.sn,Gorée Adası yolcu vapuru ayrı deniz tarifesiyle işler.
+G77,Dakar,Senegal,XOF,metro,no_service,,,,,,Yeraltı metrosu yoktur (TER bölgesel banliyö treni işletilmektedir).
+G77,Dakar,Senegal,XOF,tram,no_service,,,,,,Dakar'da tramvay hattı yoktur.
+G78,Accra,Ghana,GHS,bus,available,Trotro / Metro Mass Transit / Aayalolo,0,0,7.1,accra.cool,Circle–Madina trotro GHS 7.10; entegre kart/aktarma sistemi yoktur.
+G78,Accra,Ghana,GHS,ferry,no_service,,,,,,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G78,Accra,Ghana,GHS,metro,no_service,,,,,,Accra'da metro hattı yoktur.
+G78,Accra,Ghana,GHS,tram,no_service,,,,,,Accra'da tramvay hattı yoktur.
+G79,Panama City,Panama,PAB,bus,available,MiBus (Metrobus),1,1,,elmetrodepanama.com,Ortak Metro/Metrobus kartıyla entegre.
+G79,Panama City,Panama,PAB,ferry,available,Amador–Taboga Passenger Ferries,0,0,,elmetrodepanama.com,Amador'dan Taboga/Pearl adalarına özel yolcu tekneleri (ayrı bilet).
+G79,Panama City,Panama,PAB,metro,available,Metro de Panamá,1,1,0.35,elmetrodepanama.com,Hat 1 PAB 0.35 (Hat 2 PAB 0.50); MiBus ile kart entegrasyonu.
+G79,Panama City,Panama,PAB,tram,no_service,,,,,,Panama City'de tramvay hattı yoktur.
+G80,Medellín,Colombia,COP,bus,available,Metroplús & SITVA Feeder Buses,1,1,,metrodemedellin.gov.co,Cívica kartıyla metro ve tramvay entegrasyonu.
+G80,Medellín,Colombia,COP,ferry,no_service,,,,,,İç kesim vadide yer aldığından vapur hattı yoktur.
+G80,Medellín,Colombia,COP,metro,available,Metro de Medellín (Hat A & B),1,1,3820,metrodemedellin.gov.co,Cívica Frecuente entegrasyon 1–4 COP 3820.0.
+G80,Medellín,Colombia,COP,tram,available,Tranvía de Ayacucho (Metro de Medellín Hat T),1,1,3820,metrodemedellin.gov.co,Cívica sistemiyle tam entegre ve aktarmalı tramvay hattı.
+G81,Birmingham,United Kingdom,GBP,bus,available,National Express West Midlands / TfWM,1,0,3,westmidlandsbus.co.uk,Tek biniş £3.00 tavanı; aktarma için £5.50 günlük bilet veya Tap & Cap kullanılır.
+G81,Birmingham,United Kingdom,GBP,metro,no_service,,,,,,Ağır yeraltı metrosu yoktur; kent içi raylı ulaşım West Midlands Metro tramvay ve banliyö trenleriyle sağlanır.
+G81,Birmingham,United Kingdom,GBP,tram,available,West Midlands Metro (TfWM),1,0,,tfwm.org.uk,Bu türün ayrı ücreti doğrulanmadı.
+G81,Birmingham,United Kingdom,GBP,ferry,no_service,,,,,,Şehir içi düzenli toplu taşıma vapur hattı bulunmamaktadır.
+G82,Edinburgh,United Kingdom,GBP,bus,available,Lothian Buses,1,0,2.4,lothianbuses.com,City Zone tek biniş £2.40; gün içi çoklu binişlerde £5.70 TapTapCap günlük tavan.
+G82,Edinburgh,United Kingdom,GBP,metro,no_service,,,,,,Yeraltı ağır metrosu yoktur; raylı kent içi omurga Edinburgh Trams hattıdır.
+G82,Edinburgh,United Kingdom,GBP,tram,available,Edinburgh Trams,1,0,2.4,edinburghtrams.com,City Zone £2.40 (Havalimanı bölgesi tek biniş £7.90); Ridacard otobüs-tramvay ortak.
+G82,Edinburgh,United Kingdom,GBP,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G83,Glasgow,United Kingdom,GBP,bus,available,First Glasgow / Strathclyde operatörleri,0,0,,firstbus.co.uk,Bu türün ayrı ücreti doğrulanmadı.
+G83,Glasgow,United Kingdom,GBP,metro,available,SPT Glasgow Subway,0,1,1.8,spt.co.uk,"15 istasyonlu halka metro; Smartcard/temassız £1.80, kağıt tek bilet £1.85."
+G83,Glasgow,United Kingdom,GBP,tram,no_service,,,,,,Modern şehir içi tramvay hattı bulunmamaktadır.
+G83,Glasgow,United Kingdom,GBP,ferry,no_service,,,,,,Clyde üzerinde düzenli şehir içi tarifeli toplu taşıma vapur entegrasyonu yoktur.
+G84,Liverpool,United Kingdom,GBP,bus,available,Merseytravel / LCR Franchised & Local Bus,1,0,2,eyeonsouthport.co.uk,Liverpool City Region bölgesel £2.00 tek biniş tavanı (2026 boyunca uzatıldı).
+G84,Liverpool,United Kingdom,GBP,metro,no_service,,,,,,Ağır yeraltı metrosu yoktur; merkezdeki yeraltı tünelleri Merseyrail banliyö demiryolu ağının parçasıdır.
+G84,Liverpool,United Kingdom,GBP,tram,no_service,,,,,,Şehir içi tramvay sistemi bulunmamaktadır.
+G84,Liverpool,United Kingdom,GBP,ferry,available,Mersey Ferries (Merseytravel),1,0,,merseytravel.gov.uk,Pier Head–Seacombe/Woodside feribotları Saveaway ve Trio biletlerine entegre.
+G85,Bristol,United Kingdom,GBP,bus,available,First West of England (incl. Metrobus),1,0,2.6,firstbus.co.uk,Bristol Zone sabit tek biniş £2.60; uzun mesafede ulusal £3.00 tavan.
+G85,Bristol,United Kingdom,GBP,metro,no_service,,,,,,Yeraltı metrosu bulunmamaktadır.
+G85,Bristol,United Kingdom,GBP,tram,no_service,,,,,,Şehir içi tramvay hattı yoktur; hızlı toplu taşıma Metrobus BRT hatlarıyla sağlanır.
+G85,Bristol,United Kingdom,GBP,ferry,no_service,,,,,,Tarifeli toplu taşıma entegrasyonuna dahil vapur hattı bulunmamaktadır (özel liman feribotu hariç).
+G86,Leeds,United Kingdom,GBP,bus,available,First West Yorkshire / Arriva / WY Metro,1,0,2.5,firstbus.co.uk,Mayor's Fares kapsamında West Yorkshire genelinde tüm otobüslerde tek biniş tavanı £2.50.
+G86,Leeds,United Kingdom,GBP,metro,no_service,,,,,,Yeraltı metrosu bulunmamaktadır.
+G86,Leeds,United Kingdom,GBP,tram,no_service,,,,,,Şehir içi tramvay hattı bulunmamaktadır (planlama aşamasında).
+G86,Leeds,United Kingdom,GBP,ferry,no_service,,,,,,Toplu taşıma vapur hattı bulunmamaktadır.
+G87,Lyon,France,EUR,bus,available,TCL (Keolis Lyon),1,1,2.1,tcl.fr,Otobüs ve troleybüslerde €2.10; 1 saat içinde sınırsız aktarma (otobüs içi satın alma €2.40).
+G87,Lyon,France,EUR,metro,available,TCL (RATP Dev),1,1,2.1,tcl.fr,"4 metro hattı (A, B, C, D) + 2 füniküler; Zone 1–2 €2.10."
+G87,Lyon,France,EUR,tram,available,TCL (RATP Dev),1,1,2.1,tcl.fr,7 tramvay hattı (T1–T7); 1 saatlik biletle tam aktarma (Rhônexpress hariç).
+G87,Lyon,France,EUR,ferry,available,TCL Navigône (Saône),1,1,,tcl.fr,Bu türün ayrı ücreti doğrulanmadı.
+G88,Marseille,France,EUR,bus,available,RTM,1,1,1.6,rtm.fr,92 otobüs hattı; Lacarte ile €1.60 (Solo €2.00; araç içi €2.50).
+G88,Marseille,France,EUR,metro,available,RTM,1,1,1.6,rtm.fr,M1–M2 hatları (29 istasyon); otobüs ve tramvayla entegre.
+G88,Marseille,France,EUR,tram,available,RTM,1,1,1.6,rtm.fr,T1–T3 tramvay hatları (34 durak); tam aktarma.
+G88,Marseille,France,EUR,ferry,available,RTM Ferry Boat / Navettes maritimes,1,1,,rtm.fr,Vieux-Port Ferry Boat ve mevsimlik deniz mekiklerinde özel/entegre geçişler.
+G89,Toulouse,France,EUR,bus,available,Tisséo,1,1,1.9,tisseo.fr,125+ otobüs ve Linéo hattı; metro/tram/Téléo ile €1.90 tek bilette tam entegre.
+G89,Toulouse,France,EUR,metro,available,Tisséo,1,1,1.9,tisseo.fr,M1 (A) ve M2 (B) tam otomatik VAL metro hatları (38 istasyon).
+G89,Toulouse,France,EUR,tram,available,Tisséo,1,1,1.9,tisseo.fr,Tramvay T1 (28 durak); tam aktarma.
+G89,Toulouse,France,EUR,ferry,no_service,,,,,,"Şehir içi toplu taşıma vapur hattı yoktur (3,2 km'lik Téléo teleferik hattı aktarmaya dahildir)."
+G90,Lille,France,EUR,bus,available,ilévia (Keolis Lille Métropole),1,1,1.9,ilevia.fr,68 otobüs ve Lianes hattı; metro/tramvayla tek bilette entegre.
+G90,Lille,France,EUR,metro,available,ilévia (VAL),1,1,1.9,ilevia.fr,"M1 ve M2 tam otomatik metro (45 km, 60 istasyon)."
+G90,Lille,France,EUR,tram,available,ilévia (Le Mongy),1,1,1.9,ilevia.fr,"R ve T tramvay hatları (17.5 km, 36 durak); tam aktarma."
+G90,Lille,France,EUR,ferry,no_service,,,,,,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G91,Bordeaux,France,EUR,bus,available,TBM (Keolis Bordeaux Métropole),1,1,1.9,bordeaux-tourism.co.uk,Otobüs ve BRT Line G dahil €1.90 (otobüs içi nakit alım €2.10).
+G91,Bordeaux,France,EUR,metro,no_service,,,,,,Yeraltı ağır metrosu bulunmamaktadır; ana raylı omurga 6 hatlı tramvay ağıdır.
+G91,Bordeaux,France,EUR,tram,available,TBM,1,1,1.9,bordeaux-tourism.co.uk,"A–F tramvay hatları (~80 km, 133 durak); havalimanı bağlantısı dahil tam entegre."
+G91,Bordeaux,France,EUR,ferry,available,TBM Le Bato,1,1,1.9,bordeaux-tourism.co.uk,Garonne nehri Le Bato mekiği standart TBM bilet ve abonmanlarına tam entegre.
+G92,Frankfurt,Germany,EUR,bus,available,traffiQ / In-der-City-Bus & local operators,1,1,3.8,rmv.de,"Tarifgebiet 5000 içinde U-Bahn, S-Bahn, tramvay ve otobüsler tek RMV biletinde entegre."
+G92,Frankfurt,Germany,EUR,metro,available,VGF (U-Bahn Frankfurt),1,1,3.8,rmv.de,"U1–U9 hatları (64.85 km, 86 istasyon)."
+G92,Frankfurt,Germany,EUR,tram,available,VGF (Straßenbahn),1,1,3.8,rmv.de,"10 tramvay hattı (~68.5 km, 141 durak)."
+G92,Frankfurt,Germany,EUR,ferry,no_service,,,,,,Main nehri üzerinde RMV tarifeli şehir içi yolcu vapuru hattı bulunmamaktadır.
+G93,Cologne,Germany,EUR,bus,available,KVB,1,1,4,vrs.de,62 otobüs hattı; Preisstufe 1b biletiyle Stadtbahn ve S-Bahn ile entegre.
+G93,Cologne,Germany,EUR,metro,no_service,,,,,,Tam bağımsız ağır metro yoktur; yeraltı tünelli 12 hatlı Stadtbahn hafif raylı sistemi işletilir.
+G93,Cologne,Germany,EUR,tram,available,KVB Stadtbahn,1,1,4,vrs.de,"12 Stadtbahn hattı (~246 km ağ, 40+ km yeraltı, 236 istasyon)."
+G93,Cologne,Germany,EUR,ferry,no_service,,,,,,Ren nehri üzerindeki yolcu geçişleri VRS/KVB standart bilet tarifesine entegre değildir.
+G94,Stuttgart,Germany,EUR,bus,available,SSB,1,1,3.7,ssb-ag.de,~50 otobüs hattı; Zone 1 VVS biletinde S-Bahn ve Stadtbahn ile entegre.
+G94,Stuttgart,Germany,EUR,metro,no_service,,,,,,Tam bağımsız ağır metro yoktur; merkez tünelli 15 hatlı Stadtbahn hafif raylı ağı işletilir.
+G94,Stuttgart,Germany,EUR,tram,available,SSB Stadtbahn,1,1,3.7,ssb-ag.de,"15 Stadtbahn hattı (~135 km hat, 74 km yeraltı, ~200+ Stadtbahn istasyonu)."
+G94,Stuttgart,Germany,EUR,ferry,no_service,,,,,,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G95,Düsseldorf,Germany,EUR,bus,available,Rheinbahn,1,1,3.8,rheinbahn.de,~90 otobüs hattı; Preisstufe A €3.80 ile tüm modlar entegre.
+G95,Düsseldorf,Germany,EUR,metro,no_service,,,,,,Tam bağımsız ağır metro yoktur; kent merkezinde yeraltı istasyonlu Stadtbahn ağı işletilir.
+G95,Düsseldorf,Germany,EUR,tram,available,Rheinbahn (Stadtbahn & Straßenbahn),1,1,3.8,rheinbahn.de,Stadtbahn (68.5 km) + Straßenbahn (~85 km); toplam ~153.5 km raylı şehir içi ağ.
+G95,Düsseldorf,Germany,EUR,ferry,no_service,,,,,,Ren nehri üzerinde Rheinbahn tarifesine dahil şehir içi vapur hattı yoktur.
+G96,Leipzig,Germany,EUR,bus,available,LVB (Leipziger Verkehrsbetriebe),1,1,3.8,l.de,48 gündüz + gece otobüs hattı; Zone 110 MDV biletinde tramvay ve S-Bahn ile entegre.
+G96,Leipzig,Germany,EUR,metro,no_service,,,,,,Ağır metro yoktur; S-Bahn Mitteldeutschland City-Tunnel yeraltı bağlantısı vardır.
+G96,Leipzig,Germany,EUR,tram,available,LVB Straßenbahn,1,1,3.8,l.de,13 gündüz tramvay hattı (~216 km hat ağı).
+G96,Leipzig,Germany,EUR,ferry,no_service,,,,,,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G97,Rotterdam,Netherlands,EUR,bus,available,RET,1,1,5.5,rotterdam.info,58 otobüs hattı; RET 2 uur (€5.50) veya OVpay (€1.16 başlangıç + €0.178/km).
+G97,Rotterdam,Netherlands,EUR,metro,available,RET,1,1,5.5,rotterdam.info,"5 metro hattı (A–E, 78.3 km güzergah, 71 istasyon); metro/tramvay/otobüs tam entegre."
+G97,Rotterdam,Netherlands,EUR,tram,available,RET,1,1,5.5,rotterdam.info,"9 tramvay hattı (~75 km, 322 durak); tam aktarma."
+G97,Rotterdam,Netherlands,EUR,ferry,no_service,,,,,,Waterbus / Fast Ferry RET tarifesinden ayrı işletilmektedir.
+G98,The Hague,Netherlands,EUR,bus,available,HTM,1,1,4.85,htm.nl,10 şehir içi otobüs + gece hatları; tramvayla HTM 2-uurskaart (€4.85) ve OVpay'de tam entegre.
+G98,The Hague,Netherlands,EUR,metro,no_service,,,,,,Bağımsız yeraltı metrosu yoktur; RandstadRail hafif raylı sistemi yeraltı tramvay tünelinden geçer.
+G98,The Hague,Netherlands,EUR,tram,available,HTM (Tram & RandstadRail),1,1,4.85,htm.nl,12 tramvay/RandstadRail hattı; HTM 2-uurskaart €4.85 veya OVpay €1.16 + €0.201/km.
+G98,The Hague,Netherlands,EUR,ferry,no_service,,,,,,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G99,Antwerp,Belgium,EUR,bus,available,De Lijn,1,1,3,delijn.be,Şehir içi ve bölgesel De Lijn otobüsleri; 60 dk içinde tramvayla tam aktarma.
+G99,Antwerp,Belgium,EUR,metro,no_service,,,,,,Tam bağımsız ağır metro yoktur; şehir merkezinde yeraltı premetro istasyonlarında tramvaylar çalışır.
+G99,Antwerp,Belgium,EUR,tram,available,De Lijn (Tram & Premetro),1,1,3,delijn.be,116.6 km tramvay ağı ve 12 aktif premetro istasyonu; €3.00 bilet geçerli.
+G99,Antwerp,Belgium,EUR,ferry,no_service,,,,,,Scheldt nehri üzerindeki DeWaterbus / Sint-Anna feribotu De Lijn bilet sisteminden ayrıdır.
+G100,Geneva,Switzerland,CHF,bus,available,TPG (Bus & Trolleybus),1,1,3,tpg.ch,6 troleybüs + 59 otobüs hattı; Zone 10 içinde 60 dk sınırsız aktarma.
+G100,Geneva,Switzerland,CHF,metro,no_service,,,,,,Yeraltı metrosu bulunmamaktadır; banliyö raylı ulaşımı Léman Express ile unireso'ya entegredir.
+G100,Geneva,Switzerland,CHF,tram,available,TPG,1,1,3,tpg.ch,"5 tramvay hattı (55.9 km, 135 durak); CHF 3.00 Tout Genève bileti geçerli."
+G100,Geneva,Switzerland,CHF,ferry,available,Mouettes genevoises (SMGN),1,1,3,tpg.ch,Cenevre Gölü Mouettes genevoises tekneleri unireso Zone 10 biletine tam entegredir.
+G101,Basel,Switzerland,CHF,bus,available,BVB & BLT,1,1,4.5,tnw.ch,BVB (13 hat) ve BLT otobüsleri; Zone 10 tek bilet CHF 4.50 ile tramvaylarla tam entegre.
+G101,Basel,Switzerland,CHF,metro,no_service,,,,,,Yeraltı metrosu bulunmamaktadır.
+G101,Basel,Switzerland,CHF,tram,available,BVB & BLT,1,1,4.5,bvb.ch,128.5 km ortak tramvay ağı (Almanya ve Fransa'ya sınır ötesi hatlar dahil).
+G101,Basel,Switzerland,CHF,ferry,no_service,,,,,,Ren üzerindeki geleneksel halatlı Rheinfähren tekneleri TNW bilet tarifesine dahil değildir.
+G102,Graz,Austria,EUR,bus,available,Holding Graz Linien,1,1,3.3,holding-graz.at,Şehir içi ve gece otobüsleri; Zone 101 Stundenkarte (€3.30) ile tam entegre.
+G102,Graz,Austria,EUR,metro,no_service,,,,,,Yeraltı metrosu bulunmamaktadır.
+G102,Graz,Austria,EUR,tram,available,Holding Graz Linien,1,1,3.3,holding-graz.at,61.8 km aktif tramvay ağı (Neutorlinie Kasım 2025 dahil); S-Bahn ve Schlossbergbahn dahil entegre.
+G102,Graz,Austria,EUR,ferry,no_service,,,,,,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G103,Luxembourg,Luxembourg,EUR,bus,available,AVL (Ville de Luxembourg) & RGTR,1,1,0,mobiliteit.lu,1 Mart 2020'den beri tüm ülke içi otobüsler (AVL/RGTR) bilet gerektirmeden ücretsizdir.
+G103,Luxembourg,Luxembourg,EUR,metro,no_service,,,,,,Yeraltı metrosu bulunmamaktadır.
+G103,Luxembourg,Luxembourg,EUR,tram,available,Luxtram,1,1,0,mobiliteit.lu,"16 km T1 hattı (24 durak, Findel Havalimanı dahil) tamamen ücretsizdir."
+G103,Luxembourg,Luxembourg,EUR,ferry,no_service,,,,,,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G104,Reykjavik,Iceland,ISK,bus,available,Strætó bs.,1,1,690,straeto.is,29 başkent otobüs hattı; 75 dk ücretsiz aktarma; otobüste nakit kabul edilmez.
+G104,Reykjavik,Iceland,ISK,metro,no_service,,,,,,Yeraltı metrosu bulunmamaktadır.
+G104,Reykjavik,Iceland,ISK,tram,no_service,,,,,,Şehir içi tramvay sistemi bulunmamaktadır (Borgarlínan BRT planlama aşamasındadır).
+G104,Reykjavik,Iceland,ISK,ferry,no_service,,,,,,Şehir içi günlük toplu taşıma vapur hattı bulunmamaktadır (Viðey yaz feribotu ayrı).
+G105,Valencia,Spain,EUR,bus,available,EMT València (ATMV),1,0,2,elperiodic.com,"EMT single ticket €2.00 (no direct transfer); SUMA 10 card enables integrated transfers (€5.40 for 10 rides = €0.54/ride through Dec 31, 2026)."
+G105,Valencia,Spain,EUR,metro,available,Metrovalencia (FGV / ATMV),1,1,,elperiodic.com,Bu türün ayrı ücreti doğrulanmadı.
+G105,Valencia,Spain,EUR,tram,available,"Metrovalencia Tram Lines 4, 6, 8, 10 (FGV / ATMV)",1,1,,elperiodic.com,Bu türün ayrı ücreti doğrulanmadı.
+G105,Valencia,Spain,EUR,ferry,no_service,,,,,,No regular urban public transit ferry service.
+G106,Seville,Spain,EUR,bus,available,TUSSAM,1,1,1.4,tussam.es,"Single ticket €1.40; Tarjeta Multiviaje €0.41 (no transfer) / €0.46 (60-min transfer) with 40% subsidy through Dec 31, 2026."
+G106,Seville,Spain,EUR,metro,available,Metro de Sevilla (Line 1),0,0,,ctas.es,Bu türün ayrı ücreti doğrulanmadı.
+G106,Seville,Spain,EUR,tram,available,TUSSAM Metrocentro (T1),1,1,1.4,tussam.es,TUSSAM T1 tram integrated with TUSSAM buses under identical single (€1.40) and Multiviaje fares.
+G106,Seville,Spain,EUR,ferry,no_service,,,,,,No urban public transit ferry service.
+G107,Bilbao,Spain,EUR,bus,available,Bilbobus (CTB),1,1,1.7,ctb.eus,"Occasional ticket €1.70 (from Feb 1, 2026); Barik Creditrans €0.44 with 40% subsidy through Dec 31, 2026 (base €0.73)."
+G107,Bilbao,Spain,EUR,metro,available,Metro Bilbao (CTB),1,1,,metrobilbao.eus,Bu türün ayrı ücreti doğrulanmadı.
+G107,Bilbao,Spain,EUR,tram,available,Euskotren Tranbia Bilbao (CTB),1,1,,ctb.eus,Bu türün ayrı ücreti doğrulanmadı.
+G107,Bilbao,Spain,EUR,ferry,no_service,,,,,,No municipal urban transit ferry within Bilbobus/Metro Bilbao core tariff.
+G110,Turin,Italy,EUR,bus,available,GTT,1,1,1.9,gtt.to.it,City 100 digital €1.90 (TO Move app / Tap&Go / BIP); paper chip-on-paper €2.00; unlimited bus/tram transfers for 100 min.
+G110,Turin,Italy,EUR,metro,available,GTT Metro Line 1,1,1,1.9,gtt.to.it,City 100 includes 1 metro ride within 100-min validity window.
+G110,Turin,Italy,EUR,tram,available,GTT Tram,1,1,1.9,gtt.to.it,88–90 km tram network fully integrated under City 100.
+G110,Turin,Italy,EUR,ferry,no_service,,,,,,No urban public transit ferry service.
+G111,Florence,Italy,EUR,bus,available,Autolinee Toscane,1,1,2,at-bus.it,"Urbano Capoluogo €2.00 (effective Aug 1, 2026); valid 90 min across buses, GEST trams, and designated urban rail stations."
+G111,Florence,Italy,EUR,metro,no_service,,,,,,No heavy underground metro system in Florence.
+G111,Florence,Italy,EUR,tram,available,GEST Tramvia (T1 & T2),1,1,2,gestramvia.it,"T1 and T2 tram lines fully integrated under €2.00 90-min Urbano Capoluogo ticket, including airport access on T2."
+G111,Florence,Italy,EUR,ferry,no_service,,,,,,No urban public transit ferry service.
+G112,Bologna,Italy,EUR,bus,available,TPER,1,1,2.3,tper.it,"Urban single ticket €2.30 (retail/app/Tap&Go; €2.50 onboard coin machine), valid 75 min with unlimited bus/trolleybus transfers."
+G112,Bologna,Italy,EUR,metro,no_service,,,,,,No metro system in Bologna (Marconi Express airport monorail operates on separate tariff).
+G112,Bologna,Italy,EUR,tram,no_service,TPER (Tram Linea Rossa under testing),,,,tper.it,New tramway (Red Line 16.5 km) in testing phase ahead of planned 2027 passenger launch; not yet in revenue service in Dec 2026.
+G112,Bologna,Italy,EUR,ferry,no_service,,,,,,No urban public transit ferry service.
+G113,Porto,Portugal,EUR,bus,available,STCP (Andante),1,1,1.4,stcp.pt,"Andante Z2 occasional ticket €1.40 valid 60 min across STCP buses, Metro do Porto, and CP urban trains within 2 zones."
+G113,Porto,Portugal,EUR,metro,available,Metro do Porto (Andante),1,1,1.4,andante.pt,"70 km light-rail metro network (6 lines, 85 stations); Z2 single €1.40."
+G113,Porto,Portugal,EUR,tram,available,STCP Carros Elétricos (Historic Trams),0,0,,stcp.pt,Historic heritage trams operate on separate tourist tariff outside standard Andante Z2 occasional tickets.
+G113,Porto,Portugal,EUR,ferry,no_service,,,,,,No urban public transit ferry under Andante integrated tariff.
+G114,Thessaloniki,Greece,EUR,bus,available,OASTH / OSETH,1,1,0.6,oseth.com.gr,Standard urban OASTH bus ticket €0.60 (reduced €0.30).
+G114,Thessaloniki,Greece,EUR,metro,available,Thessaloniki Metro (THEMA / Elliniko Metro),1,1,0.6,oseth.com.gr,"Automated metro (base line opened Nov 30, 2024; Kalamaria 4.78 km / 5-station extension opened Aug 27, 2026); single €0.60 (reduced €0.30)."
+G114,Thessaloniki,Greece,EUR,tram,no_service,,,,,,No tram service in Thessaloniki.
+G114,Thessaloniki,Greece,EUR,ferry,no_service,,,,,,No regular municipal transit ferry under OSETH tariff.
+G115,Kraków,Poland,PLN,bus,available,MPK Kraków / Mobilis (KMK),1,1,6,ztp.krakow.pl,"30-min / single-ride ticket 6.00 PLN (reduced 3.00 PLN); 15-min short ticket 4.00 PLN (effective March 2, 2026)."
+G115,Kraków,Poland,PLN,metro,no_service,,,,,,No heavy metro system in Kraków.
+G115,Kraków,Poland,PLN,tram,available,MPK Kraków (KMK),1,1,6,ztp.krakow.pl,~90 km tram network (~25 lines) integrated with KMK buses under identical fares.
+G115,Kraków,Poland,PLN,ferry,no_service,,,,,,No urban public transit ferry service.
+G116,Gdańsk,Poland,PLN,bus,available,ZTM Gdańsk (GAiT),1,0,,ztm.gda.pl,Bu türün ayrı ücreti doğrulanmadı.
+G116,Gdańsk,Poland,PLN,metro,no_service,,,,,,No heavy metro system in Gdańsk.
+G116,Gdańsk,Poland,PLN,tram,available,ZTM Gdańsk (GAiT),1,0,,ztm.gda.pl,Bu türün ayrı ücreti doğrulanmadı.
+G116,Gdańsk,Poland,PLN,ferry,no_service,,,,,,No year-round urban transit ferry under standard ZTM ticket.
+G117,Brno,Czechia,CZK,bus,available,DPMB (IDS JMK),1,1,25,dpmb.cz,Zones 100+101 60-min transfer ticket 25 CZK (reduced 12 CZK); <15-min contactless short hop 20 CZK.
+G117,Brno,Czechia,CZK,metro,no_service,,,,,,No metro system in Brno.
+G117,Brno,Czechia,CZK,tram,available,DPMB (IDS JMK),1,1,25,dpmb.cz,~71 km tram network (11–12 lines) integrated with buses and trolleybuses under 25 CZK 60-min ticket.
+G117,Brno,Czechia,CZK,ferry,no_service,,,,,,No regular urban commuter ferry under DPMB transit tariff.
+G118,Gothenburg,Sweden,SEK,bus,available,Västtrafik,1,1,38,vasttrafik.se,"Zone A single ticket 38 SEK (effective June 9, 2026), valid 90 min."
+G118,Gothenburg,Sweden,SEK,metro,no_service,,,,,,No heavy metro system in Gothenburg.
+G118,Gothenburg,Sweden,SEK,tram,available,Göteborgs Spårvägar (Västtrafik),1,1,38,vasttrafik.se,"~173 km tram track network (13 lines), largest in the Nordics; integrated under Zone A 38 SEK ticket."
+G118,Gothenburg,Sweden,SEK,ferry,available,Västtrafik / Styrsobolaget,1,1,38,vasttrafik.se,Göta River ferries and southern archipelago ferries integrated into Västtrafik Zone A (some inner river lines free).
+G119,Bergen,Norway,NOK,bus,available,Skyss (Keolis / Tide),1,1,51,skyss.no,"Zone A single adult ticket 51 NOK (effective Nov 1, 2026), valid 60 min."
+G119,Bergen,Norway,NOK,metro,no_service,,,,,,No heavy metro system in Bergen (light rail Bybanen coded under tram).
+G119,Bergen,Norway,NOK,tram,available,Bybanen (Skyss),1,1,51,skyss.no,"Bybanen light rail (27–28.4 km, 2 lines, 35 stops) integrated under Skyss Zone A 51 NOK ticket."
+G119,Bergen,Norway,NOK,ferry,available,Skyss Coastal Boats / Ferries,0,0,,skyss.no,Regional fjord ferries and passenger boats operate under separate Skyss boat zone tariffs.
+G120,Bucharest,Romania,RON,bus,available,STB (TPBI),1,1,3,stb.ro,"STB 90-min surface ticket 3.00 RON (valid across buses, trams, trolleybuses)."
+G120,Bucharest,Romania,RON,metro,available,Metrorex,0,0,,stb.ro,Bu türün ayrı ücreti doğrulanmadı.
+G120,Bucharest,Romania,RON,tram,available,STB (TPBI),1,1,3,stb.ro,>20 STB tram lines integrated with STB buses/trolleybuses under 3.00 RON 90-min surface fare.
+G120,Bucharest,Romania,RON,ferry,no_service,,,,,,No urban public transit ferry service.
+G121,Sofia,Bulgaria,EUR,bus,available,Stolichen Avtotransport (CGM),1,1,0.8,sofiatraffic.bg,"30 Plus ticket €0.80 (adopted EUR on Jan 1, 2026, rounded down from 1.60 BGN); 30-min transfers."
+G121,Sofia,Bulgaria,EUR,metro,available,Metropoliten Sofia (CGM),1,1,0.8,sofiatraffic.bg,"52 km metro (4 lines, ~50 stations); €0.80 single metro or 30 Plus contactless."
+G121,Sofia,Bulgaria,EUR,tram,available,Stolichen Elektrotransport (CGM),1,1,0.8,sofiatraffic.bg,~18 tram lines integrated under CGM €0.80 30 Plus ticket.
+G121,Sofia,Bulgaria,EUR,ferry,no_service,,,,,,No urban public transit ferry service.
+G122,Belgrade,Serbia,RSD,bus,available,GSP Beograd & Private Partners,1,1,0,beograd.rs,"Free (0 RSD) since Jan 1, 2025 for all residents and visitors; confirmed active in Dec 2026."
+G122,Belgrade,Serbia,RSD,metro,no_service,,,,,,Belgrade Metro under development; BG Voz suburban rail provides rapid urban rail link.
+G122,Belgrade,Serbia,RSD,tram,available,GSP Beograd,1,1,0,beograd.rs,"~45 km route tram network (1,000 mm gauge) free (0 RSD) since Jan 1, 2025."
+G122,Belgrade,Serbia,RSD,ferry,no_service,,,,,,No regular urban public transit ferry service.
+G123,Zagreb,Croatia,EUR,bus,available,ZET,1,1,0.53,zet.hr,Zone 1 30-min ticket €0.53 (kiosk/Moj ZET app; €0.80 from driver); 60-min €0.93; 90-min €1.33.
+G123,Zagreb,Croatia,EUR,metro,no_service,,,,,,No metro system in Zagreb.
+G123,Zagreb,Croatia,EUR,tram,available,ZET,1,1,0.53,zet.hr,116.3 km metre-gauge tram network (15 day + 4 night lines) integrated with ZET buses.
+G123,Zagreb,Croatia,EUR,ferry,no_service,,,,,,No urban public transit ferry service.
+G124,Bratislava,Slovakia,EUR,bus,available,DPB (IDS BK),1,1,1.09,idsbk.sk,"Zones 100+101 30-min electronic ticket €1.09 (paper €1.20; reduced €0.55 electronic / €0.60 paper) effective June 1, 2025."
+G124,Bratislava,Slovakia,EUR,metro,no_service,,,,,,No metro system in Bratislava.
+G124,Bratislava,Slovakia,EUR,tram,available,DPB (IDS BK),1,1,1.09,idsbk.sk,"42 km metre-gauge tram network integrated with buses, trolleybuses, and ZSSK suburban trains under IDS BK."
+G124,Bratislava,Slovakia,EUR,ferry,no_service,,,,,,No urban public transit ferry under IDS BK tariff.
+G125,Ljubljana,Slovenia,EUR,bus,available,LPP (Ljubljanski potniški promet),1,1,1.5,lpp.si,"Zone 1 single fare €1.50 (effective Oct 1, 2025; previously €1.30), valid 90 min with free bus transfers via Urbana or contactless bank card."
+G125,Ljubljana,Slovenia,EUR,metro,no_service,,,,,,No metro system in Ljubljana.
+G125,Ljubljana,Slovenia,EUR,tram,no_service,,,,,,No tram system in Ljubljana.
+G125,Ljubljana,Slovenia,EUR,ferry,no_service,,,,,,No urban public transit ferry service.
+G126,Tallinn,Estonia,EUR,bus,available,TLT (Tallinna Linnatransport),1,1,2,pilet.ee,"1-hour non-resident ticket €2.00 (effective May 1, 2023); free for registered Tallinn residents with personalized Ühiskaart."
+G126,Tallinn,Estonia,EUR,metro,no_service,,,,,,No metro system in Tallinn.
+G126,Tallinn,Estonia,EUR,tram,available,TLT (Tallinna Linnatransport),1,1,2,pilet.ee,"6 tram lines (T1–T6, ~45 km track, incl. Vanasadam harbour extension) integrated under €2.00 1-hour ticket."
+G126,Tallinn,Estonia,EUR,ferry,no_service,,,,,,Seasonal Aegna island ferry only; no regular year-round intra-urban commuter ferry under TLT €2.00 ticket.
+G128,Vilnius,Lithuania,EUR,bus,available,JUDU / VVT (buses & trolleybuses),1,1,1,judu.lt,"30-min e-ticket €1.00 (effective July 1, 2025); 60-min / contactless bank card €1.25; includes buses and trolleybuses."
+G128,Vilnius,Lithuania,EUR,metro,no_service,,,,,,No metro system in Vilnius.
+G128,Vilnius,Lithuania,EUR,tram,no_service,,,,,,No tram system in Vilnius (served by buses and trolleybuses).
+G128,Vilnius,Lithuania,EUR,ferry,no_service,,,,,,No urban public transit ferry service.
+G129,Philadelphia,United States,USD,bus,available,SEPTA,1,1,2.9,septa.org,SEPTA otobüs ağı; 2 saat içinde 2 ücretsiz aktarma.
+G129,Philadelphia,United States,USD,metro,available,SEPTA,1,1,2.9,septa.org,Market-Frankford ve Broad Street metro hatları.
+G129,Philadelphia,United States,USD,tram,available,SEPTA,1,1,2.9,septa.org,SEPTA Trolley hatları ve Norristown High Speed Line dahil.
+G129,Philadelphia,United States,USD,ferry,available,DRPA RiverLink Ferry,0,0,,riverlinkferry.com,"Mevsimsel Philadelphia–Camden feribotu; gidiş-dönüş $12.00, SEPTA ile entegre değil."
+G130,Atlanta,United States,USD,bus,available,MARTA,1,1,2.5,itsmarta.com,MARTA otobüs ağı; $2.50 ve 3 saat içinde 4 ücretsiz aktarma.
+G130,Atlanta,United States,USD,metro,available,MARTA,1,1,2.5,itsmarta.com,"MARTA ağır raylı metro sistemi (38 istasyon, havalimanı bağlantısı dahil)."
+G130,Atlanta,United States,USD,tram,available,Atlanta Streetcar,0,0,,itsmarta.com,Atlanta Streetcar ayrı ücretlidir.
+G130,Atlanta,United States,USD,ferry,no_service,,,,,itsmarta.com,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G131,Miami,United States,USD,bus,available,Miami-Dade Transit (DTPW),1,1,2.25,miamidade.gov,Metrobus ve South Dade TransitWay BRT dahil $2.25.
+G131,Miami,United States,USD,metro,available,Miami-Dade Transit (DTPW),1,1,2.25,miamidade.gov,Metrorail $2.25; şehir merkezi Metromover tamamen ücretsizdir.
+G131,Miami,United States,USD,tram,no_service,,,,,miamidade.gov,Cadde tramvayı yoktur (Metromover ücretsiz otomatik APM sistemidir).
+G131,Miami,United States,USD,ferry,no_service,,,,,miamidade.gov,Kamusal şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G132,Dallas,United States,USD,bus,available,DART,1,1,3,dart.org,DART yerel otobüs ve GoLink; $3.00 3 saatlik geçiş.
+G132,Dallas,United States,USD,metro,no_service,,,,,dart.org,Ağır yeraltı metrosu yoktur; kent içi raylı ulaşım DART Light Rail ağıyla sağlanır.
+G132,Dallas,United States,USD,tram,available,DART Light Rail & Dallas Streetcar,1,1,3,dart.org,DART Light Rail $3.00; Dallas Streetcar $1.00 (yerel DART biletleri geçerlidir).
+G132,Dallas,United States,USD,ferry,no_service,,,,,dart.org,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G133,Houston,United States,USD,bus,available,Houston METRO,1,1,1.25,ridemetro.org,Yerel otobüs ve METRORapid $1.25; RideMETRO/temassız ödemede 3 saat ücretsiz aktarma.
+G133,Houston,United States,USD,metro,no_service,,,,,ridemetro.org,Ağır yeraltı metrosu yoktur; METRORail cadde düzeyi hafif raylı sistemdir.
+G133,Houston,United States,USD,tram,available,Houston METRO (METRORail),1,1,1.25,ridemetro.org,"Red, Green ve Purple METRORail hatları $1.25."
+G133,Houston,United States,USD,ferry,no_service,,,,,ridemetro.org,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G134,Denver,United States,USD,bus,available,RTD Denver,1,1,2.75,rtd-denver.com,Tüm yerel ve bölgesel RTD otobüsleri tek $2.75 3 saatlik tarifeye indirildi (2024-01-01).
+G134,Denver,United States,USD,metro,no_service,,,,,rtd-denver.com,Ağır yeraltı metrosu yoktur; hafif raylı ve banliyö treni (A/B/G/N hatları) işletilir.
+G134,Denver,United States,USD,tram,available,RTD Light Rail,1,1,2.75,rtd-denver.com,6 hafif raylı hat; $2.75 3 saatlik geçiş ve MyRide/Tap-n-Ride tavanı geçerlidir.
+G134,Denver,United States,USD,ferry,no_service,,,,,rtd-denver.com,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G135,Minneapolis,United States,USD,bus,available,Metro Transit,1,1,2,metrotransit.org,Yerel otobüs ve METRO BRT hatları gün boyu sabit $2.00 (2.5 saat aktarma).
+G135,Minneapolis,United States,USD,metro,no_service,,,,,metrotransit.org,Ağır yeraltı metrosu yoktur; METRO Blue/Green hafif raylı hatları işletilir.
+G135,Minneapolis,United States,USD,tram,available,Metro Transit (METRO Light Rail),1,1,2,metrotransit.org,METRO Blue ve Green hafif raylı hatları $2.00.
+G135,Minneapolis,United States,USD,ferry,no_service,,,,,metrotransit.org,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G136,Portland,United States,USD,bus,available,TriMet,1,1,2.8,trimet.org,79 otobüs hattı; $2.80 ile 2.5 saat aktarma ve günlük $5.60 tavan.
+G136,Portland,United States,USD,metro,no_service,,,,,trimet.org,Ağır yeraltı metrosu yoktur; MAX hafif raylı ve WES banliyö treni işletilir.
+G136,Portland,United States,USD,tram,available,TriMet MAX & Portland Streetcar,1,1,2.8,trimet.org,MAX Light Rail 5 hat ($2.80); Portland Streetcar Hop/TriMet biletleriyle tam entegredir (streetcar-only $2.00).
+G136,Portland,United States,USD,ferry,no_service,,,,,trimet.org,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G137,Phoenix,United States,USD,bus,available,Valley Metro,1,0,2,valleymetro.org,"100+ yerel otobüs hattı; $2.00 biniş başı, günlük $4.00 tavan."
+G137,Phoenix,United States,USD,metro,no_service,,,,,valleymetro.org,Ağır yeraltı metrosu yoktur; Valley Metro Rail hafif raylı sistemdir.
+G137,Phoenix,United States,USD,tram,available,Valley Metro Rail & Tempe Streetcar,1,0,2,valleymetro.org,Valley Metro hafif raylı $2.00; Tempe Streetcar $1.00.
+G137,Phoenix,United States,USD,ferry,no_service,,,,,valleymetro.org,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G138,San Diego,United States,USD,bus,available,San Diego MTS,1,1,3,sdmts.com,97 MTS otobüs hattı; 1 Ekim 2026'da $3.00 (2 saat sınırsız aktarma).
+G138,San Diego,United States,USD,metro,no_service,,,,,sdmts.com,Ağır yeraltı metrosu yoktur; San Diego Trolley hafif raylı ağı işletilir.
+G138,San Diego,United States,USD,tram,available,San Diego Trolley (MTS),1,1,3,sdmts.com,"Blue, Orange, Green, Copper ve Silver Trolley hatları $3.00."
+G138,San Diego,United States,USD,ferry,available,Flagship Coronado Ferry,0,0,,flagshipsd.com,Downtown–Coronado feribotu ayrı ücretlidir ($9.00 tek yön; sabah işe gidiş seferleri ücretsiz); MTS ile entegre değil.
+G139,Austin,United States,USD,bus,available,CapMetro,1,0,1.25,capmetro.org,"Yerel otobüs, Rapid BRT ve Pickup $1.25 (günlük tavan $2.50)."
+G139,Austin,United States,USD,metro,no_service,,,,,capmetro.org,Ağır yeraltı metrosu yoktur; CapMetro Rail (Red Line) banliyö trenidir.
+G139,Austin,United States,USD,tram,no_service,,,,,capmetro.org,"Cadde tramvayı/hafif raylı hat yoktur (Red Line dizel hibrit banliyö trenidir, tek biniş $3.50)."
+G139,Austin,United States,USD,ferry,no_service,,,,,capmetro.org,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G140,Baltimore,United States,USD,bus,available,MDOT MTA,1,1,2,mta.maryland.gov,"CityLink, LocalLink ve Express BusLink; $2.00 ve CharmPass ile 120 dk aktarma."
+G140,Baltimore,United States,USD,metro,available,MDOT MTA (Metro SubwayLink),1,1,2,mta.maryland.gov,Metro SubwayLink (14 istasyon) $2.00.
+G140,Baltimore,United States,USD,tram,available,MDOT MTA (Light RailLink),1,1,2,mta.maryland.gov,"Light RailLink (33 istasyon, BWI Havalimanı dahil) $2.00."
+G140,Baltimore,United States,USD,ferry,no_service,,,,,mta.maryland.gov,MDOT MTA bünyesinde entegre şehir içi yolcu vapuru yoktur (Harbor Connector belediye ücretsiz teknesi sınırlıdır).
+G141,Pittsburgh,United States,USD,bus,available,Pittsburgh Regional Transit (PRT),1,1,2.75,rideprt.org,Otobüs ve özel otobüs yolları (East/West/South Busways) $2.75 (3 saat sınırsız aktarma).
+G141,Pittsburgh,United States,USD,metro,no_service,,,,,rideprt.org,Ağır yeraltı metrosu yoktur; The T hafif raylı ağı şehir merkezinde yeraltından geçer.
+G141,Pittsburgh,United States,USD,tram,available,PRT Light Rail (The T) & Inclines,1,1,2.75,rideprt.org,The T hafif raylı (First Ave–Allegheny arası Free Fare Zone ücretsiz) ve fünikülerler $2.75.
+G141,Pittsburgh,United States,USD,ferry,no_service,,,,,rideprt.org,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G142,Salt Lake City,United States,USD,bus,available,UTA,1,1,2.5,rideuta.com,89 otobüs ve BRT hattı; FAREPAY ile $2.50 ve günlük $5.00 tavan.
+G142,Salt Lake City,United States,USD,metro,no_service,,,,,rideuta.com,Ağır yeraltı metrosu yoktur; TRAX hafif raylı ve FrontRunner banliyö treni işletilir.
+G142,Salt Lake City,United States,USD,tram,available,UTA TRAX & S-Line,1,1,2.5,rideuta.com,TRAX Blue/Red/Green hatları ve S-Line tramvayı $2.50.
+G142,Salt Lake City,United States,USD,ferry,no_service,,,,,rideuta.com,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G143,Ottawa,Canada,CAD,bus,available,OC Transpo,1,1,4.1,octranspo.com,~170 otobüs hattı ve Transitway BRT; PRESTO/O-Payment CAD 4.10.
+G143,Ottawa,Canada,CAD,metro,no_service,,,,,octranspo.com,"Ağır metro yoktur; O-Train Line 1 elektrikli LRT, Line 2/4 dizel hafif raylıdır."
+G143,Ottawa,Canada,CAD,tram,available,OC Transpo (O-Train),1,1,4.1,octranspo.com,"O-Train Line 1, 2 ve 4 (Havalimanı bağlantısı dahil) CAD 4.10."
+G143,Ottawa,Canada,CAD,ferry,no_service,,,,,octranspo.com,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G144,Calgary,Canada,CAD,bus,available,Calgary Transit,1,1,4,calgarytransit.com,265 otobüs ve MAX BRT hattı; CAD 4.00 tek biniş (90 dk aktarma).
+G144,Calgary,Canada,CAD,metro,no_service,,,,,calgarytransit.com,Ağır metro yoktur; CTrain hafif raylı ağı hizmet verir.
+G144,Calgary,Canada,CAD,tram,available,Calgary Transit (CTrain),1,1,4,calgarytransit.com,Red ve Blue CTrain hafif raylı hatları CAD 4.00 (7 Ave şehir içi bölge ücretsiz).
+G144,Calgary,Canada,CAD,ferry,no_service,,,,,calgarytransit.com,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G145,Edmonton,Canada,CAD,bus,available,Edmonton Transit Service (ETS),1,1,3,edmonton.ca,183 otobüs hattı; Arc/temassız 90 dk CAD 3.00 (nakit CAD 3.75).
+G145,Edmonton,Canada,CAD,metro,no_service,,,,,edmonton.ca,Ağır metro yoktur; Edmonton LRT hafif raylı ağı hizmet verir.
+G145,Edmonton,Canada,CAD,tram,available,ETS (Edmonton LRT),1,1,3,edmonton.ca,"Capital, Metro ve Valley Line Southeast LRT hatları Arc ile CAD 3.00."
+G145,Edmonton,Canada,CAD,ferry,no_service,,,,,edmonton.ca,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G146,Winnipeg,Canada,CAD,bus,available,Winnipeg Transit,1,1,3.1,winnipeg.ca,"71 hat (29 Haziran 2025 Primary Transit Network ve BLUE BRT dahil); Peggo CAD 3.10, nakit CAD 3.45."
+G146,Winnipeg,Canada,CAD,metro,no_service,,,,,winnipeg.ca,Metro hattı bulunmamaktadır.
+G146,Winnipeg,Canada,CAD,tram,no_service,,,,,winnipeg.ca,Tramvay/hafif raylı hat bulunmamaktadır (BLUE BRT otobüs koridorudur).
+G146,Winnipeg,Canada,CAD,ferry,no_service,,,,,winnipeg.ca,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G147,Quebec City,Canada,CAD,bus,available,RTC (Réseau de transport de la Capitale),1,1,3.85,rtcquebec.ca,"~150-160 hat (Métrobus dahil); OPUS/Nomade CAD 3.85, nakit CAD 4.00."
+G147,Quebec City,Canada,CAD,metro,no_service,,,,,rtcquebec.ca,Metro hattı bulunmamaktadır.
+G147,Quebec City,Canada,CAD,tram,no_service,,,,,rtcquebec.ca,Tramvay henüz inşa/planlama aşamasındadır.
+G147,Quebec City,Canada,CAD,ferry,available,Société des traversiers du Québec (STQ),1,0,,traversiers.com,Bu türün ayrı ücreti doğrulanmadı.
+G148,Guadalajara,Mexico,MXN,bus,available,SITEUR / Mi Macro / Mi Transporte,1,1,11,siteur.gob.mx,Mi Macro Calzada/Periférico BRT ve Mi Transporte otobüsleri MXN 11.00.
+G148,Guadalajara,Mexico,MXN,metro,no_service,,,,,siteur.gob.mx,Ağır yeraltı metrosu yoktur; Mi Tren hafif raylı sistemdir (L3 yükseltilmiş/yeraltı kesimler içerir).
+G148,Guadalajara,Mexico,MXN,tram,available,SITEUR (Mi Tren L1–L4),1,1,11,siteur.gob.mx,"Mi Tren L1, L2, L3 ve L4 hatları MXN 11.00; hatlar arası aktarma ücretsiz."
+G148,Guadalajara,Mexico,MXN,ferry,no_service,,,,,siteur.gob.mx,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G149,Monterrey,Mexico,MXN,bus,available,Metrorrey Transmetro / Muevoleón,1,1,,metrorrey.mx,Bu türün ayrı ücreti doğrulanmadı.
+G149,Monterrey,Mexico,MXN,metro,available,Metrorrey,1,0,10.9,unotv.com,"Línea 1, 2 ve 3; Ocak 2025'te başlayan aylık +0.10 MXN kademeli artış tarifesi Aralık 2026'da MXN 10.90 (nakit kabul edilmez)."
+G149,Monterrey,Mexico,MXN,tram,no_service,,,,,metrorrey.mx,Tramvay hattı bulunmamaktadır.
+G149,Monterrey,Mexico,MXN,ferry,no_service,,,,,metrorrey.mx,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G150,Puebla,Mexico,MXN,bus,available,RUTA Puebla,1,1,8.5,intoleranciadiario.com,"RUTA BRT Líneas 1, 2 ve 3 MXN 7.50 (L4 Periférico MXN 20.00; konvansiyonel otobüs MXN 8.50)."
+G150,Puebla,Mexico,MXN,metro,no_service,,,,,intoleranciadiario.com,Metro hattı bulunmamaktadır.
+G150,Puebla,Mexico,MXN,tram,no_service,,,,,intoleranciadiario.com,Şehir içi tramvay hattı bulunmamaktadır.
+G150,Puebla,Mexico,MXN,ferry,no_service,,,,,intoleranciadiario.com,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G151,Querétaro,Mexico,MXN,bus,available,Qrobús (AMEQ),1,1,11,queretaro.quadratin.com.mx,"Aktarma 5,50 MXN."
+G151,Querétaro,Mexico,MXN,metro,no_service,,,,,tvazteca.com,Metro hattı bulunmamaktadır.
+G151,Querétaro,Mexico,MXN,tram,no_service,,,,,tvazteca.com,Tramvay/hafif raylı hat bulunmamaktadır.
+G151,Querétaro,Mexico,MXN,ferry,no_service,,,,,tvazteca.com,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G152,Belo Horizonte,Brazil,BRL,bus,available,SUMOB / PBH (MOVE & Convencional),1,1,6.25,prefeitura.pbh.gov.br,"Ana hatlar (diametrais, radiais, troncais) BRL 6.25; ring/besleyici hatlar BRL 6.00."
+G152,Belo Horizonte,Brazil,BRL,metro,available,Metrô BH,1,1,,metrobh.com.br,Bu türün ayrı ücreti doğrulanmadı.
+G152,Belo Horizonte,Brazil,BRL,tram,no_service,,,,,prefeitura.pbh.gov.br,Şehir içi tramvay hattı bulunmamaktadır.
+G152,Belo Horizonte,Brazil,BRL,ferry,no_service,,,,,prefeitura.pbh.gov.br,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G153,Curitiba,Brazil,BRL,bus,available,URBS (RIT),1,1,6,curitiba.pr.gov.br,"BRT canaleta hatları, estações-tubo ve besleyici hatlar BRL 6.00; temassız banka kartı BRL 6.13."
+G153,Curitiba,Brazil,BRL,metro,no_service,,,,,urbs.curitiba.pr.gov.br,Metro hattı bulunmamaktadır.
+G153,Curitiba,Brazil,BRL,tram,no_service,,,,,urbs.curitiba.pr.gov.br,Şehir içi tramvay hattı bulunmamaktadır.
+G153,Curitiba,Brazil,BRL,ferry,no_service,,,,,urbs.curitiba.pr.gov.br,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G154,Porto Alegre,Brazil,BRL,bus,available,EPTC / Carris / Consórcios,1,1,5.3,prefeitura.poa.br,Decreto nº 23.669/2026 ile BRL 5.30; Lotação özel hatlar BRL 9.00.
+G154,Porto Alegre,Brazil,BRL,metro,available,Trensurb,1,1,,gov.br,Bu türün ayrı ücreti doğrulanmadı.
+G154,Porto Alegre,Brazil,BRL,tram,no_service,,,,,prefeitura.poa.br,Şehir içi tramvay hattı bulunmamaktadır.
+G154,Porto Alegre,Brazil,BRL,ferry,available,CatSul (Catamarã),0,0,,catsul.com.br,Guaíba Gölü üzerinde Porto Alegre–Guaíba katamaran vapur seferleri işletilir.
+G155,Salvador,Brazil,BRL,bus,available,SEMOB / Integra / BRT,1,1,5.9,salvador.ba.gov.br,"Belediye otobüsleri, BRT ve STEC minibüsleri BRL 5.90."
+G155,Salvador,Brazil,BRL,metro,available,CCR Metrô Bahia,1,1,,salvadorcard.com.br,Bu türün ayrı ücreti doğrulanmadı.
+G155,Salvador,Brazil,BRL,tram,no_service,,,,,salvador.ba.gov.br,Aktif şehir içi tramvay hattı bulunmamaktadır (VLT projesi inşa/planlama aşamasında).
+G155,Salvador,Brazil,BRL,ferry,available,Ferry-Boat / Lanchas (Bahia),0,0,,salvador.ba.gov.br,"Todos os Santos Körfezi feribot ve lancha hatları mevcuttur, SalvadorCard ile entegre değildir."
+G156,Brasília,Brazil,BRL,bus,available,SEMOB-DF / TCB / Concessionárias,1,1,5.5,agenciabrasilia.df.gov.br,Kısa ring U-1/U-3 BRL 2.70; kısa bağlantılar U-2/M-1/M-3 BRL 3.80; uzun/entegre M-2 BRL 5.50.
+G156,Brasília,Brazil,BRL,metro,available,Metrô-DF,1,1,5.5,metro.df.gov.br,Metrô-DF tek biniş BRL 5.50; Bilhete Único ile otobüslerle entegre.
+G156,Brasília,Brazil,BRL,tram,no_service,,,,,agenciabrasilia.df.gov.br,Aktif şehir içi tramvay hattı bulunmamaktadır.
+G156,Brasília,Brazil,BRL,ferry,no_service,,,,,agenciabrasilia.df.gov.br,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G157,Recife,Brazil,BRL,bus,available,Grande Recife Consórcio (CTM),1,1,4.5,diariodepernambuco.com.br,Bilhete Único BRL 4.50; Anel G BRL 3.00; seçili opsiyonel/özel hatlar BRL 5.80–8.70.
+G157,Recife,Brazil,BRL,metro,available,CBTU Metrorec,1,1,,gov.br,Bu türün ayrı ücreti doğrulanmadı.
+G157,Recife,Brazil,BRL,tram,no_service,,,,,gov.br,Şehir içi cadde tramvayı yoktur (CBTU Metrorec VLT hattı raylı sistem içinde BRL 4.25 ile işletilir).
+G157,Recife,Brazil,BRL,ferry,no_service,,,,,diariodepernambuco.com.br,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G158,Córdoba,Argentina,ARS,bus,available,TAMSE / Coniferal / Municipal,1,1,2150,cordoba.gob.ar,"Şehir içi otobüs ve TAMSE troleybüs hatlarında SUBE genel tarifesi ARS 2,150."
+G158,Córdoba,Argentina,ARS,metro,no_service,,,,,cordoba.gob.ar,Metro hattı bulunmamaktadır.
+G158,Córdoba,Argentina,ARS,tram,no_service,,,,,cordoba.gob.ar,Şehir içi tramvay yoktur (troleybüsler lastik tekerlekli elektrikli otobüs sistemidir).
+G158,Córdoba,Argentina,ARS,ferry,no_service,,,,,cordoba.gob.ar,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G159,Rosario,Argentina,ARS,bus,available,Movi / Rosario Bus (EMR),1,1,2150,rosario.gob.ar,"Tüm TUP otobüs ve troleybüs hatları (Línea K dahil) ARS 2,150."
+G159,Rosario,Argentina,ARS,metro,no_service,,,,,rosario.gob.ar,Metro hattı bulunmamaktadır.
+G159,Rosario,Argentina,ARS,tram,no_service,,,,,rosario.gob.ar,Şehir içi tramvay bulunmamaktadır (troleybüsler lastik tekerlekli elektrikli hatlardır).
+G159,Rosario,Argentina,ARS,ferry,no_service,,,,,rosario.gob.ar,Şehir içi düzenli toplu taşıma vapur hattı bulunmamaktadır.
+G160,Valparaíso,Chile,CLP,bus,available,TMV / Trolebuses Valparaíso,1,1,,efe.cl,Bu türün ayrı ücreti doğrulanmadı.
+G160,Valparaíso,Chile,CLP,metro,available,EFE Valparaíso (Tren Limache–Puerto),1,1,610,trenurbanovalparaiso.cl,"Bölgesel metro/banliyö treni: 1 bölge yoğun saat CLP 610 (yoğun dışı 510), 2 bölge 1,030/930, 3 bölge 1,390/1,290."
+G160,Valparaíso,Chile,CLP,tram,no_service,,,,,efe.cl,Tramvay yoktur; tarihi füniküler asansörler (Ascensores) yerel CLP 200–300 tarifesiyle çalışır.
+G160,Valparaíso,Chile,CLP,ferry,no_service,,,,,efe.cl,Şehir içi düzenli toplu taşıma vapur hattı bulunmamaktadır.
+G161,Cali,Colombia,COP,bus,available,Metro Cali (MIO),1,1,3500,metrocali.gov.co,"MIO BRT ana hatları, pretroncales, besleyiciler ve MIO Cable teleferiği tekil COP 3,500."
+G161,Cali,Colombia,COP,metro,no_service,,,,,metrocali.gov.co,Metro hattı bulunmamaktadır.
+G161,Cali,Colombia,COP,tram,no_service,,,,,metrocali.gov.co,Şehir içi tramvay hattı bulunmamaktadır.
+G161,Cali,Colombia,COP,ferry,no_service,,,,,metrocali.gov.co,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G162,Barranquilla,Colombia,COP,bus,available,Transmetro / TPC (AMB),1,1,3700,ambq.gov.co,"Transmetro BRT ve geleneksel TPC otobüslerinde Pazartesi–Cumartesi COP 3,700; Pazar ve tatil COP 3,800."
+G162,Barranquilla,Colombia,COP,metro,no_service,,,,,ambq.gov.co,Metro hattı bulunmamaktadır.
+G162,Barranquilla,Colombia,COP,tram,no_service,,,,,ambq.gov.co,Şehir içi tramvay hattı bulunmamaktadır.
+G162,Barranquilla,Colombia,COP,ferry,no_service,,,,,ambq.gov.co,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G163,Arequipa,Peru,PEN,bus,available,SIT Arequipa (MPA),0,0,1,elbuho.pe,Ağustos 2026'da belediye yükümlülüklerini yerine getirmeyen ana konsorsiyumlarda S/ 1.00'a dönüş kararı alındı; işletmeciler S/ 1.50 talep etmektedir.
+G163,Arequipa,Peru,PEN,metro,no_service,,,,,muniarequipa.gob.pe,Metro hattı bulunmamaktadır.
+G163,Arequipa,Peru,PEN,tram,no_service,,,,,muniarequipa.gob.pe,Şehir içi tramvay hattı bulunmamaktadır.
+G163,Arequipa,Peru,PEN,ferry,no_service,,,,,muniarequipa.gob.pe,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G164,Montevideo,Uruguay,UYU,bus,available,Intendencia de Montevideo (STM / CUTCSA / Coetc / Ucot / Raincoop),1,1,52,montevideo.com.uy,Tarjeta STM ile 1 saatlik bilet UYU 52 (nakit UYU 64); 2 saatlik bilet UYU 78 (nakit UYU 97).
+G164,Montevideo,Uruguay,UYU,metro,no_service,,,,,montevideo.gub.uy,Metro hattı bulunmamaktadır.
+G164,Montevideo,Uruguay,UYU,tram,no_service,,,,,montevideo.gub.uy,Şehir içi tramvay hattı bulunmamaktadır.
+G164,Montevideo,Uruguay,UYU,ferry,no_service,,,,,montevideo.gub.uy,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G165,Quito,Ecuador,USD,bus,available,EPMTPQ (Trolebús & Ecovía),1,1,,quitoinforma.gob.ec,Bu türün ayrı ücreti doğrulanmadı.
+G165,Quito,Ecuador,USD,metro,available,Metro de Quito,1,1,0.45,quitoinforma.gob.ec,Quitumbe–El Labrador Hat 1 genel tarife USD 0.45; Cuenta Ciudad (SIR) üzerinden ödeme.
+G165,Quito,Ecuador,USD,tram,no_service,,,,,quitoinforma.gob.ec,Şehir içi tramvay hattı bulunmamaktadır.
+G165,Quito,Ecuador,USD,ferry,no_service,,,,,quitoinforma.gob.ec,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G166,Guayaquil,Ecuador,USD,bus,available,ATM / Metrovía,1,1,0.45,guayaquil.gob.ec,Metrovía BRT genel tarifesi USD 0.45; sosyal destek programı kapsamındaki La Guayaca kartıyla USD 0.30.
+G166,Guayaquil,Ecuador,USD,metro,no_service,,,,,guayaquil.gob.ec,Metro hattı bulunmamaktadır (Aerovía teleferiği Durán bağlantısı USD 0.76).
+G166,Guayaquil,Ecuador,USD,tram,no_service,,,,,guayaquil.gob.ec,Şehir içi tramvay hattı bulunmamaktadır.
+G166,Guayaquil,Ecuador,USD,ferry,no_service,,,,,guayaquil.gob.ec,Şehir içi düzenli toplu taşıma vapur hattı bulunmamaktadır.
+G167,San José,Costa Rica,CRC,bus,available,ARESEP / CTP Concessionaires,0,0,330,nacion.com,"Kısa merkez hatlar CRC 330–360; ana kentsel koridorlar (örn. San Pedro–UCR) CRC 490; uzun GAM hatları CRC 650–1,110+."
+G167,San José,Costa Rica,CRC,metro,no_service,,,,,incofer.go.cr,Ağır metro hattı yoktur.
+G167,San José,Costa Rica,CRC,tram,available,INCOFER (Tren Interurbano),0,0,,incofer.go.cr,Bu türün ayrı ücreti doğrulanmadı.
+G167,San José,Costa Rica,CRC,ferry,no_service,,,,,aresep.go.cr,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G168,Santo Domingo,Dominican Republic,DOP,bus,available,OMSA / Corredores (INTRANT),1,1,,opret.gob.do,Bu türün ayrı ücreti doğrulanmadı.
+G168,Santo Domingo,Dominican Republic,DOP,metro,available,OPRET (Metro de Santo Domingo),1,1,20,opret.gob.do,Tekil Metro/Teleférico binişi şarjlı kartla DOP 20.00 (karton tek biniş DOP 35.00 = 20+15 karton).
+G168,Santo Domingo,Dominican Republic,DOP,tram,no_service,,,,,opret.gob.do,Şehir içi tramvay hattı bulunmamaktadır.
+G168,Santo Domingo,Dominican Republic,DOP,ferry,no_service,,,,,opret.gob.do,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G169,La Paz,Bolivia,BOB,bus,available,GAMLP (La Paz Bus: PumaKatari & ChikiTiti),1,1,2.5,vision360.bo,Tarjeta Inteligente ile BOB 3.00 (nakit BOB 3.50); gece tarifesi BOB 4.00/4.50.
+G169,La Paz,Bolivia,BOB,metro,no_service,,,,,miteleferico.bo,Yeraltı metrosu yoktur; şehir içi kentsel teleferik ağı Mi Teleférico ilk hat BOB 3.00 (+BOB 2.00 aktarma) ile omurga görevi görür.
+G169,La Paz,Bolivia,BOB,tram,no_service,,,,,vision360.bo,Şehir içi tramvay hattı bulunmamaktadır.
+G169,La Paz,Bolivia,BOB,ferry,no_service,,,,,vision360.bo,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G170,Asunción,Paraguay,PYG,bus,available,VMT / MOPC (Private concessionaires),1,0,2300,ratioparaguay.com.py,"Konvansiyonel hatlar PYG 2,300; klimalı Diferencial hatlar PYG 3,400 (teknik maliyet devlet sübvansiyonuyla karşılanır)."
+G170,Asunción,Paraguay,PYG,metro,no_service,,,,,mopc.gov.py,Metro hattı bulunmamaktadır.
+G170,Asunción,Paraguay,PYG,tram,no_service,,,,,mopc.gov.py,Şehir içi tramvay hattı bulunmamaktadır.
+G170,Asunción,Paraguay,PYG,ferry,no_service,,,,,mopc.gov.py,Şehir içi düzenli toplu taşıma vapur hattı bulunmamaktadır.
+G171,Guatemala City,Guatemala,GTQ,bus,available,MuniGuate (Transmetro & TuBus),1,0,1,ojoconmipisto.com,"Transmetro sürekli duraklı hatlar GTQ 1.00, ekspres GTQ 2.00; TuBus GTQ 5.00 (2026 yeni hatlar GTQ 7.50)."
+G171,Guatemala City,Guatemala,GTQ,metro,no_service,,,,,muniguate.com,Metro hattı bulunmamaktadır.
+G171,Guatemala City,Guatemala,GTQ,tram,no_service,,,,,muniguate.com,Şehir içi tramvay hattı bulunmamaktadır.
+G171,Guatemala City,Guatemala,GTQ,ferry,no_service,,,,,muniguate.com,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G172,Fortaleza,Brazil,BRL,bus,available,ETUFOR / Sindiônibus,1,1,5.4,opovo.com.br,Belediye ve tamamlayıcı otobüsler BRL 5.40; Hora Social BRL 4.80; Bilhete Único ile 2 saat aktarma.
+G172,Fortaleza,Brazil,BRL,metro,available,Metrofor (Linha Sul & Oeste),0,0,,opovo.com.br,Bu türün ayrı ücreti doğrulanmadı.
+G172,Fortaleza,Brazil,BRL,tram,available,Metrofor (VLT Nordeste),0,0,,opovo.com.br,Bu türün ayrı ücreti doğrulanmadı.
+G172,Fortaleza,Brazil,BRL,ferry,no_service,,,,,opovo.com.br,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G173,Manaus,Brazil,BRL,bus,available,IMMU / Sinetram,1,1,5,manaus.am.gov.br,"2026-03-01 itibarıyla nakit, PassaFácil Comum ve Vale-Transporte tekil BRL 5.00; CadÚnico Tarifa Social BRL 4.50."
+G173,Manaus,Brazil,BRL,metro,no_service,,,,,manaus.am.gov.br,Metro hattı bulunmamaktadır.
+G173,Manaus,Brazil,BRL,tram,no_service,,,,,manaus.am.gov.br,Şehir içi tramvay hattı bulunmamaktadır.
+G173,Manaus,Brazil,BRL,ferry,no_service,,,,,manaus.am.gov.br,Belediye entegre şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G174,Mérida,Mexico,MXN,bus,available,ATY (Va y Ven & Ie-Tram),1,1,12,transporteyucatan.org.mx,"Şehir içi, Periférico ve standart Ie-Tram elektrikli otobüsleri MXN 12.00; havalimanı rotası MXN 45.00."
+G174,Mérida,Mexico,MXN,metro,no_service,,,,,transporteyucatan.org.mx,Metro hattı bulunmamaktadır.
+G174,Mérida,Mexico,MXN,tram,no_service,,,,,transporteyucatan.org.mx,Raylı cadde tramvayı yoktur (Ie-Tram lastik tekerlekli tam elektrikli BRT/otobüstür).
+G174,Mérida,Mexico,MXN,ferry,no_service,,,,,transporteyucatan.org.mx,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
+G175,Nagoya,Japan,JPY,bus,available,Nagoya City Transportation Bureau,1,0,210,kotsu.city.nagoya.jp,Şehir otobüslerinde yetişkin sabit ücreti ¥210 (çocuk yarı fiyat).
+G175,Nagoya,Japan,JPY,metro,available,Nagoya Municipal Subway,1,0,210,kotsu.city.nagoya.jp,"6 hat, 87 istasyon; mesafeye göre ¥210–¥340."
+G175,Nagoya,Japan,JPY,tram,no_service,None,,,,kotsu.city.nagoya.jp,Tarihi belediye tramvayı 1974'te kapatılmıştır.
+G175,Nagoya,Japan,JPY,ferry,available,Cruise Nagoya (Port of Nagoya),0,0,,nagoya-info.jp,Bu türün ayrı ücreti doğrulanmadı.
+G176,Sapporo,Japan,JPY,bus,available,Hokkaido Chuo Bus / JR Hokkaido Bus / Jotetsu,0,0,,city.sapporo.jp,"Özel/bölgesel operatörler; mesafe ve bölge tarifeli, SAPICA/IC kart geçerli."
+G176,Sapporo,Japan,JPY,metro,available,Sapporo Municipal Subway,1,0,210,city.sapporo.jp,"3 lastik tekerlekli hat (48.0 km, 49 istasyon); ¥210–¥380."
+G176,Sapporo,Japan,JPY,tram,available,Sapporo Streetcar (Shiden),1,0,,city.sapporo.jp,Bu türün ayrı ücreti doğrulanmadı.
+G176,Sapporo,Japan,JPY,ferry,no_service,None,,,,city.sapporo.jp,Kara içi şehir; belediye içi yolcu feribot ağı yok.
+G177,Fukuoka,Japan,JPY,bus,available,Nishitetsu Bus,0,0,,subway.city.fukuoka.lg.jp,Fukuoka Belediyesi otobüs işletmez; yüzey otobüs ağını özel Nishitetsu Bus işletir.
+G177,Fukuoka,Japan,JPY,metro,available,Fukuoka City Subway,1,0,210,subway.city.fukuoka.lg.jp,"3 hat (Airport, Hakozaki, Nanakuma), 31.4 km, 36 istasyon; ¥210–¥380."
+G177,Fukuoka,Japan,JPY,tram,no_service,None,,,,subway.city.fukuoka.lg.jp,Aktif cadde tramvayı bulunmuyor.
+G177,Fukuoka,Japan,JPY,ferry,available,Fukuoka City Municipal Ferry,0,0,,subway.city.fukuoka.lg.jp,Bu türün ayrı ücreti doğrulanmadı.
+G178,Kyoto,Japan,JPY,bus,available,Kyoto Municipal Transportation Bureau,1,0,230,city.kyoto.lg.jp,Merkez sabit bölgede tek biniş ¥230 (çocuk ¥120); dış hatlarda mesafeye bağlı.
+G178,Kyoto,Japan,JPY,metro,available,Kyoto Municipal Subway,1,0,,city.kyoto.lg.jp,Bu türün ayrı ücreti doğrulanmadı.
+G178,Kyoto,Japan,JPY,tram,available,Keifuku Electric Railroad (Randen),0,0,,city.kyoto.lg.jp,Bu türün ayrı ücreti doğrulanmadı.
+G178,Kyoto,Japan,JPY,ferry,no_service,None,,,,city.kyoto.lg.jp,Düzenli kentsel toplu taşıma feribot ağı yok.
+G179,Busan,South Korea,KRW,bus,available,Busan City Bus Operators,1,1,,humetro.busan.kr,Bu türün ayrı ücreti doğrulanmadı.
+G179,Busan,South Korea,KRW,metro,available,Busan Transportation Corporation (Humetro),1,1,1600,busan.newsinfo.kr,"1–4. hatlar (116.5 km, 114 istasyon); 1. bölge ₩1,600, 2. bölge (>10 km) ₩1,800."
+G179,Busan,South Korea,KRW,tram,no_service,None,,,,humetro.busan.kr,Aktif cadde tramvayı bulunmuyor.
+G179,Busan,South Korea,KRW,ferry,no_service,None,,,,humetro.busan.kr,Belediye entegre şehir içi yolcu feribot ağı yok (uzun mesafe adalar/uluslararası feribotlar ayrı).
+G180,Incheon,South Korea,KRW,bus,available,Incheon City Bus,1,1,,hankyung.com,Bu türün ayrı ücreti doğrulanmadı.
+G180,Incheon,South Korea,KRW,metro,available,Incheon Transit Corporation (ICTR),1,1,1550,hankyung.com,"Incheon 1–2. hatlar + Seul 7. hat Incheon kesimi (~73.7 km, 65 istasyon); 0–10 km ₩1,550."
+G180,Incheon,South Korea,KRW,tram,no_service,None,,,,hankyung.com,Aktif cadde tramvayı yok.
+G180,Incheon,South Korea,KRW,ferry,no_service,None,,,,hankyung.com,Belediye entegre şehir içi yolcu feribot ağı yok (adalar arası ticari hatlar ayrı).
+G181,Kaohsiung,Taiwan,TWD,bus,available,Kaohsiung Transportation Bureau,1,0,,krtc.com.tw,Bu türün ayrı ücreti doğrulanmadı.
+G181,Kaohsiung,Taiwan,TWD,metro,available,KRTC (Kaohsiung MRT),1,0,20,todolist-taiwan.com,"Kırmızı ve Turuncu hatlar (42.7 km, 38 istasyon); mesafeye göre NT$20–NT$60."
+G181,Kaohsiung,Taiwan,TWD,tram,available,Kaohsiung Circular LRT,1,0,20,krtc.com.tw,"22.1 km, 38 istasyonlu çember hafif raylı; ilk 5 km NT$20 (maks. NT$35), e-kart/QR %15 indirimli."
+G181,Kaohsiung,Taiwan,TWD,ferry,available,Kaohsiung City Ferry (Gushan–Cijin),1,0,,krtc.com.tw,Bu türün ayrı ücreti doğrulanmadı.
+G182,Taichung,Taiwan,TWD,bus,available,Taichung City Transportation Bureau,1,0,20,tmrt.com.tw,"Standart nakit taban NT$20; kayıtlı Taichung sakinleri/APRC sahipleri için Double Ten politikası ilk 10 km ücretsiz, sonrası maks. NT$10."
+G182,Taichung,Taiwan,TWD,metro,available,Taichung MRT (TMRT),1,0,20,tmrt.com.tw,"Yeşil Hat (16.71 km, 18 istasyon); 0–5 km NT$20, her ilave 2 km +NT$5, maks. NT$50."
+G182,Taichung,Taiwan,TWD,tram,no_service,None,,,,tmrt.com.tw,Tramvay sistemi bulunmuyor.
+G182,Taichung,Taiwan,TWD,ferry,no_service,None,,,,tmrt.com.tw,Kentsel yolcu feribot hattı bulunmuyor.
+G183,Guangzhou,China,CNY,bus,available,Guangzhou Public Transport Group / BRT,1,0,2,gzmtr.com,"Standart şehir içi otobüs ve BRT ağı, YangChengTong ve QR ile entegre."
+G183,Guangzhou,China,CNY,metro,available,Guangzhou Metro Group,1,0,2,cs.gzmtr.com,"19 hat, 779.9 km, 397–399 istasyon; mesafeye göre ¥2–¥20 (APM hattı sabit ¥2)."
+G183,Guangzhou,China,CNY,tram,available,Haizhu Tram (THP1),0,0,2,gzmtr.com,Haizhu nehir kıyısı tramvay hattı ¥2 sabit ücret.
+G183,Guangzhou,China,CNY,ferry,available,Guangzhou Water Bus (Pearl River),1,0,2,gzmtr.com,İnci Nehri kamu feribot/su otobüsü hatları YangChengTong kabul eder.
+G184,Shenzhen,China,CNY,bus,available,Shenzhen Bus Group,1,1,2,sz.gov.cn,Tam elektrikli otobüs filosu; ShenzhenTong ile metro-otobüs aktarma indirimi ve %35'e varan otobüs indirimi.
+G184,Shenzhen,China,CNY,metro,available,Shenzhen Metro (SZMC),1,1,2,sz.gov.cn,"18 hat (~634–642 km, >420 istasyon); standart vagon 0–4 km ¥2, 11. hat Business Class 3× ücret."
+G184,Shenzhen,China,CNY,tram,available,Longhua Tram,1,0,2,sz.gov.cn,Longhua tramvay hattı Shenzhen metro operasyonuyla entegre.
+G184,Shenzhen,China,CNY,ferry,no_service,None,,,,sz.gov.cn,Kentsel günlük toplu taşıma feribot ağı yok (Shekou–HK/Makao hızlı deniz hatları ticari).
+G185,Chengdu,China,CNY,bus,available,Chengdu Public Transport Group,1,0,2,news.qq.com,Şehir içi otobüs ağı TianfuTong ve mobil QR ile entegre.
+G185,Chengdu,China,CNY,metro,available,Chengdu Rail Transit Group,1,0,2,news.qq.com,"17 metro hattı (721.3 km, 449 istasyon); mesafeye göre ¥2–¥10."
+G185,Chengdu,China,CNY,tram,available,Chengdu Tram Line T2,1,0,2,news.qq.com,Pidu bölgesinde 39.3 km ve 36 duraklı T2 tramvay hattı.
+G185,Chengdu,China,CNY,ferry,no_service,None,,,,news.qq.com,Kentsel yolcu feribot hattı bulunmuyor.
+G186,Hangzhou,China,CNY,bus,available,Hangzhou Public Transport,1,0,2,hzmetro.com,"Standart klimalı şehir otobüsleri sabit ¥2 (klimasız ¥1–¥2, turistik hatlar ¥2–¥5)."
+G186,Hangzhou,China,CNY,metro,available,Hangzhou Metro Group,1,0,2,hznews.hangzhou.com.cn,"12–13 hat (~516 km, ~262–270 istasyon); 0–4 km ¥2 taban mesafe tarifesi."
+G186,Hangzhou,China,CNY,tram,no_service,None,,,,hzmetro.com,Kentsel tramvay hattı bulunmuyor.
+G186,Hangzhou,China,CNY,ferry,no_service,None,,,,hzmetro.com,Entegre toplu taşıma feribotu bulunmuyor (West Lake/Büyük Kanal tekneleri turistik).
+G187,Wuhan,China,CNY,bus,available,Wuhan Public Transport,1,0,2,wuhan.gov.cn,Klimalı şehir içi otobüslerde sabit ¥2 (Wuhantong %20 indirimle ¥1.60).
+G187,Wuhan,China,CNY,metro,available,Wuhan Metro Group,1,0,2,wuhan.gov.cn,"~581 km, 351 istasyon (Ekim 2026'da 59.9 km'lik sürücüsüz 12. çember hattı dahil); 0–4 km ¥2."
+G187,Wuhan,China,CNY,tram,available,Chedu Auto-city Tram & Optics Valley Tram,0,0,2,wuhan.gov.cn,"Hanyang (T1, 16.8 km, 22 durak) ve Optics Valley (~36+ km) tramvay ağları."
+G187,Wuhan,China,CNY,ferry,available,Wuhan Ferry (Yangtze & Han Rivers),1,0,2,wuhan.gov.cn,10+ nehir geçiş hattı; standart feribot ¥2.00 (Wuhantong ¥1.80).
+G189,Chennai,India,INR,bus,available,MTC (Metropolitan Transport Corporation),0,0,,chennaimetrorail.org,Bu türün ayrı ücreti doğrulanmadı.
+G189,Chennai,India,INR,metro,available,CMRL (Chennai Metro Rail),1,0,10,chennaimetrorail.org,"54.15 km, 41 istasyon; 0–2 km ₹10, maks. ₹50 (NCMC/QR %20 indirim)."
+G189,Chennai,India,INR,tram,no_service,None,,,,chennaimetrorail.org,Tramvay bulunmuyor (MRTS banliyö treni ayrı işletilir).
+G189,Chennai,India,INR,ferry,no_service,None,,,,chennaimetrorail.org,Kentsel yolcu feribot hattı bulunmuyor.
+G190,Hyderabad,India,INR,bus,available,TGSRTC,0,0,,news24online.com,TGSRTC şehir otobüsleri aşama tarifeli; Mahalakshmi şemasıyla kadınlara sıradan/ekspres otobüsler ücretsiz; ortak günlük/aylık metro+otobüs kartı mevcut.
+G190,Hyderabad,India,INR,metro,available,L&T Metro Rail (Hyderabad),1,0,11,news24online.com,"3 hat, 69.2 km, 57 istasyon; 24 Mayıs 2025 revizyonuyla ₹11–₹69."
+G190,Hyderabad,India,INR,tram,no_service,None,,,,news24online.com,Tramvay bulunmuyor.
+G190,Hyderabad,India,INR,ferry,no_service,None,,,,news24online.com,Kentsel yolcu feribotu bulunmuyor.
+G191,Pune,India,INR,bus,available,PMPML,1,0,10,english.lokshahi.com,"1 Haz 2025'te 11 aşamalı sisteme geçildi (AC/non-AC tek tarife): 0–5 km ₹10, 5–10 km ₹20, 30 km'ye kadar her 5 km +₹10."
+G191,Pune,India,INR,metro,available,Maha-Metro (Pune Metro),1,0,10,punemetrorail.org,"Purple & Aqua hatları (~32.3 km, 29–30 istasyon); ₹10–₹35 (One Pune kartı %10 indirim)."
+G191,Pune,India,INR,tram,no_service,None,,,,punemetrorail.org,Tramvay bulunmuyor.
+G191,Pune,India,INR,ferry,no_service,None,,,,punemetrorail.org,Kentsel yolcu feribotu bulunmuyor.
+G192,Hanoi,Vietnam,VND,bus,available,Transerco / VinBus / TRAMOC,1,0,,metrohanoi.vn,Bu türün ayrı ücreti doğrulanmadı.
+G192,Hanoi,Vietnam,VND,metro,available,Hanoi Metro,1,0,8595,tapchicongthuong.vn,"Hat 2A (Cat Linh–Ha Dong) ve Hat 3 (Nhon–Cau Giay), ~21.6–25 km, 20 istasyon; e-bilet ₫8,000 + ₫850/km."
+G192,Hanoi,Vietnam,VND,tram,no_service,None,,,,metrohanoi.vn,Modern cadde tramvayı bulunmuyor.
+G192,Hanoi,Vietnam,VND,ferry,no_service,None,,,,metrohanoi.vn,Kentsel yolcu feribot hattı bulunmuyor.
+G193,Ho Chi Minh City,Vietnam,VND,bus,available,HCMC Public Transport Management Center,1,0,,buyttphcm.com.vn,Bu türün ayrı ücreti doğrulanmadı.
+G193,Ho Chi Minh City,Vietnam,VND,metro,available,HURC1 (Metro Line 1 Ben Thanh–Suoi Tien),1,0,6000,hochiminhcitymetro.com,"19.7 km, 14 istasyon; 22 Ara 2024 açılış ve 1 Oca 2025 ücretli işletim; nakitsiz ₫6,000–₫19,000, nakit ₫7,000–₫20,000."
+G193,Ho Chi Minh City,Vietnam,VND,tram,no_service,None,,,,hochiminhcitymetro.com,Tramvay bulunmuyor.
+G193,Ho Chi Minh City,Vietnam,VND,ferry,no_service,None,,,,buyttphcm.com.vn,Saigon Waterbus turistik/tekil nehir hattı entegre değil.
+G196,Adelaide,Australia,AUD,bus,available,Adelaide Metro (Torrens Transit/Busways/SouthLink),1,1,4.75,adelaidemetro.com.au,"300+ hat (O-Bahn guided busway dahil); yoğun saat $4.75, dışı $2.70; 2 saat aktarma."
+G196,Adelaide,Australia,AUD,metro,available,Adelaide Metro Suburban Rail,1,1,4.75,adelaidemetro.com.au,"7 banliyö raylı hattı (132 km, 89 istasyon); otobüs ve tramvayla tamamen entegre sabit ücret."
+G196,Adelaide,Australia,AUD,tram,available,Adelaide Metro Glenelg & City Tram,1,1,4.75,adelaidemetro.com.au,"16 km tramvay hattı; CBD içi ve Jetty Rd Glenelg bölgeleri ücretsiz, dış kesim entegre."
+G196,Adelaide,Australia,AUD,ferry,no_service,None,,,,adelaidemetro.com.au,Adelaide Metro ağı içinde şehir içi yolcu feribot hattı yok.
+G197,Christchurch,New Zealand,NZD,bus,available,Metro Christchurch (Environment Canterbury),1,1,3,metroinfo.co.nz,"28 ana/banliyö otobüs hattı (~1,800 durak); sabit $3.00 (23 Kas 2026'dan itibaren yalnızca Motu Move ve temassız kart)."
+G197,Christchurch,New Zealand,NZD,metro,no_service,None,,,,metroinfo.co.nz,Ağır raylı metro sistemi bulunmuyor.
+G197,Christchurch,New Zealand,NZD,tram,available,Christchurch Tramway,0,0,,metroinfo.co.nz,CBD içi turistik miras tramvay döngüsü özel işletilir; Metro tarifesiyle entegre değil.
+G197,Christchurch,New Zealand,NZD,ferry,available,Diamond Harbour Ferry,1,0,,metroinfo.co.nz,Bu türün ayrı ücreti doğrulanmadı.
+G198,Abu Dhabi,United Arab Emirates,AED,bus,available,Abu Dhabi Mobility (ITC),1,1,2,admobility.gov.ae,Standart şehir/banliyö otobüsü 2 AED biniş + 0.05 AED/km (maksimum 5 AED); 60 dk içinde 2 ücretsiz aktarma.
+G198,Abu Dhabi,United Arab Emirates,AED,metro,no_service,,,,,,Ağır raylı metro sistemi yoktur; planlama aşamasındadır.
+G198,Abu Dhabi,United Arab Emirates,AED,tram,no_service,,,,,,İşletmede tramvay veya hafif raylı sistem yoktur.
+G198,Abu Dhabi,United Arab Emirates,AED,ferry,no_service,,,,,,Deniz ulaşımı adalar arası sınırlı seferlerle yürütülür; şehir içi ana toplu taşıma otobüs ağıdır.
+G199,Jeddah,Saudi Arabia,SAR,bus,available,Jeddah Transport Company / SAPTCO,1,0,3.45,argaam.com,14 ana hat ve 91 modern otobüs; KDV dahil tek biniş 3.45 SAR (nakitsiz).
+G199,Jeddah,Saudi Arabia,SAR,metro,no_service,,,,,,4 hatlı (161.1 km) Cidde Metrosu master plan aşamasındadır; işletmede değildir.
+G199,Jeddah,Saudi Arabia,SAR,tram,no_service,,,,,,Şehir içi tramvay hattı işletmede değildir.
+G199,Jeddah,Saudi Arabia,SAR,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma feribotu yoktur.
+G200,Jerusalem,Israel,ILS,bus,available,Egged / Superbus / Extra (Ministry of Transport),1,1,8,bus.gov.il,15 km'ye kadar şehir içi otobüsler 8.00 ILS; 90 dk içinde sınırsız aktarma.
+G200,Jerusalem,Israel,ILS,metro,no_service,,,,,,Ağır yeraltı metrosu yoktur; raylı omurga Kudüs Hafif Raylı Sistemi'dir.
+G200,Jerusalem,Israel,ILS,tram,available,Jerusalem Light Rail (Kfir / JLR),1,1,8,bus.gov.il,"Kırmızı Hat ve Ağustos 2026'da açılan Yeşil Hat ilk kesimi (L3) toplam ~34.8 km, 58 istasyon; otobüsle entegre 8.00 ILS."
+G200,Jerusalem,Israel,ILS,ferry,no_service,,,,,,Şehir içi deniz ulaşımı yoktur.
+G202,Rabat,Morocco,MAD,bus,available,Alsa Rabat-Salé-Témara,0,0,,alsa.ma,Bu türün ayrı ücreti doğrulanmadı.
+G202,Rabat,Morocco,MAD,metro,no_service,,,,,,Ağır yeraltı metrosu yoktur.
+G202,Rabat,Morocco,MAD,tram,available,Tramway Rabat-Salé (Transdev),1,1,7,tram-way.ma,"2 tramvay hattı (27 km, 43 istasyon); tek bilet 7.00 MAD (1 saat içinde Hat 1–2 arası ücretsiz aktarma)."
+G202,Rabat,Morocco,MAD,ferry,no_service,,,,,,Düzenli toplu taşıma feribotu yoktur (geleneksel Bouregreg kayıkları hariç).
+G205,Kuwait City,Kuwait City,KWD,bus,available,KPTC / CityBus (City Group Co.) / KGL,0,0,0.25,kuwaitairport.gov.kw,Standart kısa/şehir içi hatlar 0.250 KWD (250 fils) ile başlar; uzun/ekspres hatlar 0.300–0.350 KWD.
+G205,Kuwait City,Kuwait City,KWD,metro,no_service,,,,,,Kuveyt Metrosu master plan aşamasındadır; işletmede değildir.
+G205,Kuwait City,Kuwait City,KWD,tram,no_service,,,,,,Tramvay hattı yoktur.
+G205,Kuwait City,Kuwait City,KWD,ferry,no_service,,,,,,Şehir içi düzenli toplu taşıma feribot ağı yoktur.
+G206,Manama,Bahrain,BHD,bus,available,Bahrain Public Transport Company (BPTC / MTT),1,1,0.275,mtt.gov.bh,"GO Card tek biniş 0.275 BHD, kağıt/nakit bilet 0.300 BHD; GO Card günlük tavan 0.700 BHD."
+G206,Manama,Bahrain,BHD,metro,no_service,,,,,,Bahreyn Metrosu Faz 1 (28.6 km) planlama/ihale aşamasındadır; işletmede değildir.
+G206,Manama,Bahrain,BHD,tram,no_service,,,,,,İşletmede tramvay hattı yoktur.
+G206,Manama,Bahrain,BHD,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma feribotu yoktur.
+G207,Kyiv,Ukraine,UAH,bus,available,Kyivpastrans,1,0,30,kyivcity.gov.ua,Belediye otobüs ve troleybüsleri tek biniş 30.00 UAH; 90 dakikalık aktarma bileti 60.00 UAH.
+G207,Kyiv,Ukraine,UAH,metro,available,Kyiv Metro (КП «Київський метрополітен»),1,0,30,kyivcity.gov.ua,"3 hat, 52 istasyon, 67.56 km; tek biniş 30.00 UAH."
+G207,Kyiv,Ukraine,UAH,tram,available,Kyivpastrans Tram / Rapid Tram,1,0,30,kyivcity.gov.ua,Hızlı tramvay hatları dahil 130+ km ağ; tek biniş 30.00 UAH.
+G207,Kyiv,Ukraine,UAH,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma feribotu yoktur.
+G208,Moscow,Russia,RUB,bus,available,Mosgortrans,1,1,75,interfax.ru,"Otobüs ve elektrikli otobüs ağı (1,000+ hat); Troika ile 75 RUB, 90 dk tarife ile 112 RUB aktarma."
+G208,Moscow,Russia,RUB,metro,available,Moscow Metro (ГУП «Московский метрополитен»),1,1,75,interfax.ru,"450+ km metro + MCC/MCD merkez bölge; Troika cüzdan 75 RUB, Face Pay 71 RUB, banka kartı 83 RUB."
+G208,Moscow,Russia,RUB,tram,available,Mosgortrans / Moscow Metro Tramway,1,1,75,interfax.ru,~418 km tramvay ağı (T1 tramvay çapı dahil); yıllık 190M+ yolcu; Troika 75 RUB.
+G208,Moscow,Russia,RUB,ferry,no_service,,,,,,Moskova Nehri elektrikli nehir tramvayları ayrı mevsimsel/özel tarife ile işler; ana toplu taşıma kara ve raylı ağdır.
+G209,Saint Petersburg,Russia,RUB,bus,available,Passazhiravtotrans,1,1,65,fontanka.ru,"~650 otobüs hattı; Podorozhnik/EKP ile 65 RUB, misafir/banka kartı 88 RUB; 60 dk içinde 2. biniş 14 RUB, 3.+ ücretsiz."
+G209,Saint Petersburg,Russia,RUB,metro,available,Saint Petersburg Metro,1,0,65,fontanka.ru,"5 hat, 75 istasyon, 131 km; Podorozhnik/EKP 65 RUB, tek jeton/banka kartı 95 RUB."
+G209,Saint Petersburg,Russia,RUB,tram,available,Gorelektrotrans,1,1,65,fontanka.ru,"231–239 km tramvay ağı (~40 hat); Podorozhnik 65 RUB, 'Час гостя' 60 dk aktarma indirimine dahil."
+G209,Saint Petersburg,Russia,RUB,ferry,no_service,,,,,,Neva Nehri tekneleri turistik/mevsimsel işler; ana toplu taşıma metro ve kara ağındadır.
+G210,Almaty,Kazakhstan,KZT,bus,available,AlmatyElektroTrans & private operators (ONAY!),1,0,120,travelto.ru,130+ otobüs ve troleybüs hattı; ONAY!/temassız/QR 120 KZT (araç içi nakit kaldırılmıştır).
+G210,Almaty,Kazakhstan,KZT,metro,available,Almaty Metro (КГП «Метрополитен»),1,0,120,travelto.ru,"1 hat, 12 istasyon, 15.4 km; ONAY! ve temassız ile 120 KZT."
+G210,Almaty,Kazakhstan,KZT,tram,no_service,,,,,,Eski tramvay ağı 2015'te kapandı; yeni LRT projesi planlama aşamasındadır.
+G210,Almaty,Kazakhstan,KZT,ferry,no_service,,,,,,Kara şehri olduğu için feribot yoktur.
+G211,Astana,Kazakhstan,KZT,bus,available,City Transportation Systems (CTS),1,0,110,ru.sputnik.kz,105+ şehir içi hat (140 km otobüs şeridi); 1 Ağustos 2024 tarifesi 110 KZT (Aralık 2026 ortasında 150 KZT / nakit 300 KZT'ye geçiş planlanmıştır).
+G211,Astana,Kazakhstan,KZT,metro,no_service,,,,,,Ağır metro yoktur; raylı sistem Tarlan Astana LRT yükseltilmiş hafif raylı hattıdır.
+G211,Astana,Kazakhstan,KZT,tram,available,Tarlan Astana LRT (CTS),0,0,,cts.gov.kz,Bu türün ayrı ücreti doğrulanmadı.
+G211,Astana,Kazakhstan,KZT,ferry,no_service,,,,,,Kara şehri olduğu için feribot yoktur.
+G212,Tashkent,Uzbekistan,UZS,bus,available,Toshshahartransxizmat (ATTO),1,1,2500,gov.uz,"ATTO / temassız kartla tek biniş 2,500 UZS; tek kullanımlık QR bilet 3,000 UZS; 60 dk içinde 2. biniş 1,500 UZS, 3.+ otobüs aktarması ücretsiz."
+G212,Tashkent,Uzbekistan,UZS,metro,available,Tashkent Metro (O'zbekiston temir yo'llari),1,1,2500,gov.uz,"4 hat, 50 istasyon, 71.2 km (2025'te 286.8M yolcu); ATTO/temassız 2,500 UZS, QR 3,000 UZS."
+G212,Tashkent,Uzbekistan,UZS,tram,no_service,,,,,,Eski tramvay ağı 2016'da tamamen kapatılmıştır.
+G212,Tashkent,Uzbekistan,UZS,ferry,no_service,,,,,,Kara şehri olduğu için feribot yoktur.
+G215,Durban,South Africa,ZAR,bus,available,eThekwini Transport Authority (People Mover / Durban Transport),1,0,7,durban.gov.za,People Mover şehir içi tek biniş nakit R7.00 (Muvo 10'lu paket R65.00 = R6.50/biniş); uzun mesafe Durban Transport hatları kademelidir.
+G215,Durban,South Africa,ZAR,metro,no_service,,,,,,Yeraltı metrosu yoktur (banliyö trenleri PRASA Metrorail tarafından işletilir).
+G215,Durban,South Africa,ZAR,tram,no_service,,,,,,Tramvay hattı yoktur.
+G215,Durban,South Africa,ZAR,ferry,no_service,,,,,,Şehir içi düzenli toplu taşıma feribotu yoktur.
+G216,Pretoria,South Africa,ZAR,bus,available,City of Tshwane (A Re Yeng BRT & TBS),1,1,14,areyeng.co.za,"0–8 km R14.00, 8–14 km R20.00, 14–21 km R24.50, 21–29 km R27.00, 48+ km tavan R36.50; 30 dk aktarma dahil."
+G216,Pretoria,South Africa,ZAR,metro,no_service,,,,,,Yeraltı metrosu yoktur (Gautrain bölgesel hızlı treni Pretoria ve Hatfield istasyonlarına bağlanır).
+G216,Pretoria,South Africa,ZAR,tram,no_service,,,,,,Tramvay hattı yoktur.
+G216,Pretoria,South Africa,ZAR,ferry,no_service,,,,,,Kara şehri olduğu için feribot yoktur.
+G217,Dar es Salaam,Tanzania,TZS,bus,available,DART / UDART (Mwendokasi),1,0,1000,dart.go.tz,"Ana BRT hatları (Njia Kuu) 1,000 TZS, besleyici hatlar (Mlishi) 500 TZS (Mloganzila 700 TZS); öğrenci 200 TZS."
+G217,Dar es Salaam,Tanzania,TZS,metro,no_service,,,,,,Metro sistemi yoktur; ana yüksek kapasiteli koridor DART BRT sistemidir.
+G217,Dar es Salaam,Tanzania,TZS,tram,no_service,,,,,,Tramvay sistemi yoktur.
+G217,Dar es Salaam,Tanzania,TZS,ferry,no_service,,,,,,Kigamboni feribotu ayrı işletilir; DART BRT tarifesine entegre değildir.
+G218,Kigali,Rwanda,RWF,bus,available,AC Mobility (Tap&Go) / KBS / RFTC / Royal Express,1,0,237,rura.rw,"6 Nisan 2026 RURA tarifesi: km başına 59.28 RWF (tap-in / tap-out mesafe bazlı; kısa hat ~237 RWF, uzun hatlar 1,100+ RWF)."
+G218,Kigali,Rwanda,RWF,metro,no_service,,,,,,Metro ağı yoktur.
+G218,Kigali,Rwanda,RWF,tram,no_service,,,,,,Tramvay ağı yoktur.
+G218,Kigali,Rwanda,RWF,ferry,no_service,,,,,,Kara şehri olduğu için feribot yoktur.
