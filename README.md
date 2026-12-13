@@ -10,12 +10,6 @@ Türkiye'nin 81 ili ve dünyadan 207 şehir için toplu taşıma ücretlerini, s
 
 *Public transport fares in 288 cities (81 provinces of Türkiye and 207 world cities), with purchasing power comparisons and an interactive map. Available in Turkish and [English](https://ayberkrk.github.io/indi-bindi/?lang=en). The full dataset, Global Transit Fare Atlas (GTFA), is in the Excel file above; the Sözlük sheet documents every column in Turkish and English.*
 
-## 12 Aralık 2026 tarihli düzeltmeler
-
-Excel 2.2 kesitini kullanırken [alan bazında düzeltmeleri](veri/tarife_duzeltmeleri_2026-12-12.csv) dikkate alın. Sürüm 3.0 bu düzeltmeleri içerir. Sitede Karaman için öğrenci ücreti 2,50 TL ve indirim oranı %50 olarak düzeltildi. Kırıkkale için 5 Ağustos komisyon raporunun tarihi olduğu için yürürlük günü boş bırakıldı. Karaman’ın 2027 tarifesi ayrı tutuldu.
-
-[Şehir bazında kaynak kontrolü](veri/tarife_kontrol_2026-12-12.csv)
-
 ## Dünya geneli analiz
 
 [Analiz sayfası](https://ayberkrk.github.io/indi-bindi/analiz.html) veri setinin tamamını grafik ve tablolarla sunar: ağırlıkları değiştirilebilen genel şehir sıralaması, ülke karşılaştırması, gelire göre yük, yolcu hakları, abonman ve aktarma, ödeme, ulaşım ağı, ücret geçmişi ve veri kalitesi. Tüm tablolar sayfada aranabilir ve CSV olarak indirilebilir.
@@ -67,15 +61,3 @@ Ayberk Korkmaz, [ORCID 0009-0009-0699-090X](https://orcid.org/0009-0009-0699-090
 [Şehrimin ücreti değişti](https://github.com/Ayberkrk/indi-bindi/issues/new?template=ucret.yml) formuna şehri, yeni ücreti, kaynak bağlantısını ve yürürlük tarihini yazabilirsin. Şehir sayfasından açtığında şehir adı otomatik gelir. Kaynak ve bilet türü incelendikten sonra kayıt güncellenir.
 
 “Son kontrol” ana ücret kaynağının incelendiği günü gösterir. Tarifenin yürürlüğe girdiği tarih ve kanıt düzeyi ayrıca gösterilir. Yeni bildirimler ve site derlemeleri kontrol tarihini otomatik değiştirmez.
-
-## 13 Aralık 2026 kaynak kontrolü (sürüm 3.0)
-
-[Şehir bazında inceleme kaydı (CSV)](veri/tarife_kontrol_2026-12-13.csv) sürüm 3.0 için aday olan 139 yeni şehrin ana ücretini, ikinci ücretini ve yan tablolarını kapsar. Her şehirde kaynak sayfası açılıp tutar okunmuştur. Resmî sayfası otomatik erişime kapalı şehirlerde iki bağımsız güncel kaynak kullanılmış ve kanıt düzeyi `C` olarak işaretlenmiştir.
-
-| Sonuç | Şehir | Açıklama |
-|---|---:|---|
-| `amount_match` | 82 | Kayıttaki tutar kaynakta okundu. |
-| `corrected` | 45 | Tutar, tarih, ikinci ücret veya kaynak bağlantısı düzeltildi. |
-| `removed_unconfirmed` | 12 | Ücret teyit edilemedi, şehir yayına alınmadı. |
-
-*The v3.0 check covers the 139 candidate new cities: 82 amounts matched, 45 records were corrected and 12 cities were left out because their fare could not be confirmed.*
