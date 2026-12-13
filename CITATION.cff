@@ -12,6 +12,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25134323
     description: "Concept DOI, resolves to the latest version"
+  - type: doi
+    value: 10.5281/zenodo.25149998
+    description: "Version 3.0.0"
 url: "https://ayberkrk.github.io/indi-bindi/"
 repository-code: "https://github.com/Ayberkrk/indi-bindi"
 authors:
