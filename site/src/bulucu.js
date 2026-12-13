@@ -49,11 +49,11 @@ function ciz() {
   if (!sonuc) {
     const dunya = sehirler.filter((s) => !s.plaka).sort((a, b) => a.ulke.localeCompare(b.ulke, YEREL) || tr(a, b))
     liste.innerHTML = `<h2>${L('Türkiye’nin 81 ili', 'The 81 provinces of Türkiye')}</h2><div class="duraklar">${sehirler.filter((s) => s.plaka).sort(tr).map(dugme).join('')}</div>
-      <h2>${L('Dünyadan 80 şehir', '80 cities worldwide')}</h2><div class="duraklar">${dunya.map(dugme).join('')}</div>`
+      <h2>${L(`Dünyadan ${DUNYA_SAYISI} şehir`, `${DUNYA_SAYISI} cities worldwide`)}</h2><div class="duraklar">${dunya.map(dugme).join('')}</div>`
   } else if (sonuc.length) {
     liste.innerHTML = `<div class="duraklar">${sonuc.map(dugme).join('')}</div>`
   } else {
-    liste.innerHTML = `<p class="bulucu-bos">${L('Aramanızla eşleşen şehir bulunamadı. Listede Türkiye’nin 81 ili ve dünyadan 80 şehir yer alır. Aramayı temizleyerek tam listeyi görüntüleyebilirsiniz.', 'No matching city was found. The list covers the 81 provinces of Türkiye and 80 cities worldwide. Clear the search to view the full list.')}</p>`
+    liste.innerHTML = `<p class="bulucu-bos">${L(`Aramanızla eşleşen şehir bulunamadı. Listede Türkiye’nin 81 ili ve dünyadan ${DUNYA_SAYISI} şehir yer alır. Aramayı temizleyerek tam listeyi görüntüleyebilirsiniz.`, `No matching city was found. The list covers the 81 provinces of Türkiye and ${DUNYA_SAYISI} cities worldwide. Clear the search to view the full list.`)}</p>`
   }
   secenek = [...liste.querySelectorAll('.durak')]
   vurgula()

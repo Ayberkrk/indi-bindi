@@ -22,7 +22,7 @@ const ortanca = (l) => {
 }
 const ceyrek = (l, p) => l[Math.round((l.length - 1) * p)]
 const gunluk = (v) => `${sayi(v, 1)} ${L('dk', 'min')}`
-const sgp = (s, tutar) => (tutar / s.u) * s.his
+const sgp = (s, tutar) => tutar * s.par
 const katlik = (v) => L(`${sayi(v, 1)} kat`, `${sayi(v, 1)}x`)
 const km = (v) => `${sayi(v, v < 10 ? 1 : 0)} km`
 
@@ -116,8 +116,8 @@ const DIGER = ['Tek kullanımlık bilet', 'Banka kartı', 'Nakit'].map(baslik)
 const HAVA = baslik('Havalimanı')
 const kartUcret = (s) => s.kart.find((k) => k[0] === KART)
 const kartsiz = (s) => DIGER.map((d) => s.kart.find((k) => k[0] === d)).find(Boolean)
-const tavanlar = (s) => Math.max(...s.aktarma.filter((a) => a[2]).map((a) => Math.max(...a[2].replace(/\(.*?\)/g, '').match(/\d+/g).map(Number))), 0) || null
-const artis = (s) => (s.yilOnce == null ? null : (s.u / s.yilOnce - 1) * 100)
+const tavanlar = (s) => Math.max(...s.aktarma.filter((a) => a[2]).map((a) => Math.max(...(a[2].replace(/\(.*?\)/g, '').match(/\d+/g) ?? []).map(Number))), 0) || null
+const artis = (s) => (!s.yilOnce ? null : (s.u / s.yilOnce - 1) * 100)
 const reel = (s) => (artis(s) == null || s.enf == null ? null : ((s.u / s.yilOnce) / (1 + s.enf / 100) - 1) * 100)
 const yillik = (s) => {
   const [a, b] = [s.gecmis?.[0], s.gecmis?.at(-1)]
@@ -270,7 +270,7 @@ const BOLUMLER = [
         },
         tablo: () => sehirTablo(...[KART, ...DIGER, baslik('Telefonla QR')].map((k) => [k, '$', (s) => { const x = s.kart.find((y) => y[0] === k); return x?.[1] != null ? sgp(s, x[1]) : null }])),
       },
-      { b: L('Havalimanı ücreti', 'Airport fares'), a: () => L('Şehrin en ucuz havalimanı hattının standart bilete oranı. Kesikli çizgi standart ücreti gösterir.', 'Cheapest documented airport service relative to the standard fare. The dashed line marks the standard fare.'), n: () => G().filter((s) => s.ozel.some((o) => o[0] === HAVA)).length, ciz: () => siraCubuk((s) => { const h = s.ozel.filter((o) => o[0] === HAVA && o[2]); return h.length ? Math.min(...h.map((o) => o[2])) / s.u : null }, { yaz: katlik, n: 14, esik: 1, esikAd: L('Standart ücret', 'Standard fare') }), tablo: () => ozelTablo((o) => o[0] === HAVA) },
+      { b: L('Havalimanı ücreti', 'Airport fares'), a: () => L('Şehrin en ucuz havalimanı hattının standart bilete oranı. Kesikli çizgi standart ücreti gösterir.', 'Cheapest documented airport service relative to the standard fare. The dashed line marks the standard fare.'), n: () => G().filter((s) => s.ozel.some((o) => o[0] === HAVA)).length, ciz: () => siraCubuk((s) => { const h = s.ozel.filter((o) => o[0] === HAVA && o[2]); return h.length && s.u ? Math.min(...h.map((o) => o[2])) / s.u : null }, { yaz: katlik, n: 14, esik: 1, esikAd: L('Standart ücret', 'Standard fare') }), tablo: () => ozelTablo((o) => o[0] === HAVA) },
       { b: L('Gece, ekspres ve saate bağlı ücretler', 'Night, express and time-based fares'), a: () => L('Ekspres, gece, hafta sonu, yoğun ve sakin saat ürünlerinin standart ücrete oranı.', 'Express, night, weekend, peak and off-peak products relative to the standard fare.'), n: () => G().filter((s) => s.ozel.some((o) => o[0] !== HAVA)).length, acik: () => ozelTablo((o) => o[0] !== HAVA) },
       {
         b: L('5 ve 10 kilometrelik yolculuk', '5 and 10 kilometre journeys'), genis: 1, n: () => G().filter((s) => s.km5 != null).length,
@@ -337,7 +337,7 @@ const BOLUMLER = [
       { b: L('Reel olarak en çok gerileyen ücretler', 'Largest real decreases'), a: () => L('Enflasyona göre en fazla ucuzlayan şehirler.', 'Cities where fares fell furthest behind inflation.'), n: () => G().filter((s) => reel(s) != null).length, ciz: () => siraCubuk(reel, { yaz: isaret, azalan: false }), tablo: () => ({ ...sehirTablo([L('Reel değişim', 'Real change'), 'y', reel]), azalan: false }) },
       { b: L('Yıllık ortalama artış', 'Average annual increase'), a: () => L('En az üç yıllık kaydı bulunan şehirlerde, ilk ve son kayıt arasındaki yıllık bileşik artış. Dönemler şehre göre değişir.', 'Compound annual increase between the first and last record in cities with at least three years of data. Periods vary by city.'), n: () => G().filter(yillik).length, ciz: () => siraCubuk((s) => yillik(s)?.v, { yaz: (v) => yuzde(v, 1), ek: (s) => ` (${yillik(s).a[0].slice(0, 4)}-${yillik(s).b[0].slice(0, 4)})` }), tablo: () => sehirTablo([L('Yıllık artış', 'Annual increase'), 'y', (s) => yillik(s)?.v], [L('İlk kayıt', 'First record'), 't', (s) => yillik(s)?.a[0]], [L('Son kayıt', 'Last record'), 't', (s) => yillik(s)?.b[0]]) },
       {
-        b: L('Geçmiş veri kapsamı', 'Historical coverage'), n: () => 161, a: () => L('Her yıl için kaydı bulunan şehir sayısı. Taşınan değerler, son bilinen ücretin o yıl da geçerli olduğu şehirlerdir.', 'Number of cities with a record for each year. Carried forward values are cities where the last known fare was still in effect.'),
+        b: L('Geçmiş veri kapsamı', 'Historical coverage'), n: () => sehirler.length, a: () => L('Her yıl için kaydı bulunan şehir sayısı. Taşınan değerler, son bilinen ücretin o yıl da geçerli olduğu şehirlerdir.', 'Number of cities with a record for each year. Carried forward values are cities where the last known fare was still in effect.'),
         ciz(W) {
           const b = [BOLGE[0], BOLGE[1], [L('Taşınan değer', 'Carried forward'), DORT[2]]]
           return sutun(A.kapsam.map(([y, t, g, d, e]) => [String(y), [t, g, d], `${y}: ${L('Türkiye', 'Türkiye')} ${t}, ${L('dünya', 'world')} ${g}, ${L('taşınan', 'carried forward')} ${d}, ${L('eksik', 'missing')} ${e}`]), { W, adlar: b.map((x) => x[0]), renk: b.map((x) => x[1]), ad: this.b })
@@ -362,7 +362,7 @@ const BOLUMLER = [
         tablo: () => ({ sutun: [[L('Sonuç', 'Result'), 'm'], [L('Kayıt', 'Records'), 'tam']], satir: [[L('Doğrulama: sonuçlandı', 'Verification: resolved'), A.kalite.dogrulama[0]], [L('Doğrulama: sonuçlanmadı', 'Verification: unresolved'), A.kalite.dogrulama[1]], ...['agree', 'minor_diff', 'disagree'].map((k, i) => [`${L('İkinci inceleme', 'Second review')}: ${kod(k)}`, A.kalite.ikinci[i]])] }),
       },
       {
-        b: L('Ücret tarihinin dayanağı', 'Basis of the effective date'), genis: 1, n: () => 161, a: () => L('Ücretin ve yürürlük tarihinin hangi tür kaynağa dayandığı. Bu şekil tüm şehirleri kapsar.', 'Type of source supporting the fare and its effective date. This figure covers all cities.'),
+        b: L('Ücret tarihinin dayanağı', 'Basis of the effective date'), genis: 1, n: () => sehirler.length, a: () => L('Ücretin ve yürürlük tarihinin hangi tür kaynağa dayandığı. Bu şekil tüm şehirleri kapsar.', 'Type of source supporting the fare and its effective date. This figure covers all cities.'),
         ciz: () => cubuk(Object.entries(A.kalite.tarih).sort((a, b) => b[1] - a[1]).map(([k, v]) => ({ ad: kod(k), v })), { yaz: sayi }),
         tablo: () => ({ sutun: [[L('Durum', 'State'), 'k'], [L('Şehir', 'Cities'), 'tam']], satir: Object.entries(A.kalite.tarih), sirala: 1 }),
       },
@@ -371,7 +371,7 @@ const BOLUMLER = [
 ]
 const seri = () => G().filter((s) => s.a.panel.every((v) => v != null))
 function ozelTablo(f) {
-  return { sutun: [[L('Şehir', 'City'), 'sehir'], [L('Tür', 'Type'), 'm'], [L('Hizmet', 'Service'), 'm'], [L('Ücret', 'Fare'), '$'], [L('Standarda oranı', 'Ratio to standard'), 's']], satir: G().flatMap((s) => s.ozel.filter(f).map((o) => [s.id, o[0], o[1], o[2] != null ? sgp(s, o[2]) : null, o[2] != null ? o[2] / s.u : null])), sirala: 4, adim: 14 }
+  return { sutun: [[L('Şehir', 'City'), 'sehir'], [L('Tür', 'Type'), 'm'], [L('Hizmet', 'Service'), 'm'], [L('Ücret', 'Fare'), '$'], [L('Standarda oranı', 'Ratio to standard'), 's']], satir: G().flatMap((s) => s.ozel.filter(f).map((o) => [s.id, o[0], o[1], o[2] != null ? sgp(s, o[2]) : null, o[2] != null && s.u ? o[2] / s.u : null])), sirala: 4, adim: 14 }
 }
 
 // ---------- Sayfa ----------

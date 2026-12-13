@@ -1,5 +1,5 @@
 import { kontrol, bildir } from './kontrol.js'
-import { sehirler, bul, durum, dinle, sinif, SINIFLAR, OLCUTLER, sayi, para, dolar, kurla, ORTANCA, gun, kacir, jeton, rastgele, sehreGit, sira, aylik, aylikKart } from './ortak.js'
+import { guncel, sehirler, bul, durum, dinle, sinif, SINIFLAR, OLCUTLER, sayi, para, dolar, kurla, ORTANCA, gun, kacir, jeton, rastgele, sehreGit, sira, aylik, aylikKart } from './ortak.js'
 import { sehirDeseni, karoUrl } from './desen.js'
 import { ARAC, koltuk } from './cizim.js'
 import { ekonomi, sacilimCiz } from './ekonomi.js'
@@ -21,7 +21,7 @@ const panel = (ad, icerik) => `<article class="panel p-${ad}">${icerik}</article
 function bilet(s) {
   const sn = sinif(s, 'his')
   const d = sehirDeseni(s.id)
-  const kur = kurla(s, s.u)
+  const kur = s.u ? kurla(s, s.u) : ''
   const [tS, tN] = sira(s, 'his', sehirler)
   const yerel = s.plaka ? sira(s, 'his', sehirler.filter((x) => x.plaka)) : null
   return `<div class="bilet">
@@ -63,7 +63,7 @@ function kovanCiz(s) {
   const W = kap.clientWidth
   const dar = W < 640
   const H = dar ? 270 : 250
-  const r = dar ? 5 : 8
+  const r = dar ? 4 : 6.5
   const olcut = durum.olcut
   const o = OLCUTLER[olcut]
   const grup = sehirler.filter((x) => x[olcut] != null).sort((a, b) => a[olcut] - b[olcut])
@@ -117,7 +117,7 @@ kok.addEventListener('pointerover', (e) => {
 })
 
 function emek(s) {
-  if (s.dk == null) return ''
+  if (!s.dk) return ''
   const aci = (Math.min(s.dk, 59.9) / 60) * 2 * Math.PI
   const tur = Math.floor(s.dk / 60)
   const px = 100 + 72 * Math.sin(aci)
@@ -134,6 +134,7 @@ function emek(s) {
 }
 
 function aySonu(s) {
+  if (!s.u) return ''
   const { tutar, duz, kart, kazanc, yol } = aylik(s, 44)
   const enUcuz = kart ?? aylikKart(s)
   const basabas = enUcuz ? Math.floor(enUcuz / s.u) + 1 : null
@@ -148,11 +149,11 @@ function aySonu(s) {
 
 function zam(s) {
   const g = s.gecmis
-  if (g.length < 2) return ''
+  if (g.length < 2 || !g[0][1]) return ''
   const W = 520
   const H = 230
   const t0 = +new Date(g[0][0])
-  const t1 = +new Date('2026-12-12')
+  const t1 = +new Date(guncel)
   const enb = Math.max(...g.map((p) => p[1]))
   const x = (t) => 10 + ((+new Date(t) - t0) / (t1 - t0)) * (W - 20)
   const y = (v) => H - 34 - (v / enb) * (H - 84)
@@ -251,7 +252,7 @@ function komsu(s) {
 function kunye(s) {
   return panel(
     'kunye',
-    `<h3>${L('Nüfus', 'Population')}: ${buyuk(s.nufus)}</h3><p>${L(`${s.plaka ? 'İl yüzölçümü' : 'Kentsel alan'} ${sayi(s.alan)} km², nüfus yoğunluğu kilometrekare başına ${sayi(s.yog)} kişi.`, `${s.plaka ? 'Province area' : 'Urban area'} ${sayi(s.alan)} km², population density ${sayi(s.yog)} per km².`)}${s.enf != null ? L(` ${s.ulke} için 2026 yıllık enflasyonu yüzde ${sayi(s.enf, 1)}.`, ` Annual inflation for ${s.ulke} in 2026 is ${sayi(s.enf, 1)}%.`) : ''}</p>
+    `<h3>${L('Nüfus', 'Population')}: ${buyuk(s.nufus)}</h3><p>${L(`${s.plaka ? 'İl yüzölçümü' : s.idari ? 'İdari kent alanı' : 'Kentsel alan'} ${sayi(s.alan)} km², nüfus yoğunluğu kilometrekare başına ${sayi(s.yog)} kişi.`, `${s.plaka ? 'Province area' : s.idari ? 'Administrative city area' : 'Urban area'} ${sayi(s.alan)} km², population density ${sayi(s.yog)} per km².`)}${s.enf != null ? L(` ${s.ulke} için 2026 yıllık enflasyonu yüzde ${sayi(s.enf, 1)}.`, ` Annual inflation for ${s.ulke} in 2026 is ${sayi(s.enf, 1)}%.`) : ''}</p>
      <p>${s.tarih ? L(`Tarife ${gun(s.tarih)} tarihinden beri geçerlidir.`, `The tariff has been in effect since ${gun(s.tarih)}.`) : L('Tarifenin yürürlük tarihi bulunamamıştır.', 'The effective date of the tariff could not be found.')} ${L('Kaynak türü', 'Source type')}: ${kucuk(KADEME[s.kademe])}.${s.link ? ` <a href="${kacir(s.link)}" target="_blank" rel="noopener">${L('Kaynağı aç', 'Open source')}</a>` : ''} <a href="./kaynaklar.html#${s.yol}">${L('Tüm kaynaklar', 'All sources')}</a></p>`,
   )
 }

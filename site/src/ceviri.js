@@ -1,20 +1,8 @@
 // Veri dosyalarından gelen Türkçe ifadelerin İngilizce karşılıkları.
-const ULKE = {
-  Türkiye: 'Türkiye', 'Birleşik Krallık': 'United Kingdom', Fransa: 'France', Almanya: 'Germany', İspanya: 'Spain', İtalya: 'Italy', Hollanda: 'Netherlands',
-  Belçika: 'Belgium', Avusturya: 'Austria', İsviçre: 'Switzerland', Danimarka: 'Denmark', İsveç: 'Sweden', Norveç: 'Norway', Finlandiya: 'Finland',
-  Polonya: 'Poland', Çekya: 'Czechia', Portekiz: 'Portugal', Yunanistan: 'Greece', Macaristan: 'Hungary', İrlanda: 'Ireland', ABD: 'United States',
-  Kanada: 'Canada', Meksika: 'Mexico', Brezilya: 'Brazil', Arjantin: 'Argentina', Şili: 'Chile', Kolombiya: 'Colombia', Peru: 'Peru', Japonya: 'Japan',
-  'Güney Kore': 'South Korea', Çin: 'China', Singapur: 'Singapore', Tayvan: 'Taiwan', Hindistan: 'India', Tayland: 'Thailand', Malezya: 'Malaysia',
-  Endonezya: 'Indonesia', Filipinler: 'Philippines', BAE: 'United Arab Emirates', Katar: 'Qatar', 'Suudi Arabistan': 'Saudi Arabia', İsrail: 'Israel',
-  Gürcistan: 'Georgia', Azerbaycan: 'Azerbaijan', 'Güney Afrika': 'South Africa', Mısır: 'Egypt', Fas: 'Morocco', Kenya: 'Kenya', Avustralya: 'Australia',
-  'Yeni Zelanda': 'New Zealand', Tunus: 'Tunisia', Nijerya: 'Nigeria', Etiyopya: 'Ethiopia', Senegal: 'Senegal', Gana: 'Ghana', Panama: 'Panama', 'Hong Kong': 'Hong Kong',
-}
-const SEHIR = {
-  İstanbul: 'Istanbul', İzmir: 'Izmir', Londra: 'London', Münih: 'Munich', Barselona: 'Barcelona', Roma: 'Rome', Milano: 'Milan', Brüksel: 'Brussels', Viyana: 'Vienna',
-  Zürih: 'Zurich', Kopenhag: 'Copenhagen', Varşova: 'Warsaw', Prag: 'Prague', Lizbon: 'Lisbon', Atina: 'Athens', Budapeşte: 'Budapest', Seul: 'Seoul',
-  Singapur: 'Singapore', Pekin: 'Beijing', Şanghay: 'Shanghai', Cakarta: 'Jakarta', Riyad: 'Riyadh', Tiflis: 'Tbilisi', Bakü: 'Baku', Kahire: 'Cairo',
-  Kazablanka: 'Casablanca', Sidney: 'Sydney',
-}
+import { sehir, ulke, metin } from './ceviri.json'
+
+// Şehir ve ülke adları ile yeni eklenen metinler veriden gelir (data/city_metadata.csv ve data/translations_en.csv).
+
 const GRUP = {
   Öğrenci: 'Student', İndirimli: 'Reduced', Üniversite: 'University student', Genç: 'Youth', 'Öğrenci / öğretmen': 'Student / teacher', Eğitim: 'Education',
 }
@@ -115,9 +103,10 @@ const KURAL = [
   ['Cívica Öğrenci', 'Cívica student fare: COP 1,600 (58.1% below the adult fare of COP 3,820).'],
 ]
 
-export const grup = (t) => GRUP[t] ?? t
-export const parca = (t) => t.split(' • ').map((x) => PARCA[x] ?? x).join(', ')
+export const grup = (t) => metin[t] ?? GRUP[t] ?? t
+export const parca = (t) => metin[t] ?? t.split(' • ').map((x) => PARCA[x] ?? x).join(', ')
 export function kural(t) {
+  if (metin[t]) return metin[t]
   const m = t.replace(/^İndirimli tek/, 'İndirimli indirimli tek').match(/^(.+?) indirimli tek biniş tarifesi \((.+)\)\.$/)
   if (m) return `${GRUP[m[1]]} single-ride fare (${parca(m[2])}).`
   if (t.startsWith('4736') && !t.includes('%40')) {
@@ -126,15 +115,15 @@ export function kural(t) {
   }
   return KURAL.find(([b]) => t.startsWith(b))?.[1] ?? t
 }
-export const sure = (t) => t.replace(/dk/g, 'min').replace('raylı', 'rail').replace('otobüs-tramvay', 'bus-tram').replace('otobüs/tren', 'bus/train').replace('tren-tren', 'train-train')
+export const sure = (t) => metin[t] ?? t.replace(/dk/g, 'min').replace('raylı', 'rail').replace('otobüs-tramvay', 'bus-tram').replace('otobüs/tren', 'bus/train').replace('tren-tren', 'train-train')
 
-export const ulkeAdi = (t) => ULKE[t] ?? t
+export const ulkeAdi = (t) => ulke[t] ?? t
 export const baslik = (t) => BASLIK[t] ?? t
 
 export function cevir(s) {
-  s.ad = SEHIR[s.ad] ?? s.ad
+  s.ad = sehir[s.ad] ?? s.ad
   s.ulke = ulkeAdi(s.ulke)
-  s.indAd = GRUP[s.indAd] ?? s.indAd
+  s.indAd = grup(s.indAd)
   s.kapsam = parca(s.kapsam)
   for (const y of s.yolcular) y[3] = kural(y[3])
   for (const a of s.aktarma) if (a[2]) a[2] = sure(a[2])

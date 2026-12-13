@@ -3,6 +3,7 @@ import { L, YEREL, ingilizce } from './dil.js'
 
 export const guncel = veri.guncel
 export const sehirler = veri.sehirler
+export const DUNYA_SAYISI = sehirler.filter((s) => !s.plaka).length
 export const bul = new Map(sehirler.map((s) => [s.id, s]))
 
 export const SINIFLAR = [
@@ -77,7 +78,7 @@ export function dolar(v) {
 }
 // Yerel tutarın güncel kurla karşılığı. Türkçede ayrıca TL tutarı verilir.
 export function kurla(s, tutar) {
-  const tl = (s.tl / s.u) * tutar
+  const tl = s.kur * tutar
   const l = []
   if (s.pb !== 'USD') l.push(dolar(tl / veri.usdtry))
   if (!ingilizce && s.pb !== 'TRY') l.push(`${sayi(tl)} TL`)

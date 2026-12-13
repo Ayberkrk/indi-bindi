@@ -1,14 +1,12 @@
 """data/*.csv dosyalarından sitenin kullandığı src/veri.json dosyasını üretir.
 
-Kullanım: python3 araclar/veri_hazirla.py <nüfuslu-yerler.csv>
-Nüfuslu yerler dosyası yalnızca koordinat içindir (Natural Earth). Verilmezse
-mevcut veri.json içindeki koordinatlar korunur.
+src/kaynak.json kaynaklar sayfasının, src/ceviri.json İngilizce sürümün verisidir.
+Kullanım: python3 araclar/veri_hazirla.py
 """
 import collections
 import csv
 import json
 import os
-import sys
 
 KOK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
 CIKTI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src", "veri.json")
@@ -31,11 +29,13 @@ def link(u):
     return u if u.startswith("http") and "vertexaisearch" not in u else None
 
 
-def yil_once(olaylar, simdi, kesim="2025-12-12"):
+def yil_once(olaylar, simdi, kesim):
     """Bir yıl önceki ücret. Arada kayıp zam olabilecek serilerde boş döner."""
     tam = sorted((o for o in olaylar if o["rider"] == "Tam" and o["effective_date"]), key=lambda o: o["effective_date"])
     once = [o for o in tam if o["effective_date"] <= kesim]
     sonra = [o for o in tam if o["effective_date"] > kesim]
+    if not once and sonra and sonra[0]["prev_fare_local"]:
+        once = [{"fare_local": sonra[0]["prev_fare_local"]}]
     if not once or any(o["is_consecutive_verified"] != "1" for o in sonra):
         return None
     if float((sonra or once)[-1]["fare_local"]) != float(simdi):
@@ -50,46 +50,10 @@ def grupla(satirlar):
     return g
 
 
-ADLAR = {  # Natural Earth adı, aranabilir diğer adlar
-    "G01": ("London", "london"), "G02": ("Manchester", ""), "G03": ("Paris", ""), "G04": ("Berlin", ""),
-    "G05": ("Hamburg", ""), "G06": ("Munich", "munich munchen"), "G07": ("Madrid", ""), "G08": ("Barcelona", "barcelona"),
-    "G09": ("Rome", "rome roma"), "G10": ("Milan", "milan"), "G11": ("Amsterdam", ""), "G12": ("Brussels", "brussels bruksel"),
-    "G13": ("Vienna", "vienna wien"), "G14": ("Zurich", "zurich"), "G15": ("København", "copenhagen"), "G16": ("Stockholm", "stokholm"),
-    "G17": ("Oslo", ""), "G18": ("Helsinki", ""), "G19": ("Warsaw", "warsaw"), "G20": ("Prague", "prague praha"),
-    "G21": ("Lisbon", "lisbon lisboa"), "G22": ("Athens", "athens"), "G23": ("Budapest", "budapest"), "G24": ("Dublin", ""),
-    "G25": ("New York", "nyc"), "G26": ("Boston", ""), "G27": ("Washington, D.C.", "washington"), "G28": ("Chicago", "sikago"),
-    "G29": ("San Francisco", ""), "G30": ("Los Angeles", "la"), "G31": ("Seattle", ""), "G32": ("Toronto", ""),
-    "G33": ("Montréal", "montreal"), "G34": ("Vancouver", ""), "G35": ("Mexico City", "meksika"), "G36": ("São Paulo", "sao paulo"),
-    "G37": ("Rio de Janeiro", ""), "G38": ("Buenos Aires", ""), "G39": ("Santiago", ""), "G40": ("Bogota", "bogota"),
-    "G41": ("Lima", ""), "G42": ("Tokyo", ""), "G43": ("Osaka", ""), "G44": ("Seoul", "seoul"), "G45": ("Hong Kong", ""),
-    "G46": ("Singapore", "singapore"), "G47": ("Taipei", ""), "G48": ("Beijing", "beijing"), "G49": ("Shanghai", "shanghai"),
-    "G50": ("New Delhi", "yeni delhi"), "G51": ("Mumbai", "bombay"), "G52": ("Bengaluru", "bangalore"), "G53": ("Bangkok", ""),
-    "G54": ("Kuala Lumpur", ""), "G55": ("Jakarta", "jakarta"), "G56": ("Manila", ""), "G57": ("Dubai", ""), "G58": ("Doha", ""),
-    "G59": ("Riyadh", "riyadh"), "G60": ("Tel Aviv-Yafo", ""), "G61": ("Tbilisi", "tbilisi"), "G62": ("Baku", "baku"),
-    "G63": ("Cape Town", ""), "G64": ("Johannesburg", ""), "G65": ("Cairo", "cairo"), "G66": ("Casablanca", "casablanca"),
-    "G67": ("Nairobi", ""), "G68": ("Sydney", "sydney"), "G69": ("Melbourne", ""), "G70": ("Brisbane", ""), "G71": ("Perth", ""),
-    "G72": ("Auckland", ""), "G73": ("Wellington", ""), "G74": ("Tunis", ""), "G75": ("Lagos", ""), "G76": ("Addis Ababa", ""),
-    "G77": ("Dakar", ""), "G78": ("Accra", ""), "G79": ("Panama City", "panama"), "G80": ("Medellín", "medellin"),
-}
-TR_ESKI = {"T27": "antep", "T63": "urfa", "T46": "maras", "T03": "afyon", "T41": "izmit", "T54": "adapazari", "T31": "antakya",
-           "T62": "dersim", "T33": "icel", "T34": "stanbul", "T48": "bodrum fethiye", "T07": "alanya"}
 HIZMET = {"airport": "Havalimanı", "express": "Ekspres hat", "off_peak": "Sakin saat", "night": "Gece", "peak": "Yoğun saat",
           "weekend": "Hafta sonu"}
 KANAL = {"transit_card": "Ulaşım kartı", "bank_card": "Banka kartı", "single_ticket": "Tek kullanımlık bilet", "mobile_qr": "Telefonla QR",
          "cash": "Nakit"}
-
-
-def koordinatlar():
-    if len(sys.argv) > 1:
-        yer = {}
-        with open(sys.argv[1], encoding="utf-8") as f:
-            for s in csv.DictReader(f):
-                for ad in (s["name"], s["nameascii"]):
-                    k = (ad, s["adm0_a3"])
-                    if k not in yer or float(s["pop_max"]) > yer[k][2]:
-                        yer[k] = (float(s["longitude"]), float(s["latitude"]), float(s["pop_max"]))
-        return yer
-    return None
 
 
 def alan_kaynagi():
@@ -130,8 +94,17 @@ def kaynak_yaz(sehirler, makro, altyapi, uygun, olaylar, yolcular, kurallar, kan
         json.dump({"sehirler": liste, "ulkeler": list(ulkeler.values())}, f, ensure_ascii=False, separators=(",", ":"))
 
 
+def ceviri_yaz(kimlik):
+    ceviri = {"sehir": {s["name_tr"]: s["name_en"] for s in kimlik if s["name_tr"] != s["name_en"]},
+              "ulke": {s["country_tr"]: s["country_en"] for s in kimlik},
+              "metin": {s["text"]: s["text_en"] for s in oku("translations_en")}}
+    with open(os.path.join(os.path.dirname(CIKTI), "ceviri.json"), "w", encoding="utf-8") as f:
+        json.dump(ceviri, f, ensure_ascii=False, separators=(",", ":"))
+
+
 def main():
-    sehirler = oku("cities_161")
+    sehirler = oku("cities")
+    kimlik = {s["city_id"]: s for s in oku("city_metadata")}
     uygun = {s["city_id"]: s for s in oku("affordability")}
     altyapi = {s["city_id"]: s for s in oku("transit_infrastructure")}
     makro = {s["iso3"]: s for s in oku("macro_economic_series")}
@@ -143,11 +116,8 @@ def main():
 
     tr = makro["TUR"]
     tr_kur = float(tr["fx_lcu_per_usd_2026"])
-    yer = koordinatlar()
-    eski = {}
-    if yer is None and os.path.exists(CIKTI):
-        with open(CIKTI, encoding="utf-8") as f:
-            eski = {s["id"]: s.get("k") for s in json.load(f)["sehirler"]}
+    guncel = max(s["checked_on"] for s in sehirler)
+    yil_once_gun = f"{int(guncel[:4]) - 1}{guncel[4:]}"
 
     cikti = []
     for s in sehirler:
@@ -177,6 +147,9 @@ def main():
             "usd": sayi(u["fare_usd_fx"], 2), "his": sayi(his), "dk": dk, "pay": pay,
             "ucretNet": 1 if u["min_wage_basis"].startswith("net") else 0,
             "asgari": None if gecersiz_ucret else sayi(u["effective_min_wage_local"]),
+            # Bir yerel para biriminin TL ve uluslararası dolar karşılığı. Ücretsiz şehirlerde de tanımlıdır.
+            "kur": sayi(tr_kur / float(makro[s["iso3"]]["fx_lcu_per_usd_2026"]), 6),
+            "par": sayi(1 / float(makro[s["iso3"]]["gdp_ppp_2026"] or makro[s["iso3"]]["household_ppp_lcu_per_intl"]), 6),
             "kapsam": s["product_scope"], "mod": s["mode"], "kademe": s["source_tier"],
             "tarih": s["valid_from"] or None, "bitis": s["valid_to_exclusive"] or None,
             "kontrol": s["checked_on"], "link": link(s["fare_url"]),
@@ -194,7 +167,7 @@ def main():
             kayit["sgp"] = sayi(s["fare_ppp"], 2)
             hane = float(u["fare_hh_ppp"] or 0)
             # İki parite birbirinden iki kattan fazla ayrılıyorsa (Arjantin) tüketim serisi bayattır.
-            if 0.5 < hane / float(s["fare_ppp"]) < 2:
+            if float(s["fare_ppp"]) and 0.5 < hane / float(s["fare_ppp"]) < 2:
                 kayit["sgpHane"] = sayi(hane, 2)
             if s["gdp_pc_ppp_2026"]:
                 kayit["kb"] = sayi(s["gdp_pc_ppp_2026"])
@@ -202,7 +175,7 @@ def main():
         m = makro[s["iso3"]]
         if u["work_min_per_trip_avg_earnings"] and m["earnings_year"] >= "2024":
             kayit["kazanc"] = [sayi(u["work_min_per_trip_avg_earnings"], 1), m["earnings_year"], int(u["earnings_net_gross"] == "net")]
-        kayit["yilOnce"] = yil_once(olaylar[i], s["fare_local"])
+        kayit["yilOnce"] = yil_once(olaylar[i], s["fare_local"], yil_once_gun)
         if i in mesafe:
             kayit["km5"], kayit["km10"] = sayi(mesafe[i]["fare_5km"]), sayi(mesafe[i]["fare_10km"])
         for k in kurallar[i]:
@@ -218,19 +191,20 @@ def main():
         for p in urunler[i]:
             if p["primary_product"] == "0":
                 kayit["urun"].append([p["scope"], p["rider"], sayi(p["amount_local"])])
+        kayit["ara"] = kimlik[i]["search_aliases"]
         if i[0] == "G":
-            ne, diger = ADLAR[i]
-            kayit["ara"] = (ne + " " + diger).strip()
-            kayit["k"] = [round(v, 3) for v in yer[(ne, s["iso3"])][:2]] if yer else eski.get(i)
+            kayit["k"] = [round(float(kimlik[i][a]), 3) for a in ("longitude", "latitude")]
         else:
             kayit["plaka"] = i[1:]
-            kayit["ara"] = TR_ESKI.get(i, "")
+        if s["geography"] == "Administrative city":
+            kayit["idari"] = 1
         cikti.append(kayit)
 
-    veri = {"guncel": "2026-12-12", "usdtry": tr_kur, "sehirler": cikti}
+    veri = {"guncel": guncel, "usdtry": tr_kur, "sehirler": cikti}
     with open(CIKTI, "w", encoding="utf-8") as f:
         json.dump(veri, f, ensure_ascii=False, separators=(",", ":"))
     kaynak_yaz(sehirler, makro, altyapi, uygun, grupla(oku("history_events")), yolcular, kurallar, kanallar, ozel, mesafe)
+    ceviri_yaz(kimlik.values())
     print(len(cikti), "şehir,", os.path.getsize(CIKTI) // 1024, "KB")
 
 

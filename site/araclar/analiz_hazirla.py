@@ -64,7 +64,7 @@ TABLOLAR = [
     ("gecmis", "history", [("currency", "m"), ("earlier_start", "t"), ("earlier_fare", "s"), ("later_start", "t"), ("later_fare", "s"), ("change_ratio", "o"), ("later_url", "u")]),
     ("olaylar", "history_events", [("mode", "k"), ("effective_date", "t"), ("prev_fare_local", "s"), ("fare_local", "s"), ("currency", "m"), ("change_ratio", "o"), ("is_consecutive_verified", "e"), ("source_tier", "m"), ("source_url", "u")]),
     ("nufus", "geography_harmonized", [("primary_population", "s"), ("primary_area_km2", "s"), ("primary_density_km2", "s"), ("primary_year", "m"), ("aligned_boundary_name", "m"), ("aligned_population", "s"), ("aligned_area_km2", "s"), ("aligned_density_km2", "s"), ("transit_service_area_name", "m"), ("transit_service_area_pop", "s")]),
-    ("durum", "cities_161", [("source_tier", "m"), ("review_state", "k"), ("date_evidence", "k"), ("valid_from", "t"), ("valid_to_exclusive", "t"), ("basis", "k"), ("payment", "m"), ("fare_url", "u")]),
+    ("durum", "cities", [("source_tier", "m"), ("review_state", "k"), ("date_evidence", "k"), ("valid_from", "t"), ("valid_to_exclusive", "t"), ("basis", "k"), ("payment", "m"), ("fare_url", "u")]),
     ("testler", "rule_boundary_tests", [("rule_category", "k"), ("limit_value", "m"), ("test_before_limit", "m"), ("test_after_limit", "m")]),
     ("dogrulama", "verification_log", [("field", "m"), ("old_value", "m"), ("new_value", "m"), ("status", "k"), ("decision", "m"), ("evidence_url", "u")]),
     ("ikinci", "second_reviewer_audit", [("field_audited", "m"), ("primary_value", "m"), ("independent_value", "m"), ("agreement", "k"), ("adjudicated_value", "m"), ("discrepancy_reason", "m")]),
@@ -126,7 +126,7 @@ def tablolar():
 
 
 def main():
-    sehirler = oku("cities_161")
+    sehirler = oku("cities")
     uygun = {s["city_id"]: s for s in oku("affordability")}
     alt = {s["city_id"]: s for s in oku("transit_infrastructure")}
     cog = {s["city_id"]: s for s in oku("geography_harmonized")}
@@ -160,7 +160,7 @@ def main():
         bol = lambda v: sayi(float(v) / sgp, 0) if v and sgp else None
         ulke[iso] = {"enf25": sayi(e["cpi_inflation_2025_pct"]), "enf26": sayi(e["cpi_inflation_2026_pct"]),
                      "fiyat": sayi(sgp / kur * 100, 1) if sgp else None, "kb": sayi(makro[iso]["gdp_pc_ppp_2026"]),
-                     "asgari": bol(makro[iso]["wage_local"]) if iso != "GEO" else None, "ortalama": bol(e["avg_earnings_local"]) if (e["earnings_year"] or "0") >= "2024" else None,
+                     "asgari": bol(makro[iso]["wage_local"]) if "obsolete" not in makro[iso]["wage_basis"] else None, "ortalama": bol(e["avg_earnings_local"]) if (e["earnings_year"] or "0") >= "2024" else None,
                      "hane": bol(e["household_disp_monthly_local"]) if (e["hh_year"] or "0") >= "2023" else None}
 
     tip = collections.Counter()

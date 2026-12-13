@@ -10,6 +10,7 @@ const cubuk = (l, yaz) => {
 }
 
 function gucu(s) {
+  if (!s.u) return `<div><h4>${L('Toplu taşıma ücretsiz', 'Public transport is free of charge')}</h4><p>${L('Bilet bedeli alınmadığı için satın alma gücü ve gelir karşılaştırması yapılmaz.', 'No fare is charged, so purchasing power and income comparisons do not apply.')}</p></div>`
   if (s.sgp == null) return `<div><h4>${L('Satın alma gücü verisi bulunmuyor', 'Purchasing power data not available')}</h4><p>${L(`IMF bu ülke için 2026 paritesini yayımlamamıştır. Ücretin kur karşılığı ${dolar(s.usd)}.`, `The IMF has not published a 2026 parity for this country. At the exchange rate the fare is ${dolar(s.usd)}.`)}</p></div>`
   const kat = s.sgp / s.usd
   const yazi =
@@ -22,12 +23,12 @@ function gucu(s) {
           : L('Fiyat düzeyi ABD’ye yakın olduğundan kur karşılığı ile satın alma gücü değeri birbirine yakındır.', 'Prices are close to US levels, so the exchange rate and purchasing power values are similar.')
   const l = [[L('Döviz kuruyla', 'At the exchange rate'), s.usd, 'var(--seker)'], [L('Satın alma gücüyle', 'At purchasing power parity'), s.sgp, 'var(--limon)']]
   if (s.sgpHane) l.push([L('Tüketici fiyatları paritesiyle', 'At consumer price parity'), s.sgpHane, 'var(--turuncu)'])
-  l.push([L('161 şehrin ortancası', 'Median city'), ORTANCA, '#fff'])
+  l.push([L(`${sehirler.length} şehrin ortancası`, 'Median city'), ORTANCA, '#fff'])
   return `<div><h4>${L(`Satın alma gücüyle ${dolar(s.sgp)}`, `${dolar(s.sgp)} at purchasing power parity`)}</h4><p>${yazi}</p>${cubuk(l, dolar)}</div>`
 }
 
 function zamYarisi(s) {
-  if (s.yilOnce == null || s.enf == null) return ''
+  if (!s.yilOnce || s.enf == null) return ''
   const z = (s.u / s.yilOnce - 1) * 100
   const fark = z - s.enf
   const baslik = Math.abs(z) < 0.5 ? L('Son bir yılda ücret değişmedi', 'No fare change in the past year') : z < 0 ? L('Son bir yılda ücret azaldı', 'The fare fell in the past year') : fark > 1 ? L('Ücret artışı enflasyonun üzerinde', 'Fare growth above inflation') : fark < -1 ? L('Ücret artışı enflasyonun altında', 'Fare growth below inflation') : L('Ücret artışı enflasyona yakın', 'Fare growth in line with inflation')
@@ -35,7 +36,7 @@ function zamYarisi(s) {
 }
 
 function maas(s) {
-  if (!s.kazanc) return ''
+  if (!s.kazanc || !s.u) return ''
   const [dk, yil, net] = s.kazanc
   const l = [[L('Ortalama kazançla', 'At average earnings'), dk, 'var(--limon)']]
   if (s.dk != null) l.push([L('Asgari ücretle', 'At the minimum wage'), s.dk, 'var(--seker)'])
@@ -46,7 +47,7 @@ function maas(s) {
 export function ekonomi(s) {
   const no = s.gelir != null && sira(s, 'gelir', sehirler)
   const gelir =
-    s.gelir != null
+    s.gelir
       ? `<div class="eko-gelir"><h4>${L(`Kişi başı günlük gelire oranı: ${yuzde(s.gelir, 2)}`, `${yuzde(s.gelir, 2)} of daily income per capita`)}</h4>
          <p>${L(`Kişi başı yıllık gelir ${sayi(s.kb)} dolar (satın alma gücü paritesiyle GSYH). Ücretin gelire oranında ${no[1]} şehir arasında <b>${no[0]}.</b> sırada.`, `Annual income per capita is $${sayi(s.kb)} (GDP at purchasing power parity). Ranked <b>${no[0]}</b> of ${no[1]} cities by fare relative to income.`)}</p>
          <div class="sacilim"></div><p class="sacilim-ipucu" role="status">${L('Çizginin üzerindeki şehirlerde ücret gelire göre yüksek, altındakilerde düşüktür.', 'Fares are high relative to income above the line and low below it.')}</p></div>`
@@ -62,7 +63,7 @@ export function sacilimCiz(kok, s) {
   const dar = W < 480
   const H = dar ? 330 : 430
   const ic = { l: 44, r: 12, u: 14, a: 48 }
-  const grup = sehirler.filter((x) => x.gelir != null)
+  const grup = sehirler.filter((x) => x.gelir > 0)
   const log = (v, [a, b], [c, e]) => c + ((Math.log(v) - Math.log(a)) / (Math.log(b) - Math.log(a))) * (e - c)
   const kb = grup.map((x) => x.kb)
   const sg = grup.map((x) => x.sgp)
@@ -75,7 +76,7 @@ export function sacilimCiz(kok, s) {
   const ters = (v) => (v * 36500) / ORTA_GELIR
   const x0 = Math.max(X[0], ters(Y[0]))
   const x1 = Math.min(X[1], ters(Y[1]))
-  const r = dar ? 5 : 6.5
+  const r = dar ? 4 : 5.5
   const nokta = (g, ek = '') => `<circle cx="${x(g.kb).toFixed(1)}" cy="${y(g.sgp).toFixed(1)}" r="${r}" fill="${sinif(g, 'gelir').renk}" stroke="${g.plaka ? '#3b0a45' : '#fff'}" stroke-width="1.5" data-id="${g.id}" ${ek}/>`
   const bx = x(s.kb)
   const by = y(s.sgp)

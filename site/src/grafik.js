@@ -28,6 +28,8 @@ export function cubuk(l, { yaz, esik, esikAd }) {
 
 // İki değerin karşılaştırması: aynı satırda iki nokta.
 export function halter(l, { yaz, adA, adB, renkA = DUNYA, renkB = TR, log }) {
+  // Logaritmik eksende sıfır gösterilemez, ücretsiz şehirler tabloda kalır.
+  if (log) l = l.filter((x) => x.a !== 0 && x.b !== 0)
   const deger = l.flatMap((x) => [x.a, x.b]).filter((v) => v != null)
   const enb = Math.max(...deger)
   const enk = log ? Math.min(...deger) * 0.9 : 0
@@ -87,8 +89,9 @@ export function sutun(d, { W, adlar, renk, ad, eksenAd, yaz = sayi }) {
     .join('')}${eksenAd ? `<text x="${(W + p.l) / 2}" y="${H - 6}" text-anchor="middle">${eksenAd}</text>` : ''}`)}`
 }
 
-// Logaritmik eksenli dağılım. n: {x, y, renk, id, ad, ip, vurgu}
+// Logaritmik eksenli dağılım. n: {x, y, renk, id, ad, ip, vurgu}. Sıfır değerler (ücretsiz şehirler) eksene girmez.
 export function dagilim(n, { W, xs, ys, yazX, yazY, adX, ad }) {
+  n = n.filter((k) => k.x > 0 && k.y > 0)
   const H = W < 480 ? 340 : 420
   const p = { l: 50, r: 14, u: 14, a: 50 }
   const ara = (k) => [Math.min(...n.map((a) => a[k])) * 0.85, Math.max(...n.map((a) => a[k])) * 1.15]

@@ -16,11 +16,11 @@ function kutu(yan, s) {
   const d = sehirDeseni(s.id)
   const binis = h.gunluk * h.gun
   const { tutar, duz, yol } = aylik(s, binis)
-  const pay = s.pay != null ? (s.pay / 44) * binis * (tutar / duz) : null
-  const nasil = { tek: L('Tek biniş ücretiyle', 'Paying per ride'), kart: L('Aylık abonmanla', 'With a monthly pass'), tavan: L('Aylık harcama tavanıyla', 'With the monthly fare cap') }[yol]
+  const pay = s.pay ? (s.pay / 44) * binis * (tutar / duz) : null
+  const nasil = !s.u ? L('Toplu taşıma ücretsiz', 'Public transport is free of charge') : { tek: L('Tek biniş ücretiyle', 'Paying per ride'), kart: L('Aylık abonmanla', 'With a monthly pass'), tavan: L('Aylık harcama tavanıyla', 'With the monthly fare cap') }[yol]
   return `<div class="yarisci" style="background-image:${karoUrl(d.motif, d.renk).replace(/"/g, "'")}"><div class="yarisci-ic">
     <h3>${s.ad}</h3><p class="buyuk">${para(tutar, s.pb)}</p>
-    <p>${nasil}, ${s.pb === L('TRY', 'USD') ? L(`yılda ${para(Math.round(tutar * 12), s.pb)}`, `${para(Math.round(tutar * 12), s.pb)} per year`) : L(`güncel kurla ${kurla(s, tutar)}`, `${kurla(s, tutar)} at the current exchange rate`)}${pay != null ? L(`. Asgari ücretin yüzde ${sayi(pay, 1)} oranında`, `. Equal to ${sayi(pay, 1)}% of the minimum wage`) : ''}.</p>
+    <p>${nasil}${!s.u ? '' : `, ${s.pb === L('TRY', 'USD') ? L(`yılda ${para(Math.round(tutar * 12), s.pb)}`, `${para(Math.round(tutar * 12), s.pb)} per year`) : L(`güncel kurla ${kurla(s, tutar)}`, `${kurla(s, tutar)} at the current exchange rate`)}${pay != null ? L(`. Asgari ücretin yüzde ${sayi(pay, 1)} oranında`, `. Equal to ${sayi(pay, 1)}% of the minimum wage`) : ''}`}.</p>
     <button type="button" class="dugme d-koyu" data-sec="${yan}">${L('Şehri değiştir', 'Change city')}</button></div></div>`
 }
 function ciz() {
@@ -31,7 +31,13 @@ function ciz() {
   g1.textContent = h.gunluk
   g2.textContent = h.gun
   kap.querySelector('.yaris').innerHTML = kutu('a', a) + kutu('b', b)
-  const hisAy = (s) => (s.his * aylik(s, h.gunluk * h.gun).tutar) / s.u
+  const hisAy = (s) => s.par * aylik(s, h.gunluk * h.gun).tutar
+  const bedava = [a, b].filter((s) => !s.u)
+  if (bedava.length) {
+    const ad = bedava.map((s) => s.ad).join(L(' ve ', ' and '))
+    kap.querySelector('.yaris-sonuc').textContent = L(`${ad} şehrinde toplu taşıma ücretsizdir.`, `Public transport is free of charge in ${ad}.`)
+    return
+  }
   const k = hisAy(a) / hisAy(b)
   const [p, u, kat] = k > 1 ? [a, b, k] : [b, a, 1 / k]
   kap.querySelector('.yaris-sonuc').textContent = kat < 1.05 ? L(`Satın alma gücüne göre ${a.ad} ve ${b.ad} arasında belirgin bir fark yoktur.`, `Adjusted for purchasing power, costs in ${a.ad} and ${b.ad} are nearly equal.`) : L(`Satın alma gücüne göre aylık ulaşım gideri ${p.ad} şehrinde, ${u.ad} şehrindekinin ${kat < 1.95 ? `yüzde ${sayi((kat - 1) * 100)} üzerindedir` : `${sayi(kat, 1)} katıdır`}.`, `Adjusted for purchasing power, monthly transport costs in ${p.ad} are ${kat < 1.95 ? `${sayi((kat - 1) * 100)}% higher than` : `${sayi(kat, 1)} times those`} in ${u.ad}.`)
