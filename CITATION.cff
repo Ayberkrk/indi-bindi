@@ -15,6 +15,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25149998
     description: "Version 3.0.0"
+  - type: doi
+    value: 10.34740/kaggle/dsv/24095049
+    description: "Kaggle mirror"
 url: "https://ayberkrk.github.io/indi-bindi/"
 repository-code: "https://github.com/Ayberkrk/indi-bindi"
 authors:
