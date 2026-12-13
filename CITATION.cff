@@ -18,6 +18,9 @@ identifiers:
   - type: doi
     value: 10.34740/kaggle/dsv/24095049
     description: "Kaggle mirror"
+  - type: url
+    value: "https://huggingface.co/datasets/Ayberkkr/global-transit-fare-atlas"
+    description: "Hugging Face mirror"
 url: "https://ayberkrk.github.io/indi-bindi/"
 repository-code: "https://github.com/Ayberkrk/indi-bindi"
 authors:

@@ -1,14 +1,16 @@
 # İndi Bindi
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25134323.svg)](https://doi.org/10.5281/zenodo.25134323)
+[![Hugging Face veri seti](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-veri%20seti-yellow)](https://huggingface.co/datasets/Ayberkkr/global-transit-fare-atlas)
+[![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Space-blue)](https://huggingface.co/spaces/Ayberkkr/indi-bindi)
 
 Türkiye'nin 81 ili ve dünyadan 207 şehir için toplu taşıma ücretlerini, satın alma gücü karşılaştırmalarını ve etkileşimli haritayı sunan web sitesi. Türkçe ve İngilizce kullanılabilir.
 
 **Site:** https://ayberkrk.github.io/indi-bindi/
 
-**Veri seti:** [Global Transit Fare Atlas (GTFA)](veri/Global_Transit_Fare_Atlas_GTFA.xlsx), sürüm 3.0. İngilizce sürümü: [Global_Transit_Fare_Atlas_GTFA_EN.xlsx](veri/Global_Transit_Fare_Atlas_GTFA_EN.xlsx). Her iki sürümün sayfaları CSV olarak da var: [veri/csv/tr](veri/csv/tr), [veri/csv/en](veri/csv/en) (26 sayfa, 13 Aralık 2026 kesiti). Her sütunun açıklaması, birimi ve kod değerleri dosyadaki Sözlük sayfasındadır.
+**Veri seti:** [Global Transit Fare Atlas (GTFA)](veri/Global_Transit_Fare_Atlas_GTFA.xlsx), sürüm 3.0. İngilizce sürümü: [Global_Transit_Fare_Atlas_GTFA_EN.xlsx](veri/Global_Transit_Fare_Atlas_GTFA_EN.xlsx). Her iki sürümün sayfaları CSV olarak da var: [veri/csv/tr](veri/csv/tr), [veri/csv/en](veri/csv/en) (26 sayfa, 13 Aralık 2026 kesiti). Her sütunun açıklaması, birimi ve kod değerleri dosyadaki Sözlük sayfasındadır. Veri seti Hugging Face'te de yayımlanmıştır: [Ayberkkr/global-transit-fare-atlas](https://huggingface.co/datasets/Ayberkkr/global-transit-fare-atlas) (her tablo `datasets` kitaplığıyla ayrı yüklenebilir); site de [Hugging Face Spaces](https://huggingface.co/spaces/Ayberkkr/indi-bindi) üzerinde açılabilir.
 
-*Public transport fares in 288 cities (81 provinces of Türkiye and 207 world cities), with purchasing power comparisons and an interactive map. Available in Turkish and [English](https://ayberkrk.github.io/indi-bindi/?lang=en). The full dataset, Global Transit Fare Atlas (GTFA), is in the Excel file above, with an [English edition](veri/Global_Transit_Fare_Atlas_GTFA_EN.xlsx); the Sözlük sheet documents every column in Turkish and English.*
+*Public transport fares in 288 cities (81 provinces of Türkiye and 207 world cities), with purchasing power comparisons and an interactive map. Available in Turkish and [English](https://ayberkrk.github.io/indi-bindi/?lang=en). The full dataset, Global Transit Fare Atlas (GTFA), is in the Excel file above, with an [English edition](veri/Global_Transit_Fare_Atlas_GTFA_EN.xlsx); the Sözlük sheet documents every column in Turkish and English. The dataset is also on [Hugging Face](https://huggingface.co/datasets/Ayberkkr/global-transit-fare-atlas), and the site runs on [Hugging Face Spaces](https://huggingface.co/spaces/Ayberkkr/indi-bindi).*
 
 ## Dünya geneli analiz
 

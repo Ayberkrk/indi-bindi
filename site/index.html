@@ -5,45 +5,79 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <script type="application/ld+json">
     {
-  "@context": "https://schema.org/",
-  "@type": "Dataset",
-  "name": "Global Transit Fare Atlas (GTFA)",
-  "alternateName": ["Indi Bindi", "GTFA"],
-  "description": "Open public transport fare and affordability dataset covering 288 cities across 83 economies, including all 81 provinces of Türkiye.",
-  "url": "https://ayberkrk.github.io/indi-bindi/",
-  "identifier": "https://doi.org/10.5281/zenodo.25134323",
-  "sameAs": "https://doi.org/10.5281/zenodo.25134323",
-  "version": "3.0.0",
-  "license": "https://creativecommons.org/licenses/by/4.0/",
-  "isAccessibleForFree": true,
-  "creator": {
-    "@type": "Person",
-    "name": "Ayberk Korkmaz",
-    "sameAs": "https://orcid.org/0009-0009-0699-090X"
-  },
-  "keywords": [
-    "Public Transport",
-    "Urban Mobility",
-    "Transport Affordability",
-    "Transit Fares",
-    "Purchasing Power",
-    "Open Data"
-  ],
-  "spatialCoverage": "Global",
-  "temporalCoverage": "2015/2026",
-  "distribution": [
-  {
-    "@type": "DataDownload",
-    "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-    "contentUrl": "https://raw.githubusercontent.com/Ayberkrk/indi-bindi/main/veri/Global_Transit_Fare_Atlas_GTFA.xlsx"
-  },
-  {
-    "@type": "DataDownload",
-    "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-    "contentUrl": "https://raw.githubusercontent.com/Ayberkrk/indi-bindi/main/veri/Global_Transit_Fare_Atlas_GTFA_EN.xlsx"
-  }
-]
-}
+      "@context": "https://schema.org/",
+      "@type": "Dataset",
+      "name": "Global Transit Fare Atlas (GTFA)",
+      "alternateName": [
+        "İndi Bindi",
+        "GTFA"
+      ],
+      "description": "Open, source-documented dataset of urban public transport fares and affordability in 288 cities across 83 economies, including all 81 provinces of Türkiye. It covers adult and concession fares with evidence status, fare products and rules, payment channels, a 2015-2026 tariff history and panel, and affordability indicators based on purchasing power parities, minimum wages, earnings and household income. Reference date: 13 December 2026.",
+      "url": "https://ayberkrk.github.io/indi-bindi/",
+      "identifier": "https://doi.org/10.5281/zenodo.25134323",
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.25134323",
+        "https://huggingface.co/datasets/Ayberkkr/global-transit-fare-atlas",
+        "https://doi.org/10.34740/kaggle/dsv/24095049"
+      ],
+      "version": "3.0.0",
+      "datePublished": "2026-12-13",
+      "dateModified": "2026-12-13",
+      "inLanguage": [
+        "tr",
+        "en"
+      ],
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Person",
+        "name": "Ayberk Korkmaz",
+        "sameAs": "https://orcid.org/0009-0009-0699-090X"
+      },
+      "citation": "Korkmaz, A. (2026). Global Transit Fare Atlas (GTFA): Public Transport Fares in 288 Cities (Version 3.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25149998",
+      "keywords": [
+        "Public Transport",
+        "Urban Mobility",
+        "Transport Affordability",
+        "Transit Fares",
+        "Purchasing Power",
+        "Open Data"
+      ],
+      "spatialCoverage": "Global",
+      "temporalCoverage": "2015/2026",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "GTFA workbook (Turkish)",
+          "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "contentUrl": "https://raw.githubusercontent.com/Ayberkrk/indi-bindi/main/veri/Global_Transit_Fare_Atlas_GTFA.xlsx"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "GTFA workbook (English)",
+          "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "contentUrl": "https://raw.githubusercontent.com/Ayberkrk/indi-bindi/main/veri/Global_Transit_Fare_Atlas_GTFA_EN.xlsx"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Cities table (English, CSV)",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://raw.githubusercontent.com/Ayberkrk/indi-bindi/main/veri/csv/en/cities.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Tariff panel 2015-2026 (English, CSV)",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://raw.githubusercontent.com/Ayberkrk/indi-bindi/main/veri/csv/en/tariff_panel.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Source checks and corrections (CSV)",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://raw.githubusercontent.com/Ayberkrk/indi-bindi/main/veri/tarife_kontrolleri.csv"
+        }
+      ]
+    }
   </script>
   <script>
     (function (d, l) {
