@@ -10,6 +10,12 @@ Türkiye'nin 81 ili ve dünyadan 207 şehir için toplu taşıma ücretlerini, s
 
 *Public transport fares in 288 cities (81 provinces of Türkiye and 207 world cities), with purchasing power comparisons and an interactive map. Available in Turkish and [English](https://ayberkrk.github.io/indi-bindi/?lang=en). The full dataset, Global Transit Fare Atlas (GTFA), is in the Excel file above; the Sözlük sheet documents every column in Turkish and English.*
 
+## 12 Aralık 2026 tarihli düzeltmeler
+
+Excel 2.2 kesitini kullanırken [alan bazında düzeltmeleri](veri/tarife_duzeltmeleri_2026-12-12.csv) dikkate alın. Sürüm 3.0 bu düzeltmeleri içerir. Sitede Karaman için öğrenci ücreti 2,50 TL ve indirim oranı %50 olarak düzeltildi. Kırıkkale için 5 Ağustos komisyon raporunun tarihi olduğu için yürürlük günü boş bırakıldı. Karaman’ın 2027 tarifesi ayrı tutuldu.
+
+[Şehir bazında kaynak kontrolü](veri/tarife_kontrol_2026-12-12.csv)
+
 ## Dünya geneli analiz
 
 [Analiz sayfası](https://ayberkrk.github.io/indi-bindi/analiz.html) veri setinin tamamını grafik ve tablolarla sunar: ağırlıkları değiştirilebilen genel şehir sıralaması, ülke karşılaştırması, gelire göre yük, yolcu hakları, abonman ve aktarma, ödeme, ulaşım ağı, ücret geçmişi ve veri kalitesi. Tüm tablolar sayfada aranabilir ve CSV olarak indirilebilir.
@@ -73,20 +79,3 @@ Ayberk Korkmaz, [ORCID 0009-0009-0699-090X](https://orcid.org/0009-0009-0699-090
 | `removed_unconfirmed` | 12 | Ücret teyit edilemedi, şehir yayına alınmadı. |
 
 *The v3.0 check covers the 139 candidate new cities: 82 amounts matched, 45 records were corrected and 12 cities were left out because their fare could not be confirmed.*
-
-## 12 Aralık 2026 kaynak kontrolü
-
-[Şehir bazında inceleme kaydı (CSV)](veri/tarife_kontrol_2026-12-12.csv) Türkiye'deki 45 ikincil fiyatı ve yurt dışındaki 80 şehri kapsar. İnceleme ana ürünle sınırlıdır. Ek ücretler, haklar ve eski yıllar için bağımsız doğrulama anlamına gelmez. Arama dizininde görülebilen kurum içerikleri de taramaya dahildir.
-
-| Sonuç | Türkiye | Diğer | Açıklama |
-|---|---:|---:|---|
-| source_upgraded | 5 | 1 | Ana fiyatın kaynak kaydı değişti |
-| amount_match | 0 | 69 | Tutar eşleşti. Ürünün bütün şartları ve güncelliği ayrıca incelenmeli |
-| partial | 0 | 7 | Dönem, hat, ödeme biçimi veya hesap konusunda ek kontrol gerekli |
-| unresolved | 40 | 3 | Aranan kurumsal tarife satırı doğrulanamadı |
-
-Edirne, Erzincan, Kırşehir, Muğla, Aksaray ve Bangkok için kaynaklar yenilendi. Ana fiyatlar değişmedi. Edirne ve Kırşehir'de karar günleri yürürlük günü olarak kullanılmadı. Erzincan, Muğla ve Aksaray için tarihler hâlâ ikincil kaynaklı. Bangkok için işletme duyurusu fiyatı ve başlangıç gününü birlikte destekliyor.
-
-CSV'de **fare_url** kullanılan fiyat kaynağıdır. **evidence_or_lead** yalnızca incelenen ek bağlantıdır. Dosya açılamamış, başka bir tarifeye ait veya ikincil olabilir. **original_url** önceki kaynaktır. Son kontrol tarihi, erişim denemesinin de kaydını tutar.
-
-GitHub çalışma kopyası bu düzeltmeleri içerir. Zenodo 2.2.0 arşivi olduğu gibi korunmuştur. Düzeltmeleri kullanan çalışmalarda GitHub commit kimliğini de belirtin. Ham tabloları güncellerken CSV'de yalnızca source_upgraded satırlarını esas alın. Daha yeni tarifelerin üzerine eski kontrol sonuçlarını yazmayın.
