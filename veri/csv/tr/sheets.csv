@@ -1,27 +1,30 @@
 ﻿Sayfa,Sheet (EN),Satır,Sütun,Açıklama,Description (EN)
-Şehirler,Cities,288,14,"288 şehir için seçili standart yetişkin tek biniş ücreti, ikinci yolcu sınıfı, kapsam ve kanıt durumu. Veri setinin ana tablosu.","Selected standard adult single fare, second rider class, scope and evidence status for 288 cities. Main table."
-Karşılaştırma,Comparison,288,14,Ücretlerin satın alma gücü (SGP) ve asgari ücretle karşılaştırması.,Fares compared by purchasing power (PPP) and minimum wage.
-Mesafe,Distance,83,12,Mesafe ve bölge tarifelerinde 5 km ve 10 km örnek ücretler ve hesap izleri.,Sample 5 km and 10 km fares with calculation traces for distance and zone tariffs.
-Modlar,Modes,1152,12,"Her şehir için otobüs, metro, tramvay ve vapur hizmet durumu, işletme ve aktarma bilgisi.","Bus, metro, tram and ferry availability, operator and transfer information per city."
-Yolcu Hakları,Rider concessions,501,12,"Öğrenci, öğretmen, 65 yaş üstü, engelli ve refakatçi indirimleri ve ücretsiz hakları.","Student, teacher, senior, disabled and companion concessions."
-Ödeme ve Kart,Payment and card,185,12,Ödeme kanallarına göre ücret ve kart edinme maliyetleri.,Fares by payment channel and card acquisition costs.
-Özel Hizmetler,Special services,70,8,"Havalimanı, gece, zirve, hafta sonu ve ekspres hat ücretleri.","Airport, night, peak, weekend and express fares."
-Geçmiş,Fare change,89,11,İki tarihli gözlem arasındaki nominal ücret değişimi.,Nominal change between two dated fare observations.
-Tarihçe Olayları,Tariff events,512,14,2015-2026 arasında belgelenmiş her tarife değişikliği ayrı satırdır.,Each documented tariff change 2015-2026 as a separate row.
-Tarife Paneli,Tariff panel,3456,14,2015-2026 yıllık panel: her şehir ve yıl için sabit referans gününde geçerli ücret.,Annual panel 2015-2026: fare valid on a fixed reference day per city and year.
-Binişler,Fare products,501,13,Her ürün ve yolcu sınıfı ayrı satırdır; ana ve alternatif ürünler.,Every product and rider class as a separate row; main and alternative products.
-Kurallar,Rules,218,11,"Abonman, aktarma, tavan ve paket kuralları.","Pass, transfer, cap and bundle rules."
-Nüfus,Population,288,9,"Nüfus, yüzölçümü ve yoğunluk.","Population, area and density."
-Coğrafya Uyum,Harmonised geography,288,20,İl toplamı ile kentsel çekirdek ve hizmet alanı nüfuslarının karşılaştırılabilir hâle getirilmesi.,Province totals harmonised with urban core and service area populations.
-Altyapı,Infrastructure,288,29,"Raylı ağ, hat ve durak sayıları, yıllık yolcu, toplu taşıma payı ve destekler.","Rail network, routes and stops, ridership, modal share and subsidies."
-Ekonomi,Economy,83,11,"Ülke düzeyinde SGP katsayısı, kişi başı GSYH ve asgari ücret.","Country-level PPP factor, GDP per capita and minimum wage."
-Ödenebilirlik,Affordability,288,32,"Döviz kuru, GSYH SGP, tüketim SGP, asgari ücret, ortalama kazanç ve hane geliriyle ödenebilirlik göstergeleri.","Affordability by exchange rate, GDP PPP, consumption PPP, minimum wage, earnings and household income."
-Makro Seriler,Macro series,83,36,"Ülke düzeyinde TÜFE, döviz kuru, tüketim SGP ve gelir serileri ile kaynakları.","Country-level CPI, exchange rate, consumption PPP and income series with sources."
-Doğrulama,Verification log,478,11,Derleme sırasında yapılan kaynak kontrollerinin kaydı.,Log of source checks during compilation.
-Kanıt,Sources,1197,4,"Kaynak kodları (S001 vb.), alan adları ve tarama tarihleri.","Source codes (S001 etc.), domains and crawl dates."
+Şehirler,Cities,300,14,"300 şehir için seçili standart yetişkin tek biniş ücreti, ikinci yolcu sınıfı, kapsam ve kanıt durumu. Veri setinin ana tablosu.","Selected standard adult single fare, second rider class, scope and evidence status for 300 cities. Main table."
+Karşılaştırma,Comparison,300,14,Ücretlerin satın alma gücü (SGP) ve asgari ücretle karşılaştırması.,Fares compared by purchasing power (PPP) and minimum wage.
+Mesafe,Distance,85,12,Mesafe ve bölge tarifelerinde 5 km ve 10 km örnek ücretler ve hesap izleri.,Sample 5 km and 10 km fares with calculation traces for distance and zone tariffs.
+Modlar,Modes,1200,12,"Her şehir için otobüs, metro, tramvay ve vapur hizmet durumu, işletme ve aktarma bilgisi.","Bus, metro, tram and ferry availability, operator and transfer information per city."
+Yolcu Hakları,Rider concessions,508,12,"Öğrenci, öğretmen, 65 yaş üstü, engelli ve refakatçi indirimleri ve ücretsiz hakları.","Student, teacher, senior, disabled and companion concessions."
+Ödeme ve Kart,Payment and card,198,12,Ödeme kanallarına göre ücret ve kart edinme maliyetleri.,Fares by payment channel and card acquisition costs.
+Özel Hizmetler,Special services,73,8,"Havalimanı, gece, zirve, hafta sonu ve ekspres hat ücretleri.","Airport, night, peak, weekend and express fares."
+Geçmiş,Fare change,91,11,İki tarihli gözlem arasındaki nominal ücret değişimi.,Nominal change between two dated fare observations.
+Tarihçe Olayları,Tariff events,523,14,2015-2026 arasında belgelenmiş her tarife değişikliği ayrı satırdır.,Each documented tariff change 2015-2026 as a separate row.
+Tarife Paneli,Tariff panel,3600,14,2015-2026 yıllık panel: her şehir ve yıl için sabit referans gününde geçerli ücret.,Annual panel 2015-2026: fare valid on a fixed reference day per city and year.
+Binişler,Fare products,550,13,Her ürün ve yolcu sınıfı ayrı satırdır; ana ve alternatif ürünler.,Every product and rider class as a separate row; main and alternative products.
+Kurallar,Rules,232,11,"Abonman, aktarma, tavan ve paket kuralları.","Pass, transfer, cap and bundle rules."
+Nüfus,Population,300,9,"Nüfus, yüzölçümü ve yoğunluk.","Population, area and density."
+Coğrafya Uyum,Harmonised geography,300,20,İl toplamı ile kentsel çekirdek ve hizmet alanı nüfuslarının karşılaştırılabilir hâle getirilmesi.,Province totals harmonised with urban core and service area populations.
+Altyapı,Infrastructure,300,29,"Raylı ağ, hat ve durak sayıları, yıllık yolcu, toplu taşıma payı ve destekler.","Rail network, routes and stops, ridership, modal share and subsidies."
+Ekonomi,Economy,95,11,"Ülke düzeyinde SGP katsayısı, kişi başı GSYH ve asgari ücret.","Country-level PPP factor, GDP per capita and minimum wage."
+Ödenebilirlik,Affordability,300,32,"Döviz kuru, GSYH SGP, tüketim SGP, asgari ücret, ortalama kazanç ve hane geliriyle ödenebilirlik göstergeleri.","Affordability by exchange rate, GDP PPP, consumption PPP, minimum wage, earnings and household income."
+Makro Seriler,Macro series,95,36,"Ülke düzeyinde TÜFE, döviz kuru, tüketim SGP ve gelir serileri ile kaynakları.","Country-level CPI, exchange rate, consumption PPP and income series with sources."
+Doğrulama,Verification log,574,11,Derleme sırasında yapılan kaynak kontrollerinin kaydı.,Log of source checks during compilation.
+Kanıt,Sources,1269,4,"Kaynak kodları (S001 vb.), alan adları ve tarama tarihleri.","Source codes (S001 etc.), domains and crawl dates."
 Ek kanıt,Additional evidence,47,4,Tarih ve fiyatlar için ikinci kaynaklar.,Secondary sources for dates and fares.
 Yöntem,Methodology,13,3,Yöntem ve sınırlar.,Methodology and limitations.
 Atıf,Attribution,14,8,Üçüncü taraf kaynakların kullanım koşulları ve önerilen atıflar.,Terms of use and suggested citations for third-party sources.
-Sayfalar,Sheets,26,6,Bu dosyadaki sayfaların listesi.,List of sheets in this file.
-Sözlük,Dictionary,333,7,"Her sayfadaki her sütunun alan adı, birimi, açıklaması ve kod değerleri.","Field name, unit, definition and coded values for every column."
+Sayfalar,Sheets,29,6,Bu dosyadaki sayfaların listesi.,List of sheets in this file.
+Sözlük,Dictionary,364,7,"Her sayfadaki her sütunun alan adı, birimi, açıklaması ve kod değerleri.","Field name, unit, definition and coded values for every column."
 Açık Dağıtım,Open distribution,11,6,Bileşenlerin lisansı ve yeniden dağıtım kararları.,Licences and redistribution decisions for components.
+Şehir Kapsamı,City coverage,300,13,"Her şehirde hangi verinin bulunduğu: ücretsizlik, ikinci ücret, gelir ölçütü, panel yılları ve açık kontroller.","What data each city has: free travel, second fare, income measure, panel years and open checks."
+Özet İstatistikler,Summary statistics,20,10,"Ücretli şehirlerin ortanca ve ortalamaları; Türkiye, dünya ve eşit ağırlıklı ekonomiler ayrı verilir.","Medians and means of fare-charging cities, separately for Türkiye, the world and equally weighted economies."
+Açık Kontroller,Open checks,147,8,Bir kez sonuçsuz kalmış her kontrol konusunun son durumu. Kayıtların tamamı Doğrulama sayfasındadır.,Latest state of every check topic that was unresolved at least once. All records are in the Verification log sheet.

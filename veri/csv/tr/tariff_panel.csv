@@ -58,30 +58,30 @@ T05,Amasya,TUR,TRY,bus,Tam,2022,2022-07-01,,,missing_no_archive,,,Daha küçük 
 T05,Amasya,TUR,TRY,bus,Tam,2023,2023-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
 T05,Amasya,TUR,TRY,bus,Tam,2024,2024-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
 T05,Amasya,TUR,TRY,bus,Tam,2025,2025-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
-T05,Amasya,TUR,TRY,bus,Tam,2026,2026-12-12,39,,observed_valid_on_ref_date,C,objektifamasya.com,
+T05,Amasya,TUR,TRY,bus,Tam,2026,2026-12-12,39,,observed_valid_on_ref_date,A,amasya.bel.tr,
 T06,Ankara,TUR,TRY,multi,Tam,2015,2015-07-01,,,missing_no_archive,,,2015 başlangıç değeri olan 2.00 TRY 2014'ten taşınmıştır; 2016-2026 arasındaki tüm revizyonlar kapsanmıştır
-T06,Ankara,TUR,TRY,multi,Tam,2016,2016-07-01,2.35,2016-02-04,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T06,Ankara,TUR,TRY,multi,Tam,2017,2017-07-01,2.5,2017-01-07,observed_valid_on_ref_date,A,kalıcı bağlantı yok,
-T06,Ankara,TUR,TRY,multi,Tam,2018,2018-07-01,2.5,2017-01-07,observed_valid_on_ref_date,A,kalıcı bağlantı yok,
-T06,Ankara,TUR,TRY,multi,Tam,2019,2019-07-01,2.5,2017-01-07,observed_valid_on_ref_date,A,kalıcı bağlantı yok,
-T06,Ankara,TUR,TRY,multi,Tam,2020,2020-07-01,3.25,2019-09-02,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T06,Ankara,TUR,TRY,multi,Tam,2021,2021-07-01,3.25,2019-09-02,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T06,Ankara,TUR,TRY,multi,Tam,2022,2022-07-01,6.5,2022-03-15,observed_valid_on_ref_date,A,kalıcı bağlantı yok,
-T06,Ankara,TUR,TRY,multi,Tam,2023,2023-07-01,9.5,2023-01-15,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T06,Ankara,TUR,TRY,multi,Tam,2024,2024-07-01,15,2023-07-24,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
+T06,Ankara,TUR,TRY,multi,Tam,2016,2016-07-01,2.35,2016-02-04,observed_valid_on_ref_date,C,hurriyet.com.tr,
+T06,Ankara,TUR,TRY,multi,Tam,2017,2017-07-01,2.5,2017-01-07,observed_valid_on_ref_date,A,s.ankara.bel.tr,
+T06,Ankara,TUR,TRY,multi,Tam,2018,2018-07-01,2.5,2017-01-07,observed_valid_on_ref_date,A,s.ankara.bel.tr,
+T06,Ankara,TUR,TRY,multi,Tam,2019,2019-07-01,2.5,2017-01-07,observed_valid_on_ref_date,A,s.ankara.bel.tr,
+T06,Ankara,TUR,TRY,multi,Tam,2020,2020-07-01,3.25,2019-09-02,observed_valid_on_ref_date,C,yeniankara.com.tr,
+T06,Ankara,TUR,TRY,multi,Tam,2021,2021-07-01,3.25,2019-09-02,observed_valid_on_ref_date,C,yeniankara.com.tr,
+T06,Ankara,TUR,TRY,multi,Tam,2022,2022-07-01,6.5,2022-03-15,observed_valid_on_ref_date,A,ego.gov.tr,
+T06,Ankara,TUR,TRY,multi,Tam,2023,2023-07-01,9.5,2023-01-15,observed_valid_on_ref_date,C,yeniankara.com.tr,
+T06,Ankara,TUR,TRY,multi,Tam,2024,2024-07-01,15,2023-07-24,observed_valid_on_ref_date,C,ankahaber.net,
 T06,Ankara,TUR,TRY,multi,Tam,2025,2025-07-01,26,2025-02-16,observed_valid_on_ref_date,A,ego.gov.tr,
 T06,Ankara,TUR,TRY,multi,Tam,2026,2026-12-12,40,2026-08-23,observed_valid_on_ref_date,A,ego.gov.tr,
 T07,Antalya,TUR,TRY,multi,Tam,2015,2015-07-01,,,missing_no_archive,,,2021 ve 2022 ilkbaharındaki ara UKOME yürürlük tarihleri doğrulanmamıştır
-T07,Antalya,TUR,TRY,multi,Tam,2016,2016-07-01,1.8,2015-07-27,observed_valid_on_ref_date,A,kalıcı bağlantı yok,
-T07,Antalya,TUR,TRY,multi,Tam,2017,2017-07-01,2.6,2017-05-07,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T07,Antalya,TUR,TRY,multi,Tam,2018,2018-07-01,2.6,2017-05-07,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T07,Antalya,TUR,TRY,multi,Tam,2019,2019-07-01,2.6,2017-05-07,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T07,Antalya,TUR,TRY,multi,Tam,2020,2020-07-01,3.2,2019-08-15,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T07,Antalya,TUR,TRY,multi,Tam,2021,2021-07-01,3.65,2020-12-08,carried_forward_derived,C,kalıcı bağlantı yok,
-T07,Antalya,TUR,TRY,multi,Tam,2022,2022-07-01,8,2022-06-09,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T07,Antalya,TUR,TRY,multi,Tam,2023,2023-07-01,9.6,2023-03-15,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
+T07,Antalya,TUR,TRY,multi,Tam,2016,2016-07-01,1.8,2015-07-27,observed_valid_on_ref_date,A,antalya.bel.tr,
+T07,Antalya,TUR,TRY,multi,Tam,2017,2017-07-01,2.6,2017-05-07,observed_valid_on_ref_date,C,hurriyet.com.tr,
+T07,Antalya,TUR,TRY,multi,Tam,2018,2018-07-01,2.6,2017-05-07,observed_valid_on_ref_date,C,hurriyet.com.tr,
+T07,Antalya,TUR,TRY,multi,Tam,2019,2019-07-01,2.6,2017-05-07,observed_valid_on_ref_date,C,hurriyet.com.tr,
+T07,Antalya,TUR,TRY,multi,Tam,2020,2020-07-01,3.2,2019-08-15,observed_valid_on_ref_date,C,dha.com.tr,
+T07,Antalya,TUR,TRY,multi,Tam,2021,2021-07-01,3.65,2020-12-08,carried_forward_derived,C,sabah.com.tr,
+T07,Antalya,TUR,TRY,multi,Tam,2022,2022-07-01,8,2022-06-09,observed_valid_on_ref_date,C,internethaber.com,
+T07,Antalya,TUR,TRY,multi,Tam,2023,2023-07-01,9.6,2023-03-15,observed_valid_on_ref_date,C,aa.com.tr,
 T07,Antalya,TUR,TRY,multi,Tam,2024,2024-07-01,20,2024-05-16,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T07,Antalya,TUR,TRY,multi,Tam,2025,2025-07-01,27,2025-02-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
+T07,Antalya,TUR,TRY,multi,Tam,2025,2025-07-01,27,2025-02-01,observed_valid_on_ref_date,C,bha.net.tr,
 T07,Antalya,TUR,TRY,multi,Tam,2026,2026-12-12,42,2026-03-23,observed_valid_on_ref_date,A,antalyakart.com.tr,
 T08,Artvin,TUR,TRY,minibus,Tam,2015,2015-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
 T08,Artvin,TUR,TRY,minibus,Tam,2016,2016-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
@@ -105,7 +105,7 @@ T09,Aydın,TUR,TRY,multi,Tam,2021,2021-07-01,,,missing_no_archive,,,2025 öncesi
 T09,Aydın,TUR,TRY,multi,Tam,2022,2022-07-01,,,missing_no_archive,,,2025 öncesi UKOME arşivi yayımlanmamıştır
 T09,Aydın,TUR,TRY,multi,Tam,2023,2023-07-01,,,missing_no_archive,,,2025 öncesi UKOME arşivi yayımlanmamıştır
 T09,Aydın,TUR,TRY,multi,Tam,2024,2024-07-01,,,missing_no_archive,,,2025 öncesi UKOME arşivi yayımlanmamıştır
-T09,Aydın,TUR,TRY,multi,Tam,2025,2025-07-01,25,2025-02-11,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
+T09,Aydın,TUR,TRY,multi,Tam,2025,2025-07-01,25,2025-02-11,observed_valid_on_ref_date,C,gazeteaydin.com,
 T09,Aydın,TUR,TRY,multi,Tam,2026,2026-12-12,40,2026-05-19,observed_valid_on_ref_date,C,aydinpost.com,
 T10,Balıkesir,TUR,TRY,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,2026 öncesi UKOME arşivi yayımlanmamıştır
 T10,Balıkesir,TUR,TRY,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,2026 öncesi UKOME arşivi yayımlanmamıştır
@@ -187,9 +187,9 @@ T16,Bursa,TUR,TRY,tram,Tam,2019,2019-07-01,,,missing_no_archive,,,2023 öncesi T
 T16,Bursa,TUR,TRY,tram,Tam,2020,2020-07-01,,,missing_no_archive,,,2023 öncesi T1-T3 tramvay tarihsel arşivi yayımlanmamıştır ve 2023-2024 kademesinin tarihi belirtilmemiştir
 T16,Bursa,TUR,TRY,tram,Tam,2021,2021-07-01,,,missing_no_archive,,,2023 öncesi T1-T3 tramvay tarihsel arşivi yayımlanmamıştır ve 2023-2024 kademesinin tarihi belirtilmemiştir
 T16,Bursa,TUR,TRY,tram,Tam,2022,2022-07-01,,,missing_no_archive,,,2023 öncesi T1-T3 tramvay tarihsel arşivi yayımlanmamıştır ve 2023-2024 kademesinin tarihi belirtilmemiştir
-T16,Bursa,TUR,TRY,tram,Tam,2023,2023-07-01,6.25,2023-02-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T16,Bursa,TUR,TRY,tram,Tam,2024,2024-07-01,6.25,2023-02-01,carried_forward_derived,C,kalıcı bağlantı yok,
-T16,Bursa,TUR,TRY,tram,Tam,2025,2025-07-01,20.15,2025-02-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
+T16,Bursa,TUR,TRY,tram,Tam,2023,2023-07-01,6.25,2023-02-01,observed_valid_on_ref_date,C,scribd.com,
+T16,Bursa,TUR,TRY,tram,Tam,2024,2024-07-01,6.25,2023-02-01,carried_forward_derived,C,scribd.com,
+T16,Bursa,TUR,TRY,tram,Tam,2025,2025-07-01,20.15,2025-02-01,observed_valid_on_ref_date,C,bursahakimiyet.com.tr,
 T16,Bursa,TUR,TRY,tram,Tam,2026,2026-12-12,40.75,2026-10-01,observed_valid_on_ref_date,A,burulas.com.tr,
 T17,Çanakkale,TUR,TRY,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,2026 öncesi meclis tarife arşivi eksiktir
 T17,Çanakkale,TUR,TRY,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,2026 öncesi meclis tarife arşivi eksiktir
@@ -232,12 +232,12 @@ T20,Denizli,TUR,TRY,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,2021 ve 2023 
 T20,Denizli,TUR,TRY,bus,Tam,2017,2017-07-01,,,missing_no_archive,,,2021 ve 2023 UKOME arşivi yayımlanmamıştır
 T20,Denizli,TUR,TRY,bus,Tam,2018,2018-07-01,,,missing_no_archive,,,2021 ve 2023 UKOME arşivi yayımlanmamıştır
 T20,Denizli,TUR,TRY,bus,Tam,2019,2019-07-01,,,missing_no_archive,,,2021 ve 2023 UKOME arşivi yayımlanmamıştır
-T20,Denizli,TUR,TRY,bus,Tam,2020,2020-07-01,3,2020-01-25,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T20,Denizli,TUR,TRY,bus,Tam,2021,2021-07-01,3,2020-01-25,carried_forward_derived,C,kalıcı bağlantı yok,
-T20,Denizli,TUR,TRY,bus,Tam,2022,2022-07-01,3,2020-01-25,carried_forward_derived,C,kalıcı bağlantı yok,
-T20,Denizli,TUR,TRY,bus,Tam,2023,2023-07-01,3,2020-01-25,carried_forward_derived,C,kalıcı bağlantı yok,
-T20,Denizli,TUR,TRY,bus,Tam,2024,2024-07-01,3,2020-01-25,carried_forward_derived,C,kalıcı bağlantı yok,
-T20,Denizli,TUR,TRY,bus,Tam,2025,2025-07-01,22.5,2025-07-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
+T20,Denizli,TUR,TRY,bus,Tam,2020,2020-07-01,3,2020-01-25,observed_valid_on_ref_date,C,habercikus.com,
+T20,Denizli,TUR,TRY,bus,Tam,2021,2021-07-01,3,2020-01-25,carried_forward_derived,C,habercikus.com,
+T20,Denizli,TUR,TRY,bus,Tam,2022,2022-07-01,3,2020-01-25,carried_forward_derived,C,habercikus.com,
+T20,Denizli,TUR,TRY,bus,Tam,2023,2023-07-01,3,2020-01-25,carried_forward_derived,C,habercikus.com,
+T20,Denizli,TUR,TRY,bus,Tam,2024,2024-07-01,3,2020-01-25,carried_forward_derived,C,habercikus.com,
+T20,Denizli,TUR,TRY,bus,Tam,2025,2025-07-01,22.5,2025-07-01,observed_valid_on_ref_date,C,egeyonhaber.com,
 T20,Denizli,TUR,TRY,bus,Tam,2026,2026-12-12,35,2026-11-01,observed_valid_on_ref_date,A,denizliulasim.com.tr,
 T21,Diyarbakır,TUR,TRY,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,"2015, 2021 ve 2023 UKOME yürürlük tarihleri yayımlanmamıştır"
 T21,Diyarbakır,TUR,TRY,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,"2015, 2021 ve 2023 UKOME yürürlük tarihleri yayımlanmamıştır"
@@ -246,10 +246,10 @@ T21,Diyarbakır,TUR,TRY,bus,Tam,2018,2018-07-01,,,missing_no_archive,,,"2015, 20
 T21,Diyarbakır,TUR,TRY,bus,Tam,2019,2019-07-01,,,missing_no_archive,,,"2015, 2021 ve 2023 UKOME yürürlük tarihleri yayımlanmamıştır"
 T21,Diyarbakır,TUR,TRY,bus,Tam,2020,2020-07-01,,,missing_no_archive,,,"2015, 2021 ve 2023 UKOME yürürlük tarihleri yayımlanmamıştır"
 T21,Diyarbakır,TUR,TRY,bus,Tam,2021,2021-07-01,,,missing_no_archive,,,"2015, 2021 ve 2023 UKOME yürürlük tarihleri yayımlanmamıştır"
-T21,Diyarbakır,TUR,TRY,bus,Tam,2022,2022-07-01,5,2022-06-21,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T21,Diyarbakır,TUR,TRY,bus,Tam,2023,2023-07-01,5,2022-06-21,carried_forward_derived,C,kalıcı bağlantı yok,
-T21,Diyarbakır,TUR,TRY,bus,Tam,2024,2024-07-01,5,2022-06-21,carried_forward_derived,C,kalıcı bağlantı yok,
-T21,Diyarbakır,TUR,TRY,bus,Tam,2025,2025-07-01,20,2025-05-07,observed_valid_on_ref_date,A,kalıcı bağlantı yok,
+T21,Diyarbakır,TUR,TRY,bus,Tam,2022,2022-07-01,5,2022-06-21,observed_valid_on_ref_date,C,bismilhaber.com.tr,
+T21,Diyarbakır,TUR,TRY,bus,Tam,2023,2023-07-01,5,2022-06-21,carried_forward_derived,C,bismilhaber.com.tr,
+T21,Diyarbakır,TUR,TRY,bus,Tam,2024,2024-07-01,5,2022-06-21,carried_forward_derived,C,bismilhaber.com.tr,
+T21,Diyarbakır,TUR,TRY,bus,Tam,2025,2025-07-01,20,2025-05-07,observed_valid_on_ref_date,A,diyarbakir.bel.tr,
 T21,Diyarbakır,TUR,TRY,bus,Tam,2026,2026-12-12,28,2026-03-10,observed_valid_on_ref_date,C,ekonomim.com,
 T22,Edirne,TUR,TRY,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
 T22,Edirne,TUR,TRY,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
@@ -308,8 +308,8 @@ T26,Eskişehir,TUR,TRY,multi,Tam,2020,2020-07-01,,,missing_no_archive,,,2023 ön
 T26,Eskişehir,TUR,TRY,multi,Tam,2021,2021-07-01,,,missing_no_archive,,,2023 öncesi Eskart arşivi yayımlanmamıştır
 T26,Eskişehir,TUR,TRY,multi,Tam,2022,2022-07-01,,,missing_no_archive,,,2023 öncesi Eskart arşivi yayımlanmamıştır
 T26,Eskişehir,TUR,TRY,multi,Tam,2023,2023-07-01,,,missing_no_archive,,,2023 öncesi Eskart arşivi yayımlanmamıştır
-T26,Eskişehir,TUR,TRY,multi,Tam,2024,2024-07-01,15,2023-10-23,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T26,Eskişehir,TUR,TRY,multi,Tam,2025,2025-07-01,25,2025-03-24,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
+T26,Eskişehir,TUR,TRY,multi,Tam,2024,2024-07-01,15,2023-10-23,observed_valid_on_ref_date,C,esyenigun.com,
+T26,Eskişehir,TUR,TRY,multi,Tam,2025,2025-07-01,25,2025-03-24,observed_valid_on_ref_date,C,anadolugazetesi.com,
 T26,Eskişehir,TUR,TRY,multi,Tam,2026,2026-12-12,40,2026-03-02,observed_valid_on_ref_date,B,eskisehir.bel.tr,
 T27,Gaziantep,TUR,TRY,multi,Tam,2015,2015-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
 T27,Gaziantep,TUR,TRY,multi,Tam,2016,2016-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
@@ -320,8 +320,8 @@ T27,Gaziantep,TUR,TRY,multi,Tam,2020,2020-07-01,,,missing_no_archive,,,2023 önc
 T27,Gaziantep,TUR,TRY,multi,Tam,2021,2021-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
 T27,Gaziantep,TUR,TRY,multi,Tam,2022,2022-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
 T27,Gaziantep,TUR,TRY,multi,Tam,2023,2023-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
-T27,Gaziantep,TUR,TRY,multi,Tam,2024,2024-07-01,21,2024-05-22,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T27,Gaziantep,TUR,TRY,multi,Tam,2025,2025-07-01,26,2025-04-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
+T27,Gaziantep,TUR,TRY,multi,Tam,2024,2024-07-01,21,2024-05-22,observed_valid_on_ref_date,C,telgraf.net,
+T27,Gaziantep,TUR,TRY,multi,Tam,2025,2025-07-01,26,2025-04-01,observed_valid_on_ref_date,C,dogushaberajansi.com,
 T27,Gaziantep,TUR,TRY,multi,Tam,2026,2026-12-12,45,2026-10-19,observed_valid_on_ref_date,A,gaziulas.com.tr,
 T28,Giresun,TUR,TRY,minibus,Tam,2015,2015-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
 T28,Giresun,TUR,TRY,minibus,Tam,2016,2016-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
@@ -392,32 +392,32 @@ T33,Mersin,TUR,TRY,bus,Tam,2020,2020-07-01,,,missing_no_archive,,,2023 öncesi U
 T33,Mersin,TUR,TRY,bus,Tam,2021,2021-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
 T33,Mersin,TUR,TRY,bus,Tam,2022,2022-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
 T33,Mersin,TUR,TRY,bus,Tam,2023,2023-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
-T33,Mersin,TUR,TRY,bus,Tam,2024,2024-07-01,21.5,2024-06-20,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T33,Mersin,TUR,TRY,bus,Tam,2025,2025-07-01,21.5,2024-06-20,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
+T33,Mersin,TUR,TRY,bus,Tam,2024,2024-07-01,21.5,2024-06-20,observed_valid_on_ref_date,C,inovatifhaber.com,
+T33,Mersin,TUR,TRY,bus,Tam,2025,2025-07-01,21.5,2024-06-20,observed_valid_on_ref_date,C,inovatifhaber.com,
 T33,Mersin,TUR,TRY,bus,Tam,2026,2026-12-12,43,2026-10-26,observed_valid_on_ref_date,A,ulasim.mersin.bel.tr,
 T34,İstanbul,TUR,TRY,multi,Tam,2015,2015-07-01,,,missing_no_archive,,,2015 değeri 2014 başlangıç değeri olan 2.15 TRY ile aynıdır; 2016-2026 arasındaki tüm revizyonlar kapsanmıştır
-T34,İstanbul,TUR,TRY,multi,Tam,2016,2016-07-01,2.3,2016-01-31,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T34,İstanbul,TUR,TRY,multi,Tam,2017,2017-07-01,2.6,2017-07-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T34,İstanbul,TUR,TRY,multi,Tam,2018,2018-07-01,2.6,2017-07-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T34,İstanbul,TUR,TRY,multi,Tam,2019,2019-07-01,2.6,2017-07-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T34,İstanbul,TUR,TRY,multi,Tam,2020,2020-07-01,3.5,2020-02-10,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T34,İstanbul,TUR,TRY,multi,Tam,2021,2021-07-01,3.5,2020-02-10,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T34,İstanbul,TUR,TRY,multi,Tam,2022,2022-07-01,7.67,2022-04-09,observed_valid_on_ref_date,A,kalıcı bağlantı yok,
-T34,İstanbul,TUR,TRY,multi,Tam,2023,2023-07-01,9.9,2023-01-01,observed_valid_on_ref_date,A,kalıcı bağlantı yok,
-T34,İstanbul,TUR,TRY,multi,Tam,2024,2024-07-01,17.7,2024-01-15,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
+T34,İstanbul,TUR,TRY,multi,Tam,2016,2016-07-01,2.3,2016-01-31,observed_valid_on_ref_date,C,halkulasim.com,
+T34,İstanbul,TUR,TRY,multi,Tam,2017,2017-07-01,2.6,2017-07-01,observed_valid_on_ref_date,C,aa.com.tr,
+T34,İstanbul,TUR,TRY,multi,Tam,2018,2018-07-01,2.6,2017-07-01,observed_valid_on_ref_date,C,aa.com.tr,
+T34,İstanbul,TUR,TRY,multi,Tam,2019,2019-07-01,2.6,2017-07-01,observed_valid_on_ref_date,C,aa.com.tr,
+T34,İstanbul,TUR,TRY,multi,Tam,2020,2020-07-01,3.5,2020-02-10,observed_valid_on_ref_date,C,sozcu.com.tr,
+T34,İstanbul,TUR,TRY,multi,Tam,2021,2021-07-01,3.5,2020-02-10,observed_valid_on_ref_date,C,sozcu.com.tr,
+T34,İstanbul,TUR,TRY,multi,Tam,2022,2022-07-01,7.67,2022-04-09,observed_valid_on_ref_date,A,iett.istanbul,
+T34,İstanbul,TUR,TRY,multi,Tam,2023,2023-07-01,9.9,2023-01-01,observed_valid_on_ref_date,A,iett.istanbul,
+T34,İstanbul,TUR,TRY,multi,Tam,2024,2024-07-01,17.7,2024-01-15,observed_valid_on_ref_date,C,haberturk.com,
 T34,İstanbul,TUR,TRY,multi,Tam,2025,2025-07-01,27,2025-01-18,observed_valid_on_ref_date,A,tuhim.ibb.gov.tr,
 T34,İstanbul,TUR,TRY,multi,Tam,2026,2026-12-12,46.2,2026-07-20,observed_valid_on_ref_date,A,tuhim.ibb.gov.tr,
-T35,İzmir,TUR,TRY,multi,Tam,2015,2015-07-01,2.25,2015-06-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T35,İzmir,TUR,TRY,multi,Tam,2016,2016-07-01,2.4,2016-01-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T35,İzmir,TUR,TRY,multi,Tam,2017,2017-07-01,2.6,2017-01-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T35,İzmir,TUR,TRY,multi,Tam,2018,2018-07-01,2.86,2018-01-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T35,İzmir,TUR,TRY,multi,Tam,2019,2019-07-01,2.86,2018-01-01,carried_forward_derived,C,kalıcı bağlantı yok,
-T35,İzmir,TUR,TRY,multi,Tam,2020,2020-07-01,3.56,2019-11-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T35,İzmir,TUR,TRY,multi,Tam,2021,2021-07-01,3.46,2020-09-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T35,İzmir,TUR,TRY,multi,Tam,2022,2022-07-01,6.5,2022-03-20,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T35,İzmir,TUR,TRY,multi,Tam,2023,2023-07-01,8.78,2023-01-02,observed_valid_on_ref_date,A,kalıcı bağlantı yok,
-T35,İzmir,TUR,TRY,multi,Tam,2024,2024-07-01,17.5,2024-06-24,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T35,İzmir,TUR,TRY,multi,Tam,2025,2025-07-01,25,2025-04-12,observed_valid_on_ref_date,A,kalıcı bağlantı yok,
+T35,İzmir,TUR,TRY,multi,Tam,2015,2015-07-01,2.25,2015-06-01,observed_valid_on_ref_date,C,sabah.com.tr,
+T35,İzmir,TUR,TRY,multi,Tam,2016,2016-07-01,2.4,2016-01-01,observed_valid_on_ref_date,C,yeniasir.com.tr,
+T35,İzmir,TUR,TRY,multi,Tam,2017,2017-07-01,2.6,2017-01-01,observed_valid_on_ref_date,C,takvim.com.tr,
+T35,İzmir,TUR,TRY,multi,Tam,2018,2018-07-01,2.86,2018-01-01,observed_valid_on_ref_date,C,hurriyet.com.tr,
+T35,İzmir,TUR,TRY,multi,Tam,2019,2019-07-01,2.86,2018-01-01,carried_forward_derived,C,hurriyet.com.tr,
+T35,İzmir,TUR,TRY,multi,Tam,2020,2020-07-01,3.56,2019-11-01,observed_valid_on_ref_date,C,sozcu.com.tr,
+T35,İzmir,TUR,TRY,multi,Tam,2021,2021-07-01,3.46,2020-09-01,observed_valid_on_ref_date,C,hurriyet.com.tr,
+T35,İzmir,TUR,TRY,multi,Tam,2022,2022-07-01,6.5,2022-03-20,observed_valid_on_ref_date,C,aa.com.tr,
+T35,İzmir,TUR,TRY,multi,Tam,2023,2023-07-01,8.78,2023-01-02,observed_valid_on_ref_date,A,izmir.bel.tr,
+T35,İzmir,TUR,TRY,multi,Tam,2024,2024-07-01,17.5,2024-06-24,observed_valid_on_ref_date,C,pencerehaber.com,
+T35,İzmir,TUR,TRY,multi,Tam,2025,2025-07-01,25,2025-04-12,observed_valid_on_ref_date,A,dev.izmirimkart.com.tr,
 T35,İzmir,TUR,TRY,multi,Tam,2026,2026-12-12,35,2026-04-01,observed_valid_on_ref_date,A,izmirimkart.com.tr,
 T36,Kars,TUR,TRY,minibus,Tam,2015,2015-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
 T36,Kars,TUR,TRY,minibus,Tam,2016,2016-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
@@ -448,12 +448,12 @@ T38,Kayseri,TUR,TRY,multi,Tam,2016,2016-07-01,,,missing_no_archive,,,2019 önces
 T38,Kayseri,TUR,TRY,multi,Tam,2017,2017-07-01,,,missing_no_archive,,,2019 öncesi ile 2020-2021 UKOME arşivi yayımlanmamıştır
 T38,Kayseri,TUR,TRY,multi,Tam,2018,2018-07-01,,,missing_no_archive,,,2019 öncesi ile 2020-2021 UKOME arşivi yayımlanmamıştır
 T38,Kayseri,TUR,TRY,multi,Tam,2019,2019-07-01,,,missing_no_archive,,,2019 öncesi ile 2020-2021 UKOME arşivi yayımlanmamıştır
-T38,Kayseri,TUR,TRY,multi,Tam,2020,2020-07-01,3,2019-08-26,carried_forward_derived,A,kalıcı bağlantı yok,
-T38,Kayseri,TUR,TRY,multi,Tam,2021,2021-07-01,3,2019-08-26,carried_forward_derived,A,kalıcı bağlantı yok,
-T38,Kayseri,TUR,TRY,multi,Tam,2022,2022-07-01,5.5,2022-06-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T38,Kayseri,TUR,TRY,multi,Tam,2023,2023-07-01,5.5,2022-06-01,carried_forward_derived,C,kalıcı bağlantı yok,
-T38,Kayseri,TUR,TRY,multi,Tam,2024,2024-07-01,16.5,2024-05-23,observed_valid_on_ref_date,A,kalıcı bağlantı yok,
-T38,Kayseri,TUR,TRY,multi,Tam,2025,2025-07-01,25,2025-04-05,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
+T38,Kayseri,TUR,TRY,multi,Tam,2020,2020-07-01,3,2019-08-26,carried_forward_derived,A,kayseri.bel.tr,
+T38,Kayseri,TUR,TRY,multi,Tam,2021,2021-07-01,3,2019-08-26,carried_forward_derived,A,kayseri.bel.tr,
+T38,Kayseri,TUR,TRY,multi,Tam,2022,2022-07-01,5.5,2022-06-01,observed_valid_on_ref_date,C,kayserianadoluhaber.com.tr,
+T38,Kayseri,TUR,TRY,multi,Tam,2023,2023-07-01,5.5,2022-06-01,carried_forward_derived,C,kayserianadoluhaber.com.tr,
+T38,Kayseri,TUR,TRY,multi,Tam,2024,2024-07-01,16.5,2024-05-23,observed_valid_on_ref_date,A,kayseri.bel.tr,
+T38,Kayseri,TUR,TRY,multi,Tam,2025,2025-07-01,25,2025-04-05,observed_valid_on_ref_date,C,gazetekayseri.com.tr,
 T38,Kayseri,TUR,TRY,multi,Tam,2026,2026-12-12,48,2026-10-17,observed_valid_on_ref_date,B,kayseriulasim.com,
 T39,Kırklareli,TUR,TRY,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,2025 öncesi belediye meclisi tarife arşivi yayımlanmamıştır
 T39,Kırklareli,TUR,TRY,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,2025 öncesi belediye meclisi tarife arşivi yayımlanmamıştır
@@ -488,8 +488,8 @@ T41,Kocaeli,TUR,TRY,bus,Tam,2020,2020-07-01,,,missing_no_archive,,,2023 öncesi 
 T41,Kocaeli,TUR,TRY,bus,Tam,2021,2021-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
 T41,Kocaeli,TUR,TRY,bus,Tam,2022,2022-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
 T41,Kocaeli,TUR,TRY,bus,Tam,2023,2023-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
-T41,Kocaeli,TUR,TRY,bus,Tam,2024,2024-07-01,20,2024-06-28,observed_valid_on_ref_date,B,kalıcı bağlantı yok,
-T41,Kocaeli,TUR,TRY,bus,Tam,2025,2025-07-01,27,2025-02-10,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
+T41,Kocaeli,TUR,TRY,bus,Tam,2024,2024-07-01,20,2024-06-28,observed_valid_on_ref_date,B,kocaeli.bel.tr,
+T41,Kocaeli,TUR,TRY,bus,Tam,2025,2025-07-01,27,2025-02-10,observed_valid_on_ref_date,C,sabah.com.tr,
 T41,Kocaeli,TUR,TRY,bus,Tam,2026,2026-12-12,42,2026-05-25,observed_valid_on_ref_date,B,kocaeli.bel.tr,
 T42,Konya,TUR,TRY,multi,Tam,2015,2015-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
 T42,Konya,TUR,TRY,multi,Tam,2016,2016-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
@@ -500,8 +500,8 @@ T42,Konya,TUR,TRY,multi,Tam,2020,2020-07-01,,,missing_no_archive,,,2023 öncesi 
 T42,Konya,TUR,TRY,multi,Tam,2021,2021-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
 T42,Konya,TUR,TRY,multi,Tam,2022,2022-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
 T42,Konya,TUR,TRY,multi,Tam,2023,2023-07-01,,,missing_no_archive,,,2023 öncesi UKOME arşivi yayımlanmamıştır
-T42,Konya,TUR,TRY,multi,Tam,2024,2024-07-01,13,2024-06-24,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T42,Konya,TUR,TRY,multi,Tam,2025,2025-07-01,17.5,2025-02-03,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
+T42,Konya,TUR,TRY,multi,Tam,2024,2024-07-01,13,2024-06-24,observed_valid_on_ref_date,C,memleket.com.tr,
+T42,Konya,TUR,TRY,multi,Tam,2025,2025-07-01,17.5,2025-02-03,observed_valid_on_ref_date,C,konyaobjektif.com,
 T42,Konya,TUR,TRY,multi,Tam,2026,2026-12-12,35,2026-11-01,observed_valid_on_ref_date,A,konyakart.konya.bel.tr,
 T43,Kütahya,TUR,TRY,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
 T43,Kütahya,TUR,TRY,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
@@ -537,8 +537,8 @@ T45,Manisa,TUR,TRY,multi,Tam,2021,2021-07-01,,,missing_no_archive,,,2024 öncesi
 T45,Manisa,TUR,TRY,multi,Tam,2022,2022-07-01,,,missing_no_archive,,,2024 öncesi ve 2025 UKOME arşivi yayımlanmamıştır
 T45,Manisa,TUR,TRY,multi,Tam,2023,2023-07-01,,,missing_no_archive,,,2024 öncesi ve 2025 UKOME arşivi yayımlanmamıştır
 T45,Manisa,TUR,TRY,multi,Tam,2024,2024-07-01,,,missing_no_archive,,,2024 öncesi ve 2025 UKOME arşivi yayımlanmamıştır
-T45,Manisa,TUR,TRY,multi,Tam,2025,2025-07-01,20,2024-07-02,carried_forward_derived,C,kalıcı bağlantı yok,
-T45,Manisa,TUR,TRY,multi,Tam,2026,2026-12-12,30,2026-02-20,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
+T45,Manisa,TUR,TRY,multi,Tam,2025,2025-07-01,20,2024-07-02,carried_forward_derived,C,manisahaberleri.com,
+T45,Manisa,TUR,TRY,multi,Tam,2026,2026-12-12,30,2026-02-20,observed_valid_on_ref_date,C,manisahaberleri.com,
 T46,Kahramanmaraş,TUR,TRY,multi,Tam,2015,2015-07-01,,,missing_no_archive,,,2023 depremi sonrası aksaklıklar ve 2025 öncesi arşivin yayımlanmamış olması
 T46,Kahramanmaraş,TUR,TRY,multi,Tam,2016,2016-07-01,,,missing_no_archive,,,2023 depremi sonrası aksaklıklar ve 2025 öncesi arşivin yayımlanmamış olması
 T46,Kahramanmaraş,TUR,TRY,multi,Tam,2017,2017-07-01,,,missing_no_archive,,,2023 depremi sonrası aksaklıklar ve 2025 öncesi arşivin yayımlanmamış olması
@@ -703,9 +703,9 @@ T59,Tekirdağ,TUR,TRY,bus,Tam,2019,2019-07-01,,,missing_no_archive,,,2023 önces
 T59,Tekirdağ,TUR,TRY,bus,Tam,2020,2020-07-01,,,missing_no_archive,,,2023 öncesi ve 2024 UKOME arşivi yayımlanmamıştır
 T59,Tekirdağ,TUR,TRY,bus,Tam,2021,2021-07-01,,,missing_no_archive,,,2023 öncesi ve 2024 UKOME arşivi yayımlanmamıştır
 T59,Tekirdağ,TUR,TRY,bus,Tam,2022,2022-07-01,,,missing_no_archive,,,2023 öncesi ve 2024 UKOME arşivi yayımlanmamıştır
-T59,Tekirdağ,TUR,TRY,bus,Tam,2023,2023-07-01,8.5,2023-01-01,observed_valid_on_ref_date,C,kalıcı bağlantı yok,
-T59,Tekirdağ,TUR,TRY,bus,Tam,2024,2024-07-01,8.5,2023-01-01,carried_forward_derived,C,kalıcı bağlantı yok,
-T59,Tekirdağ,TUR,TRY,bus,Tam,2025,2025-07-01,8.5,2023-01-01,carried_forward_derived,C,kalıcı bağlantı yok,
+T59,Tekirdağ,TUR,TRY,bus,Tam,2023,2023-07-01,8.5,2023-01-01,observed_valid_on_ref_date,C,suleymanpasahaber.com,
+T59,Tekirdağ,TUR,TRY,bus,Tam,2024,2024-07-01,8.5,2023-01-01,carried_forward_derived,C,suleymanpasahaber.com,
+T59,Tekirdağ,TUR,TRY,bus,Tam,2025,2025-07-01,8.5,2023-01-01,carried_forward_derived,C,suleymanpasahaber.com,
 T59,Tekirdağ,TUR,TRY,bus,Tam,2026,2026-12-12,39,2026-08-01,observed_valid_on_ref_date,B,tekirdag.bel.tr,
 T60,Tokat,TUR,TRY,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
 T60,Tokat,TUR,TRY,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,Daha küçük il; çevrimiçi UKOME veya meclis tarihsel arşivi bulunmamaktadır
@@ -3455,3 +3455,147 @@ G218,Kigali,RWA,RWF,bus,Tam,2023,2023-07-01,,,missing_no_archive,,,2026 öncesi 
 G218,Kigali,RWA,RWF,bus,Tam,2024,2024-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
 G218,Kigali,RWA,RWF,bus,Tam,2025,2025-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
 G218,Kigali,RWA,RWF,bus,Tam,2026,2026-12-12,237,2026-04-06,observed_valid_on_ref_date,A,newtimes.co.rw,
+G220,Saraybosna,BIH,BAM,multi,Tam,2015,2015-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G220,Saraybosna,BIH,BAM,multi,Tam,2016,2016-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G220,Saraybosna,BIH,BAM,multi,Tam,2017,2017-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G220,Saraybosna,BIH,BAM,multi,Tam,2018,2018-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G220,Saraybosna,BIH,BAM,multi,Tam,2019,2019-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G220,Saraybosna,BIH,BAM,multi,Tam,2020,2020-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G220,Saraybosna,BIH,BAM,multi,Tam,2021,2021-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G220,Saraybosna,BIH,BAM,multi,Tam,2022,2022-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G220,Saraybosna,BIH,BAM,multi,Tam,2023,2023-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G220,Saraybosna,BIH,BAM,multi,Tam,2024,2024-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G220,Saraybosna,BIH,BAM,multi,Tam,2025,2025-07-01,2.2,2025-07-01,observed_valid_on_ref_date,A,euronews.ba,
+G220,Saraybosna,BIH,BAM,multi,Tam,2026,2026-12-12,2.2,2025-07-01,observed_valid_on_ref_date,A,euronews.ba,
+G221,Minsk,BLR,BYN,multi,Tam,2015,2015-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G221,Minsk,BLR,BYN,multi,Tam,2016,2016-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G221,Minsk,BLR,BYN,multi,Tam,2017,2017-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G221,Minsk,BLR,BYN,multi,Tam,2018,2018-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G221,Minsk,BLR,BYN,multi,Tam,2019,2019-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G221,Minsk,BLR,BYN,multi,Tam,2020,2020-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G221,Minsk,BLR,BYN,multi,Tam,2021,2021-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G221,Minsk,BLR,BYN,multi,Tam,2022,2022-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G221,Minsk,BLR,BYN,multi,Tam,2023,2023-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G221,Minsk,BLR,BYN,multi,Tam,2024,2024-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G221,Minsk,BLR,BYN,multi,Tam,2025,2025-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G221,Minsk,BLR,BYN,multi,Tam,2026,2026-12-12,1.2,2026-11-25,observed_valid_on_ref_date,A,metropoliten.by,
+G222,Kişinev,MDA,MDL,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G222,Kişinev,MDA,MDL,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G222,Kişinev,MDA,MDL,bus,Tam,2017,2017-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G222,Kişinev,MDA,MDL,bus,Tam,2018,2018-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G222,Kişinev,MDA,MDL,bus,Tam,2019,2019-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G222,Kişinev,MDA,MDL,bus,Tam,2020,2020-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G222,Kişinev,MDA,MDL,bus,Tam,2021,2021-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G222,Kişinev,MDA,MDL,bus,Tam,2022,2022-07-01,6,2022-07-01,observed_valid_on_ref_date,C,newsmaker.md,
+G222,Kişinev,MDA,MDL,bus,Tam,2023,2023-07-01,6,2022-07-01,carried_forward_derived,C,newsmaker.md,
+G222,Kişinev,MDA,MDL,bus,Tam,2024,2024-07-01,6,2022-07-01,carried_forward_derived,C,newsmaker.md,
+G222,Kişinev,MDA,MDL,bus,Tam,2025,2025-07-01,6,2022-07-01,carried_forward_derived,C,newsmaker.md,
+G222,Kişinev,MDA,MDL,bus,Tam,2026,2026-12-12,7,2026-05-01,observed_valid_on_ref_date,C,radiomoldova.md,
+G223,Bişkek,KGZ,KGS,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G223,Bişkek,KGZ,KGS,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G223,Bişkek,KGZ,KGS,bus,Tam,2017,2017-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G223,Bişkek,KGZ,KGS,bus,Tam,2018,2018-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G223,Bişkek,KGZ,KGS,bus,Tam,2019,2019-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G223,Bişkek,KGZ,KGS,bus,Tam,2020,2020-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G223,Bişkek,KGZ,KGS,bus,Tam,2021,2021-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G223,Bişkek,KGZ,KGS,bus,Tam,2022,2022-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G223,Bişkek,KGZ,KGS,bus,Tam,2023,2023-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G223,Bişkek,KGZ,KGS,bus,Tam,2024,2024-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G223,Bişkek,KGZ,KGS,bus,Tam,2025,2025-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G223,Bişkek,KGZ,KGS,bus,Tam,2026,2026-12-12,17,,observed_valid_on_ref_date,C,kaktus.media,
+G224,Tiran,ALB,ALL,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G224,Tiran,ALB,ALL,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G224,Tiran,ALB,ALL,bus,Tam,2017,2017-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G224,Tiran,ALB,ALL,bus,Tam,2018,2018-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G224,Tiran,ALB,ALL,bus,Tam,2019,2019-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G224,Tiran,ALB,ALL,bus,Tam,2020,2020-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G224,Tiran,ALB,ALL,bus,Tam,2021,2021-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G224,Tiran,ALB,ALL,bus,Tam,2022,2022-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G224,Tiran,ALB,ALL,bus,Tam,2023,2023-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G224,Tiran,ALB,ALL,bus,Tam,2024,2024-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G224,Tiran,ALB,ALL,bus,Tam,2025,2025-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G224,Tiran,ALB,ALL,bus,Tam,2026,2026-12-12,40,,observed_valid_on_ref_date,C,howalbania.com,
+G225,Lefkoşa,CYP,EUR,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G225,Lefkoşa,CYP,EUR,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G225,Lefkoşa,CYP,EUR,bus,Tam,2017,2017-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G225,Lefkoşa,CYP,EUR,bus,Tam,2018,2018-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G225,Lefkoşa,CYP,EUR,bus,Tam,2019,2019-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G225,Lefkoşa,CYP,EUR,bus,Tam,2020,2020-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G225,Lefkoşa,CYP,EUR,bus,Tam,2021,2021-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G225,Lefkoşa,CYP,EUR,bus,Tam,2022,2022-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G225,Lefkoşa,CYP,EUR,bus,Tam,2023,2023-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G225,Lefkoşa,CYP,EUR,bus,Tam,2024,2024-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G225,Lefkoşa,CYP,EUR,bus,Tam,2025,2025-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G225,Lefkoşa,CYP,EUR,bus,Tam,2026,2026-12-12,2,2026-08-03,observed_valid_on_ref_date,A,publictransport.com.cy,
+G226,Valletta,MLT,EUR,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G226,Valletta,MLT,EUR,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G226,Valletta,MLT,EUR,bus,Tam,2017,2017-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G226,Valletta,MLT,EUR,bus,Tam,2018,2018-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G226,Valletta,MLT,EUR,bus,Tam,2019,2019-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G226,Valletta,MLT,EUR,bus,Tam,2020,2020-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G226,Valletta,MLT,EUR,bus,Tam,2021,2021-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G226,Valletta,MLT,EUR,bus,Tam,2022,2022-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G226,Valletta,MLT,EUR,bus,Tam,2023,2023-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G226,Valletta,MLT,EUR,bus,Tam,2024,2024-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G226,Valletta,MLT,EUR,bus,Tam,2025,2025-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G226,Valletta,MLT,EUR,bus,Tam,2026,2026-12-12,2,2026-10-18,observed_valid_on_ref_date,A,publictransport.com.mt,
+G227,Katmandu,NPL,NPR,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G227,Katmandu,NPL,NPR,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G227,Katmandu,NPL,NPR,bus,Tam,2017,2017-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G227,Katmandu,NPL,NPR,bus,Tam,2018,2018-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G227,Katmandu,NPL,NPR,bus,Tam,2019,2019-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G227,Katmandu,NPL,NPR,bus,Tam,2020,2020-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G227,Katmandu,NPL,NPR,bus,Tam,2021,2021-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G227,Katmandu,NPL,NPR,bus,Tam,2022,2022-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G227,Katmandu,NPL,NPR,bus,Tam,2023,2023-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G227,Katmandu,NPL,NPR,bus,Tam,2024,2024-07-01,19,2023-08-24,carried_forward_derived,C,kathmandupost.com,
+G227,Katmandu,NPL,NPR,bus,Tam,2025,2025-07-01,19,2023-08-24,carried_forward_derived,C,kathmandupost.com,
+G227,Katmandu,NPL,NPR,bus,Tam,2026,2026-12-12,24,2026-04-11,observed_valid_on_ref_date,C,kathmandupost.com,
+G228,Kolombo,LKA,LKR,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G228,Kolombo,LKA,LKR,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G228,Kolombo,LKA,LKR,bus,Tam,2017,2017-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G228,Kolombo,LKA,LKR,bus,Tam,2018,2018-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G228,Kolombo,LKA,LKR,bus,Tam,2019,2019-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G228,Kolombo,LKA,LKR,bus,Tam,2020,2020-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G228,Kolombo,LKA,LKR,bus,Tam,2021,2021-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G228,Kolombo,LKA,LKR,bus,Tam,2022,2022-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G228,Kolombo,LKA,LKR,bus,Tam,2023,2023-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G228,Kolombo,LKA,LKR,bus,Tam,2024,2024-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G228,Kolombo,LKA,LKR,bus,Tam,2025,2025-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G228,Kolombo,LKA,LKR,bus,Tam,2026,2026-12-12,34,2026-07-06,observed_valid_on_ref_date,C,adaderana.lk,
+G229,Dakka,BGD,BDT,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G229,Dakka,BGD,BDT,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G229,Dakka,BGD,BDT,bus,Tam,2017,2017-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G229,Dakka,BGD,BDT,bus,Tam,2018,2018-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G229,Dakka,BGD,BDT,bus,Tam,2019,2019-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G229,Dakka,BGD,BDT,bus,Tam,2020,2020-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G229,Dakka,BGD,BDT,bus,Tam,2021,2021-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G229,Dakka,BGD,BDT,bus,Tam,2022,2022-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G229,Dakka,BGD,BDT,bus,Tam,2023,2023-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G229,Dakka,BGD,BDT,bus,Tam,2024,2024-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G229,Dakka,BGD,BDT,bus,Tam,2025,2025-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G229,Dakka,BGD,BDT,bus,Tam,2026,2026-12-12,10,,observed_valid_on_ref_date,C,tbsnews.net,
+G230,Phnom Penh,KHM,KHR,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G230,Phnom Penh,KHM,KHR,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G230,Phnom Penh,KHM,KHR,bus,Tam,2017,2017-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G230,Phnom Penh,KHM,KHR,bus,Tam,2018,2018-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G230,Phnom Penh,KHM,KHR,bus,Tam,2019,2019-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G230,Phnom Penh,KHM,KHR,bus,Tam,2020,2020-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G230,Phnom Penh,KHM,KHR,bus,Tam,2021,2021-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G230,Phnom Penh,KHM,KHR,bus,Tam,2022,2022-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G230,Phnom Penh,KHM,KHR,bus,Tam,2023,2023-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G230,Phnom Penh,KHM,KHR,bus,Tam,2024,2024-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G230,Phnom Penh,KHM,KHR,bus,Tam,2025,2025-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G230,Phnom Penh,KHM,KHR,bus,Tam,2026,2026-12-12,1500,,observed_valid_on_ref_date,C,alluranest.com,
+G231,Luanda,AGO,AOA,bus,Tam,2015,2015-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G231,Luanda,AGO,AOA,bus,Tam,2016,2016-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G231,Luanda,AGO,AOA,bus,Tam,2017,2017-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G231,Luanda,AGO,AOA,bus,Tam,2018,2018-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G231,Luanda,AGO,AOA,bus,Tam,2019,2019-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G231,Luanda,AGO,AOA,bus,Tam,2020,2020-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G231,Luanda,AGO,AOA,bus,Tam,2021,2021-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G231,Luanda,AGO,AOA,bus,Tam,2022,2022-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G231,Luanda,AGO,AOA,bus,Tam,2023,2023-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G231,Luanda,AGO,AOA,bus,Tam,2024,2024-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G231,Luanda,AGO,AOA,bus,Tam,2025,2025-07-01,,,missing_no_archive,,,2026 öncesi resmî tarife arşivi bulunamadı
+G231,Luanda,AGO,AOA,bus,Tam,2026,2026-12-12,200,2025-07-07,carried_forward_derived,A,antt.gov.ao,

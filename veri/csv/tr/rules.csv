@@ -56,8 +56,8 @@ G12,Brüksel,Tavan,Tam,8.5,EUR,Gün,,Aynı banka kartı,S096,stib-mivb.be
 G13,Viyana,Abonman,Tam,65.2,EUR,31 gün,Sınırsız,"31 Tage WIEN (2026): dijital WienMobil €65,20 (basılı/kağıt €75,00); Kernzone Wien içinde kesintisiz sınırsız seyahat.",S241,wienerlinien.at
 G13,Viyana,Abonman,Tam,461,EUR,Yıl,Sınırsız,"Wiener Linien Jahreskarte (1 Ocak 2026 tarifesi): dijital €461,00 / fiziksel kart €467,00 (önceki €365 tarifesinden güncellendi; Youth/Senior/Disability €300,00).",S241,wienerlinien.at
 G13,Viyana,Aktarma,Tam,0,EUR,80 dk,Sınırsız,"Wiener Linien Einzelfahrschein (€3,20 basılı): validasyondan itibaren 80 dk içinde Kernzone Wien içinde kesintisiz ve tek yönde sınırsız aktarma; yolculuk duraklatılamaz (alışveriş/ara verme veya dönüş yolculuğu yasak).",S097,tramwm.wienerlinien.at
-G14,Zürih,Abonman,Tam,88,CHF,Ay,Sınırsız,"ZVV NetworkPass / Monatsabo Zone 110 (1–2 bölge, 2. sınıf): Kişisel CHF 88,00 / Transferable CHF 101,00 / Genç (6–24,99 yaş) CHF 64,00.",S098,zvv.ch
-G14,Zürih,Aktarma,Tam,0,CHF,60 dk,Sınırsız,"ZVV Zone 110 (çift bölge sayılır = 1–2 bölge bileti, CHF 4,70): 60 dk boyunca ZVV tramvay, otobüs, S-Bahn ve vapurlarda sınırsız aktarma ve dönüş dahil.",S098,zvv.ch
+G14,Zürih,Abonman,Tam,91,CHF,Ay,Sınırsız,"ZVV NetworkPass / Monatsabo Zone 110 (1–2 bölge, 2. sınıf): Kişisel CHF 91,00 / Transferable CHF 109,00 / Genç (6–24,99 yaş) CHF 66,00.",S1238,zvv.ch
+G14,Zürih,Aktarma,Tam,0,CHF,60 dk,Sınırsız,"ZVV Zone 110 (çift bölge sayılır = 1–2 bölge bileti, CHF 4,80): 60 dk boyunca ZVV tramvay, otobüs, S-Bahn ve vapurlarda sınırsız aktarma ve dönüş dahil.",S098,zvv.ch
 G16,Stockholm,Abonman,Tam,1060,SEK,30 gün,,SL yetişkin,S175,sl.se
 G16,Stockholm,Abonman,Öğrenci,650,SEK,30 gün,,SL • uygun öğrenciler,S175,sl.se
 G17,Oslo,Abonman,Tam,495,NOK,30 gün,Sınırsız,"Ruter Zone 1 30-Day Ticket (1 Kasım 2026 sübvansiyon indirimi sonrası NOK 655 -> NOK 495; Öğrenci NOK 293, Yaşlı NOK 281).",S101,ruter.no
@@ -217,3 +217,17 @@ G215,Durban,Günlük bilet,Tam,17.5,ZAR,1 gün,Sınırsız,People Mover günlük
 G215,Durban,Paket,Tam,65,ZAR,10 biniş,10,Muvo Card 10 biniş paketi R65.00 (R6.50/biniş); 20 biniş R130.00; 40 biniş R260.00.,S1187,durban.gov.za
 G216,Pretoria,Aktarma,Tam,0,ZAR,30 dk,Sınırsız,A Re Yeng ve Tshwane Bus arasında ilk iniş dokunuşundan itibaren 30 dakika içinde yapılan aktarmalar tek sürekli yolculuk sayılır.,S1188,areyeng.co.za
 G216,Pretoria,Tavan,Tam,36.5,ZAR,Tek yön,1,48 km üzeri (Band 7) azami tek biniş ücreti 1 Temmuz 2026 itibarıyla R36.50'dir.,S1188,areyeng.co.za
+G220,Saraybosna,Günlük bilet,Tam,7.1,BAM,1 gün,Sınırsız,"Günlük bilet 7,10 KM.",S1198,gras.ba
+G220,Saraybosna,Paket,Tam,50,BAM,10 gün,Sınırsız,"On günlük bilet 50,00 KM.",S1198,gras.ba
+G221,Minsk,Abonman,Tam,54,BYN,1 ay,Sınırsız,"Tek araç türü (otobüs, troleybüs veya tramvay) aylık 54,00 BYN; dört türü kapsayan ortak kart 71,76 BYN.",S1201,metropoliten.by
+G221,Minsk,Paket,Tam,11.4,BYN,10 biniş,10,"Yer üstü araçlarda 10 biniş 11,40 BYN, 120 gün geçerli.",S1201,metropoliten.by
+G221,Minsk,Günlük bilet,Tam,6.06,BYN,1 gün,Sınırsız,"Turist bileti: otobüs, troleybüs, tramvay ve metro.",S1201,metropoliten.by
+G222,Kişinev,Abonman,Tam,273,MDL,1 ay,Sınırsız,"Genel aylık abonman 273 lei; üç aylık 693, altı aylık 1.134 lei.",S1203,radiomoldova.md
+G222,Kişinev,Abonman,Öğrenci,191,MDL,1 ay,Sınırsız,Üniversite öğrencisi aylık abonmanı 191 lei.,S1203,radiomoldova.md
+G223,Bişkek,Aktarma,Tam,0,KGS,60 dk,4,Tulpar kartla belediye araçlarında 60 dakika içinde dört aktarma ücretsiz.,S1206,kaktus.media
+G223,Bişkek,Abonman,Tam,1020,KGS,1 ay,Sınırsız,Standart aylık kart 1.020 som; öğrenci (okul) kartı 360 som.,S1206,kaktus.media
+G225,Lefkoşa,Aktarma,Tam,0,EUR,60 dk,2,"Kart bakiyesiyle 60 dakika içinde iki aktarma için en çok 2,00 EUR alınır.",S1210,publictransport.com.cy
+G225,Lefkoşa,Abonman,Tam,66.9,EUR,30 gün,Sınırsız,"Kişisel kartla 30 gün 66,90 EUR; anonim kartla 93,60 EUR.",S1210,publictransport.com.cy
+G226,Valletta,Aktarma,Tam,0,EUR,120 dk,Sınırsız,Tek yolculuk bileti iki saat geçerlidir ve aktarma ücretsizdir.,S1212,publictransport.com.mt
+G226,Valletta,Paket,Tam,19,EUR,12 yolculuk,12,"12 gündüz yolculuğu kartı 19,00 EUR; kart paylaşılabilir.",S1212,publictransport.com.mt
+G226,Valletta,Abonman,Tam,25,EUR,7 gün,Sınırsız,"Explore Adult 7 günlük sınırsız kart 25,00 EUR.",S1212,publictransport.com.mt

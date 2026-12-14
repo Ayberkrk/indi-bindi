@@ -13,8 +13,8 @@ T03-01,T03,Afyonkarahisar,TRY,Student,20,Full-fare card,2026-09-07,1,A,S003,afyo
 T03-02,T03,Afyonkarahisar,TRY,Adult,36,Credit card,,0,B,S003,afyon.bel.tr,listed
 T04-01,T04,Ağrı,TRY,Adult,23,Urban service,,1,C,S004,ajans04.net,listed
 T04-01,T04,Ağrı,TRY,Student,16,Urban service,,1,C,S004,ajans04.net,listed
-T05-01,T05,Amasya,TRY,Adult,39,Full-fare ride,,1,C,S005,objektifamasya.com,listed
-T05-01,T05,Amasya,TRY,Student,28,Full-fare ride,,1,C,S005,objektifamasya.com,listed
+T05-01,T05,Amasya,TRY,Adult,39,Full-fare ride,,1,A,S1265,amasya.bel.tr,listed
+T05-01,T05,Amasya,TRY,Student,28,Full-fare ride,,1,A,S1265,amasya.bel.tr,listed
 T06-01,T06,Ankara,TRY,Adult,40,"Başkent Kart, city centre",2026-08-23,1,A,S006,ego.gov.tr,listed
 T06-01,T06,Ankara,TRY,Reduced,20,"Başkent Kart, city centre",2026-08-23,1,A,S006,ego.gov.tr,listed
 T06-02,T06,Ankara,TRY,Adult,46,Credit card,2026-08-23,0,A,S006,ego.gov.tr,listed
@@ -32,8 +32,8 @@ T11-01,T11,Bilecik,TRY,Adult,40,"Privately operated public bus, smart card",2026
 T11-01,T11,Bilecik,TRY,Student,27,"Privately operated public bus, smart card",2026-06-03,1,B,S802,bilecik.bel.tr,listed
 T12-01,T12,Bingöl,TRY,Adult,35,Urban service,2026-10-14,1,C,S012,bingolkenthaber.com,listed
 T12-01,T12,Bingöl,TRY,Student,24,Urban service,2026-10-14,1,C,S012,bingolkenthaber.com,listed
-T13-01,T13,Bitlis,TRY,Adult,32,Public bus,2026-11-20,1,C,S013,bitlispostasi.com,listed
-T13-01,T13,Bitlis,TRY,Student,19,Public bus,2026-11-20,1,C,S013,bitlispostasi.com,listed
+T13-01,T13,Bitlis,TRY,Adult,32,Public bus,2026-11-20,1,C,S1271,bitlispostasi.com,listed
+T13-01,T13,Bitlis,TRY,Student,19,Public bus,2026-11-20,1,C,S1271,bitlispostasi.com,listed
 T14-01,T14,Bolu,TRY,Adult,44,Card,2026-04-08,1,A,S014,bolukart.com.tr,listed
 T14-01,T14,Bolu,TRY,Student,29,Card,2026-04-08,1,A,S014,bolukart.com.tr,listed
 T15-01,T15,Burdur,TRY,Adult,50,Short hop,,1,B,S015,burdur.bel.tr,listed
@@ -201,12 +201,16 @@ T80-01,T80,Osmaniye,TRY,Student,25,"Kentkart, city centre",2026-04-30,1,C,S083,s
 T81-01,T81,Düzce,TRY,Adult,42,Full-fare card,2026-06-03,1,C,S084,duzcelife.com,listed
 T81-01,T81,Düzce,TRY,Student,26,Full-fare card,2026-06-03,1,C,S084,duzcelife.com,listed
 G01-01,G01,London,GBP,Adult,1.85,"TfL, bus and tram, pay as you go",2026-11-01,1,B,S085,london.gov.uk,listed
+G01-01,G01,London,GBP,Child,0.9,"TfL, bus and tram, pay as you go",2026-11-01,1,B,S085,london.gov.uk,listed
 G02-01,G02,Manchester,GBP,Adult,1.4,"Metrolink, single zone",2019-01-13,1,B,S086,tfgm.com,listed
 G03-01,G03,Paris,EUR,Adult,2.55,"Metro–Train–RER, standard",2026-01-01,1,B,S087,iledefrance-mobilites.fr,listed
 G04-01,G04,Berlin,EUR,Adult,4,"BVG, AB",2026-01-01,1,A,S088,vbb.de,listed
+G04-01,G04,Berlin,EUR,Child (ages 6-14),2.5,"BVG, AB",2026-01-01,1,A,S1254,vbb.de,listed
 G04-02,G04,Berlin,EUR,Adult,5,"BVG, ABC",,0,B,S088,vbb.de,listed
 G05-01,G05,Hamburg,EUR,Adult,4.1,"HVV, Hamburg AB",2026-01-01,1,B,S089,hvv.de,listed
+G05-01,G05,Hamburg,EUR,Child,1.5,"HVV, Hamburg AB",2026-01-01,1,B,S359,hvv.de,listed
 G06-01,G06,Munich,EUR,Adult,4.2,"MVV, zone M",2026-01-01,1,B,S090,mvv-muenchen.de,listed
+G06-01,G06,Munich,EUR,Child (ages 6-14),2,"MVV, zone M",2026-01-01,1,B,S090,mvv-muenchen.de,listed
 G07-01,G07,Madrid,EUR,Adult,1.5,"EMT, single ticket",2026-01-01,1,B,S091,emtmadrid.es,listed
 G08-01,G08,Barcelona,EUR,Adult,2.9,"Single ticket, 1 zone",2026-01-15,1,A,S092,tmb.cat,listed
 G08-02,G08,Barcelona,EUR,Adult,4.15,"Single ticket, 2 zones",2026-01-15,0,B,S092,tmb.cat,listed
@@ -215,54 +219,77 @@ G10-01,G10,Milan,EUR,Adult,2.2,"STIBM, Mi1–Mi3",2023-01-09,1,A,S094,trenord.it
 G11-01,G11,Amsterdam,EUR,Adult,3.4,"GVB, 60 min, 2026",2023-01-01,1,B,S095,gvb.nl,listed
 G12-01,G12,Brussels,EUR,Adult,2.4,"STIB, bank card",2026-02-01,1,B,S096,stib-mivb.be,listed
 G13-01,G13,Vienna,EUR,Adult,3.2,"Wiener Linien, single trip, printed ticket",2026-01-01,1,B,S794,wienerlinien.at,listed
-G14-01,G14,Zurich,CHF,Adult,4.7,"ZVV, 1-2 zones, 2nd class",2023-12-10,1,B,S098,zvv.ch,listed
-G14-02,G14,Zurich,CHF,Adult,7.2,"ZVV, 3 zones, 2nd class",,0,B,S098,zvv.ch,listed
+G13-01,G13,Vienna,EUR,Reduced,1.6,"Wiener Linien, single trip, printed ticket",2026-01-01,1,B,S1255,behindertenrat.at,listed
+G14-01,G14,Zurich,CHF,Adult,4.8,"ZVV, 1-2 zones, 2nd class",2026-12-13,1,B,S098,zvv.ch,listed
+G14-01,G14,Zurich,CHF,Reduced,3.4,"ZVV, 1-2 zones, 2nd class",2026-12-13,1,B,S098,zvv.ch,listed
+G14-02,G14,Zurich,CHF,Adult,7.4,"ZVV, 3 zones, 2nd class",,0,B,S098,zvv.ch,listed
 G15-01,G15,Copenhagen,DKK,Adult,24,Lowest adult single ticket,2026-01-18,1,B,S795,dinoffentligetransport.dk,listed
 G16-01,G16,Stockholm,SEK,Adult,43,"SL, 75 min",2025-01-08,1,B,S100,sl.se,listed
 G17-01,G17,Oslo,NOK,Adult,46,"Ruter, single zone",2026-01-25,1,A,S101,ruter.no,listed
+G17-01,G17,Oslo,NOK,Child (ages 6-17),19,"Ruter, single zone",2026-01-25,1,A,S1256,cdn.sanity.io,listed
 G18-01,G18,Helsinki,EUR,Adult,3.3,"HSL, AB, mobile app",2026-01-01,1,B,S102,hsl.fi,listed
+G18-01,G18,Helsinki,EUR,Child (ages 7-17),1.65,"HSL, AB, mobile app",2026-01-01,1,B,S1257,sttinfo.fi,listed
 G19-01,G19,Warsaw,PLN,Adult,3.4,"20 min, zones 1+2",2013-01-01,1,B,S103,warszawa19115.pl,listed
+G19-01,G19,Warsaw,PLN,Reduced,1.7,"20 min, zones 1+2",2013-01-01,1,B,S1258,warszawa19115.pl,listed
 G20-01,G20,Prague,CZK,Adult,36,"PID Lítačka, 30 min",2026-01-01,1,B,S104,pid.cz,listed
+G20-01,G20,Prague,CZK,Senior (ages 60-64),18,"PID Lítačka, 30 min",2026-01-01,1,B,S104,pid.cz,listed
 G20-02,G20,Prague,CZK,Adult,39,"30 min, paper ticket",,0,B,S104,pid.cz,listed
 G21-01,G21,Lisbon,EUR,Adult,1.9,Carris/Metro,2026-01-01,1,B,S105,metrolisboa.pt,listed
 G22-01,G22,Athens,EUR,Adult,1.2,"OASA, 90 min",2020-06-01,1,B,S796,oasa.gr,listed
+G22-01,G22,Athens,EUR,Reduced,0.5,"OASA, 90 min",2020-06-01,1,B,S1259,thisisathens.org,listed
 G23-01,G23,Budapest,HUF,Adult,500,"BKK, single ticket bought in advance",2025-06-01,1,B,S107,bkk.hu,listed
 G24-01,G24,Dublin,EUR,Adult,2,"TFI, 90 min",2022-05-09,1,B,S108,transportforireland.ie,listed
 G25-01,G25,New York,USD,Adult,3,"OMNY, subway and local bus",2026-01-04,1,A,S109,omny.info,listed
+G25-01,G25,New York,USD,Senior/Disabled,1.5,"OMNY, subway and local bus",2026-01-04,1,A,S1260,access.nyc.gov,listed
 G26-01,G26,Boston,USD,Adult,1.7,"MBTA, local bus",2016-07-01,1,A,S110,mbta.com,listed
 G26-01,G26,Boston,USD,Reduced,0.85,"MBTA, local bus",2016-07-01,1,A,S110,mbta.com,listed
 G27-01,G27,Washington DC,USD,Adult,2.25,"Metrobus, regular route",2024-06-30,1,B,S111,wmata.com,listed
+G27-01,G27,Washington DC,USD,Reduced,1.1,"Metrobus, regular route",2024-06-30,1,B,S111,wmata.com,listed
 G28-01,G28,Chicago,USD,Adult,2.5,"CTA, bus, cash",2018-01-07,1,B,S797,transitchicago.com,listed
+G28-01,G28,Chicago,USD,Reduced,1.25,"CTA, bus, cash",2018-01-07,1,B,S797,transitchicago.com,listed
 G29-01,G29,San Francisco,USD,Adult,2.85,"Muni, Clipper",2025-07-01,1,B,S113,sfmta.com,listed
+G29-01,G29,San Francisco,USD,Senior/Disabled,1.4,"Muni, Clipper",2025-07-01,1,B,S113,sfmta.com,listed
 G30-01,G30,Los Angeles,USD,Adult,1.75,"LA Metro, regular TAP",2014-09-15,1,A,S114,metro.net,listed
+G30-01,G30,Los Angeles,USD,Senior/Disabled,0.75,"LA Metro, regular TAP",2014-09-15,1,A,S1261,metro.net,listed
 G31-01,G31,Seattle,USD,Adult,3,"King County Metro, ages 19-64",2025-09-01,1,A,S115,kingcounty.gov,listed
+G31-01,G31,Seattle,USD,Senior/Disabled,1,"King County Metro, ages 19-64",2025-09-01,1,A,S115,kingcounty.gov,listed
 G32-01,G32,Toronto,CAD,Adult,3.3,"TTC, bank card",2023-04-03,1,B,S116,ttc.ca,listed
+G32-01,G32,Toronto,CAD,Youth (ages 13-19),2.35,"TTC, bank card",2023-04-03,1,B,S116,ttc.ca,listed
 G32-02,G32,Toronto,CAD,Adult,3.35,"TTC, cash",,0,B,S116,ttc.ca,listed
 G33-01,G33,Montréal,CAD,Adult,3.75,"Zone A, single trip",2026-07-01,1,A,S117,stm.info,listed
 G34-01,G34,Vancouver,CAD,Adult,3.5,"TransLink, 1 zone, cash",2026-07-01,1,B,S118,translink.ca,listed
+G34-01,G34,Vancouver,CAD,Reduced,2.3,"TransLink, 1 zone, cash",2026-07-01,1,B,S118,translink.ca,listed
 G35-01,G35,Mexico City,MXN,Adult,6,"Metrobús, excluding airport",2013-04-03,1,A,S119,mexicocity.cdmx.gob.mx,listed
 G35-02,G35,Mexico City,MXN,Adult,5,"Metro, standard trip",,0,B,S168,metro.cdmx.gob.mx,listed
 G36-01,G36,São Paulo,BRL,Adult,5.3,"SPTrans, bus, cash, weekdays",2026-01-06,1,B,S120,sptrans.com.br,listed
+G36-01,G36,São Paulo,BRL,Student,2.65,"SPTrans, bus, cash, weekdays",2026-01-06,1,B,S120,sptrans.com.br,listed
 G36-02,G36,São Paulo,BRL,Adult,0,"SPTrans, Sundays, free bus",,0,B,S120,sptrans.com.br,listed
 G37-01,G37,Rio de Janeiro,BRL,Adult,7.9,"MetrôRio, effective fare",2025-04-12,1,A,S121,agetransp.rj.gov.br,listed
 G38-01,G38,Buenos Aires,ARS,Adult,1966,"Subte, registered SUBE card, first 20 trips",2026-12-01,1,B,S122,entedelaciudad.gov.ar,listed
 G39-01,G39,Santiago,CLP,Adult,795,"RED, bus, regular fare",2026-02-22,1,A,S123,red.cl,listed
+G39-01,G39,Santiago,CLP,Student,260,"RED, bus, regular fare",2026-02-22,1,A,S123,red.cl,listed
 G39-02,G39,Santiago,CLP,Adult,735,"Metro, low-demand hours",,0,A,S123,red.cl,listed
 G40-01,G40,Bogotá,COP,Adult,3550,"TransMilenio, general",2026-01-14,1,B,S124,transmilenio.gov.co,listed
 G41-01,G41,Lima,PEN,Adult,1.5,"Metro, Line 1",2012-04-05,1,B,S125,lineauno.pe,listed
 G42-01,G42,Tokyo,JPY,Adult,180,"Tokyo Metro, regular ticket, 1-6 km",2023-03-18,1,B,S126,tokyometro.jp,listed
+G42-01,G42,Tokyo,JPY,Child (ages 6-11),90,"Tokyo Metro, regular ticket, 1-6 km",2023-03-18,1,B,S126,tokyometro.jp,listed
 G42-02,G42,Tokyo,JPY,Adult,178,"Tokyo Metro, IC, 1–6 km",,0,B,S126,tokyometro.jp,listed
 G43-01,G43,Osaka,JPY,Adult,190,"Osaka Metro, first 3 km",2023-04-01,1,B,S127,subway.osakametro.co.jp,listed
+G43-01,G43,Osaka,JPY,Child,100,"Osaka Metro, first 3 km",2023-04-01,1,B,S127,subway.osakametro.co.jp,listed
 G44-01,G44,Seoul,KRW,Adult,1550,"Metro, card, first 10 km",2025-06-28,1,B,S128,english.seoul.go.kr,listed
+G44-01,G44,Seoul,KRW,Youth (ages 13-18),900,"Metro, card, first 10 km",2025-06-28,1,B,S128,english.seoul.go.kr,listed
 G44-02,G44,Seoul,KRW,Adult,1650,"Metro, single-use ticket",2025-06-28,0,B,S128,english.seoul.go.kr,listed
 G45-01,G45,Hong Kong,HKD,Adult,3.3,"Tram, adult",2025-05-12,1,B,S129,hktramways.com,listed
+G45-01,G45,Hong Kong,HKD,Child (ages 3-11),1.6,"Tram, adult",2025-05-12,1,B,S129,hktramways.com,listed
 G46-01,G46,Singapore,SGD,Adult,1.28,"Standard bus, card, first 3.2 km",2025-12-27,1,B,S130,ptc.gov.sg,listed
+G46-01,G46,Singapore,SGD,Student,0.52,"Standard bus, card, first 3.2 km",2025-12-27,1,B,S130,ptc.gov.sg,listed
 G46-02,G46,Singapore,SGD,Adult,2.1,"Bus, cash, first 3.2 km",,0,B,S130,ptc.gov.sg,listed
 G46-03,G46,Singapore,SGD,Adult,1.59,"Bus, card, 5.3-6.2 km",,0,B,S130,ptc.gov.sg,listed
 G47-01,G47,Taipei,TWD,Adult,20,"Metro, minimum single fare",1996-03-28,1,B,S131,m.metro.taipei,listed
 G48-01,G48,Beijing,CNY,Adult,3,"Metro, first 6 km",2014-12-28,1,B,S132,english.beijing.gov.cn,listed
 G49-01,G49,Shanghai,CNY,Adult,3,"Metro, first 4 km",2026-12-01,1,B,S133,english.shanghai.gov.cn,listed
 G50-01,G50,Delhi,INR,Adult,5,"Standard bus, first 4 km",2009-11-04,1,B,S134,delhitourism.gov.in,listed
+G50-01,G50,Delhi,INR,Child (ages 5-12),3,"Standard bus, first 4 km",2009-11-04,1,B,S134,delhitourism.gov.in,listed
 G51-01,G51,Mumbai,INR,Adult,10,"BEST, without air conditioning, first 5 km",2025-05-09,1,B,S135,mcgm.gov.in,listed
 G52-01,G52,Bengaluru,INR,Adult,10,"BMTC, minimum fare",2026-11-05,1,B,S136,mybmtc.karnataka.gov.in,listed
 G53-01,G53,Bangkok,THB,Adult,17,"MRT Blue Line, minimum fare",2026-07-03,1,B,S137,metro.bemplc.co.th,listed
@@ -294,10 +321,12 @@ G69-01,G69,Melbourne,AUD,Adult,2.85,"Myki, zones 1+2, 2 hours, regular March far
 G69-02,G69,Melbourne,AUD,Adult,5.7,"Myki 1+2, regular March fare, excluding temporary discount",,0,B,S153,gazette.vic.gov.au,listed
 G70-01,G70,Brisbane,AUD,Adult,0.5,"Translink, standard route",2025-02-10,1,B,S154,translink.com.au,listed
 G71-01,G71,Perth,AUD,Adult,3.5,"Go Anywhere, cash",2026-01-01,1,B,S155,transperth.wa.gov.au,listed
+G71-01,G71,Perth,AUD,Reduced,1.6,"Go Anywhere, cash",2026-01-01,1,B,S155,transperth.wa.gov.au,listed
 G72-01,G72,Auckland,NZD,Adult,3,"AT HOP, 1 zone, bus or train",2025-02-09,1,B,S156,at.govt.nz,listed
 G72-02,G72,Auckland,NZD,Adult,4,"1 zone, cash",,0,B,S156,at.govt.nz,listed
 G72-03,G72,Auckland,NZD,Adult,4.9,"AT HOP, 2 zones",,0,B,S156,at.govt.nz,listed
 G73-01,G73,Wellington,NZD,Adult,2.12,"Snapper, 1 zone, peak",2026-05-15,1,A,S157,metlink.org.nz,listed
+G73-01,G73,Wellington,NZD,Reduced,1.06,"Snapper, 1 zone, peak",2026-05-15,1,A,S157,metlink.org.nz,listed
 G73-02,G73,Wellington,NZD,Adult,3.5,"Snapper, 2 zones, peak",,0,B,S157,metlink.org.nz,listed
 G74-01,G74,Tunis,TND,Adult,0.5,"Transtu, 1-3 sections",2021-06-01,1,B,S158,transtu.tn,listed
 G75-01,G75,Lagos,NGN,Adult,450,"BRT, Ikorodu–Mile 12",2026-03-02,1,B,S159,lamata-ng.com,listed
@@ -306,6 +335,7 @@ G77-01,G77,Dakar,XOF,Adult,400,"BRT, 1 zone",2024-05-15,1,B,S161,sunubrt.sn,list
 G77-02,G77,Dakar,XOF,Adult,500,"BRT, second fare band",,0,B,S161,sunubrt.sn,listed
 G78-01,G78,Accra,GHS,Adult,7.1,"Trotro, Circle–Madina",2026-09-26,1,C,S162,accra.cool,listed
 G79-01,G79,Panama City,PAB,Adult,0.35,"Metro, Line 1",2014-06-15,1,A,S800,elmetrodepanama.com,listed
+G79-01,G79,Panama City,PAB,Student,0.17,"Metro, Line 1",2014-06-15,1,A,S800,elmetrodepanama.com,listed
 G79-02,G79,Panama City,PAB,Adult,0.5,"Metro, Line 2",,0,A,S163,elmetrodepanama.com,listed
 G80-01,G80,Medellín,COP,Adult,3820,"Cívica Frecuente, integration 1-4",2026-01-10,1,B,S801,metrodemedellin.gov.co,listed
 G80-01,G80,Medellín,COP,Student,1600,"Cívica Frecuente, integration 1-4",2026-01-10,1,B,S801,metrodemedellin.gov.co,listed
@@ -355,6 +385,7 @@ G111-01,G111,Florence,EUR,Adult,2,"AT, Urbano Capoluogo, 90 min",2026-08-01,1,C,
 G112-01,G112,Bologna,EUR,Adult,2.3,"TPER, 75 min",,1,A,S908,tper.it,listed
 G113-01,G113,Porto,EUR,Adult,1.4,"Andante, Z2, 60 min",,1,A,S910,andante.pt,listed
 G114-01,G114,Thessaloniki,EUR,Adult,0.6,"OASTH / Metro, single ticket",,1,A,S912,oseth.com.gr,listed
+G114-01,G114,Thessaloniki,EUR,Reduced,0.3,"OASTH / Metro, single ticket",,1,A,S1262,odigostoupoliti.eu,listed
 G115-01,G115,Kraków,PLN,Adult,6,KMK • 30 min / single ride,2026-03-02,1,A,S914,ztp.krakow.pl,listed
 G115-01,G115,Kraków,PLN,Reduced,3,KMK • 30 min / single ride,2026-03-02,1,A,S914,ztp.krakow.pl,listed
 G116-01,G116,Gdańsk,PLN,Adult,6,"ZTM, 75 min",2023-04-03,1,A,S917,ztm.gda.pl,listed
@@ -374,6 +405,7 @@ G124-01,G124,Bratislava,EUR,Reduced,0.55,"IDS BK, 100+101, elektronik, 30 min",2
 G125-01,G125,Ljubljana,EUR,Adult,1.5,"LPP • Urbana, Zone 1, 90 min",2025-10-01,1,A,S943,lpp.si,listed
 G126-01,G126,Tallinn,EUR,Adult,2,TLT • 1 hour for non-residents (free for residents),,1,A,S947,visittallinn.ee,listed
 G128-01,G128,Vilnius,EUR,Adult,1,"JUDU, 30 min",,1,A,S951,judu.lt,listed
+G128-01,G128,Vilnius,EUR,Reduced,0.5,"JUDU, 30 min",,1,A,S951,judu.lt,listed
 G129-01,G129,Philadelphia,USD,Adult,2.9,"SEPTA • bus, metro, tram (includes 2 transfers within 2 hours)",2025-09-14,1,C,S954,6abc.com,listed
 G130-01,G130,Atlanta,USD,Adult,2.5,"MARTA, Better Breeze (3 saatte 4 aktarma)",,1,A,S958,itsmarta.com,listed
 G130-01,G130,Atlanta,USD,Reduced,1,"MARTA, Better Breeze (3 saatte 4 aktarma)",,1,A,S959,itsmarta.com,listed
@@ -429,6 +461,7 @@ G160-01,G160,Valparaíso,CLP,Adult,610,"EFE Valparaíso • Tren Limache-Puerto 
 G161-01,G161,Cali,COP,Adult,3500,"Metro Cali • MIO (trunk, pre-trunk, feeder and MIO Cable)",2026-01-10,1,A,S1054,metrocali.gov.co,listed
 G162-01,G162,Barranquilla,COP,Adult,3700,"AMB / Transmetro, Pazartesi–Cumartesi (Pazar COP 3,800)",2026-01-19,1,A,S1056,ambq.gov.co,listed
 G163-01,G163,Arequipa,PEN,Adult,1,SIT Arequipa • authorized municipal base bus fare (2026 fare disputed),2026-08-03,1,C,S1057,elbuho.pe,listed
+G163-01,G163,Arequipa,PEN,Student,0.5,SIT Arequipa • authorized municipal base bus fare (2026 fare disputed),2026-08-03,1,C,S1057,elbuho.pe,listed
 G164-01,G164,Montevideo,UYU,Adult,52,IM / STM • Boleto Común 1 hour (Tarjeta STM),2026-01-05,1,C,S1061,montevideo.com.uy,listed
 G164-01,G164,Montevideo,UYU,Student,28.5,IM / STM • Boleto Común 1 hour (Tarjeta STM),2026-01-05,1,C,S1061,montevideo.com.uy,listed
 G165-01,G165,Quito,USD,Adult,0.45,Metro de Quito • Line 1 (Trolebús/Ecovía $0.35),2023-05-02,1,A,S1065,quitoinforma.gob.ec,listed
@@ -462,6 +495,7 @@ G180-01,G180,Incheon,KRW,Youth (ages 13-18),900,"Incheon Metro (1–2. hatlar / 
 G181-01,G181,Kaohsiung,TWD,Adult,20,Kaohsiung Metro (MRT Red/Orange) • base distance (NT$20-NT$60),,1,C,S1118,todolist-taiwan.com,listed
 G182-01,G182,Taichung,TWD,Adult,20,Taichung MRT (Green Line) • 0-5 km base fare (NT$20-NT$50),,1,A,S1120,tmrt.com.tw,listed
 G183-01,G183,Guangzhou,CNY,Adult,2,"Guangzhou Metro, 0–4 km taban mesafe (¥2–¥20)",,1,A,S1122,cs.gzmtr.com,listed
+G183-01,G183,Guangzhou,CNY,Student,1,"Guangzhou Metro, 0–4 km taban mesafe (¥2–¥20)",,1,A,S1123,gz.gov.cn,derived
 G184-01,G184,Shenzhen,CNY,Adult,2,"Shenzhen Metro (standart vagon), 0–4 km taban mesafe (¥2–¥15)",,1,A,S1125,sz.gov.cn,listed
 G184-01,G184,Shenzhen,CNY,"Child (ages 6-14 / 1,2-1,5 m)",1,"Shenzhen Metro (standart vagon), 0–4 km taban mesafe (¥2–¥15)",,1,A,S1125,sz.gov.cn,listed
 G185-01,G185,Chengdu,CNY,Adult,2,"Chengdu Metro, 0–4 km taban mesafe (¥2–¥10)",,1,C,S1126,news.qq.com,listed
@@ -497,6 +531,21 @@ G212-01,G212,Tashkent,UZS,Adult,2500,ATTO • Tashkent Metro and bus electronic 
 G215-01,G215,Durban,ZAR,Adult,7,eThekwini People Mover • city single ride (R6.50 in the Muvo 10-ride pack),,1,A,S1187,durban.gov.za,listed
 G215-01,G215,Durban,ZAR,"Reduced (student, senior, disabled)",6,eThekwini People Mover • city single ride (R6.50 in the Muvo 10-ride pack),,1,A,S1187,durban.gov.za,listed
 G216-01,G216,Pretoria,ZAR,Adult,14,A Re Yeng & Tshwane Bus • Zone 1 (0-8 km) Connector card (1 July 2026),2026-07-01,1,A,S1188,areyeng.co.za,listed
+G216-01,G216,Pretoria,ZAR,Student,12.6,A Re Yeng & Tshwane Bus • Zone 1 (0-8 km) Connector card (1 July 2026),2026-07-01,1,A,S1188,areyeng.co.za,derived
 G217-01,G217,Dar es Salaam,TZS,Adult,1000,DART (Mwendokasi BRT) • main corridor (Trunk Route) single ride,2025-08-29,1,A,S1190,dart.go.tz,listed
 G217-01,G217,Dar es Salaam,TZS,Student,200,DART (Mwendokasi BRT) • main corridor (Trunk Route) single ride,2025-08-29,1,A,S1190,dart.go.tz,listed
 G218-01,G218,Kigali,RWF,Adult,237,"RURA / Tap&Go • city bus (59.28 RWF/km, shortest route ~237 RWF)",2026-04-06,1,A,S1194,rura.rw,listed
+G220-01,G220,Sarajevo,BAM,Adult,2.2,"GRAS • single ride on tram, trolleybus, city bus and minibus",2025-07-01,1,A,S1198,gras.ba,listed
+G220-01,G220,Sarajevo,BAM,Child,1.1,"GRAS • single ride on tram, trolleybus, city bus and minibus",2025-07-01,1,A,S1198,gras.ba,listed
+G221-01,G221,Minsk,BYN,Adult,1.2,"Minsktrans • single ride on bus, trolleybus and tram",2026-11-25,1,A,S1201,metropoliten.by,listed
+G222-01,G222,Chișinău,MDL,Adult,7,Bus and trolleybus • single ride,2026-05-01,1,C,S1203,radiomoldova.md,listed
+G223-01,G223,Bishkek,KGS,Adult,17,Bus and electric bus • cashless single ride,,1,C,S1206,kaktus.media,listed
+G224-01,G224,Tirana,ALL,Adult,40,City bus • single ride,,1,C,S1208,howalbania.com,listed
+G225-01,G225,Nicosia,EUR,Adult,2,"Cyprus Public Transport • urban route, daytime single ride with a Motion card",2026-08-03,1,A,S1210,publictransport.com.cy,listed
+G225-01,G225,Nicosia,EUR,Reduced,1,"Cyprus Public Transport • urban route, daytime single ride with a Motion card",2026-08-03,1,A,S1210,publictransport.com.cy,listed
+G226-01,G226,Valletta,EUR,Adult,2,"Malta Public Transport • day routes, winter fare, single journey valid for 2 hours",2026-10-18,1,A,S1212,publictransport.com.mt,listed
+G227-01,G227,Kathmandu,NPR,Adult,24,Kathmandu Valley public vehicles • 0-5 km minimum fare,2026-04-11,1,C,S1214,kathmandupost.com,listed
+G228-01,G228,Colombo,LKR,Adult,34,Normal bus • minimum fare for the shortest distance,2026-07-06,1,C,S1216,adaderana.lk,listed
+G229-01,G229,Dhaka,BDT,Adult,10,City bus • minimum fare (BDT 2.70 per km),,1,C,S1218,tbsnews.net,listed
+G230-01,G230,Phnom Penh,KHR,Adult,1500,Phnom Penh City Bus • single ride,,1,C,S1221,alluranest.com,listed
+G231-01,G231,Luanda,AOA,Adult,200,City bus • single trip,2025-07-07,1,A,S1224,antt.gov.ao,listed

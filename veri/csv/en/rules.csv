@@ -56,8 +56,8 @@ G12,Brussels,Tavan,Adult,8.5,EUR,Day,,Aynı banka kartı,S096,stib-mivb.be
 G13,Vienna,Abonman,Adult,65.2,EUR,31 days,Unlimited,"31 Tage WIEN (2026): dijital WienMobil €65,20 (basılı/kağıt €75,00); Kernzone Wien içinde kesintisiz sınırsız seyahat.",S241,wienerlinien.at
 G13,Vienna,Abonman,Adult,461,EUR,Year,Unlimited,"Wiener Linien Jahreskarte (1 Ocak 2026 tarifesi): dijital €461,00 / fiziksel kart €467,00 (önceki €365 tarifesinden güncellendi; Youth/Senior/Disability €300,00).",S241,wienerlinien.at
 G13,Vienna,Aktarma,Adult,0,EUR,80 min,Unlimited,"Wiener Linien Einzelfahrschein (€3,20 basılı): validasyondan itibaren 80 dk içinde Kernzone Wien içinde kesintisiz ve tek yönde sınırsız aktarma; yolculuk duraklatılamaz (alışveriş/ara verme veya dönüş yolculuğu yasak).",S097,tramwm.wienerlinien.at
-G14,Zurich,Abonman,Adult,88,CHF,Ay,Unlimited,"ZVV NetworkPass / Monatsabo Zone 110 (1–2 bölge, 2. sınıf): Kişisel CHF 88,00 / Transferable CHF 101,00 / Genç (6–24,99 yaş) CHF 64,00.",S098,zvv.ch
-G14,Zurich,Aktarma,Adult,0,CHF,60 min,Unlimited,"ZVV Zone 110 (çift bölge sayılır = 1–2 bölge bileti, CHF 4,70): 60 dk boyunca ZVV tramvay, otobüs, S-Bahn ve vapurlarda sınırsız aktarma ve dönüş dahil.",S098,zvv.ch
+G14,Zurich,Abonman,Adult,91,CHF,Ay,Unlimited,"ZVV NetworkPass / Monatsabo Zone 110 (1–2 bölge, 2. sınıf): Kişisel CHF 91,00 / Transferable CHF 109,00 / Genç (6–24,99 yaş) CHF 66,00.",S1238,zvv.ch
+G14,Zurich,Aktarma,Adult,0,CHF,60 min,Unlimited,"ZVV Zone 110 (çift bölge sayılır = 1–2 bölge bileti, CHF 4,80): 60 dk boyunca ZVV tramvay, otobüs, S-Bahn ve vapurlarda sınırsız aktarma ve dönüş dahil.",S098,zvv.ch
 G16,Stockholm,Abonman,Adult,1060,SEK,30 days,,SL yetişkin,S175,sl.se
 G16,Stockholm,Abonman,Student,650,SEK,30 days,,SL • uygun öğrenciler,S175,sl.se
 G17,Oslo,Abonman,Adult,495,NOK,30 days,Unlimited,"Ruter Zone 1 30-Day Ticket (1 Kasım 2026 sübvansiyon indirimi sonrası NOK 655 -> NOK 495; Öğrenci NOK 293, Yaşlı NOK 281).",S101,ruter.no
@@ -109,11 +109,11 @@ G96,Leipzig,Daily ticket,Adult,10,EUR,24 hours,Unlimited,"24-Stunden-Karte Plus 
 G98,The Hague,Daily ticket,Adult,8.6,EUR,1 day,Unlimited,HTM Dagkaart €8.60 (3 günlük €22.00; çocuk günlük €1.50).,S867,htm.nl
 G99,Antwerp,Paket,Adult,22,EUR,10 biniş (her biri 60 min),10 rides,10-rittenkaart (Lijnkaart) €22.00 (biniş başı €2.20).,S869,delijn.be
 G99,Antwerp,Daily ticket,Adult,9,EUR,1 day,Unlimited,Dagticket €9.00.,S869,delijn.be
-G99,Antwerp,Abonman,Adult,62,EUR,1 ay,Unlimited,Omnipas (25–64 yaş) 1 aylık €62.00 (yıllık €499.00).,S869,delijn.be
+G99,Antwerp,Abonman,Adult,62,EUR,1 month,Unlimited,Omnipas (25–64 yaş) 1 aylık €62.00 (yıllık €499.00).,S869,delijn.be
 G100,Geneva,Daily ticket,Adult,10,CHF,Until 05:00,Unlimited,Carte journalière Tout Genève CHF 10.00 (saat 09:00 sonrası CHF 8.00; hafta sonu 2 kişi geçerli).,S872,unireso.com
-G100,Geneva,Abonman,Adult,70,CHF,1 ay,Unlimited,Tout Genève yetişkin aylık abonmanı CHF 70.00.,S872,unireso.com
+G100,Geneva,Abonman,Adult,70,CHF,1 month,Unlimited,Tout Genève yetişkin aylık abonmanı CHF 70.00.,S872,unireso.com
 G102,Graz,Daily ticket,Adult,7.2,EUR,24 hours,Unlimited,"24-Stunden-Karte Zone 101 €7.20 (indirimli €4.50, çocuk/engelli €3.60).",S880,holding-graz.at
-G102,Graz,Abonman,Adult,69,EUR,1 ay,Unlimited,Monatskarte Zone 101 €69.00 (yıllık KlimaTicket Steiermark Classic Graz ikametlilere €432.00).,S880,holding-graz.at
+G102,Graz,Abonman,Adult,69,EUR,1 month,Unlimited,Monatskarte Zone 101 €69.00 (yıllık KlimaTicket Steiermark Classic Graz ikametlilere €432.00).,S880,holding-graz.at
 G104,Reykjavik,Abonman,Adult,12000,ISK,30 days,Unlimited,Yetişkin 30 günlük Klapp abonmanı 12.000 ISK.,S887,straeto.is
 G106,Seville,Abonman,Adult,21.2,EUR,30 days,Unlimited,TUSSAM Tarjeta 30 Días €21.20 with 40% subsidy valid through 2026-12-31 (unsubsidized €35.30).,S892,sevillasecreta.co
 G106,Seville,Aktarma,Adult,0.46,EUR,60 min,Unlimited,TUSSAM Tarjeta Multiviaje with transfer: €0.46 per trip (€0.76 base) allowing transfers within 60 min; €0.41 without transfer (€0.69 base).,S893,andaluciainformacion.es
@@ -149,7 +149,7 @@ G128,Vilnius,Aktarma,Adult,1,EUR,30 min,Unlimited,JUDU 30-min ticket (€1.00 fr
 G128,Vilnius,Abonman,Adult,38,EUR,30 days,Unlimited,30-day full pass €38.00 (€35.00 weekdays-only; 90-day €110.00; 365-day €342.00).,S951,judu.lt
 G130,Atlanta,Aktarma,Adult,0,USD,180 min,4,Aynı kart veya cihazla 3 saat içinde 4 ücretsiz otobüs-metro aktarması.,S958,itsmarta.com
 G131,Miami,Daily ticket,Adult,5.65,USD,1 day,,1-Day Pass $5.65 (ertesi gün 02:00'ye kadar geçerli).,S961,miamidade.gov
-G131,Miami,Abonman,Adult,112.5,USD,1 ay,,1-Month Pass $112.50 (7-Day Pass $29.25).,S961,miamidade.gov
+G131,Miami,Abonman,Adult,112.5,USD,1 month,,1-Month Pass $112.50 (7-Day Pass $29.25).,S961,miamidade.gov
 G132,Dallas,Tavan,Adult,6,USD,1 day,,GoPass app / kayıtlı GoPass Tap ile günlük tavan $6.00 (Day Pass).,S964,dartdaily.dart.org
 G132,Dallas,Abonman,Adult,126,USD,31 days,,Yerel 31-Day Pass $126.00 (Bölgesel $192.00; 2026-03-01 düzenlemesi).,S964,dartdaily.dart.org
 G135,Minneapolis,Aktarma,Adult,0,USD,150 min,,İlk binişten itibaren 2.5 saat boyunca yerel otobüs ve hafif raylı arası ücretsiz aktarma.,S976,web.archive.org
@@ -162,10 +162,10 @@ G142,Salt Lake City,Tavan,Adult,5,USD,1 day,,"FAREPAY ile yerel günlük $5.00, 
 G145,Edmonton,Aktarma,Adult,0,CAD,90 min,,Arc kartı veya temassız kartla 90 dakika boyunca sınırsız otobüs/LRT aktarması.,S1009,edmonton.ca
 G145,Edmonton,Tavan,Adult,10.5,CAD,1 day,,Arc / temassız kartla günlük CAD 10.50 ve aylık CAD 102.00 otomatik tavan.,S1009,edmonton.ca
 G146,Winnipeg,Daily ticket,Adult,11.45,CAD,24 hours,,"24-Hour e-Pass CAD 11.45 (5-Day CAD 27.90, 7-Day CAD 31.00).",S1014,web.archive.org
-G146,Winnipeg,Abonman,Adult,119.35,CAD,1 ay,,Monthly e-Pass CAD 119.35 (28-Day CAD 110.05).,S1014,web.archive.org
+G146,Winnipeg,Abonman,Adult,119.35,CAD,1 month,,Monthly e-Pass CAD 119.35 (28-Day CAD 110.05).,S1014,web.archive.org
 G147,Quebec City,Paket,Adult,67,CAD,,20,Lot de 20 billets CAD 67.00 (birim CAD 3.35).,S1015,rtcquebec.ca
 G147,Quebec City,Daily ticket,Adult,10.5,CAD,1 day,,"1-Day Pass CAD 10.50 (5 ardışık gün CAD 34.75, hafta sonu CAD 19.00).",S1015,rtcquebec.ca
-G147,Quebec City,Abonman,Adult,102.5,CAD,1 ay,,Mensuel Général CAD 102.50 (90 gün CAD 276.75; Métropolitain CAD 115.00).,S1015,rtcquebec.ca
+G147,Quebec City,Abonman,Adult,102.5,CAD,1 month,,Mensuel Général CAD 102.50 (90 gün CAD 276.75; Métropolitain CAD 115.00).,S1015,rtcquebec.ca
 G148,Guadalajara,Aktarma,Adult,0,MXN,,,Mi Tren L1/L2/L3 arası aktarma ücretsiz; Mi Tren–Mi Macro–Mi Transporte arası 15 dk içinde %50 indirimli (MXN 5.50).,S1018,siteur.gob.mx
 G151,Querétaro,Aktarma,Adult,5.5,MXN,,,"Genel kartla her aktarma 5,50 MXN.",S1026,tvazteca.com
 G160,Valparaíso,Reduced Hour,Adult,510,CLP,Off-peak,,"Fuera de Punta (yoğun saat dışı) 1 bölge CLP 510, 2 bölge CLP 930, 3 bölge CLP 1,290.",S1050,efe.cl
@@ -181,11 +181,11 @@ G183,Guangzhou,Daily ticket,Adult,20,CNY,24 hours,Unlimited,Guangzhou Metro 1-Da
 G184,Shenzhen,Aktarma,Adult,,CNY,90 min,Limited,ShenzhenTong kartı ile otobüs–metro aktarmalarında ¥0.40 indirim.,S1125,sz.gov.cn
 G187,Wuhan,Daily ticket,Adult,18,CNY,24 hours,Unlimited,"1-Day Pass ¥18, 3-Day Pass ¥45, 7-Day Pass ¥90 (uygulama/istasyonlardan).",S1130,fgw.wuhan.gov.cn
 G191,Pune,Daily ticket,Adult,70,INR,1 day,Unlimited,PMPML Pune & Pimpri-Chinchwad şehir içi Günlük Paso ₹70 (PMRDA alanı ₹115).,S1136,english.lokshahi.com
-G191,Pune,Abonman,Adult,1500,INR,1 ay,Unlimited,"PMPML şehir içi Aylık Paso ₹1,500.",S1136,english.lokshahi.com
+G191,Pune,Abonman,Adult,1500,INR,1 month,Unlimited,"PMPML şehir içi Aylık Paso ₹1,500.",S1136,english.lokshahi.com
 G192,Hanoi,Daily ticket,Adult,40000,VND,1 day,Unlimited,Hanoi Metro 1 günlük bilet ₫40.000 (1 Ağustos 2025'ten önce ₫30.000); haftalık bilet ₫160.000.,S1140,vietnamnews.vn
-G192,Hanoi,Abonman,Adult,700000,VND,1 ay,Unlimited,"Çok hatlı birleşik aylık bilet, tek hat aylık biletin 2,5 katıdır (₫700.000). Tek hat aylık bilet ₫280.000, öncelikli yolcu ₫140.000.",S1142,en.vcci.com.vn
+G192,Hanoi,Abonman,Adult,700000,VND,1 month,Unlimited,"Çok hatlı birleşik aylık bilet, tek hat aylık biletin 2,5 katıdır (₫700.000). Tek hat aylık bilet ₫280.000, öncelikli yolcu ₫140.000.",S1142,en.vcci.com.vn
 G193,Ho Chi Minh City,Daily ticket,Adult,40000,VND,1 day,Unlimited,"Metro Hat 1 1-Day Pass ₫40,000 (3-Day Pass ₫90,000).",S1144,hochiminhcitymetro.com
-G193,Ho Chi Minh City,Abonman,Adult,300000,VND,1 ay,Unlimited,"Metro Hat 1 Aylık Paso ₫300,000 (Öğrenci ₫150,000).",S1144,hochiminhcitymetro.com
+G193,Ho Chi Minh City,Abonman,Adult,300000,VND,1 month,Unlimited,"Metro Hat 1 Aylık Paso ₫300,000 (Öğrenci ₫150,000).",S1144,hochiminhcitymetro.com
 G196,Adelaide,Aktarma,Adult,0,AUD,120 min,Unlimited,"İlk okutmadan itibaren 2 saat içinde tüm otobüs, tren ve tramvaylar arasında sınırsız aktarma.",S1148,adelaidemetro.com.au
 G196,Adelaide,Reduced Hour,Adult,2.7,AUD,"Hafta içi 09:01–14:59, Pazar & Resmi Tatil",Unlimited,Off-Peak tarife $2.70 (1 Ekim 2026 itibarıyla).,S1147,adelaidemetro.com.au
 G196,Adelaide,Daily ticket,Adult,12.9,AUD,Until 04:00 the next day,Unlimited,Daytrip Pass $12.90 (3-Day Visitor Pass $29.90).,S1147,adelaidemetro.com.au
@@ -198,22 +198,36 @@ G199,Jeddah,Abonman,Adult,60,SAR,7 days,35,Jeddah Buses uygulamasında haftalık
 G199,Jeddah,Abonman,Adult,240,SAR,30 days,175,Jeddah Buses uygulamasında aylık paket SAR 240.00 (175 binişe kadar).,S1157,argaam.com
 G200,Jerusalem,Aktarma,Adult,0,ILS,90 min,Unlimited,15 km yarıçapı içinde otobüs ve hafif raylı sistem arasında 90 dakika boyunca sınırsız ücretsiz aktarma.,S1160,web.archive.org
 G200,Jerusalem,Tavan,Adult,17.5,ILS,1 day,Unlimited,15 km'ye kadar günlük harcama tavanı 17.50 ILS (15–40 km arası 29.00 ILS).,S1160,web.archive.org
-G200,Jerusalem,Abonman,Adult,315,ILS,1 ay,Unlimited,Ulusal Hofshee Hodshee aylık otobüs ve hafif raylı abonmanı 315.00 ILS (225 km'ye kadar).,S1160,web.archive.org
+G200,Jerusalem,Abonman,Adult,315,ILS,1 month,Unlimited,Ulusal Hofshee Hodshee aylık otobüs ve hafif raylı abonmanı 315.00 ILS (225 km'ye kadar).,S1160,web.archive.org
 G202,Rabat,Aktarma,Adult,0,MAD,60 min,1,Tramvay tek bileti 1 saat geçerlidir ve Hat 1 ile Hat 2 arasında bir aktarmaya izin verir.,S1162,tram-way.ma
-G202,Rabat,Abonman,Adult,270,MAD,1 ay,Unlimited,Irtiyah Tout Public aylık tramvay abonmanı 270 MAD (Alsa Bölge 1 otobüs aylık abonmanı 260 MAD).,S1164,tram-way.ma
+G202,Rabat,Abonman,Adult,270,MAD,1 month,Unlimited,Irtiyah Tout Public aylık tramvay abonmanı 270 MAD (Alsa Bölge 1 otobüs aylık abonmanı 260 MAD).,S1164,tram-way.ma
 G206,Manama,Tavan,Adult,0.7,BHD,1 day,Unlimited,GO Card günlük ücret tavanı 0.700 BHD (700 fils).,S1170,mtt.gov.bh
 G206,Manama,Abonman,Adult,3,BHD,7 days,Unlimited,GO Haftalık sınırsız geçiş paketi 3.000 BHD.,S1170,mtt.gov.bh
 G206,Manama,Abonman,Adult,12,BHD,28 days,Unlimited,GO Aylık (28 gün) sınırsız geçiş paketi 12.000 BHD.,S1170,mtt.gov.bh
 G207,Kyiv,Paket,Adult,1250,UAH,Unlimited ride package,50,50 binişlik Kyiv Smart Card / Kyiv Digital yüklemesinde biniş başı 25.00 UAH (10–19 binişte 28.90 UAH).,S1174,web.archive.org
 G207,Kyiv,Aktarma,Adult,60,UAH,90 min,Unlimited,90 dakikalık entegre aktarma bileti 60.00 UAH (metro ve kara ulaşımı arasında sınırsız aktarma).,S1174,web.archive.org
-G207,Kyiv,Abonman,Adult,3656,UAH,1 ay,Unlimited,"Tüm belediye modlarını kapsayan aylık sınırsız abonman 3,656 UAH.",S1174,web.archive.org
+G207,Kyiv,Abonman,Adult,3656,UAH,1 month,Unlimited,"Tüm belediye modlarını kapsayan aylık sınırsız abonman 3,656 UAH.",S1174,web.archive.org
 G208,Moscow,Aktarma,Adult,112,RUB,90 min,Unlimited land + 1 metro/MCC/MCD,Troika '90 Dakika' tarifesi 112 RUB (90 dakika içinde metro/MCC/MCD + sınırsız kara ulaşımı aktarması).,S1176,interfax.ru
 G208,Moscow,Daily ticket,Adult,415,RUB,1 day,Unlimited,Edinyi 1 günlük sınırsız geçiş bileti 415 RUB (3 günlük 800 RUB).,S1176,interfax.ru
 G208,Moscow,Abonman,Adult,3460,RUB,30 days,Unlimited,"Edinyi 30 günlük Merkez Bölge sınırsız abonmanı 3,460 RUB.",S1176,interfax.ru
 G209,Saint Petersburg,Aktarma,Adult,14,RUB,60 min,Unlimited land,"Podorozhnik ile 1 saatlik kara taşımacılığı aktarma tarifesi: 1. biniş 65 RUB, 2. biniş 14 RUB, 3. ve sonraki binişler ücretsiz.",S1179,fontanka.ru
-G209,Saint Petersburg,Abonman,Adult,4938,RUB,1 ay,Unlimited,"Yetişkin tüm modlar aylık birleşik abonman ~4,938 RUB.",S1179,fontanka.ru
+G209,Saint Petersburg,Abonman,Adult,4938,RUB,1 month,Unlimited,"Yetişkin tüm modlar aylık birleşik abonman ~4,938 RUB.",S1179,fontanka.ru
 G212,Tashkent,Aktarma,Adult,1500,UZS,60 min,Unlimited,"ATTO kartıyla 60 dakika içinde 1. biniş 2,500 UZS, 2. biniş (aktarma) 1,500 UZS, 3. ve sonraki otobüs aktarmaları ücretsizdir.",S1185,gov.uz
 G215,Durban,Daily ticket,Adult,17.5,ZAR,1 day,Unlimited,People Mover günlük nakit bilet R17.50 (10 günlük Muvo paketi R155.00).,S1187,durban.gov.za
 G215,Durban,Paket,Adult,65,ZAR,10 rides,10,Muvo Card 10 biniş paketi R65.00 (R6.50/biniş); 20 biniş R130.00; 40 biniş R260.00.,S1187,durban.gov.za
 G216,Pretoria,Aktarma,Adult,0,ZAR,30 min,Unlimited,A Re Yeng ve Tshwane Bus arasında ilk iniş dokunuşundan itibaren 30 dakika içinde yapılan aktarmalar tek sürekli yolculuk sayılır.,S1188,areyeng.co.za
 G216,Pretoria,Tavan,Adult,36.5,ZAR,One way,1,48 km üzeri (Band 7) azami tek biniş ücreti 1 Temmuz 2026 itibarıyla R36.50'dir.,S1188,areyeng.co.za
+G220,Sarajevo,Daily ticket,Adult,7.1,BAM,1 day,Unlimited,"Günlük bilet 7,10 KM.",S1198,gras.ba
+G220,Sarajevo,Paket,Adult,50,BAM,10 days,Unlimited,"On günlük bilet 50,00 KM.",S1198,gras.ba
+G221,Minsk,Abonman,Adult,54,BYN,1 month,Unlimited,"Tek araç türü (otobüs, troleybüs veya tramvay) aylık 54,00 BYN; dört türü kapsayan ortak kart 71,76 BYN.",S1201,metropoliten.by
+G221,Minsk,Paket,Adult,11.4,BYN,10 rides,10,"Yer üstü araçlarda 10 biniş 11,40 BYN, 120 gün geçerli.",S1201,metropoliten.by
+G221,Minsk,Daily ticket,Adult,6.06,BYN,1 day,Unlimited,"Turist bileti: otobüs, troleybüs, tramvay ve metro.",S1201,metropoliten.by
+G222,Chișinău,Abonman,Adult,273,MDL,1 month,Unlimited,"Genel aylık abonman 273 lei; üç aylık 693, altı aylık 1.134 lei.",S1203,radiomoldova.md
+G222,Chișinău,Abonman,Student,191,MDL,1 month,Unlimited,Üniversite öğrencisi aylık abonmanı 191 lei.,S1203,radiomoldova.md
+G223,Bishkek,Aktarma,Adult,0,KGS,60 min,4,Tulpar kartla belediye araçlarında 60 dakika içinde dört aktarma ücretsiz.,S1206,kaktus.media
+G223,Bishkek,Abonman,Adult,1020,KGS,1 month,Unlimited,Standart aylık kart 1.020 som; öğrenci (okul) kartı 360 som.,S1206,kaktus.media
+G225,Nicosia,Aktarma,Adult,0,EUR,60 min,2,"Kart bakiyesiyle 60 dakika içinde iki aktarma için en çok 2,00 EUR alınır.",S1210,publictransport.com.cy
+G225,Nicosia,Abonman,Adult,66.9,EUR,30 days,Unlimited,"Kişisel kartla 30 gün 66,90 EUR; anonim kartla 93,60 EUR.",S1210,publictransport.com.cy
+G226,Valletta,Aktarma,Adult,0,EUR,120 min,Unlimited,Tek yolculuk bileti iki saat geçerlidir ve aktarma ücretsizdir.,S1212,publictransport.com.mt
+G226,Valletta,Paket,Adult,19,EUR,12 yolculuk,12,"12 gündüz yolculuğu kartı 19,00 EUR; kart paylaşılabilir.",S1212,publictransport.com.mt
+G226,Valletta,Abonman,Adult,25,EUR,7 days,Unlimited,"Explore Adult 7 günlük sınırsız kart 25,00 EUR.",S1212,publictransport.com.mt

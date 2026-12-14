@@ -230,7 +230,7 @@ Affordability,fare_hh_ppp,international dollar,Adult fare / World Bank household
 Affordability,fare_hist_year_ppp,international dollar,Adult fare converted with the PPP factor of the tariff's effective year.,
 Affordability,hist_ppp_year_used,year,Year used for the period PPP. Blank: no effective date.,
 Affordability,effective_min_wage_local,local currency,Minimum wage used in calculations (national or city/state level).,
-Affordability,min_wage_geo_scope,code,Geographic level of the minimum wage used.,national_statutory: national statutory; city_or_subnational: city or state level
+Affordability,min_wage_geo_scope,code,Geographic level of the minimum wage used.,national_statutory: national statutory; city_or_subnational: city or state level; sector_or_size_class: by sector or company size
 Affordability,min_wage_basis,code,"Definition of the minimum wage used (net/gross, source, period).",
 Affordability,burden_44_min_wage_pct,percent,44 rides as a percentage of the minimum wage.,
 Affordability,work_min_per_trip_min_wage,minutes,Minimum-wage working minutes per trip.,
@@ -332,3 +332,34 @@ Open distribution,license_or_terms,text,Licence or terms.,
 Open distribution,redistributable_in_open_mirror,code,Redistributability under an open licence.,yes: evet; yes_with_attribution: atıfla; diğer kodlar sınırlamayı belirtir
 Open distribution,open_subset_action,code,Distribution decision.,include_full: tam dahil; include_with_citation: atıfla dahil; diğer kodlar sınırlamayı belirtir
 Open distribution,coverage_impact_note_tr,text,Coverage impact and note.,
+City coverage,city_id,text (key),Fixed city key. T codes follow Turkish licence plate numbers; G codes follow the global inventory order. Use it to join sheets.,
+City coverage,city,text,"City name, or provincial centre for Türkiye.",
+City coverage,iso3,code,ISO 3166-1 alpha-3 economy code.,
+City coverage,is_fare_free,0/1,1 when public transport is free of charge (fare 0). Such cities are left out of the summary statistics.,
+City coverage,has_second_fare,0/1,1 when a second rider class has a recorded fare for the main product.,
+City coverage,missing_other_fare_reason,code,"State of the second fare. documented: recorded. fare_free: travel is free. no_single_ride_discount: the fare page offers discounts only as passes, personal cards or free entitlements. not_on_fare_page: the recorded fare page was read and no second amount was found for the same product. fare_page_not_readable: the recorded page could not be read automatically on 14 December 2026 or did not show the fare. The last two codes do not mean that no discount exists.","documented, fare_free, no_single_ride_discount, not_on_fare_page, fare_page_not_readable"
+City coverage,income_measure,code,"First income measure available for the fare burden, in this order: national minimum wage, subnational minimum wage, minimum wage by sector or company size, average earnings, household income.","min_wage_national, min_wage_subnational, min_wage_sectoral, avg_earnings, household_income, none"
+City coverage,panel_years_observed,integer,Years in the 2015-2026 panel with a directly observed fare.,
+City coverage,panel_years_carried,integer,Years in the panel carried forward from an earlier value.,
+City coverage,panel_years_missing,integer,Years in the panel without a fare. Gaps are not imputed.,
+City coverage,panel_first_year,integer,First panel year with a fare.,
+City coverage,balanced_panel,0/1,1 when all twelve years have a fare (observed or carried forward). Recommended subset for time series.,
+City coverage,open_check_topics,integer,Number of check topics still open. See the Open checks sheet.,
+Summary statistics,city_group,code,"Group covered by the summary. economies_equal takes the median of each economy first, then weights economies equally.","all_cities, turkiye, world, economies_equal"
+Summary statistics,metric,code,"Summarised indicator, named after its source column.","fare_ppp, fare_usd_fx, work_min_per_trip_min_wage, burden_44_min_wage_pct, burden_44_avg_earnings_pct"
+Summary statistics,cities_used,integer,Number of fare-charging cities in the summary.,
+Summary statistics,economies_used,integer,Number of economies in the summary.,
+Summary statistics,free_cities_excluded,integer,Cities left out because public transport is free.,
+Summary statistics,cities_without_data,integer,Fare-charging cities without the indicator or with outdated income data.,
+Summary statistics,median,number,Median.,
+Summary statistics,mean,number,Arithmetic mean.,
+Summary statistics,p25,number,First quartile.,
+Summary statistics,p75,number,Third quartile.,
+Open checks,city_id,text (key),Fixed city key. T codes follow Turkish licence plate numbers; G codes follow the global inventory order. Use it to join sheets.,
+Open checks,city,text,"City name, or provincial centre for Türkiye.",
+Open checks,check_topic,code,Subject of the check.,"amount, source, start_date, product, economy"
+Open checks,check_state,code,"Current state of the topic. open: latest check unresolved. closed: verified in a later check, or the current source is institutional.","open, closed"
+Open checks,unresolved_records,integer,Unresolved records on this topic in the verification log.,
+Open checks,last_checked_on,date YYYY-MM-DD,Date of the latest check on this topic.,
+Open checks,last_evidence_url,domain,Document consulted in the latest check.,
+Open checks,last_note_tr,text,Note of the latest check.,

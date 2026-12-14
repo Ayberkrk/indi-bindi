@@ -26,7 +26,7 @@ G09,Roma,airport,Trenitalia Leonardo Express (Roma Termini - Fiumicino),14,EUR,"
 G11,Amsterdam,night,GVB Night Bus (Nachtbus),5.7,EUR,Sınırsız gece otobüsü aktarmalı 1.5 saatlik gece otobüsü bileti; standart GVB 1 saatlik gündüz biletleri gece otobüslerinde geçerli değildir.,gvb.nl
 G12,Brüksel,airport,STIB Airport2City / Go2City (Bus 12 from Brussels Airport),7.9,EUR,Temassız/MOBIB ile Brussels Airport'tan başlayan yolculuklar için özel havalimanı tarifesi (8.40 EUR kağıt bilet); 8.50 EUR günlük üst sınırın dışındadır.,stib-mivb.be
 G13,Viyana,airport,City Airport Train (CAT) Single (Vienna Airport - Wien Mitte),14.9,EUR,Ticari duraksız havalimanı hizmeti (24.90 EUR gidiş-dönüş; Wiener Linien yıllık abonelik / KlimaTicket sahipleri için 7.00 EUR); S-Bahn çalışmaları sırasında CAT otobüsleri sefer yapar.,cityairporttrain.com
-G14,Zürih,airport,ZVV 3-Zone Single Ticket (Zurich HB - Zurich Airport),7.2,CHF,"2. sınıf yetişkin 3 bölgeli bilet (merkez Zone 110, ZVV bölge kurallarına göre iki sayılır).",zvv.ch
+G14,Zürih,airport,ZVV 3-Zone Single Ticket (Zurich HB - Zurich Airport),7.4,CHF,"2. sınıf yetişkin 3 bölgeli bilet (merkez Zone 110, ZVV bölge kurallarına göre iki sayılır).",zvv.ch
 G14,Zürih,off_peak,"ZVV 9-Uhr-Tagespass (All Zones, 2nd class)",28,CHF,Pazartesi-Cuma 09:00'dan ertesi gün 05:00'e kadar ve Cumartesi/Pazar/resmi tatillerde gün boyu tüm ZVV bölgelerinde geçerlidir.,zvv.ch
 G16,Stockholm,airport,SL Arlanda Passage Supplement (Arlandapassagebiljett),157,SEK,SL pendeltag ile Arlanda SkyCity'den geçen 18 yaş ve üzeri yolcular için istasyon geçiş ücreti (43.0 SEK SL tek bileti ile birlikte 200.0 SEK).,sl.se
 G16,Stockholm,express,Arlanda Express (Stockholm C - Arlanda Airport),349,SEK,Standart yetişkin (26-64) tek yön yüksek hızlı havalimanı raylı sistem bileti; SL toplu taşıma abonelikleri geçerli değildir.,arlandaexpress.com
@@ -69,3 +69,6 @@ G162,Barranquilla,weekend,Domingos y Festivos,3800,COP,"Pazar günleri ve resmi 
 G174,Mérida,airport,Ruta Aeropuerto Va y Ven,45,MXN,Mérida Havalimanı direkt servisi genel MXN 45.00 (sosyal kart/havalimanı çalışanı MXN 12.00; engelliler ücretsiz).,transporteyucatan.org.mx
 G177,Fukuoka,airport,Subway Airport Line (Fukuoka Airport–Hakata/Tenjin),260,JPY,"Fukuoka Havalimanı doğrudan metro ile Hakata ve Tenjin merkezine bağlıdır (¥260, 2. bölge).",subway.city.fukuoka.lg.jp
 G196,Adelaide,off_peak,Off-Peak Fare (09:01–14:59 & Pazar/Tatil),2.7,AUD,Hafta içi 09:01–14:59 arası ve Pazar/resmi tatillerde $2.70.,adelaidemetro.com.au
+G225,Lefkoşa,night,Gece seferi (21.00-04.00),3.5,EUR,"Kartla 3,50 EUR; nakit 4,70 EUR.",publictransport.com.cy
+G226,Valletta,night,Gece hatları (N),3,EUR,"Gece hatlarında tek yolculuk 3,00 EUR.",publictransport.com.mt
+G226,Valletta,express,Tallinja Direct (TD),3,EUR,"TD hatları 3,00 EUR; TD1 3,50 EUR.",publictransport.com.mt

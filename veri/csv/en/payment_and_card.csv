@@ -47,8 +47,8 @@ G12,Brussels,bank_card,2.4,EUR,0,0,0,0,0,stib-mivb.be,"STIB temassız banka kart
 G12,Brussels,transit_card,2.4,EUR,6,0,0,0,6,stib-mivb.be,MOBIB kart düzenleme ücreti 6.00 EUR (dönemlik abonelikler / çok yolculuklu Brupass için gereklidir); tek biniş 2.40 EUR.
 G13,Vienna,mobile_qr,3,EUR,0,0,0,0,0,tramwm.wienerlinien.at,WienMobil uygulaması / çevrimiçi mağaza dijital tek bileti 3.00 EUR'ya indirimlidir (Viyana merkez bölgesinde 80 dakika geçerli).
 G13,Vienna,single_ticket,3.2,EUR,0,0,0,0,0,tramwm.wienerlinien.at,Wiener Linien kağıt tek bilet (Einzelfahrt) 2026-01-01 itibarıyla 3.20 EUR.
-G14,Zurich,single_ticket,4.7,CHF,0,0,0,0,0,zvv.ch,ZVV 1-2 Zone 2. sınıf tek bilet 4.70 CHF (kağıt bilet makinesi veya ZVV/SBB uygulaması).
-G14,Zurich,transit_card,4.7,CHF,0,0,0,0,0,zvv.ch,"SwissPass kartı, seyahat kartı/abonelik ile ücretsiz verilir ve ücretsiz olarak otomatik yenilenir; kayıp/hasar halinde yenileme ücreti 30.0 CHF."
+G14,Zurich,single_ticket,4.8,CHF,0,0,0,0,0,zvv.ch,ZVV 1-2 Zone 2nd-class single ticket 4.80 CHF (paper machine or ZVV/SBB app).
+G14,Zurich,transit_card,4.8,CHF,0,0,0,0,0,zvv.ch,"SwissPass kartı, seyahat kartı/abonelik ile ücretsiz verilir ve ücretsiz olarak otomatik yenilenir; kayıp/hasar halinde yenileme ücreti 30.0 CHF."
 G16,Stockholm,bank_card,43,SEK,0,0,0,0,0,sl.se,Temassız banka kartı / SL App aynı 43.0 SEK tek bilet ücretini uygular ve kart edinim ücreti sıfırdır.
 G16,Stockholm,transit_card,43,SEK,50,0,0,0,50,sl.se,Yeşil SL akıllı kart 50.0 SEK'tir; 75 dakikalık yetişkin tek yolculuk 43.0 SEK.
 G17,Oslo,mobile_qr,46,NOK,0,0,0,0,0,ruter.no,Ruter App Zone 1 tek bilet 46.0 NOK; otobüs/vapurda nakit satın alımlarda araç içi ek ücret uygulanır.
@@ -184,3 +184,16 @@ G212,Tashkent,bank_card,2500,UZS,0,0,0,0,0,gov.uz,"Temassız banka kartı ile bi
 G212,Tashkent,single_ticket,3000,UZS,0,0,0,0,0,gov.uz,"Kiosk/gişeden alınan tek kullanımlık QR bilet 3,000 UZS (araç içi nakit kaldırılmıştır)."
 G215,Durban,cash,7,ZAR,0,0,0,0,0,durban.gov.za,People Mover araçlarında nakit tek biniş R7.00.
 G216,Pretoria,transit_card,14,ZAR,30,0,0,0,30,areyeng.co.za,Yalnızca Connector akıllı kart geçerlidir (yeni kart ücreti R30.00–R65.00 arası pakete göre değişir; nakit kabul edilmez).
+G220,Sarajevo,single_ticket,2.2,BAM,,,,,,gras.ba,
+G221,Minsk,single_ticket,1.2,BYN,,,,,,metropoliten.by,
+G223,Bishkek,transit_card,17,KGS,,,,,,kaktus.media,
+G223,Bishkek,cash,20,KGS,,,,,,kaktus.media,Yalnız kontrolörlü araçlarda.
+G224,Tirana,cash,40,ALL,,,,,,howalbania.com,
+G225,Nicosia,transit_card,2,EUR,5,,,,,publictransport.com.cy,"Kişisel ve anonim kart bedeli 5,00 EUR."
+G225,Nicosia,cash,2.7,EUR,,,,,,publictransport.com.cy,
+G226,Valletta,cash,2,EUR,,,,,,publictransport.com.mt,
+G226,Valletta,bank_card,2,EUR,,,,,,publictransport.com.mt,
+G227,Kathmandu,cash,24,NPR,,,,,,kathmandupost.com,
+G228,Colombo,cash,34,LKR,,,,,,adaderana.lk,
+G229,Dhaka,cash,10,BDT,,,,,,tbsnews.net,
+G230,Phnom Penh,cash,1500,KHR,,,,,,alluranest.com,

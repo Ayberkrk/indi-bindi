@@ -3,7 +3,7 @@ T01,Adana,TRY,46,Öğrenci,25,2024,0.4565217391,"Merkez • belediye otobüsü v
 T02,Adıyaman,TRY,35,Öğrenci,20,1540,0.4285714286,Tam kart,Tarih eksik,,Türkiye,S002,otobus.adiyaman.bel.tr
 T03,Afyonkarahisar,TRY,30,Öğrenci,20,1320,0.3333333333,Tam kart,Tarih haberden,2026-09-07,Türkiye,S003,afyon.bel.tr
 T04,Ağrı,TRY,23,Öğrenci,16,1012,0.3043478261,Şehir içi,İkincil,,Türkiye,S004,ajans04.net
-T05,Amasya,TRY,39,Öğrenci,28,1716,0.2820512821,Tam biniş,İkincil,,Türkiye,S005,objektifamasya.com
+T05,Amasya,TRY,39,Öğrenci,28,1716,0.2820512821,Tam biniş,Tarih eksik,,Türkiye,S1265,amasya.bel.tr
 T06,Ankara,TRY,40,İndirimli,20,1760,0.5,Başkent Kart • merkez,Tarihli kurum,2026-08-23,Türkiye,S006,ego.gov.tr
 T07,Antalya,TRY,42,Öğrenci,20,1848,0.5238095238,AntalyaKart,Tarih haberden,2026-03-23,Türkiye,S007,antalyakart.com.tr
 T08,Artvin,TRY,40,Öğrenci,30,1760,0.25,Dolmuş • tam yol,İkincil,,Türkiye,S008,gundemartvin.com
@@ -11,7 +11,7 @@ T09,Aydın,TRY,40,Öğrenci,25,1760,0.375,Şehir içi,İkincil,2026-05-19,Türki
 T10,Balıkesir,TRY,40,Öğrenci,23,1760,0.425,"BTT • merkez K3, K4, K5, K6 ve K8 örnekleri",Tarihli kurum,2026-10-27,Türkiye,S010,balikesir.bel.tr
 T11,Bilecik,TRY,40,Öğrenci,27,1760,0.325,Özel halk otobüsü • akıllı kart,Tarih haberden,2026-06-03,Türkiye,S802,bilecik.bel.tr
 T12,Bingöl,TRY,35,Öğrenci,24,1540,0.3142857143,Şehir içi,İkincil,2026-10-14,Türkiye,S012,bingolkenthaber.com
-T13,Bitlis,TRY,32,Öğrenci,19,1408,0.40625,Halk otobüsü,İkincil,2026-11-20,Türkiye,S013,bitlispostasi.com
+T13,Bitlis,TRY,32,Öğrenci,19,1408,0.40625,Halk otobüsü,İkincil,2026-11-20,Türkiye,S1271,bitlispostasi.com
 T14,Bolu,TRY,44,Öğrenci,29,1936,0.3409090909,Kart,Tarihli kurum,2026-04-08,Türkiye,S014,bolukart.com.tr
 T15,Burdur,TRY,50,Üniversite,40,2200,0.2,İndi bindi,Tarih eksik,,Türkiye,S015,burdur.bel.tr
 T16,Bursa,TRY,40.75,Öğrenci,10.5,1793,0.7423312883,T1–T3 tramvay,Tarihli kurum,2026-10-01,Türkiye,S016,burulas.com.tr
@@ -80,56 +80,56 @@ T78,Karabük,TRY,35.5,Öğrenci,27,1562,0.2394366197,Özel halk otobüsü • ş
 T79,Kilis,TRY,35,Öğrenci,25,1540,0.2857142857,Özel halk otobüsü • kart,Tarih haberden,2026-09-19,Türkiye,S082,kart79.com.tr
 T80,Osmaniye,TRY,35,Öğrenci,25,1540,0.2857142857,Kentkart • merkez,İkincil,2026-04-30,Türkiye,S083,sabirgazetesi.com
 T81,Düzce,TRY,42,Öğrenci,26,1848,0.380952381,Tam kart,İkincil,2026-06-03,Türkiye,S084,duzcelife.com
-G01,Londra,GBP,1.85,,,81.4,,"TfL • otobüs ve tramvay, PAYG",Tarihli kurum,2026-11-01,Birleşik Krallık,S085,london.gov.uk
+G01,Londra,GBP,1.85,Çocuk,0.9,81.4,0.5135135135,"TfL • otobüs ve tramvay, PAYG",Tarihli kurum,2026-11-01,Birleşik Krallık,S085,london.gov.uk
 G02,Manchester,GBP,1.4,,,61.6,,Metrolink • tek bölge,Tarih haberden,2019-01-13,Birleşik Krallık,S086,tfgm.com
 G03,Paris,EUR,2.55,,,112.2,,Metro–Train–RER • standart,Tarihli kurum,2026-01-01,Fransa,S087,iledefrance-mobilites.fr
-G04,Berlin,EUR,4,,,176,,BVG • AB,Tarihli kurum,2026-01-01,Almanya,S088,vbb.de
-G05,Hamburg,EUR,4.1,,,180.4,,HVV • Hamburg AB,Tarihli kurum,2026-01-01,Almanya,S089,hvv.de
-G06,Münih,EUR,4.2,,,184.8,,MVV • M bölgesi,Tarihli kurum,2026-01-01,Almanya,S090,mvv-muenchen.de
+G04,Berlin,EUR,4,Çocuk (6-14 yaş),2.5,176,0.375,BVG • AB,Tarihli kurum,2026-01-01,Almanya,S088,vbb.de
+G05,Hamburg,EUR,4.1,Çocuk,1.5,180.4,0.6341463415,HVV • Hamburg AB,Tarihli kurum,2026-01-01,Almanya,S089,hvv.de
+G06,Münih,EUR,4.2,Çocuk (6-14 yaş),2,184.8,0.5238095238,MVV • M bölgesi,Tarihli kurum,2026-01-01,Almanya,S090,mvv-muenchen.de
 G07,Madrid,EUR,1.5,,,66,,EMT • tek bilet,Tarihli kurum,2026-01-01,İspanya,S091,emtmadrid.es
 G08,Barselona,EUR,2.9,,,127.6,,Tek bilet • 1 bölge,Tarihli kurum,2026-01-15,İspanya,S092,tmb.cat
 G09,Roma,EUR,1.5,,,66,,BIT • 100 dk,Tarih haberden,2012-05-25,İtalya,S093,atac.roma.it
 G10,Milano,EUR,2.2,,,96.8,,STIBM • Mi1–Mi3,Tarihli kurum,2023-01-09,İtalya,S094,trenord.it
 G11,Amsterdam,EUR,3.4,,,149.6,,"GVB • 60 dk, 2026",Tarihli kurum,2023-01-01,Hollanda,S095,gvb.nl
 G12,Brüksel,EUR,2.4,,,105.6,,STIB • banka kartı,Tarihli kurum,2026-02-01,Belçika,S096,stib-mivb.be
-G13,Viyana,EUR,3.2,,,140.8,,"Wiener Linien • tek yolculuk, basılı",Tarihli kurum,2026-01-01,Avusturya,S794,wienerlinien.at
-G14,Zürih,CHF,4.7,,,206.8,,"ZVV • 1–2 bölge, 2. sınıf",Tarihli kurum,2023-12-10,İsviçre,S098,zvv.ch
+G13,Viyana,EUR,3.2,İndirimli,1.6,140.8,0.5,"Wiener Linien • tek yolculuk, basılı",Tarihli kurum,2026-01-01,Avusturya,S794,wienerlinien.at
+G14,Zürih,CHF,4.8,İndirimli,3.4,211.2,0.2916666667,"ZVV • 1–2 bölge, 2. sınıf",Tarihli kurum,2026-12-13,İsviçre,S098,zvv.ch
 G15,Kopenhag,DKK,24,,,1056,,En düşük yetişkin tek bilet,Tarihli kurum,2026-01-18,Danimarka,S795,dinoffentligetransport.dk
 G16,Stockholm,SEK,43,,,1892,,SL • 75 dk,Tarihli kurum,2025-01-08,İsveç,S100,sl.se
-G17,Oslo,NOK,46,,,2024,,Ruter • tek bölge,Tarihli kurum,2026-01-25,Norveç,S101,ruter.no
-G18,Helsinki,EUR,3.3,,,145.2,,"HSL • AB, uygulama",Tarihli kurum,2026-01-01,Finlandiya,S102,hsl.fi
-G19,Varşova,PLN,3.4,,,149.6,,20 dk • bölge 1+2,Tarihli kurum,2013-01-01,Polonya,S103,warszawa19115.pl
-G20,Prag,CZK,36,,,1584,,PID Lítačka • 30 dk,Tarihli kurum,2026-01-01,Çekya,S104,pid.cz
+G17,Oslo,NOK,46,Çocuk (6-17 yaş),19,2024,0.5869565217,Ruter • tek bölge,Tarihli kurum,2026-01-25,Norveç,S101,ruter.no
+G18,Helsinki,EUR,3.3,Çocuk (7-17 yaş),1.65,145.2,0.5,"HSL • AB, uygulama",Tarihli kurum,2026-01-01,Finlandiya,S102,hsl.fi
+G19,Varşova,PLN,3.4,İndirimli,1.7,149.6,0.5,20 dk • bölge 1+2,Tarihli kurum,2013-01-01,Polonya,S103,warszawa19115.pl
+G20,Prag,CZK,36,Yaşlı (60-64 yaş),18,1584,0.5,PID Lítačka • 30 dk,Tarihli kurum,2026-01-01,Çekya,S104,pid.cz
 G21,Lizbon,EUR,1.9,,,83.6,,Carris/Metro,Tarihli kurum,2026-01-01,Portekiz,S105,metrolisboa.pt
-G22,Atina,EUR,1.2,,,52.8,,OASA • 90 dk,Tarihli kurum,2020-06-01,Yunanistan,S796,oasa.gr
+G22,Atina,EUR,1.2,İndirimli,0.5,52.8,0.5833333333,OASA • 90 dk,Tarihli kurum,2020-06-01,Yunanistan,S796,oasa.gr
 G23,Budapeşte,HUF,500,,,22000,,BKK • önceden alınan tek bilet,Tarihli kurum,2025-06-01,Macaristan,S107,bkk.hu
 G24,Dublin,EUR,2,,,88,,TFI • 90 dk,Tarihli kurum,2022-05-09,İrlanda,S108,transportforireland.ie
-G25,New York,USD,3,,,132,,OMNY • metro ve yerel otobüs,Tarihli kurum,2026-01-04,ABD,S109,omny.info
+G25,New York,USD,3,Yaşlı/Engelli,1.5,132,0.5,OMNY • metro ve yerel otobüs,Tarihli kurum,2026-01-04,ABD,S109,omny.info
 G26,Boston,USD,1.7,Reduced,0.85,74.8,0.5,MBTA • yerel otobüs,Tarih haberden,2016-07-01,ABD,S110,mbta.com
-G27,Washington DC,USD,2.25,,,99,,Metrobus • normal hat,Tarihli kurum,2024-06-30,ABD,S111,wmata.com
-G28,Chicago,USD,2.5,,,110,,"CTA • otobüs, nakit",Tarih haberden,2018-01-07,ABD,S797,transitchicago.com
-G29,San Francisco,USD,2.85,,,125.4,,Muni • Clipper,Tarihli kurum,2025-07-01,ABD,S113,sfmta.com
-G30,Los Angeles,USD,1.75,,,77,,LA Metro • normal TAP,Tarihli kurum,2014-09-15,ABD,S114,metro.net
-G31,Seattle,USD,3,,,132,,King County Metro • 19–64 yaş,Tarihli kurum,2025-09-01,ABD,S115,kingcounty.gov
-G32,Toronto,CAD,3.3,,,145.2,,TTC • banka kartı,Tarihli kurum,2023-04-03,Kanada,S116,ttc.ca
+G27,Washington DC,USD,2.25,İndirimli,1.1,99,0.5111111111,Metrobus • normal hat,Tarihli kurum,2024-06-30,ABD,S111,wmata.com
+G28,Chicago,USD,2.5,İndirimli,1.25,110,0.5,"CTA • otobüs, nakit",Tarih haberden,2018-01-07,ABD,S797,transitchicago.com
+G29,San Francisco,USD,2.85,Yaşlı/Engelli,1.4,125.4,0.5087719298,Muni • Clipper,Tarihli kurum,2025-07-01,ABD,S113,sfmta.com
+G30,Los Angeles,USD,1.75,Yaşlı/Engelli,0.75,77,0.5714285714,LA Metro • normal TAP,Tarihli kurum,2014-09-15,ABD,S114,metro.net
+G31,Seattle,USD,3,Yaşlı/Engelli,1,132,0.6666666667,King County Metro • 19–64 yaş,Tarihli kurum,2025-09-01,ABD,S115,kingcounty.gov
+G32,Toronto,CAD,3.3,Genç (13-19 yaş),2.35,145.2,0.2878787879,TTC • banka kartı,Tarihli kurum,2023-04-03,Kanada,S116,ttc.ca
 G33,Montréal,CAD,3.75,,,165,,A bölgesi • tek yolculuk,Tarihli kurum,2026-07-01,Kanada,S117,stm.info
-G34,Vancouver,CAD,3.5,,,154,,"TransLink • 1 bölge, nakit",Tarihli kurum,2026-07-01,Kanada,S118,translink.ca
+G34,Vancouver,CAD,3.5,İndirimli,2.3,154,0.3428571429,"TransLink • 1 bölge, nakit",Tarihli kurum,2026-07-01,Kanada,S118,translink.ca
 G35,Mexico City,MXN,6,,,264,,Metrobús • havalimanı hariç,Tarihli kurum,2013-04-03,Meksika,S119,mexicocity.cdmx.gob.mx
-G36,São Paulo,BRL,5.3,,,233.2,,"SPTrans • otobüs, nakit, hafta içi",Tarihli kurum,2026-01-06,Brezilya,S120,sptrans.com.br
+G36,São Paulo,BRL,5.3,Öğrenci,2.65,233.2,0.5,"SPTrans • otobüs, nakit, hafta içi",Tarihli kurum,2026-01-06,Brezilya,S120,sptrans.com.br
 G37,Rio de Janeiro,BRL,7.9,,,347.6,,MetrôRio • efektif tarife,Tarih haberden,2025-04-12,Brezilya,S121,agetransp.rj.gov.br
 G38,Buenos Aires,ARS,1966,,,86504,,"Subte • kayıtlı SUBE, ilk 20 yolculuk",Tarihli kurum,2026-12-01,Arjantin,S122,entedelaciudad.gov.ar
-G39,Santiago,CLP,795,,,34980,,"RED • otobüs, normal tarife",Tarihli kurum,2026-02-22,Şili,S123,red.cl
+G39,Santiago,CLP,795,Öğrenci,260,34980,0.6729559748,"RED • otobüs, normal tarife",Tarihli kurum,2026-02-22,Şili,S123,red.cl
 G40,Bogotá,COP,3550,,,156200,,TransMilenio • genel,Tarihli kurum,2026-01-14,Kolombiya,S124,transmilenio.gov.co
 G41,Lima,PEN,1.5,,,66,,Metro • Hat 1,Tarihli kurum,2012-04-05,Peru,S125,lineauno.pe
-G42,Tokyo,JPY,180,,,7920,,"Tokyo Metro • normal bilet, 1–6 km",Tarihli kurum,2023-03-18,Japonya,S126,tokyometro.jp
-G43,Osaka,JPY,190,,,8360,,Osaka Metro • ilk 3 km,Tarihli kurum,2023-04-01,Japonya,S127,subway.osakametro.co.jp
-G44,Seul,KRW,1550,,,68200,,"Metro • kart, ilk 10 km",Tarihli kurum,2025-06-28,Güney Kore,S128,english.seoul.go.kr
-G45,Hong Kong,HKD,3.3,,,145.2,,Tramvay • yetişkin,Tarihli kurum,2025-05-12,Çin,S129,hktramways.com
-G46,Singapur,SGD,1.28,,,56.32,,"Standart otobüs • kart, ilk 3,2 km",Tarihli kurum,2025-12-27,Singapur,S130,ptc.gov.sg
+G42,Tokyo,JPY,180,Çocuk (6-11 yaş),90,7920,0.5,"Tokyo Metro • normal bilet, 1–6 km",Tarihli kurum,2023-03-18,Japonya,S126,tokyometro.jp
+G43,Osaka,JPY,190,Çocuk,100,8360,0.4736842105,Osaka Metro • ilk 3 km,Tarihli kurum,2023-04-01,Japonya,S127,subway.osakametro.co.jp
+G44,Seul,KRW,1550,Genç (13-18 yaş),900,68200,0.4193548387,"Metro • kart, ilk 10 km",Tarihli kurum,2025-06-28,Güney Kore,S128,english.seoul.go.kr
+G45,Hong Kong,HKD,3.3,Çocuk (3-11 yaş),1.6,145.2,0.5151515152,Tramvay • yetişkin,Tarihli kurum,2025-05-12,Çin,S129,hktramways.com
+G46,Singapur,SGD,1.28,Öğrenci,0.52,56.32,0.59375,"Standart otobüs • kart, ilk 3,2 km",Tarihli kurum,2025-12-27,Singapur,S130,ptc.gov.sg
 G47,Taipei,TWD,20,,,880,,Metro • tek bilet alt sınırı,Tarih haberden,1996-03-28,Tayvan,S131,m.metro.taipei
 G48,Pekin,CNY,3,,,132,,Metro • ilk 6 km,Tarihli kurum,2014-12-28,Çin,S132,english.beijing.gov.cn
 G49,Şanghay,CNY,3,,,132,,Metro • ilk 4 km,Tarihli kurum,2026-12-01,Çin,S133,english.shanghai.gov.cn
-G50,Delhi,INR,5,,,220,,Standart otobüs • ilk 4 km,Tarih haberden,2009-11-04,Hindistan,S134,delhitourism.gov.in
+G50,Delhi,INR,5,Çocuk (5-12 yaş),3,220,0.4,Standart otobüs • ilk 4 km,Tarih haberden,2009-11-04,Hindistan,S134,delhitourism.gov.in
 G51,Mumbai,INR,10,,,440,,"BEST • klimasız, ilk 5 km",Tarihli kurum,2025-05-09,Hindistan,S135,mcgm.gov.in
 G52,Bengaluru,INR,10,,,440,,BMTC • asgari ücret,Tarih haberden,2026-11-05,Hindistan,S136,mybmtc.karnataka.gov.in
 G53,Bangkok,THB,17,,,748,,MRT Blue Line • asgari,Tarihli kurum,2026-07-03,Tayland,S137,metro.bemplc.co.th
@@ -150,15 +150,15 @@ G67,Nairobi,KES,50,,,2200,,Banliyö treni • Embakasi,Tarih haberden,2020-11-10
 G68,Sidney,AUD,3.3,,,145.2,,"Opal • otobüs, 0–3 km, zirve",Tarihli kurum,2025-07-14,Avustralya,S152,transportnsw.info
 G69,Melbourne,AUD,2.85,,,125.4,,"Myki • 1+2, 2 saat, Mart normal fiyatı × %50 geçici indirim",Dönemsel,2026-06-01,Avustralya,S153,gazette.vic.gov.au
 G70,Brisbane,AUD,0.5,,,22,,Translink • standart hat,Tarihli kurum,2025-02-10,Avustralya,S154,translink.com.au
-G71,Perth,AUD,3.5,,,154,,Go Anywhere • nakit,Tarihli kurum,2026-01-01,Avustralya,S155,transperth.wa.gov.au
+G71,Perth,AUD,3.5,İndirimli,1.6,154,0.5428571429,Go Anywhere • nakit,Tarihli kurum,2026-01-01,Avustralya,S155,transperth.wa.gov.au
 G72,Auckland,NZD,3,,,132,,"AT HOP • 1 bölge, otobüs veya tren",Tarihli kurum,2025-02-09,Yeni Zelanda,S156,at.govt.nz
-G73,Wellington,NZD,2.12,,,93.28,,"Snapper • 1 bölge, zirve",Tarihli kurum,2026-05-15,Yeni Zelanda,S157,metlink.org.nz
+G73,Wellington,NZD,2.12,İndirimli,1.06,93.28,0.5,"Snapper • 1 bölge, zirve",Tarihli kurum,2026-05-15,Yeni Zelanda,S157,metlink.org.nz
 G74,Tunis,TND,0.5,,,22,,Transtu • 1–3 kesim,Tarihli kurum,2021-06-01,Tunus,S158,transtu.tn
 G75,Lagos,NGN,450,,,19800,,BRT • Ikorodu–Mile 12,Tarihli kurum,2026-03-02,Nijerya,S159,lamata-ng.com
 G76,Addis Ababa,ETB,10,,,440,,"Kent otobüsü • ilk 7,5 km",İkincil,2026-03-16,Etiyopya,S160,wahidbusinessnews.com
 G77,Dakar,XOF,400,,,17600,,BRT • 1 bölge,Tarih haberden,2024-05-15,Senegal,S161,sunubrt.sn
 G78,Accra,GHS,7.1,,,312.4,,Trotro • Circle–Madina,İkincil,2026-09-26,Gana,S162,accra.cool
-G79,Panama City,PAB,0.35,,,15.4,,Metro • Hat 1,Tarihli kurum,2014-06-15,Panama,S800,elmetrodepanama.com
+G79,Panama City,PAB,0.35,Öğrenci,0.17,15.4,0.5142857143,Metro • Hat 1,Tarihli kurum,2014-06-15,Panama,S800,elmetrodepanama.com
 G80,Medellín,COP,3820,Öğrenci,1600,168080,0.5811518325,Cívica Frecuente • entegrasyon 1–4,Tarihli kurum,2026-01-10,Kolombiya,S801,metrodemedellin.gov.co
 G81,Birmingham,GBP,3,İndirimli,1.5,132,0.5,NXWM / TfWM • otobüs tek biniş (tavan),Tarihli kurum,2026-06-28,Birleşik Krallık,S816,westmidlandsbus.co.uk
 G82,Edinburgh,GBP,2.4,İndirimli,1.2,105.6,0.5,Lothian Buses & Edinburgh Trams • City Zone tek biniş,Tarihli kurum,2026-02-22,Birleşik Krallık,S820,lothianbuses.com
@@ -191,7 +191,7 @@ G110,Torino,EUR,1.9,,,83.6,,"GTT City 100 • dijital, 100 dk",Tarih eksik,,İta
 G111,Floransa,EUR,2,,,88,,"AT • Urbano Capoluogo, 90 dk",İkincil,2026-08-01,İtalya,S903,lanazione.it
 G112,Bologna,EUR,2.3,,,101.2,,TPER • 75 dk,Tarih eksik,,İtalya,S908,tper.it
 G113,Porto,EUR,1.4,,,61.6,,"Andante • Z2, 60 dk",Tarih eksik,,Portekiz,S910,andante.pt
-G114,Selanik,EUR,0.6,,,26.4,,OASTH / Metro • tek bilet,Tarih eksik,,Yunanistan,S912,oseth.com.gr
+G114,Selanik,EUR,0.6,İndirimli,0.3,26.4,0.5,OASTH / Metro • tek bilet,Tarih eksik,,Yunanistan,S912,oseth.com.gr
 G115,Kraków,PLN,6,İndirimli,3,264,0.5,KMK • 30 dk / tek biniş,Tarih haberden,2026-03-02,Polonya,S914,ztp.krakow.pl
 G116,Gdańsk,PLN,6,İndirimli,3,264,0.5,ZTM • 75 dk,Tarihli kurum,2023-04-03,Polonya,S917,ztm.gda.pl
 G117,Brno,CZK,25,İndirimli,12,1100,0.52,"IDS JMK • 100+101, 60 dk",Tarih eksik,,Çekya,S919,dpmb.cz
@@ -204,7 +204,7 @@ G123,Zagreb,EUR,0.53,,,23.32,,"ZET • 1. bölge, 30 dk",Tarih eksik,,Hırvatist
 G124,Bratislava,EUR,1.09,İndirimli,0.55,47.96,0.495412844,"IDS BK • 100+101, elektronik, 30 dk",Tarihli kurum,2025-06-01,Slovakya,S939,idsbk.sk
 G125,Ljubljana,EUR,1.5,,,66,,"LPP • Urbana, 1. bölge, 90 dk",Tarih haberden,2025-10-01,Slovenya,S943,lpp.si
 G126,Tallinn,EUR,2,,,88,,TLT • yerleşik olmayanlar için 1 saat (yerleşiklere ücretsiz),Tarih eksik,,Estonya,S947,visittallinn.ee
-G128,Vilnius,EUR,1,,,44,,JUDU • 30 dk,Tarih eksik,,Litvanya,S951,judu.lt
+G128,Vilnius,EUR,1,İndirimli,0.5,44,0.5,JUDU • 30 dk,Tarih eksik,,Litvanya,S951,judu.lt
 G129,Philadelphia,USD,2.9,,,127.6,,"SEPTA • otobüs, metro, tramvay (2 saatte 2 aktarma dahil)",İkincil,2025-09-14,ABD,S954,6abc.com
 G130,Atlanta,USD,2.5,İndirimli,1,110,0.6,MARTA • Better Breeze (3 saatte 4 aktarma),Tarih eksik,,ABD,S958,itsmarta.com
 G131,Miami,USD,2.25,İndirimli,1.1,99,0.5111111111,MDT • Metrorail & Metrobus (Metromover ücretsiz),Tarih eksik,,ABD,S961,miamidade.gov
@@ -239,7 +239,7 @@ G159,Rosario,ARS,2150,Öğrenci,1075,94600,0.5,EMR • Transporte Urbano de Pasa
 G160,Valparaíso,CLP,610,,,26840,,"EFE Valparaíso • Tren Limache–Puerto (1 bölge, yoğun saat)",Tarihli kurum,2026-01-03,Şili,S1050,efe.cl
 G161,Cali,COP,3500,,,154000,,"Metro Cali • MIO (ana hat, ön-ana hat, besleyici ve MIO Cable)",Tarihli kurum,2026-01-10,Kolombiya,S1054,metrocali.gov.co
 G162,Barranquilla,COP,3700,,,162800,,"AMB / Transmetro • Pazartesi–Cumartesi (Pazar COP 3,800)",Tarihli kurum,2026-01-19,Kolombiya,S1056,ambq.gov.co
-G163,Arequipa,PEN,1,,,44,,SIT Arequipa • yetkili belediye taban otobüs tarifesi (2026 tarife tartışmalı),İkincil,2026-08-03,Peru,S1057,elbuho.pe
+G163,Arequipa,PEN,1,Öğrenci,0.5,44,0.5,SIT Arequipa • yetkili belediye taban otobüs tarifesi (2026 tarife tartışmalı),İkincil,2026-08-03,Peru,S1057,elbuho.pe
 G164,Montevideo,UYU,52,Öğrenci,28.5,2288,0.4519230769,IM / STM • Boleto Común 1 saat (Tarjeta STM),İkincil,2026-01-05,Uruguay,S1061,montevideo.com.uy
 G165,Quito,USD,0.45,İndirimli,0.22,19.8,0.5111111111,Metro de Quito • Hat 1 (Trolebús/Ecovía $0.35),Tarihli kurum,2023-05-02,Ekvador,S1065,quitoinforma.gob.ec
 G166,Guayaquil,USD,0.45,İndirimli,0.15,19.8,0.6666666667,ATM / Metrovía • genel tarife (La Guayaca sosyal kart $0.30),İkincil,2025-01-02,Ekvador,S1068,guayaquil.gob.ec
@@ -259,7 +259,7 @@ G179,Busan,KRW,1600,Genç (13-18 yaş),1050,70400,0.34375,"Busan Metro (1–4. h
 G180,Incheon,KRW,1550,Genç (13-18 yaş),900,68200,0.4193548387,"Incheon Metro (1–2. hatlar / Seul Metropolitan Entegre) • 0–10 km, T-money",İkincil,2025-06-28,Güney Kore,S1116,hankyung.com
 G181,Kaohsiung,TWD,20,,,880,,Kaohsiung Metro (MRT Kırmızı/Turuncu) • taban mesafe (NT$20–NT$60),İkincil,,Tayvan,S1118,todolist-taiwan.com
 G182,Taichung,TWD,20,,,880,,Taichung MRT (Yeşil Hat) • 0–5 km taban tarife (NT$20–NT$50),Tarih eksik,,Tayvan,S1120,tmrt.com.tw
-G183,Guangzhou,CNY,2,,,88,,Guangzhou Metro • 0–4 km taban mesafe (¥2–¥20),Tarih eksik,,Çin,S1122,cs.gzmtr.com
+G183,Guangzhou,CNY,2,Öğrenci,1,88,0.5,Guangzhou Metro • 0–4 km taban mesafe (¥2–¥20),Tarih eksik,,Çin,S1122,cs.gzmtr.com
 G184,Shenzhen,CNY,2,"Çocuk (6-14 yaş / 1,2-1,5 m)",1,88,0.5,Shenzhen Metro (standart vagon) • 0–4 km taban mesafe (¥2–¥15),Tarih eksik,,Çin,S1125,sz.gov.cn
 G185,Chengdu,CNY,2,Öğrenci,1,88,0.5,Chengdu Metro • 0–4 km taban mesafe (¥2–¥10),İkincil,,Çin,S1126,news.qq.com
 G186,Hangzhou,CNY,2,,,88,,Hangzhou Metro • 0–4 km taban mesafe (¥2+),İkincil,,Çin,S1127,hznews.hangzhou.com.cn
@@ -284,6 +284,18 @@ G210,Almatı,KZT,120,,,5280,,"ONAY! • otobüs, troleybüs ve Almatı Metrosu t
 G211,Astana,KZT,110,,,4840,,CTS / Transcard • şehir içi otobüs nakitsiz tek biniş (Aralık 2026 ortası 150 KZT planlı zam uyarılı),İkincil,,Kazakistan,S1183,ru.sputnik.kz
 G212,Taşkent,UZS,2500,,,110000,,ATTO • Taşkent Metrosu ve otobüs elektronik tek biniş (1 Ekim 2026),Tarihli kurum,2026-10-01,Özbekistan,S1185,gov.uz
 G215,Durban,ZAR,7,"İndirimli (öğrenci, yaşlı, engelli)",6,308,0.1428571429,eThekwini People Mover • şehir içi tek biniş (Muvo 10'lu pakette R6.50),Tarih eksik,,Güney Afrika,S1187,durban.gov.za
-G216,Pretoria,ZAR,14,,,616,,A Re Yeng & Tshwane Bus • Bölge 1 (0–8 km) Connector kartı (1 Temmuz 2026),Tarihli kurum,2026-07-01,Güney Afrika,S1188,areyeng.co.za
+G216,Pretoria,ZAR,14,Öğrenci,12.6,616,0.1,A Re Yeng & Tshwane Bus • Bölge 1 (0–8 km) Connector kartı (1 Temmuz 2026),Tarihli kurum,2026-07-01,Güney Afrika,S1188,areyeng.co.za
 G217,Darüsselam,TZS,1000,Öğrenci,200,44000,0.8,DART (Mwendokasi BRT) • ana koridor (Trunk Route) tek biniş,Tarih haberden,2025-08-29,Tanzanya,S1190,dart.go.tz
 G218,Kigali,RWF,237,,,10428,,"RURA / Tap&Go • şehir içi otobüs (59.28 RWF/km, en kısa hat ~237 RWF)",Tarih haberden,2026-04-06,Ruanda,S1194,rura.rw
+G220,Saraybosna,BAM,2.2,Çocuk,1.1,96.8,0.5,"GRAS • tramvay, troleybüs, şehir içi otobüs ve minibüs tek biniş",Tarih haberden,2025-07-01,Bosna-Hersek,S1198,gras.ba
+G221,Minsk,BYN,1.2,,,52.8,,"Minsktrans • otobüs, troleybüs ve tramvay tek biniş",Tarihli kurum,2026-11-25,Belarus,S1201,metropoliten.by
+G222,Kişinev,MDL,7,,,308,,Otobüs ve troleybüs • tek biniş,İkincil,2026-05-01,Moldova,S1203,radiomoldova.md
+G223,Bişkek,KGS,17,,,748,,Otobüs ve elektrikli otobüs • nakitsiz tek biniş,İkincil,,Kırgızistan,S1206,kaktus.media
+G224,Tiran,ALL,40,,,1760,,Şehir içi otobüs • tek biniş,İkincil,,Arnavutluk,S1208,howalbania.com
+G225,Lefkoşa,EUR,2,İndirimli,1,88,0.5,"Cyprus Public Transport • şehir içi hat, Motion kartla gündüz tek biniş",Tarihli kurum,2026-08-03,Kıbrıs,S1210,publictransport.com.cy
+G226,Valletta,EUR,2,,,88,,"Malta Public Transport • gündüz hatları, kış tarifesi, 2 saat geçerli tek yolculuk",Dönemsel,2026-10-18,Malta,S1212,publictransport.com.mt
+G227,Katmandu,NPR,24,,,1056,,Katmandu Vadisi toplu taşıma araçları • 0-5 km taban ücret,İkincil,2026-04-11,Nepal,S1214,kathmandupost.com
+G228,Kolombo,LKR,34,,,1496,,Normal otobüs • en kısa mesafe taban ücreti,İkincil,2026-07-06,Sri Lanka,S1216,adaderana.lk
+G229,Dakka,BDT,10,,,440,,"Şehir içi otobüs • taban ücret (2,70 BDT/km)",İkincil,,Bangladeş,S1218,tbsnews.net
+G230,Phnom Penh,KHR,1500,,,66000,,Phnom Penh City Bus • tek biniş,İkincil,,Kamboçya,S1221,alluranest.com
+G231,Luanda,AOA,200,,,8800,,Şehir içi otobüs • tek yolculuk,Tarihli kurum,2025-07-07,Angola,S1224,antt.gov.ao

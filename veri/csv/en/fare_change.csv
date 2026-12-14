@@ -1,33 +1,33 @@
 ﻿city_id,city,currency,earlier_start,earlier_fare,later_start,later_fare,change_ratio,comparison,earlier_url,later_url
 T01,Adana,TRY,2026-04-17,39,2026-10-30,46,0.179487,"multi, 2 tarihli gözlem (ardışık)",adana.bel.tr,adana.bel.tr
-T06,Ankara,TRY,2016-02-04,2.35,2026-08-23,40,16.021277,"multi, 11 tarihli gözlem (ardışık)",no permanent link,ego.gov.tr
-T07,Antalya,TRY,2015-07-27,1.8,2026-03-23,42,22.333333,"multi, 12 tarihli gözlem (ardışık)",no permanent link,antalyakart.com.tr
-T09,Aydın,TRY,2025-02-11,25,2026-05-19,40,0.6,"multi, 3 tarihli gözlem (ardışık)",no permanent link,aydinpost.com
-T10,Balıkesir,TRY,2026-05-18,32,2026-10-27,40,0.25,"bus, 2 tarihli gözlem (ardışık)",no permanent link,balikesir.bel.tr
+T06,Ankara,TRY,2016-02-04,2.35,2026-08-23,40,16.021277,"multi, 11 tarihli gözlem (ardışık)",hurriyet.com.tr,ego.gov.tr
+T07,Antalya,TRY,2015-07-27,1.8,2026-03-23,42,22.333333,"multi, 12 tarihli gözlem (ardışık)",antalya.bel.tr,antalyakart.com.tr
+T09,Aydın,TRY,2025-02-11,25,2026-05-19,40,0.6,"multi, 3 tarihli gözlem (ardışık)",gazeteaydin.com,aydinpost.com
+T10,Balıkesir,TRY,2026-05-18,32,2026-10-27,40,0.25,"bus, 2 tarihli gözlem (ardışık)",politikam.com,balikesir.bel.tr
 T11,Bilecik,TRY,,25,2026-06-03,40,0.6,v1.0 (B) → v1.1 (C) fare update,bilecik.bel.tr,bilecikolay.com
 T12,Bingöl,TRY,2026-02-07,19,2026-10-14,35,0.842105,v1.0 (C) → v1.1 (C) fare update,bingolonline.com,bingolkenthaber.com
-T16,Bursa,TRY,2023-02-01,6.25,2026-10-01,40.75,5.52,"tram, 6 tarihli gözlem (ardışık)",no permanent link,burulas.com.tr
+T16,Bursa,TRY,2023-02-01,6.25,2026-10-01,40.75,5.52,"tram, 6 tarihli gözlem (ardışık)",scribd.com,burulas.com.tr
 T17,Çanakkale,TRY,,30,2026-11-04,42,0.4,v1.0 (A) → v1.1 (C) fare update,ulasim.canakkale.bel.tr,canakkaleyorum.com
 T18,Çankırı,TRY,,20,2026-09-05,25,0.25,v1.0 (C) → v1.1 (C) fare update,cankiripostasi.com,sozcu18.com
-T20,Denizli,TRY,2020-01-25,3,2026-11-01,35,10.666667,"bus, 6 tarihli gözlem (ardışık)",no permanent link,denizliulasim.com.tr
-T21,Diyarbakır,TRY,2022-02-28,3.5,2026-03-10,28,7,"bus, 4 tarihli gözlem (ardışık)",no permanent link,ekonomim.com
-T25,Erzurum,TRY,2026-03-01,27,2026-09-15,35,0.296296,"bus, 2 tarihli gözlem (ardışık)",no permanent link,erzurumlular.com.tr
-T26,Eskişehir,TRY,2023-10-23,15,2026-03-02,40,1.666667,"multi, 5 tarihli gözlem (ardışık)",no permanent link,eskisehir.bel.tr
-T27,Gaziantep,TRY,2023-08-04,14.5,2026-10-19,45,2.103448,"multi, 6 tarihli gözlem (ardışık)",no permanent link,gaziulas.com.tr
-T33,Mersin,TRY,2023-08-14,15,2026-10-26,43,1.866667,"bus, 5 tarihli gözlem (ardışık)",no permanent link,mersingazetesi.com
-T34,Istanbul,TRY,2016-01-31,2.3,2026-07-20,46.2,19.086957,"multi, 14 tarihli gözlem (ardışık)",no permanent link,tuhim.ibb.gov.tr
-T35,Izmir,TRY,2015-06-01,2.25,2026-04-01,35,14.555556,"multi, 15 tarihli gözlem (ardışık)",no permanent link,izmirimkart.com.tr
-T38,Kayseri,TRY,2019-08-26,3,2026-10-17,48,15,"multi, 9 tarihli gözlem (ardışık)",no permanent link,kayseriulasim.com
-T39,Kırklareli,TRY,2025-09-04,32.5,2026-04-15,39,0.2,"bus, 2 tarihli gözlem (ardışık)",no permanent link,kirklareli.bel.tr
-T41,Kocaeli,TRY,2023-08-07,13,2026-05-25,42,2.230769,"bus, 5 tarihli gözlem (ardışık)",no permanent link,kocaeli.bel.tr
-T42,Konya,TRY,2023-07-03,8.5,2026-11-01,35,3.117647,"multi, 6 tarihli gözlem (ardışık)",no permanent link,konyakart.konya.bel.tr
-T44,Malatya,TRY,2026-01-01,25,2026-08-01,35,0.4,"multi, 2 tarihli gözlem (ardışık)",no permanent link,motas.com.tr
-T45,Manisa,TRY,2024-07-02,20,2026-02-20,30,0.5,"multi, 2 tarihli gözlem (ara dönem olabilir)",no permanent link,no permanent link
-T46,Kahramanmaraş,TRY,2025-09-05,22,2026-10-26,38,0.727273,"multi, 2 tarihli gözlem (ara dönem olabilir)",no permanent link,kahramanmaras.bel.tr
-T54,Sakarya,TRY,2025-12-15,30,2026-10-20,40,0.333333,"minibus, 3 tarihli gözlem (ardışık)",no permanent link,sakaryapostasi.com
-T55,Samsun,TRY,2025-07-26,23.5,2026-08-20,34.5,0.468085,"bus, 3 tarihli gözlem (ardışık)",no permanent link,samulas.com.tr
-T59,Tekirdağ,TRY,2023-01-01,8.5,2026-08-01,39,3.588235,"bus, 3 tarihli gözlem (ardışık)",no permanent link,tekirdag.bel.tr
-T63,Şanlıurfa,TRY,2026-03-25,25,2026-08-10,30,0.2,"bus, 2 tarihli gözlem (ardışık)",no permanent link,m.hur24.com
+T20,Denizli,TRY,2020-01-25,3,2026-11-01,35,10.666667,"bus, 6 tarihli gözlem (ardışık)",habercikus.com,denizliulasim.com.tr
+T21,Diyarbakır,TRY,2022-02-28,3.5,2026-03-10,28,7,"bus, 4 tarihli gözlem (ardışık)",evrensel.net,ekonomim.com
+T25,Erzurum,TRY,2026-03-01,27,2026-09-15,35,0.296296,"bus, 2 tarihli gözlem (ardışık)",erzurumarena.com,erzurumlular.com.tr
+T26,Eskişehir,TRY,2023-10-23,15,2026-03-02,40,1.666667,"multi, 5 tarihli gözlem (ardışık)",esyenigun.com,eskisehir.bel.tr
+T27,Gaziantep,TRY,2023-08-04,14.5,2026-10-19,45,2.103448,"multi, 6 tarihli gözlem (ardışık)",telgraf.net,gaziulas.com.tr
+T33,Mersin,TRY,2023-08-14,15,2026-10-26,43,1.866667,"bus, 5 tarihli gözlem (ardışık)",sansasyonelhaber.net,mersingazetesi.com
+T34,Istanbul,TRY,2016-01-31,2.3,2026-07-20,46.2,19.086957,"multi, 14 tarihli gözlem (ardışık)",halkulasim.com,tuhim.ibb.gov.tr
+T35,Izmir,TRY,2015-06-01,2.25,2026-04-01,35,14.555556,"multi, 15 tarihli gözlem (ardışık)",sabah.com.tr,izmirimkart.com.tr
+T38,Kayseri,TRY,2019-08-26,3,2026-10-17,48,15,"multi, 9 tarihli gözlem (ardışık)",kayseri.bel.tr,kayseriulasim.com
+T39,Kırklareli,TRY,2025-09-04,32.5,2026-04-15,39,0.2,"bus, 2 tarihli gözlem (ardışık)",kirklareligazetesi.com.tr,kirklareli.bel.tr
+T41,Kocaeli,TRY,2023-08-07,13,2026-05-25,42,2.230769,"bus, 5 tarihli gözlem (ardışık)",kocaeligazetesi.com.tr,kocaeli.bel.tr
+T42,Konya,TRY,2023-07-03,8.5,2026-11-01,35,3.117647,"multi, 6 tarihli gözlem (ardışık)",memleket.com.tr,konyakart.konya.bel.tr
+T44,Malatya,TRY,2026-01-01,25,2026-08-01,35,0.4,"multi, 2 tarihli gözlem (ardışık)",kayisihaber.com,motas.com.tr
+T45,Manisa,TRY,2024-07-02,20,2026-02-20,30,0.5,"multi, 2 tarihli gözlem (ara dönem olabilir)",manisahaberleri.com,manisahaberleri.com
+T46,Kahramanmaraş,TRY,2025-09-05,22,2026-10-26,38,0.727273,"multi, 2 tarihli gözlem (ara dönem olabilir)",haber46.com.tr,kahramanmaras.bel.tr
+T54,Sakarya,TRY,2025-12-15,30,2026-10-20,40,0.333333,"minibus, 3 tarihli gözlem (ardışık)",medyabar.com,sakaryapostasi.com
+T55,Samsun,TRY,2025-07-26,23.5,2026-08-20,34.5,0.468085,"bus, 3 tarihli gözlem (ardışık)",haberexpres.com.tr,samulas.com.tr
+T59,Tekirdağ,TRY,2023-01-01,8.5,2026-08-01,39,3.588235,"bus, 3 tarihli gözlem (ardışık)",suleymanpasahaber.com,tekirdag.bel.tr
+T63,Şanlıurfa,TRY,2026-03-25,25,2026-08-10,30,0.2,"bus, 2 tarihli gözlem (ardışık)",urfahaberler.com,m.hur24.com
 T71,Kırıkkale,TRY,,25,2026-08-05,27,0.08,v1.0 (C) → v1.1 (C) fare update,ayrintigazetesi.com.tr,medya71.com
 T73,Şırnak,TRY,,17.5,2026-02-02,25,0.428571,"Şehri Nuh Kart, önceki meclis tarifesi",sirnak.bel.tr,sirnak.bel.tr
 G01,London,GBP,2014-01-02,1.45,2026-11-01,1.85,0.275862,"multi, 6 tarihli gözlem (ardışık)",content.tfl.gov.uk,london.gov.uk
@@ -40,7 +40,7 @@ G10,Milan,EUR,2011-09-01,1.5,2023-01-09,2.2,0.466667,"multi, 3 tarihli gözlem (
 G11,Amsterdam,EUR,2015-01-01,2.9,2023-01-01,3.4,0.172414,"multi, 3 tarihli gözlem (ardışık)",gvb.nl,over.gvb.nl
 G12,Brussels,EUR,2020-07-01,2.1,2024-09-01,2.4,0.142857,"multi, 2 tarihli gözlem (ardışık)",stib-mivb.be,stib-mivb.be
 G13,Vienna,EUR,2014-01-01,2.2,2026-01-01,3.2,0.454545,"multi, 3 tarihli gözlem (ardışık)",tramwm.wienerlinien.at,tramwm.wienerlinien.at
-G14,Zurich,CHF,2016-12-11,4.4,2024-12-15,4.7,0.068182,"multi, 3 tarihli gözlem (ardışık)",zvv.ch,zvv.ch
+G14,Zurich,CHF,2016-12-11,4.4,2026-12-13,4.8,0.090909,"multi, 4 tarihli gözlem (ardışık)",zvv.ch,zvv.ch
 G16,Stockholm,SEK,2017-01-09,30,2025-01-08,43,0.433333,"multi, 4 tarihli gözlem (ardışık)",sl.se,mynewsdesk.com
 G17,Oslo,NOK,2015-02-01,31,2026-01-25,46,0.483871,"multi, 8 tarihli gözlem (ardışık)",ruter.no,ruter.no
 G18,Helsinki,EUR,2019-04-27,2.8,2026-01-01,3.3,0.178571,"multi, 5 tarihli gözlem (ardışık)",hsl.fi,hsl.fi
@@ -88,3 +88,5 @@ G115,Kraków,PLN,2021-02-01,6,2026-03-02,6,0,"multi, 2 tarihli gözlem (ara dön
 G163,Arequipa,PEN,2026-03-25,1.3,2026-08-03,1,-0.230769,"bus, 2 tarihli gözlem (ardışık)",elbuho.pe,diariocorreo.pe
 G164,Montevideo,UYU,2025-07-12,50,2026-01-05,52,0.04,"bus, 2 tarihli gözlem (ardışık)",montevideo.com.uy,montevideo.com.uy
 G217,Dar es Salaam,TZS,2023-01-16,750,2025-08-29,1000,0.333333,"bus, 2 tarihli gözlem (ardışık)",dailynews.co.tz,ippmedia.co.tz
+G222,Chișinău,MDL,2022-07-01,6,2026-05-01,7,0.166667,"bus, 2 tarihli gözlem (ara dönem olabilir)",newsmaker.md,radiomoldova.md
+G227,Kathmandu,NPR,2023-08-24,19,2026-04-11,24,0.263158,"bus, 2 tarihli gözlem (ara dönem olabilir)",kathmandupost.com,kathmandupost.com

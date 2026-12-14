@@ -1,0 +1,21 @@
+﻿Grup,Gösterge,Şehir,Ekonomi,Ücretsiz,Verisi yok,Ortanca,Ortalama,1. çeyrek,3. çeyrek
+all_cities,fare_ppp,297,92,2,1,1.8993,2.1193,1.2763,2.6271
+all_cities,fare_usd_fx,298,93,2,0,0.8225,1.3527,0.5875,2.0419
+all_cities,work_min_per_trip_min_wage,270,76,2,28,12.97,15.8034,9.71,16.7
+all_cities,burden_44_min_wage_pct,270,76,2,28,5.49,6.6862,4.11,7.065
+all_cities,burden_44_avg_earnings_pct,254,78,2,44,3.36,3.5106,2.4775,4.25
+turkiye,fare_ppp,81,1,0,0,1.6762,1.6928,1.5195,1.8993
+turkiye,fare_usd_fx,81,1,0,0,0.6913,0.6982,0.6267,0.7833
+turkiye,work_min_per_trip_min_wage,81,1,0,0,13.08,13.2078,11.85,14.82
+turkiye,burden_44_min_wage_pct,81,1,0,0,5.53,5.5883,5.02,6.27
+turkiye,burden_44_avg_earnings_pct,81,1,0,0,3.96,3.9949,3.59,4.48
+world,fare_ppp,216,91,2,1,2.1183,2.2792,1.1247,2.9901
+world,fare_usd_fx,217,92,2,0,1.2065,1.597,0.5446,2.3804
+world,work_min_per_trip_min_wage,189,75,2,28,12.68,16.9158,8.8,20.69
+world,burden_44_min_wage_pct,189,75,2,28,5.37,7.1567,3.72,8.75
+world,burden_44_avg_earnings_pct,173,77,2,44,2.87,3.2839,2.13,3.72
+economies_equal,fare_ppp,297,92,2,1,1.6714,1.9544,0.9448,2.6797
+economies_equal,fare_usd_fx,298,93,2,0,0.7314,1.2318,0.3607,1.623
+economies_equal,work_min_per_trip_min_wage,270,76,2,28,13.03,18.6007,9.0912,20.83
+economies_equal,burden_44_min_wage_pct,270,76,2,28,5.51,7.8691,3.8462,8.8125
+economies_equal,burden_44_avg_earnings_pct,254,78,2,44,2.95,3.4833,2.32,3.975

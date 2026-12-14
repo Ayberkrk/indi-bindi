@@ -15,7 +15,7 @@ T04,Ağrı,Türkiye,TRY,bus,available,Ağrı Municipality / Intracity Public Bus
 T04,Ağrı,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
 T04,Ağrı,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
 T04,Ağrı,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
-T05,Amasya,Türkiye,TRY,bus,available,Amasya Municipality / Intracity Public Buses,0,,39,objektifamasya.com,Ana tablo ürünü: Tam biniş.
+T05,Amasya,Türkiye,TRY,bus,available,Amasya Municipality / Intracity Public Buses,0,,39,amasya.bel.tr,Ana tablo ürünü: Tam biniş.
 T05,Amasya,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
 T05,Amasya,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
 T05,Amasya,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
@@ -375,10 +375,10 @@ G13,Vienna,Austria,EUR,bus,available,Wiener Linien (VOR),1,1,3.2,tramwm.wienerli
 G13,Vienna,Austria,EUR,ferry,no_service,,,,,,Tuna Nehri üzerinde Wiener Linien ağına entegre günlük şehir içi vapur yoktur.
 G13,Vienna,Austria,EUR,metro,available,Wiener Linien U-Bahn (VOR),1,1,3.2,tramwm.wienerlinien.at,U1–U6 hatları; Wiener Linien €3.20 tek bilet ile entegre.
 G13,Vienna,Austria,EUR,tram,available,Wiener Linien Straßenbahn (VOR),1,1,3.2,tramwm.wienerlinien.at,Geniş tramvay ağı; Wiener Linien €3.20 tek bilet ile entegre.
-G14,Zurich,Switzerland,CHF,bus,available,VBZ / ZVV,1,1,4.7,zvv.ch,ZVV Zone 110 (1–2 bölge) CHF 4.70; süre içinde sınırsız aktarma.
-G14,Zurich,Switzerland,CHF,ferry,available,ZSG Zürichsee-Schifffahrtsgesellschaft (ZVV),1,1,4.7,zvv.ch,Zürih Gölü ve Limmat tekneleri ZVV bölge biletine entegredir.
+G14,Zurich,Switzerland,CHF,bus,available,VBZ / ZVV,1,1,4.8,zvv.ch,ZVV Zone 110 (1–2 bölge) CHF 4.80; süre içinde sınırsız aktarma.
+G14,Zurich,Switzerland,CHF,ferry,available,ZSG Zürichsee-Schifffahrtsgesellschaft (ZVV),1,1,4.8,zvv.ch,Zürih Gölü ve Limmat tekneleri ZVV bölge biletine entegredir.
 G14,Zurich,Switzerland,CHF,metro,no_service,,,,,,Zürih'te yeraltı metrosu yoktur; ağır raylı ulaşım S-Bahn banliyö trenleriyle sağlanır.
-G14,Zurich,Switzerland,CHF,tram,available,VBZ Tram (ZVV),1,1,4.7,zvv.ch,Ana omurgayı oluşturan tramvay ağı; ZVV CHF 4.70.
+G14,Zurich,Switzerland,CHF,tram,available,VBZ Tram (ZVV),1,1,4.8,zvv.ch,Ana omurgayı oluşturan tramvay ağı; ZVV CHF 4.80.
 G15,Copenhagen,Denmark,DKK,bus,available,Movia (DOT),1,1,24,publictransport.dk,DOT bölge bileti DKK 24.00; tüm modlar arası entegre.
 G15,Copenhagen,Denmark,DKK,ferry,available,Movia Havnebusser (DOT),1,1,24,publictransport.dk,Elektrikli liman otobüsleri (991/992) DOT tek biletiyle entegredir (DKK 24.00).
 G15,Copenhagen,Denmark,DKK,metro,available,Metroselskabet (DOT),1,1,24,publictransport.dk,7/24 sürücüsüz metro; DOT DKK 24.00.
@@ -1151,3 +1151,51 @@ G218,Kigali,Rwanda,RWF,bus,available,AC Mobility (Tap&Go) / KBS / RFTC / Royal E
 G218,Kigali,Rwanda,RWF,metro,no_service,,,,,,Metro ağı yoktur.
 G218,Kigali,Rwanda,RWF,tram,no_service,,,,,,Tramvay ağı yoktur.
 G218,Kigali,Rwanda,RWF,ferry,no_service,,,,,,Kara şehri olduğu için feribot yoktur.
+G220,Sarajevo,Bosnia and Herzegovina,BAM,bus,available,GRAS / Centrotrans,1,,2.2,gras.ba,"Otobüs, minibüs ve troleybüs aynı fiyat."
+G220,Sarajevo,Bosnia and Herzegovina,BAM,metro,no_service,,,,,gras.ba,Metro hattı bulunmamaktadır.
+G220,Sarajevo,Bosnia and Herzegovina,BAM,tram,available,GRAS,1,,2.2,gras.ba,Tek bilet tüm GRAS araçlarında aynı fiyat.
+G220,Sarajevo,Bosnia and Herzegovina,BAM,ferry,no_service,,,,,gras.ba,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G221,Minsk,Belarus,BYN,bus,available,Minsktrans,0,,1.2,metropoliten.by,Otobüs ve troleybüs.
+G221,Minsk,Belarus,BYN,metro,available,Minsk Metrosu,0,,1.25,metropoliten.by,"Metro jetonu 1,25 BYN, ayrı ücretlidir."
+G221,Minsk,Belarus,BYN,tram,available,Minsktrans,0,,1.2,metropoliten.by,
+G221,Minsk,Belarus,BYN,ferry,no_service,,,,,metropoliten.by,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G222,Chișinău,Moldova,MDL,bus,available,RTEC / PUA Chișinău,1,,7,radiomoldova.md,Otobüs ve troleybüs aynı fiyat.
+G222,Chișinău,Moldova,MDL,metro,no_service,,,,,radiomoldova.md,Metro hattı bulunmamaktadır.
+G222,Chișinău,Moldova,MDL,tram,no_service,,,,,radiomoldova.md,Tramvay hattı bulunmamaktadır.
+G222,Chișinău,Moldova,MDL,ferry,no_service,,,,,radiomoldova.md,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G223,Bishkek,Kyrgyzstan,KGS,bus,available,Bishkek municipal transport operators,1,1,17,kaktus.media,Tulpar kartla 60 dakika içinde dört ücretsiz aktarma.
+G223,Bishkek,Kyrgyzstan,KGS,metro,no_service,,,,,kaktus.media,Metro hattı bulunmamaktadır.
+G223,Bishkek,Kyrgyzstan,KGS,tram,no_service,,,,,kaktus.media,Tramvay hattı bulunmamaktadır.
+G223,Bishkek,Kyrgyzstan,KGS,ferry,no_service,,,,,kaktus.media,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G224,Tirana,Albania,ALL,bus,available,Private operators under municipal supervision,0,0,40,howalbania.com,Her binişte yeni bilet gerekir.
+G224,Tirana,Albania,ALL,metro,no_service,,,,,howalbania.com,Metro hattı bulunmamaktadır.
+G224,Tirana,Albania,ALL,tram,no_service,,,,,howalbania.com,Tramvay hattı bulunmamaktadır.
+G224,Tirana,Albania,ALL,ferry,no_service,,,,,howalbania.com,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G225,Nicosia,Cyprus,EUR,bus,available,Cyprus Public Transport,1,1,2,publictransport.com.cy,"Kartla 60 dakika içinde iki aktarma toplam 2,00 EUR ile sınırlı."
+G225,Nicosia,Cyprus,EUR,metro,no_service,,,,,publictransport.com.cy,Metro hattı bulunmamaktadır.
+G225,Nicosia,Cyprus,EUR,tram,no_service,,,,,publictransport.com.cy,Tramvay hattı bulunmamaktadır.
+G225,Nicosia,Cyprus,EUR,ferry,no_service,,,,,publictransport.com.cy,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G226,Valletta,Malta,EUR,bus,available,Malta Public Transport,1,1,2,publictransport.com.mt,Bilet iki saat içinde ücretsiz aktarma sağlar.
+G226,Valletta,Malta,EUR,metro,no_service,,,,,publictransport.com.mt,Metro hattı bulunmamaktadır.
+G226,Valletta,Malta,EUR,tram,no_service,,,,,publictransport.com.mt,Tramvay hattı bulunmamaktadır.
+G226,Valletta,Malta,EUR,ferry,available,Valletta Ferry Services,0,,,publictransport.com.mt,Valletta ile Sliema ve Üç Şehir arasında vapur çalışır; ücreti bu kesitte doğrulanmadı.
+G227,Kathmandu,Nepal,NPR,bus,available,Private operators and Sajha Yatayat,0,,24,kathmandupost.com,Ücret mesafeye göre 24 ile 50 NPR arasında.
+G227,Kathmandu,Nepal,NPR,metro,no_service,,,,,kathmandupost.com,Metro hattı bulunmamaktadır.
+G227,Kathmandu,Nepal,NPR,tram,no_service,,,,,kathmandupost.com,Tramvay hattı bulunmamaktadır.
+G227,Kathmandu,Nepal,NPR,ferry,no_service,,,,,kathmandupost.com,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G228,Colombo,Sri Lanka,LKR,bus,available,SLTB and private operators,0,,34,adaderana.lk,Ücret mesafe kademesine göre artar; banliyö treni ayrı ücretlidir.
+G228,Colombo,Sri Lanka,LKR,metro,no_service,,,,,adaderana.lk,Metro hattı bulunmamaktadır.
+G228,Colombo,Sri Lanka,LKR,tram,no_service,,,,,adaderana.lk,Tramvay hattı bulunmamaktadır.
+G228,Colombo,Sri Lanka,LKR,ferry,no_service,,,,,adaderana.lk,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G229,Dhaka,Bangladesh,BDT,bus,available,Private operators and BRTC,0,,10,tbsnews.net,Minibüslerde taban 8 BDT.
+G229,Dhaka,Bangladesh,BDT,metro,available,DMTCL,0,,20,en.prothomalo.com,"MRT Line 6 taban ücreti 20 BDT, uçtan uca 90 BDT."
+G229,Dhaka,Bangladesh,BDT,tram,no_service,,,,,tbsnews.net,Tramvay hattı bulunmamaktadır.
+G229,Dhaka,Bangladesh,BDT,ferry,available,Private operators,0,,35,tbsnews.net,Yolcu teknelerinde taban 35 BDT; hatların çoğu şehirlerarasıdır.
+G230,Phnom Penh,Cambodia,KHR,bus,available,Phnom Penh City Bus,1,,1500,alluranest.com,Mesafeden bağımsız sabit ücret.
+G230,Phnom Penh,Cambodia,KHR,metro,no_service,,,,,alluranest.com,Metro hattı bulunmamaktadır.
+G230,Phnom Penh,Cambodia,KHR,tram,no_service,,,,,alluranest.com,Tramvay hattı bulunmamaktadır.
+G230,Phnom Penh,Cambodia,KHR,ferry,no_service,,,,,alluranest.com,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G231,Luanda,Angola,AOA,bus,available,Urban bus operators,0,,200,antt.gov.ao,Ortak taksi (minibüs) 300 AOA.
+G231,Luanda,Angola,AOA,metro,no_service,,,,,antt.gov.ao,Metro hattı bulunmamaktadır.
+G231,Luanda,Angola,AOA,tram,no_service,,,,,antt.gov.ao,Tramvay hattı bulunmamaktadır.
+G231,Luanda,Angola,AOA,ferry,no_service,,,,,antt.gov.ao,Okunan tarifede şehir içi vapur hattı yer almıyor.

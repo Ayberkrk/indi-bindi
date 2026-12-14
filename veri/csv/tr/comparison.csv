@@ -3,7 +3,7 @@ T01,Adana,TRY,46,2.1842,2024,96.1064,28075.5,0.0720913252,17.04,available,net_TR
 T02,Adıyaman,TRY,35,1.6619,1540,73.1244,28075.5,0.0548520952,12.97,available,net_TR_2026,0,Tarih eksik
 T03,Afyonkarahisar,TRY,30,1.4245,1320,62.6781,28075.5,0.0470160816,11.11,available,net_TR_2026,0,Tarih haberden
 T04,Ağrı,TRY,23,1.0921,1012,48.0532,28075.5,0.0360456626,8.52,available,net_TR_2026,0,İkincil
-T05,Amasya,TRY,39,1.8519,1716,81.4815,28075.5,0.0611209061,14.45,available,net_TR_2026,0,İkincil
+T05,Amasya,TRY,39,1.8519,1716,81.4815,28075.5,0.0611209061,14.45,available,net_TR_2026,0,Tarih eksik
 T06,Ankara,TRY,40,1.8993,1760,83.5708,28075.5,0.0626881088,14.82,available,net_TR_2026,0,Tarihli kurum
 T07,Antalya,TRY,42,1.9943,1848,87.7493,28075.5,0.0658225143,15.56,available,net_TR_2026,0,Tarih haberden
 T08,Artvin,TRY,40,1.8993,1760,83.5708,28075.5,0.0626881088,14.82,available,net_TR_2026,0,İkincil
@@ -93,7 +93,7 @@ G10,Milano,EUR,2.2,3.6667,96.8,161.3333,,,,no_statutory_min_wage,,1,Tarihli kuru
 G11,Amsterdam,EUR,3.4,4.4156,149.6,194.2857,2295,0.0651851852,15.41,available,gross_EU_Jan2026,1,Tarihli kurum
 G12,Brüksel,EUR,2.4,3.3803,105.6,148.7324,2112,0.05,11.82,available,gross_EU_Jan2026,0,Tarihli kurum
 G13,Viyana,EUR,3.2,4.3836,140.8,192.8767,,,,no_statutory_min_wage,,0,Tarihli kurum
-G14,Zürih,CHF,4.7,5.0538,206.8,222.3656,,,,no_statutory_min_wage,,1,Tarihli kurum
+G14,Zürih,CHF,4.8,5.1613,211.2,227.0968,,,,no_statutory_min_wage,,0,Tarihli kurum
 G15,Kopenhag,DKK,24,4.1885,1056,184.2932,,,,no_statutory_min_wage,,0,Tarihli kurum
 G16,Stockholm,SEK,43,5.187,1892,228.2268,,,,no_statutory_min_wage,,1,Tarihli kurum
 G17,Oslo,NOK,46,4.8626,2024,213.9535,,,,no_statutory_min_wage,,0,Tarihli kurum
@@ -287,3 +287,15 @@ G215,Durban,ZAR,7,0.9371,308,41.2316,5239.87,0.0587800842,13.89,available,gross_
 G216,Pretoria,ZAR,14,1.8742,616,82.4632,5239.87,0.1175601685,27.79,available,gross_national_hourly_conv_2026,0,Tarihli kurum
 G217,Darüsselam,TZS,1000,1.2763,44000,56.159,,,,subnational_only,,1,Tarih haberden
 G218,Kigali,RWF,237,0.5717,10428,25.1568,,,,no_statutory_min_wage,,0,Tarih haberden
+G220,Saraybosna,BAM,2.2,2.9333,96.8,129.0667,,,,subnational_only,,1,Tarih haberden
+G221,Minsk,BYN,1.2,1.241,52.8,54.6019,858,0.0615384615,14.55,available,gross_national_2026,0,Tarihli kurum
+G222,Kişinev,MDL,7,0.8986,308,39.5379,6300,0.0488888889,11.56,available,gross_national_2026,0,İkincil
+G223,Bişkek,KGS,17,0.5343,748,23.5072,3280,0.2280487805,53.9,available,gross_national_2026,0,İkincil
+G224,Tiran,ALL,40,0.9602,1760,42.2468,50000,0.0352,8.32,available,gross_national_2026,0,İkincil
+G225,Lefkoşa,EUR,2,3.5651,88,156.8627,1088,0.0808823529,19.12,available,gross_national_2026,0,Tarihli kurum
+G226,Valletta,EUR,2,3.5651,88,156.8627,994.24,0.0885098165,20.92,available,gross_national_weekly_conv_2026,1,Dönemsel
+G227,Katmandu,NPR,24,0.708,1056,31.1504,19550,0.0540153453,12.77,available,gross_national_2026,0,İkincil
+G228,Kolombo,LKR,34,0.3751,1496,16.5049,30000,0.0498666667,11.79,available,gross_national_2026,0,İkincil
+G229,Dakka,BDT,10,0.3083,440,13.5635,,,,subnational_only,,0,İkincil
+G230,Phnom Penh,KHR,1500,1.1002,66000,48.4095,,,,subnational_only,,0,İkincil
+G231,Luanda,AOA,200,0.6056,8800,26.6449,100000,0.088,20.8,available,gross_national_2026,1,Tarihli kurum
