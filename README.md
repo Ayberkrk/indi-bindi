@@ -48,7 +48,7 @@ Bu veri setini kullanırsanız lütfen şöyle atıf yapın:
 
 > Korkmaz, A. (2026). *Global Transit Fare Atlas (GTFA): Urban Public Transport Fares and Affordability* (Sürüm 3.1.0) [Veri seti]. Zenodo. https://doi.org/10.5281/zenodo.25134323
 
-Bu DOI her zaman en güncel sürüme yönlendirir; belirli bir sürüme atıf için 3.0.0: https://doi.org/10.5281/zenodo.25149998, 2.2.0: https://doi.org/10.5281/zenodo.25134324 kullanılabilir. Atıf bilgileri [CITATION.cff](CITATION.cff) dosyasındadır; GitHub'daki "Cite this repository" düğmesi APA ve BibTeX biçimlerini verir. Bir şehrin ücretini kullanırken o şehrin kaynağını (Excel'deki Belge sütunu) da belirtmeniz önerilir.
+Bu DOI her zaman en güncel sürüme yönlendirir; belirli bir sürüme atıf için 3.1.0: https://doi.org/10.5281/zenodo.25206541, 3.0.0: https://doi.org/10.5281/zenodo.25149998, 2.2.0: https://doi.org/10.5281/zenodo.25134324 kullanılabilir. Atıf bilgileri [CITATION.cff](CITATION.cff) dosyasındadır; GitHub'daki "Cite this repository" düğmesi APA ve BibTeX biçimlerini verir. Bir şehrin ücretini kullanırken o şehrin kaynağını (Excel'deki Belge sütunu) da belirtmeniz önerilir.
 
 *If you use this dataset, please cite it as above. Citation metadata is in [CITATION.cff](CITATION.cff).*
 
