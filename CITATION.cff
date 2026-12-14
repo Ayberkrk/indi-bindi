@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: >-
   Bu veri setini kullanırsanız lütfen aşağıdaki bilgilerle atıf yapın. If you use this
   dataset, please cite it as below.
-title: "Global Transit Fare Atlas (GTFA): Public Transport Fares in 288 Cities"
+title: "Global Transit Fare Atlas (GTFA): Urban Public Transport Fares and Affordability"
 type: dataset
-version: 3.0.0
-date-released: 2026-12-13
+version: 3.1.0
+date-released: 2026-12-14
 license: CC-BY-4.0
 doi: 10.5281/zenodo.25134323
 identifiers:
@@ -29,9 +29,9 @@ authors:
     affiliation: Eskişehir Osmangazi University
     orcid: "https://orcid.org/0009-0009-0699-090X"
 abstract: >-
-  Source-documented dataset of urban public transport fares in 288 cities: all 81
-  provinces of Türkiye and 207 cities in 82 other economies, reference date
-  13 December 2026. It covers standard adult and second rider class fares with
+  Source-documented dataset of urban public transport fares in 300 cities: all 81
+  provinces of Türkiye and 219 cities in 94 other economies, reference date
+  14 December 2026. It covers standard adult and second rider class fares with
   evidence status, fare products and rules, distance fares, rider concessions,
   payment channels, special services, a 2015-2026 tariff history and panel,
   population and harmonised boundaries, transit infrastructure, and affordability

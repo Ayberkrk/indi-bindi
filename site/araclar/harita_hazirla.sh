@@ -16,8 +16,8 @@ for U in $(python3 -c "import json;print(*sorted({s['iso'] for s in json.load(op
     ECU) F='this.centroidX>-82'; H=1500;;
     FRA) F='this.centroidX>-6&&this.centroidX<10&&this.centroidY>41'; H=2000;; ESP) F='this.centroidX>-10&&this.centroidY>35.5'; H=2000;;
     PRT) F='this.centroidX>-10';; NLD) F='this.centroidX>0'; H=600;; NOR) F='this.centroidY<72'; H=2500;; NZL) F='this.centroidX>165&&this.centroidY>-48&&this.centroidY<-34'; H=2000;;
-    SGP|HKG) H=60;; QAT|ARE|ISR|BEL|TWN|DNK) H=500;;
-    LUX|BHR|KWT|SVN|EST|LVA|LTU|SVK|ARM|RWA|CRI|DOM) H=400;;
+    SGP|HKG|MLT) H=60;; QAT|ARE|ISR|BEL|TWN|DNK) H=500;;
+    LUX|BHR|KWT|SVN|EST|LVA|LTU|SVK|ARM|RWA|CRI|DOM|CYP|ALB|MDA|BIH) H=400;;
   esac
   $MS "$NE"/ne_10m_admin_1_states_provinces/*.shp -filter "adm0_a3==\"$U\"" -filter "$F" \
     -each 'id=iso_3166_2,ad=name_tr||name' -filter-fields id,ad -rename-layers il -simplify interval=$H keep-shapes -clean \

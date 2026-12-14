@@ -166,7 +166,17 @@ export function rastgele() {
 }
 
 export const kacir = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
-export const ORTANCA = sehirler.map((s) => s.his).sort((a, b) => a - b)[Math.floor(sehirler.length / 2)]
+export const ortanca = (l) => {
+  const d = l.filter((v) => v != null).sort((a, b) => a - b)
+  return d.length ? (d[(d.length - 1) >> 1] + d[d.length >> 1]) / 2 : null
+}
+// Özetlere ücretsiz şehirler ve satın alma gücü paritesi bulunmayan şehirler girmez.
+export const ucretli = (s) => s.u > 0
+const paritesi = sehirler.filter((s) => ucretli(s) && s.sgp != null)
+export const ORTANCA = ortanca(paritesi.map((s) => s.his))
+export const ORTANCA_TR = ortanca(paritesi.filter((s) => s.plaka).map((s) => s.his))
+export const ORTANCA_DUNYA = ortanca(paritesi.filter((s) => !s.plaka).map((s) => s.his))
+export const ORTANCA_SAYI = paritesi.length
 export const jeton = (sn, ek = '') => `<i class="jeton j-${sn.k} ${ek}" aria-hidden="true"></i>`
 
 // Pahalıdan ucuza sıra. Eşit fiyatlar aynı sırayı paylaşır.

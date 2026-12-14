@@ -69,6 +69,9 @@ TABLOLAR = [
     ("dogrulama", "verification_log", [("field", "m"), ("old_value", "m"), ("new_value", "m"), ("status", "k"), ("decision", "m"), ("evidence_url", "u")]),
     ("ikinci", "second_reviewer_audit", [("field_audited", "m"), ("primary_value", "m"), ("independent_value", "m"), ("agreement", "k"), ("adjudicated_value", "m"), ("discrepancy_reason", "m")]),
     ("kapsam", "history_coverage_matrix", [("year", "m"), ("cities_observed", "tam"), ("cities_carried_forward", "tam"), ("cities_missing", "tam"), ("economies_observed", "tam"), ("tr_observed", "tam"), ("global_observed", "tam"), ("observed_share_pct", "y"), ("mean_pop_observed", "tam"), ("mean_pop_missing", "tam"), ("survivorship_pop_ratio", "s")]),
+    ("sehirkapsam", "city_coverage", [("iso3", "m"), ("is_fare_free", "e"), ("has_second_fare", "e"), ("missing_other_fare_reason", "k"), ("income_measure", "k"), ("panel_years_observed", "tam"), ("panel_years_carried", "tam"), ("panel_years_missing", "tam"), ("panel_first_year", "m"), ("balanced_panel", "e"), ("open_check_topics", "tam")]),
+    ("ozet", "summary_statistics", [("city_group", "k"), ("metric", "k"), ("cities_used", "tam"), ("economies_used", "tam"), ("free_cities_excluded", "tam"), ("cities_without_data", "tam"), ("median", "s"), ("mean", "s"), ("p25", "s"), ("p75", "s")]),
+    ("acik", "open_checks", [("check_topic", "k"), ("check_state", "k"), ("unresolved_records", "tam"), ("last_checked_on", "t"), ("last_note", "m"), ("last_evidence_url", "u")]),
     ("kaynaklar", "source_index", [("source_id", "m"), ("domain", "m"), ("checked_on", "t"), ("source_url", "u")]),
     ("dagitim", "open_subset_manifest", [("artifact_or_source", "m"), ("category", "m"), ("license_or_terms", "m"), ("redistributable_in_open_mirror", "k"), ("coverage_impact_note", "m")]),
     ("ekkanit", "extra_evidence", [("note", "m"), ("source_url", "u")]),
@@ -84,21 +87,16 @@ def hucre(s, alan, tur):
     if tur == "e":
         return {"1": 1, "0": 0}.get(v)
     if tur == "u":
-        return v if v and v.startswith("http") and "vertexaisearch" not in v else None
+        return v if v and v.startswith("http") else None
     if tur in "pdh":
         return v or None
-    v = metin(v)
-    # Kaynağa dönüşmeyen geçici bağlantılar metin içinde de gösterilmez.
-    return re.sub(r"https?://vertexaisearch\S+", "", v).strip() or None if v and tur == "m" else v
+    return metin(v)
 
 
 def tablolar():
     ozet = {}
     for ad, dosya, sutun in TABLOLAR:
         satirlar = oku(dosya)
-        if ad == "kaynaklar":
-            # Arama hizmetinin süresi dolan yönlendirme adresleri kaynak sayfası değildir.
-            satirlar = [s for s in satirlar if "vertexaisearch" not in s["domain"]]
         sehirli = "city_id" in satirlar[0]
         for a, _ in sutun:
             assert a in satirlar[0], (dosya, a)
@@ -169,14 +167,19 @@ def main():
         tip[(p["year"], ne if ne != "gozlem" else ("tr" if p["city_id"][0] == "T" else "dunya"))] += 1
     kapsam = [[y] + [tip[(str(y), k)] for k in ("tr", "dunya", "tasinan", "eksik")] for y in range(2015, 2027)]
 
+    acik = oku("open_checks")
+    konular = list(dict.fromkeys(s["check_topic"] for s in acik))
+    sehir_kapsam = oku("city_coverage")
     dog = collections.Counter(s["status"] for s in oku("verification_log"))
     kaynak = oku("source_index")
-    alanlar = collections.Counter(re.sub(r"^www\.", "", s["domain"]) for s in kaynak if "vertexaisearch" not in s["domain"])
+    alanlar = collections.Counter(re.sub(r"^www\.", "", s["domain"]) for s in kaynak)
     kalite = {
         "kademe": [[k, sum(s["source_tier"] == k and s["city_id"][0] == "T" for s in sehirler), sum(s["source_tier"] == k and s["city_id"][0] == "G" for s in sehirler)] for k in "ABC"],
         "tarih": dict(collections.Counter(s["review_state"] for s in sehirler)),
         "dogrulama": [dog["verified"], dog["checked_unresolved"]],
         "ikinci": [sum(s["agreement"] == k for s in oku("second_reviewer_audit")) for k in ("agree", "minor_diff", "disagree")],
+        "acik": [[k] + [sum(s["check_topic"] == k and s["check_state"] == d for s in acik) for d in ("open", "closed")] for k in konular],
+        "acikSehir": sum(s["open_check_topics"] != "0" for s in sehir_kapsam),
         "kaynak": [len(kaynak), sum(alanlar.values()), len(alanlar)], "alan": alanlar.most_common(12),
     }
     # Her ulaşım türü için şehir sayıları: ortak bilet, ayrı bilet, şehirdeki tek tür, hizmet yok
@@ -189,8 +192,13 @@ def main():
             cok = [x["integrated_fare"] for x in var if x["city_id"] not in tek]
             assert set(cok) <= {"0", "1"}
             mod[k + bolge] = [cok.count("1"), cok.count("0"), len(var) - len(cok), len(l) - len(var)]
+    grup = {s["city_group"]: s for s in oku("summary_statistics") if s["metric"] == "fare_ppp"}
+    ortanca = [[k, sayi(s["median"]), sayi(s["p25"]), sayi(s["p75"]), int(s["cities_used"]), int(s["economies_used"])] for k, s in grup.items()]
+    asgari = {d: [sum(s["wage_status"] == d for s in sehirler), sum(m["wage_status"] == d for m in makro.values())]
+              for d in ("no_statutory_min_wage", "subnational_only")}
+    tam = {"dengeli": sum(s["balanced_panel"] == "1" for s in sehir_kapsam), "gozlem": sum(s["panel_years_observed"] == "12" for s in sehir_kapsam)}
     ozet = tablolar()
-    b = yaz("src/analiz.json", {"sehir": sehir, "ulke": ulke, "kapsam": kapsam, "kalite": kalite, "mod": mod, "tablo": {k: v[0] for k, v in ozet.items()}})
+    b = yaz("src/analiz.json", {"sehir": sehir, "ulke": ulke, "kapsam": kapsam, "kalite": kalite, "ortanca": ortanca, "asgari": asgari, "panel": tam, "mod": mod, "tablo": {k: v[0] for k, v in ozet.items()}})
     print(len(sehir), "şehir,", b // 1024, "KB;", ozet)
 
 

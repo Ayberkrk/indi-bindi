@@ -1,5 +1,5 @@
 import { kontrol, bildir } from './kontrol.js'
-import { guncel, sehirler, bul, durum, dinle, sinif, SINIFLAR, OLCUTLER, sayi, para, dolar, kurla, ORTANCA, gun, kacir, jeton, rastgele, sehreGit, sira, aylik, aylikKart } from './ortak.js'
+import { guncel, sehirler, bul, durum, dinle, sinif, SINIFLAR, OLCUTLER, sayi, para, dolar, kurla, ORTANCA_TR, ORTANCA_DUNYA, gun, kacir, jeton, rastgele, sehreGit, sira, aylik, aylikKart } from './ortak.js'
 import { sehirDeseni, karoUrl } from './desen.js'
 import { ARAC, koltuk } from './cizim.js'
 import { ekonomi, sacilimCiz } from './ekonomi.js'
@@ -39,7 +39,7 @@ function bilet(s) {
     </div>
     <div class="bilet-kocan s-${sn.k}">
       <p class="damga">${sn.ad}</p>
-      <p class="his">${L(`Satın alma gücüne göre <b>${dolar(s.his)}</b>. ${sehirler.length} şehrin ortancası ${dolar(ORTANCA)}`, `<b>${dolar(s.his)}</b> at purchasing power parity. The median of ${sehirler.length} cities is ${dolar(ORTANCA)}`)}</p>
+      <p class="his">${L(`Satın alma gücüne göre <b>${dolar(s.his)}</b>. Ortanca ücret 81 ilde ${dolar(ORTANCA_TR)}, dünya şehirlerinde ${dolar(ORTANCA_DUNYA)}`, `<b>${dolar(s.his)}</b> at purchasing power parity. The median fare is ${dolar(ORTANCA_TR)} in Türkiye and ${dolar(ORTANCA_DUNYA)} in world cities`)}</p>
       ${kur ? `<p>${L(`Güncel kurla ${kur}`, `${kur} at the current exchange rate`)}</p>` : ''}
       <p>${L(`Ücret sıralamasında ${yerel ? `81 il arasında <b>${yerel[0]}.</b>, ` : ''}${tN} şehir arasında <b>${tS}.</b> sırada`, `Fare rank: ${yerel ? `<b>${yerel[0]}</b> of 81 provinces, ` : ''}<b>${tS}</b> of ${tN} cities`)}</p>
     </div>

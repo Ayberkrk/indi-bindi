@@ -3,7 +3,7 @@ import '@fontsource-variable/gabarito'
 import './stil.css'
 import './analiz.css'
 import A from './analiz.json'
-import { sehirler, bul, sayi, yuzde, dolar, aylik, sade, kacir } from './ortak.js'
+import { sehirler, bul, sayi, yuzde, dolar, aylik, sade, kacir, ortanca, ucretli, ORTANCA_TR, ORTANCA_DUNYA } from './ortak.js'
 import { L, YEREL, ingilizce } from './dil.js'
 import { TR, DUNYA, DORT, cubuk, halter, gosterge, parca, sutun, dagilim, cizgi, ipucuKur } from './grafik.js'
 import { tablo, indir } from './tablo.js'
@@ -16,10 +16,6 @@ const renk = (s) => (turk(s) ? TR : DUNYA)
 const BOLGE = [[L('Türkiye', 'Türkiye'), TR], [L('Dünya', 'World'), DUNYA]]
 const durum = { kapsam: '', sehir: '', tam: false }
 const G = () => sehirler.filter((s) => s.id.startsWith(durum.kapsam))
-const ortanca = (l) => {
-  const d = l.filter((v) => v != null).sort((a, b) => a - b)
-  return d.length ? (d[(d.length - 1) >> 1] + d[d.length >> 1]) / 2 : null
-}
 const ceyrek = (l, p) => l[Math.round((l.length - 1) * p)]
 const gunluk = (v) => `${sayi(v, 1)} ${L('dk', 'min')}`
 const sgp = (s, tutar) => tutar * s.par
@@ -127,14 +123,28 @@ const yillik = (s) => {
 }
 const isaret = (v) => `${v > 0.05 ? '+' : v < -0.05 ? '-' : ''}${yuzde(Math.abs(v), 1)}`
 const YILLAR = Array.from({ length: 12 }, (_, i) => String(2015 + i))
+const yilSayisi = (s) => s.a.panel.filter((v) => v != null).length
+const yalnizKazanc = (s) => s.dk == null && s.kazanc != null
+const toplamAcik = A.kalite.acik.reduce((t, k) => t + k[1], 0)
 
 // ---------- Bölümler ve şekiller ----------
 // ciz(W) boş dönerse şekil seçilen kapsamda gösterilmez. tam: filtreden bağımsız şekil.
 const BOLUMLER = [
   {
     k: 'ucret', ad: L('Ücret düzeyi', 'Fare level'),
-    a: () => L(`${G().length} şehirde tek biniş ücretinin ortancası ${dolar(ortanca(G().map((s) => s.his)))} (satın alma gücüne göre), kurla ${dolar(ortanca(G().map((s) => s.usd)))} düzeyindedir.`, `Across ${G().length} cities the median single fare is ${dolar(ortanca(G().map((s) => s.his)))} at purchasing power parity and ${dolar(ortanca(G().map((s) => s.usd)))} at exchange rates.`),
+    a: () => {
+      const l = G().filter(ucretli)
+      const bedava = G().filter((s) => !ucretli(s)).map((s) => s.ad)
+      const [sg, usd] = [dolar(ortanca(l.map((s) => s.sgp && s.his))), dolar(ortanca(l.map((s) => s.usd)))]
+      return `${L(`Ücretli ${l.length} şehirde tek biniş ücretinin ortancası satın alma gücüne göre ${sg}, kurla ${usd} düzeyindedir.`, `Across ${l.length} fare-charging cities the median single fare is ${sg} at purchasing power parity and ${usd} at exchange rates.`)}${bedava.length ? L(` Toplu taşımanın ücretsiz olduğu ${bedava.join(' ve ')} ortancaya katılmaz.`, ` ${bedava.join(' and ')}, where public transport is free, are not part of the median.`) : ''} ${L('Şehirler rastgele seçilmemiştir; değerler dünya ortalaması değildir.', 'The cities are not a random sample, so the figures are not world averages.')}`
+    },
     l: [
+      {
+        b: L('Ortanca ücret, gruplara göre', 'Median fare by group'), genis: 1, n: () => A.ortanca[0][4],
+        a: () => L('Veri setinin 81 şehri Türkiye’dedir ve tüm şehirlerin ortancasını etkiler. Son satırda her ekonomi, şehir sayısından bağımsız olarak bir kez sayılır. Ücretsiz şehirler ve satın alma gücü paritesi bulunmayan şehirler dışarıdadır. Bu şekil tüm şehirleri kapsar.', 'The data set includes 81 cities in Türkiye, which affects the median of all cities. In the last row each economy counts once, whatever its number of cities. Free cities and cities without a purchasing power parity are left out. This figure covers all cities.'),
+        ciz: () => cubuk(A.ortanca.map(([k, v, a, b, n, e]) => ({ ad: kod(k), v, renk: k === 'turkiye' ? TR : DUNYA, ip: `${kod(k)}: ${dolar(v)}, ${L('orta yarı', 'middle half')} ${dolar(a)} - ${dolar(b)}, ${k === 'economies_equal' ? `${e} ${L('ekonomi', 'economies')}` : `${n} ${L('şehir', 'cities')}`}` })), { yaz: dolar }),
+        tablo: () => ({ sutun: [[L('Grup', 'Group'), 'k'], [L('Ortanca', 'Median'), '$'], [L('1. çeyrek', 'First quartile'), '$'], [L('3. çeyrek', 'Third quartile'), '$'], [L('Şehir', 'Cities'), 'tam'], [L('Ekonomi', 'Economies'), 'tam']], satir: A.ortanca }),
+      },
       {
         b: L('Ücretlerin dağılımı', 'Distribution of fares'), genis: 1,
         a: () => L('Satın alma gücüne göre tek biniş ücreti, 25 sentlik aralıklarla şehir sayısı.', 'Single fare at purchasing power parity, number of cities per 25-cent interval.'),
@@ -201,9 +211,14 @@ const BOLUMLER = [
   },
   {
     k: 'gelir', ad: L('Gelire göre yük', 'Burden on income'),
-    a: () => L('Aynı ücret, gelir düzeyine göre farklı ağırlık taşır. Asgari ücret Türkiye için net, çoğu ülke için brüttür; ülkeler arası karşılaştırma yaklaşıktır.', 'The same fare weighs differently depending on income. Minimum wages are net for Türkiye and gross for most other countries, so international comparisons are approximate.'),
+    a: () => L('Aynı ücret, gelir düzeyine göre farklı ağırlık taşır. Asgari ücret Türkiye için net, çoğu ülke için brüttür; ülkeler arası karşılaştırma yaklaşıktır.', 'The same fare weighs differently depending on income. Minimum wages are net for Türkiye and gross for most other countries, so international comparisons are approximate.') + L(` ${A.asgari.no_statutory_min_wage[1]} ekonomide (${A.asgari.no_statutory_min_wage[0]} şehir) yasal asgari ücret yoktur, ${A.asgari.subnational_only[1]} ekonomide (${A.asgari.subnational_only[0]} şehir) bölgeye, sektöre veya işletme büyüklüğüne göre değişir; bu şehirlerde geçerli yerel tutar kullanılır.`, ` ${A.asgari.no_statutory_min_wage[1]} economies (${A.asgari.no_statutory_min_wage[0]} cities) have no statutory minimum wage, and ${A.asgari.subnational_only[1]} (${A.asgari.subnational_only[0]} cities) it varies by region, sector or company size; the rate that applies in the city is used.`),
     l: [
       { b: L('Bir biniş için çalışma süresi', 'Working time for one ride'), a: () => `${L('Asgari ücretle gereken dakika.', 'Minutes required at the minimum wage.')} ${uc((s) => s.dk, gunluk)}`, n: () => G().filter((s) => s.dk != null).length, ciz: () => siraCubuk((s) => s.dk, { yaz: gunluk }), tablo: () => sehirTablo([L('Asgari ücretle (dk)', 'Minimum wage (min)'), 'bir', (s) => s.dk], [L('Ortalama kazançla (dk)', 'Average earnings (min)'), 'bir', (s) => s.kazanc?.[0]]) },
+      {
+        b: L('Asgari ücret verisi olmayan şehirler', 'Cities without minimum wage data'), n: () => G().filter(yalnizKazanc).length,
+        a: () => `${L('Bu şehirlerde bir biniş için gereken süre ortalama kazançla hesaplanır. Ortalama kazanç asgari ücretten yüksek olduğu için değerler asgari ücret şekliyle karşılaştırılamaz.', 'Working time for one ride in these cities is based on average earnings. Average earnings exceed the minimum wage, so the values are not comparable with the minimum wage figure.')}`,
+        ciz: () => siraCubuk((s) => (yalnizKazanc(s) ? s.kazanc[0] : null), { yaz: gunluk }), tablo: () => sehirTablo([L('Ortalama kazançla (dk)', 'Average earnings (min)'), 'bir', (s) => (yalnizKazanc(s) ? s.kazanc[0] : null)]),
+      },
       { b: L('Bir binişin günlük gelire oranı', 'One ride as a share of daily income'), a: () => `${L('Kişi başı günlük GSYH’ye oran.', 'Share of daily GDP per capita.')} ${uc((s) => s.gelir, (v) => yuzde(v, 2))}`, n: () => G().filter((s) => s.gelir != null).length, ciz: () => siraCubuk((s) => s.gelir, { yaz: (v) => yuzde(v, 2) }), tablo: () => sehirTablo([L('Gelire oranı (%)', 'Share of income (%)'), 's', (s) => s.gelir]) },
       {
         b: L('44 binişin aylık gelirdeki payı', '44 rides as a share of monthly income'), genis: 1, n: () => G().filter((s) => s.pay != null && s.a.payOrt != null).length,
@@ -333,6 +348,20 @@ const BOLUMLER = [
         },
         tablo: () => ({ ...sehirTablo(...YILLAR.map((y, i) => [y, 'tam', (s) => (s.a.panel[0] && s.a.panel[i] != null ? (s.a.panel[i] / s.a.panel[0]) * 100 : null)])), sirala: 13 }),
       },
+      {
+        b: L('Şehir başına kayıtlı yıl', 'Recorded years per city'), genis: 1, n: () => G().length,
+        a: () => L(`2015-2026 arasında ücreti bilinen yıl sayısına göre şehirler. On iki yılı dolu ${A.panel.dengeli} şehrin ${A.panel.gozlem} tanesinde her yıl doğrudan gözlemdir. Boş yıllar tahminle doldurulmaz; zaman karşılaştırması için yılları dolu şehirler kullanılmalıdır.`, `Cities by the number of years with a known fare in 2015-2026. All twelve years are filled in ${A.panel.dengeli} cities, ${A.panel.gozlem} of them with direct observations throughout. Gaps are not imputed; comparisons over time should use cities with complete years.`),
+        ciz(W) {
+          const b = BOLGE.filter((_, i) => !durum.kapsam || (durum.kapsam === 'T') === !i)
+          const d = YILLAR.map((_, i) => {
+            const l = G().filter((s) => yilSayisi(s) === i + 1)
+            const [t, g] = [l.filter(turk).length, l.filter((s) => !turk(s)).length]
+            return [String(i + 1), durum.kapsam === 'T' ? [t] : durum.kapsam ? [g] : [t, g], `${i + 1} ${L('yıl', i ? 'years' : 'year')}: ${l.length} ${L('şehir', 'cities')}`]
+          })
+          return sutun(d, { W, adlar: b.map((x) => x[0]), renk: b.map((x) => x[1]), ad: this.b, eksenAd: L('Kayıtlı yıl sayısı', 'Number of recorded years') })
+        },
+        tablo: () => sehirTablo([L('Kayıtlı yıl', 'Recorded years'), 'tam', yilSayisi]),
+      },
       { b: L('Son bir yılda reel artış', 'Real increase over the past year'), a: () => L('Ücret artışının yıllık enflasyondan arındırılmış hâli. Sıfırın üzerindeki değer, ücretin enflasyondan hızlı arttığını gösterir.', 'Fare change after adjusting for annual inflation. A value above zero means fares rose faster than inflation.'), n: () => G().filter((s) => reel(s) != null).length, ciz: () => siraCubuk(reel, { yaz: isaret, ek: (s) => L(`, ücret ${isaret(artis(s))}, enflasyon ${yuzde(s.enf, 1)}`, `, fare ${isaret(artis(s))}, inflation ${yuzde(s.enf, 1)}`) }), tablo: () => sehirTablo([L('Reel değişim', 'Real change'), 'y', reel], [L('Ücret artışı', 'Fare change'), 'y', artis], [L('Enflasyon', 'Inflation'), 'y', (s) => (artis(s) == null ? null : s.enf)]) },
       { b: L('Reel olarak en çok gerileyen ücretler', 'Largest real decreases'), a: () => L('Enflasyona göre en fazla ucuzlayan şehirler.', 'Cities where fares fell furthest behind inflation.'), n: () => G().filter((s) => reel(s) != null).length, ciz: () => siraCubuk(reel, { yaz: isaret, azalan: false }), tablo: () => ({ ...sehirTablo([L('Reel değişim', 'Real change'), 'y', reel]), azalan: false }) },
       { b: L('Yıllık ortalama artış', 'Average annual increase'), a: () => L('En az üç yıllık kaydı bulunan şehirlerde, ilk ve son kayıt arasındaki yıllık bileşik artış. Dönemler şehre göre değişir.', 'Compound annual increase between the first and last record in cities with at least three years of data. Periods vary by city.'), n: () => G().filter(yillik).length, ciz: () => siraCubuk((s) => yillik(s)?.v, { yaz: (v) => yuzde(v, 1), ek: (s) => ` (${yillik(s).a[0].slice(0, 4)}-${yillik(s).b[0].slice(0, 4)})` }), tablo: () => sehirTablo([L('Yıllık artış', 'Annual increase'), 'y', (s) => yillik(s)?.v], [L('İlk kayıt', 'First record'), 't', (s) => yillik(s)?.a[0]], [L('Son kayıt', 'Last record'), 't', (s) => yillik(s)?.b[0]]) },
@@ -348,7 +377,7 @@ const BOLUMLER = [
   },
   {
     k: 'kalite', ad: L('Veri kalitesi', 'Data quality'),
-    a: () => L(`Veri setinde ${sayi(A.kalite.kaynak[0])} kaynak kaydı bulunur. ${sayi(A.kalite.dogrulama[0] + A.kalite.dogrulama[1])} doğrulama işleminin ${sayi(A.kalite.dogrulama[0])} tanesi sonuçlanmıştır.`, `The data set holds ${sayi(A.kalite.kaynak[0])} source records. ${sayi(A.kalite.dogrulama[0])} of ${sayi(A.kalite.dogrulama[0] + A.kalite.dogrulama[1])} verification checks were resolved.`),
+    a: () => L(`Veri setinde ${sayi(A.kalite.kaynak[0])} kaynak kaydı bulunur. ${sayi(A.kalite.dogrulama[0] + A.kalite.dogrulama[1])} doğrulama işleminin ${sayi(A.kalite.dogrulama[0])} tanesi sonuçlanmıştır. Sonuçsuz kalanlar konu bazında birleştirildiğinde ${A.kalite.acikSehir} şehirde ${toplamAcik} konu açıktır.`, `The data set holds ${sayi(A.kalite.kaynak[0])} source records. ${sayi(A.kalite.dogrulama[0])} of ${sayi(A.kalite.dogrulama[0] + A.kalite.dogrulama[1])} verification checks were resolved. Grouped by topic, the rest leave ${toplamAcik} topics open in ${A.kalite.acikSehir} cities.`),
     l: [
       {
         b: L('Ücret kaynağının sınıfı', 'Tier of the fare source'), n: () => G().length, a: () => L('A işletmenin kendi sayfası veya belgesi, B kurumsal tarama, C haber veya ikincil kaynaktır.', 'A is the operator’s own page or document, B an institutional search, C news or a secondary source.'),
@@ -360,6 +389,12 @@ const BOLUMLER = [
         a: () => L('İkinci inceleme, seçilen kayıtların bağımsız olarak yeniden okunmasıdır. Uyum katsayısı (kappa) 0,67’dir.', 'The second review is an independent re-reading of selected records. The agreement coefficient (kappa) is 0.67.'),
         ciz: (W) => parca([[L('Doğrulama', 'Verification'), A.kalite.dogrulama]], [L('Sonuçlandı', 'Resolved'), L('Sonuçlanmadı', 'Unresolved')], W - 130, [DORT[0], '#d8c8e2']) + parca([[L('İkinci inceleme', 'Second review'), A.kalite.ikinci]], ['agree', 'minor_diff', 'disagree'].map(kod), W - 130, [DORT[0], DORT[2], DORT[1]]),
         tablo: () => ({ sutun: [[L('Sonuç', 'Result'), 'm'], [L('Kayıt', 'Records'), 'tam']], satir: [[L('Doğrulama: sonuçlandı', 'Verification: resolved'), A.kalite.dogrulama[0]], [L('Doğrulama: sonuçlanmadı', 'Verification: unresolved'), A.kalite.dogrulama[1]], ...['agree', 'minor_diff', 'disagree'].map((k, i) => [`${L('İkinci inceleme', 'Second review')}: ${kod(k)}`, A.kalite.ikinci[i]])] }),
+      },
+      {
+        b: L('Açık kalan kontroller', 'Checks still open'), genis: 1, n: () => A.kalite.acikSehir, birim: L('şehirde açık konu', 'cities with an open topic'),
+        a: () => L('En az bir kez sonuçsuz kalan kontrollerin konu bazında bugünkü durumu. Konu, sonraki bir kontrolde doğrulandığında veya güncel kaynağı kurumsal olduğunda kapanır. Bu şekil tüm şehirleri kapsar.', 'Current state, by topic, of checks that were unresolved at least once. A topic closes when a later check verifies it or its current source is institutional. This figure covers all cities.'),
+        ciz: (W) => parca(A.kalite.acik.map(([k, a, b]) => [kod(k), [a, b]]), [kod('open'), kod('closed')], W - 130, [DORT[1], DORT[0]]),
+        tablo: () => ({ sutun: [[L('Konu', 'Topic'), 'k'], [kod('open'), 'tam'], [kod('closed'), 'tam']], satir: A.kalite.acik, sirala: 1 }),
       },
       {
         b: L('Ücret tarihinin dayanağı', 'Basis of the effective date'), genis: 1, n: () => sehirler.length, a: () => L('Ücretin ve yürürlük tarihinin hangi tür kaynağa dayandığı. Bu şekil tüm şehirleri kapsar.', 'Type of source supporting the fare and its effective date. This figure covers all cities.'),
@@ -405,8 +440,9 @@ $('.an-icindekiler').innerHTML = [['siralama', L('Genel sıralama', 'Overall ran
 $('.an-ozet').innerHTML = [
   [sayi(sehirler.length), L('şehir', 'cities')],
   [sayi(ulkeler.length), L('ekonomi', 'economies')],
-  [dolar(ortanca(sehirler.map((s) => s.his))), L('ortanca ücret', 'median fare')],
-  [gunluk(ortanca(sehirler.map((s) => s.dk))), L('ortanca çalışma süresi', 'median working time')],
+  [dolar(ORTANCA_TR), L('ortanca ücret, Türkiye', 'median fare, Türkiye')],
+  [dolar(ORTANCA_DUNYA), L('ortanca ücret, dünya', 'median fare, world')],
+  [gunluk(ortanca(sehirler.filter(ucretli).map((s) => s.dk))), L('ortanca çalışma süresi', 'median working time')],
   [sayi(Object.values(A.tablo).reduce((a, b) => a + b, 0)), L('veri satırı', 'data rows')],
 ].map(([v, a]) => `<div><dt>${a}</dt><dd>${v}</dd></div>`).join('')
 

@@ -19,10 +19,13 @@ export const TABLO = {
   gecmis: L('Geçmiş ücret karşılaştırması', 'Past fare comparison'),
   olaylar: L('Ücret değişiklikleri', 'Fare change events'),
   kapsam: L('Geçmiş veri kapsamı', 'Historical coverage'),
+  ozet: L('Özet istatistikler', 'Summary statistics'),
+  sehirkapsam: L('Şehir bazında veri kapsamı', 'Data coverage by city'),
   ekonomi: L('Ekonomik göstergeler', 'Economic indicators'),
   nufus: L('Nüfus ve coğrafya', 'Population and geography'),
   durum: L('Kaynak ve tarih durumu', 'Source and date status'),
   dogrulama: L('Doğrulama kayıtları', 'Verification log'),
+  acik: L('Açık kontroller', 'Open checks'),
   ikinci: L('İkinci inceleme', 'Second review'),
   ekkanit: L('Ek kanıtlar', 'Additional evidence'),
   kaynaklar: L('Kaynak dizini', 'Source index'),
@@ -59,6 +62,10 @@ const S = {
   source_id: ['Kayıt no', 'Record ID'], domain: ['Alan adı', 'Domain'], checked_on: ['İnceleme tarihi', 'Checked on'], artifact_or_source: ['Dosya veya kaynak', 'File or source'], license_or_terms: ['Lisans veya koşul', 'Licence or terms'], redistributable_in_open_mirror: ['Yeniden dağıtım', 'Redistribution'], coverage_impact_note: ['Açıklama', 'Note'],
   note: ['Not', 'Note'], category: ['Kategori', 'Category'], source: ['Kaynak', 'Source'], citation_text: ['Atıf metni', 'Citation'], topic: ['Konu', 'Topic'], definition: ['Tanım', 'Definition'], definition_en: ['Tanım', 'Definition'],
   fx_lcu_per_usd_2026: ['Döviz kuru (1 $)', 'Exchange rate (per $1)'], gdp_ppp_2026: ['Genel parite', 'GDP parity'], household_ppp_lcu_per_intl: ['Tüketici paritesi', 'Consumer parity'], gdp_pc_ppp_2026: ['Kişi başı GSYH ($)', 'GDP per capita ($)'], wage_local: ['Asgari ücret (yerel)', 'Minimum wage (local)'], wage_status: ['Asgari ücret durumu', 'Minimum wage status'], avg_earnings_local: ['Ortalama kazanç', 'Average earnings'], median_earnings_local: ['Ortanca kazanç', 'Median earnings'], earnings_year: ['Kazanç yılı', 'Earnings year'], household_disp_monthly_local: ['Aylık hane geliri', 'Monthly household income'], hh_year: ['Hane geliri yılı', 'Household income year'],
+  iso3: ['Ülke kodu', 'Country code'], is_fare_free: ['Ücretsiz', 'Free of charge'], has_second_fare: ['İkinci ücret', 'Second fare'], missing_other_fare_reason: ['İkinci ücret durumu', 'Second fare status'], income_measure: ['Gelir ölçütü', 'Income measure'], panel_years_observed: ['Gözlenen yıl', 'Years observed'], panel_years_carried: ['Taşınan yıl', 'Years carried forward'], panel_years_missing: ['Eksik yıl', 'Years missing'],
+  panel_first_year: ['İlk yıl', 'First year'], balanced_panel: ['On iki yılı dolu', 'All twelve years'], open_check_topics: ['Açık konu', 'Open topics'], city_group: ['Grup', 'Group'], metric: ['Gösterge', 'Indicator'], cities_used: ['Şehir', 'Cities'], economies_used: ['Ekonomi', 'Economies'],
+  free_cities_excluded: ['Ücretsiz şehir', 'Free cities'], cities_without_data: ['Verisi olmayan', 'Without data'], median: ['Ortanca', 'Median'], mean: ['Ortalama', 'Mean'], p25: ['1. çeyrek', 'First quartile'], p75: ['3. çeyrek', 'Third quartile'],
+  check_topic: ['Konu', 'Topic'], check_state: ['Durum', 'State'], unresolved_records: ['Sonuçsuz kayıt', 'Unresolved records'], last_checked_on: ['Son kontrol', 'Last check'], last_note: ['Not', 'Note'], last_evidence_url: ['Belge', 'Document'],
 }
 export const sutunAdi = (k) => (S[k] ? L(...S[k]) : k)
 
@@ -76,7 +83,12 @@ const K = {
   transfer_window: ['Aktarma süresi', 'Transfer window'], transfer_count: ['Aktarma sayısı', 'Transfer count'], cooldown_antipassback: ['Tekrar okutma', 'Repeat tap'], daily_cap: ['Günlük tavan', 'Daily cap'], weekly_cap: ['Haftalık tavan', 'Weekly cap'], time_window_discount: ['Saat indirimi', 'Time discount'], metro_reentry: ['Metroya yeniden giriş', 'Metro re-entry'],
   'Düz çarpım': ['Düz çarpım', 'Simple multiplication'], 'Bilet / abonman': ['Bilet / abonman', 'Ticket / pass'], 'Seçili kural': ['Seçili kural', 'Selected rule'], 'Aylık tavan': ['Aylık tavan', 'Monthly cap'],
   yes: ['Evet', 'Yes'], yes_with_attribution: ['Atıfla', 'With attribution'], review_required: ['İnceleme gerekir', 'Review required'], facts_and_links_only: ['Yalnız veri ve bağlantı', 'Facts and links only'],
-  no_statutory_min_wage: ['Yasal asgari ücret yok', 'No statutory minimum'], subnational_only: ['Bölgesel', 'Subnational only'],
+  documented: ['Kayıtlı', 'Recorded'], fare_free: ['Ulaşım ücretsiz', 'Free travel'], no_single_ride_discount: ['Tek binişte indirim yok', 'No single-ride discount'], not_on_fare_page: ['Sayfada tutar bulunamadı', 'No amount on the fare page'], fare_page_not_readable: ['Sayfa okunamadı', 'Page could not be read'],
+  min_wage_sectoral: ['Sektöre göre asgari ücret', 'Minimum wage by sector'], min_wage_national: ['Ulusal asgari ücret', 'National minimum wage'], min_wage_subnational: ['Bölgesel asgari ücret', 'Subnational minimum wage'], avg_earnings: ['Ortalama kazanç', 'Average earnings'], household_income: ['Hane geliri', 'Household income'], none: ['Yok', 'None'],
+  all_cities: ['Tüm şehirler', 'All cities'], turkiye: ['Türkiye (81 il)', 'Türkiye (81 provinces)'], world: ['Dünya şehirleri', 'World cities'], economies_equal: ['Ekonomiler, eşit ağırlıklı', 'Economies, equal weight'],
+  fare_ppp: ['Ücret, satın alma gücüyle ($)', 'Fare at purchasing power ($)'], fare_usd_fx: ['Ücret, kurla ($)', 'Fare at exchange rate ($)'], work_min_per_trip_min_wage: ['Çalışma süresi, asgari ücret (dk)', 'Working time, minimum wage (min)'], burden_44_min_wage_pct: ['44 biniş / asgari ücret (%)', '44 rides / minimum wage (%)'], burden_44_avg_earnings_pct: ['44 biniş / ortalama kazanç (%)', '44 rides / average earnings (%)'],
+  amount: ['Tutar', 'Amount'], source: ['Kaynak', 'Source'], start_date: ['Yürürlük tarihi', 'Effective date'], product: ['Ürün ve ulaşım türü', 'Product and mode'], economy: ['Ekonomik veri', 'Economic data'], open: ['Açık', 'Open'], closed: ['Kapandı', 'Closed'],
+  no_statutory_min_wage: ['Yasal asgari ücret yok', 'No statutory minimum'], subnational_only: ['Tek ulusal tutar yok', 'No single national rate'],
   Abonman: ['Abonman', 'Pass'], Aktarma: ['Aktarma', 'Transfer'], Tavan: ['Tavan', 'Cap'], 'Biniş kademesi': ['Biniş kademesi', 'Ride tier'], 'İndirimli Saat': ['İndirimli saat', 'Off-peak discount'], Paket: ['Paket', 'Bundle'], 'Günlük bilet': ['Günlük bilet', 'Day ticket'],
   Tam: ['Tam', 'Full fare'], Öğrenci: ['Öğrenci', 'Student'], İndirimli: ['İndirimli', 'Reduced'], Reduced: ['İndirimli', 'Reduced'], Eğitim: ['Eğitim', 'Education'], Üniversite: ['Üniversite', 'University'], Genç: ['Genç', 'Youth'], 'İlköğretim / lise': ['İlköğretim / lise', 'School pupil'], 'Öğrenci / öğretmen': ['Öğrenci / öğretmen', 'Student / teacher'], 'Öğrenci 30+': ['Öğrenci 30+', 'Student 30+'], 'İndirimli 2 (Öğretmen/Sosyal)': ['İndirimli 2 (öğretmen, sosyal)', 'Reduced 2 (teacher, social)'],
 }

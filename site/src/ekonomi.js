@@ -1,4 +1,4 @@
-import { sehirler, sinif, sayi, para, dolar, ORTANCA, sira, jeton, yuzde, bul } from './ortak.js'
+import { sehirler, sinif, sayi, para, dolar, ORTANCA, ORTANCA_SAYI, sira, jeton, yuzde, bul } from './ortak.js'
 import { L } from './dil.js'
 
 const orta = (l) => [...l].sort((a, b) => a - b)[Math.floor(l.length / 2)]
@@ -23,7 +23,7 @@ function gucu(s) {
           : L('Fiyat düzeyi ABD’ye yakın olduğundan kur karşılığı ile satın alma gücü değeri birbirine yakındır.', 'Prices are close to US levels, so the exchange rate and purchasing power values are similar.')
   const l = [[L('Döviz kuruyla', 'At the exchange rate'), s.usd, 'var(--seker)'], [L('Satın alma gücüyle', 'At purchasing power parity'), s.sgp, 'var(--limon)']]
   if (s.sgpHane) l.push([L('Tüketici fiyatları paritesiyle', 'At consumer price parity'), s.sgpHane, 'var(--turuncu)'])
-  l.push([L(`${sehirler.length} şehrin ortancası`, 'Median city'), ORTANCA, '#fff'])
+  l.push([L(`${ORTANCA_SAYI} ücretli şehrin ortancası`, 'Median of fare-charging cities'), ORTANCA, '#fff'])
   return `<div><h4>${L(`Satın alma gücüyle ${dolar(s.sgp)}`, `${dolar(s.sgp)} at purchasing power parity`)}</h4><p>${yazi}</p>${cubuk(l, dolar)}</div>`
 }
 
@@ -41,7 +41,7 @@ function maas(s) {
   const l = [[L('Ortalama kazançla', 'At average earnings'), dk, 'var(--limon)']]
   if (s.dk != null) l.push([L('Asgari ücretle', 'At the minimum wage'), s.dk, 'var(--seker)'])
   const eski = +yil < 2025 && s.enf > 10 ? L(' Ücretler bu tarihten sonra arttığından güncel süre daha kısadır.', ' Wages have risen since then, so the current figure is lower.') : ''
-  return `<div><h4>${L(`Ortalama kazançla ${sayi(dk, 1)} dakikalık çalışma`, `${sayi(dk, 1)} minutes of work at average earnings`)}</h4><p>${L(`Ülke geneli ${net ? 'net' : 'brüt'} kazanç, ${yil} verisi.`, `National average ${net ? 'net' : 'gross'} earnings, ${yil} data.`)}${eski}</p>${cubuk(l, (v) => `${sayi(v, 1)} ${L('dk', 'min')}`)}</div>`
+  return `<div><h4>${L(`Ortalama kazançla ${sayi(dk, 1)} dakikalık çalışma`, `${sayi(dk, 1)} minutes of work at average earnings`)}</h4><p>${L(`Ülke geneli ${net ? 'net' : 'brüt'} kazanç, ${yil} verisi.`, `National average ${net ? 'net' : 'gross'} earnings, ${yil} data.`)}${s.dk == null ? L(' Bu şehir için güncel bir asgari ücret verisi bulunmadığından ortalama kazanç esas alınmıştır.', ' Average earnings are used because no current minimum wage is available for this city.') : ''}${eski}</p>${cubuk(l, (v) => `${sayi(v, 1)} ${L('dk', 'min')}`)}</div>`
 }
 
 export function ekonomi(s) {

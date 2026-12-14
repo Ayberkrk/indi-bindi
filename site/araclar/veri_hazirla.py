@@ -25,8 +25,7 @@ def sayi(v, hane=4):
 
 
 def link(u):
-    """Geçici arama yönlendirmeleri kaynak olarak gösterilmez."""
-    return u if u.startswith("http") and "vertexaisearch" not in u else None
+    return u if u.startswith("http") else None
 
 
 def yil_once(olaylar, simdi, kesim):
