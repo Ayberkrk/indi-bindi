@@ -8,7 +8,10 @@ import csv
 import json
 import os
 
-KOK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")
+DEPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
+KOK = os.path.join(DEPO, "..")
+if not os.path.isfile(os.path.join(KOK, "data", "cities.csv")):  # depo tek başına indirilmişse kendi data/ klasörü
+    KOK = DEPO
 CIKTI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src", "veri.json")
 
 

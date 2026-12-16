@@ -41,7 +41,7 @@ npm run dev
 
 Ana ölçüt satın alma gücüdür: ücretler IMF'nin satın alma gücü paritesiyle uluslararası dolara çevrilir. Hesaplama yöntemi ve şehirlere göre kaynaklar sitedeki "Kaynaklar ve yöntem" sayfasındadır.
 
-`site/araclar/` klasöründeki betikler sitenin veri ve harita dosyalarını üretir. Girdi olarak `data/` klasöründeki CSV tablolarını kullanırlar; betikler bu klasörü deponun bir üst dizininde arar.
+`site/araclar/` klasöründeki betikler sitenin veri ve harita dosyalarını üretir. Girdi olarak `data/` klasöründeki CSV tablolarını kullanırlar; veri setini derleyen ve denetleyen betikler [scripts](scripts) klasöründedir.
 
 ## Atıf
 

@@ -1,0 +1,316 @@
+{
+ "fields": {
+  "is_fare_free": [
+   "0/1",
+   "1 ise şehirde toplu taşıma ücretsizdir (ücret 0). Özet istatistiklere girmez.",
+   "1 when public transport is free of charge (fare 0). Such cities are left out of the summary statistics.",
+   null
+  ],
+  "has_second_fare": [
+   "0/1",
+   "1 ise ana ürün için ikinci bir yolcu sınıfının ücreti kayıtlıdır.",
+   "1 when a second rider class has a recorded fare for the main product.",
+   null
+  ],
+  "income_measure": [
+   "kod / code",
+   "Şehirde ücret yükünün hesaplanabildiği en yakın gelir ölçütü. Sıra: ulusal asgari ücret, bölgesel asgari ücret, sektör veya işletme büyüklüğüne göre asgari ücret, ortalama kazanç, hane geliri.",
+   "First income measure available for the fare burden, in this order: national minimum wage, subnational minimum wage, minimum wage by sector or company size, average earnings, household income.",
+   "min_wage_national, min_wage_subnational, min_wage_sectoral, avg_earnings, household_income, none"
+  ],
+  "panel_years_observed": [
+   "tam sayı / integer",
+   "2015-2026 panelinde ücretin doğrudan gözlendiği yıl sayısı.",
+   "Years in the 2015-2026 panel with a directly observed fare.",
+   null
+  ],
+  "panel_years_carried": [
+   "tam sayı / integer",
+   "Panelde önceki değerden ileri taşınan yıl sayısı.",
+   "Years in the panel carried forward from an earlier value.",
+   null
+  ],
+  "panel_years_missing": [
+   "tam sayı / integer",
+   "Panelde ücreti bulunmayan yıl sayısı. Boş yıllar tahminle doldurulmaz.",
+   "Years in the panel without a fare. Gaps are not imputed.",
+   null
+  ],
+  "panel_first_year": [
+   "tam sayı / integer",
+   "Panelde ücreti bulunan ilk yıl.",
+   "First panel year with a fare.",
+   null
+  ],
+  "balanced_panel": [
+   "0/1",
+   "1 ise on iki yılın tamamında ücret vardır (gözlenen veya taşınan). Zaman serisi için önerilen alt küme.",
+   "1 when all twelve years have a fare (observed or carried forward). Recommended subset for time series.",
+   null
+  ],
+  "open_check_topics": [
+   "tam sayı / integer",
+   "Açık kalan kontrol konusu sayısı. Ayrıntısı Açık Kontroller sayfasındadır.",
+   "Number of check topics still open. See the Açık Kontroller sheet.",
+   null
+  ],
+  "city_group": [
+   "kod / code",
+   "Özetin kapsadığı grup. economies_equal: önce her ekonominin ortancası alınır, sonra ekonomiler eşit ağırlıkla özetlenir.",
+   "Group covered by the summary. economies_equal takes the median of each economy first, then weights economies equally.",
+   "all_cities, turkiye, world, economies_equal"
+  ],
+  "metric": [
+   "kod / code",
+   "Özetlenen gösterge; adı kaynak sütunla aynıdır.",
+   "Summarised indicator, named after its source column.",
+   "fare_ppp, fare_usd_fx, work_min_per_trip_min_wage, burden_44_min_wage_pct, burden_44_avg_earnings_pct"
+  ],
+  "cities_used": [
+   "tam sayı / integer",
+   "Özete giren ücretli şehir sayısı.",
+   "Number of fare-charging cities in the summary.",
+   null
+  ],
+  "economies_used": [
+   "tam sayı / integer",
+   "Özete giren ekonomi sayısı.",
+   "Number of economies in the summary.",
+   null
+  ],
+  "free_cities_excluded": [
+   "tam sayı / integer",
+   "Ücretsiz olduğu için dışarıda bırakılan şehir sayısı.",
+   "Cities left out because public transport is free.",
+   null
+  ],
+  "cities_without_data": [
+   "tam sayı / integer",
+   "Göstergesi bulunmayan veya gelir verisi eski olan ücretli şehir sayısı.",
+   "Fare-charging cities without the indicator or with outdated income data.",
+   null
+  ],
+  "median": [
+   "sayı / number",
+   "Ortanca.",
+   "Median.",
+   null
+  ],
+  "mean": [
+   "sayı / number",
+   "Aritmetik ortalama.",
+   "Arithmetic mean.",
+   null
+  ],
+  "p25": [
+   "sayı / number",
+   "Birinci çeyrek değeri.",
+   "First quartile.",
+   null
+  ],
+  "p75": [
+   "sayı / number",
+   "Üçüncü çeyrek değeri.",
+   "Third quartile.",
+   null
+  ],
+  "check_topic": [
+   "kod / code",
+   "Kontrolün konusu.",
+   "Subject of the check.",
+   "amount, source, start_date, product, economy"
+  ],
+  "check_state": [
+   "kod / code",
+   "Konunun bugünkü durumu. open: son kontrol sonuçsuz. closed: sonraki bir kontrolde doğrulandı veya güncel kaynağı kurumsal.",
+   "Current state of the topic. open: latest check unresolved. closed: verified in a later check, or the current source is institutional.",
+   "open, closed"
+  ],
+  "unresolved_records": [
+   "tam sayı / integer",
+   "Doğrulama günlüğünde bu konuda sonuçsuz kalan kayıt sayısı.",
+   "Unresolved records on this topic in the verification log.",
+   null
+  ],
+  "last_checked_on": [
+   "tarih YYYY-AA-GG / date YYYY-MM-DD",
+   "Bu konudaki son kontrolün tarihi.",
+   "Date of the latest check on this topic.",
+   null
+  ],
+  "last_evidence_url": [
+   "alan adı / domain",
+   "Son kontrolde bakılan belge.",
+   "Document consulted in the latest check.",
+   null
+  ],
+  "last_note": [
+   "metin / text",
+   "Son kontrolün notu.",
+   "Note of the latest check.",
+   null
+  ],
+  "missing_other_fare_reason": [
+   "kod / code",
+   "İkinci ücretin durumu. documented: kayıtlı. fare_free: ulaşım ücretsiz. no_single_ride_discount: ücret sayfasında indirim yalnız abonman, kişisel kart veya ücretsiz hak olarak geçiyor. not_on_fare_page: kayıtlı ücret sayfası okundu, aynı ürün için ikinci tutar bulunamadı. fare_page_not_readable: kayıtlı sayfa 14 Aralık 2026'da otomatik okunamadı veya tutarı göstermedi. Son iki kod indirim olmadığı anlamına gelmez.",
+   "State of the second fare. documented: recorded. fare_free: travel is free. no_single_ride_discount: the fare page offers discounts only as passes, personal cards or free entitlements. not_on_fare_page: the recorded fare page was read and no second amount was found for the same product. fare_page_not_readable: the recorded page could not be read automatically on 14 December 2026 or did not show the fare. The last two codes do not mean that no discount exists.",
+   "documented, fare_free, no_single_ride_discount, not_on_fare_page, fare_page_not_readable"
+  ]
+ },
+ "sheets": [
+  {
+   "table": "city_coverage",
+   "sheet": "Şehir Kapsamı",
+   "sheet_en": "City coverage",
+   "desc": "Her şehirde hangi verinin bulunduğu: ücretsizlik, ikinci ücret, gelir ölçütü, panel yılları ve açık kontroller.",
+   "desc_en": "What data each city has: free travel, second fare, income measure, panel years and open checks.",
+   "columns": [
+    [
+     "Kod",
+     "city_id"
+    ],
+    [
+     "Şehir",
+     "city"
+    ],
+    [
+     "ISO3",
+     "iso3"
+    ],
+    [
+     "Ücretsiz",
+     "is_fare_free"
+    ],
+    [
+     "İkinci ücret",
+     "has_second_fare"
+    ],
+    [
+     "İkinci ücret durumu",
+     "missing_other_fare_reason"
+    ],
+    [
+     "Gelir ölçütü",
+     "income_measure"
+    ],
+    [
+     "Gözlenen yıl",
+     "panel_years_observed"
+    ],
+    [
+     "Taşınan yıl",
+     "panel_years_carried"
+    ],
+    [
+     "Eksik yıl",
+     "panel_years_missing"
+    ],
+    [
+     "İlk yıl",
+     "panel_first_year"
+    ],
+    [
+     "Dengeli panel",
+     "balanced_panel"
+    ],
+    [
+     "Açık konu",
+     "open_check_topics"
+    ]
+   ]
+  },
+  {
+   "table": "summary_statistics",
+   "sheet": "Özet İstatistikler",
+   "sheet_en": "Summary statistics",
+   "desc": "Ücretli şehirlerin ortanca ve ortalamaları; Türkiye, dünya ve eşit ağırlıklı ekonomiler ayrı verilir.",
+   "desc_en": "Medians and means of fare-charging cities, separately for Türkiye, the world and equally weighted economies.",
+   "columns": [
+    [
+     "Grup",
+     "city_group"
+    ],
+    [
+     "Gösterge",
+     "metric"
+    ],
+    [
+     "Şehir",
+     "cities_used"
+    ],
+    [
+     "Ekonomi",
+     "economies_used"
+    ],
+    [
+     "Ücretsiz",
+     "free_cities_excluded"
+    ],
+    [
+     "Verisi yok",
+     "cities_without_data"
+    ],
+    [
+     "Ortanca",
+     "median"
+    ],
+    [
+     "Ortalama",
+     "mean"
+    ],
+    [
+     "1. çeyrek",
+     "p25"
+    ],
+    [
+     "3. çeyrek",
+     "p75"
+    ]
+   ]
+  },
+  {
+   "table": "open_checks",
+   "sheet": "Açık Kontroller",
+   "sheet_en": "Open checks",
+   "desc": "Bir kez sonuçsuz kalmış her kontrol konusunun son durumu. Kayıtların tamamı Doğrulama sayfasındadır.",
+   "desc_en": "Latest state of every check topic that was unresolved at least once. All records are in the Verification log sheet.",
+   "columns": [
+    [
+     "Kod",
+     "city_id"
+    ],
+    [
+     "Şehir",
+     "city"
+    ],
+    [
+     "Konu",
+     "check_topic"
+    ],
+    [
+     "Durum",
+     "check_state"
+    ],
+    [
+     "Sonuçsuz kayıt",
+     "unresolved_records"
+    ],
+    [
+     "Son kontrol",
+     "last_checked_on"
+    ],
+    [
+     "Belge",
+     "last_evidence_url"
+    ],
+    [
+     "Not",
+     "last_note"
+    ]
+   ]
+  }
+ ],
+ "codes": {
+  "min_wage_geo_scope": "national_statutory: ulusal yasal; city_or_subnational: şehir veya eyalet düzeyi; sector_or_size_class: sektöre veya işletme büyüklüğüne göre"
+ }
+}

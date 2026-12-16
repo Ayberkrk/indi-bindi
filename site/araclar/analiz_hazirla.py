@@ -11,6 +11,8 @@ import re
 
 SITE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 KOK = os.path.join(SITE, "..", "..", "data")
+if not os.path.isfile(os.path.join(KOK, "cities.csv")):  # depo tek başına indirilmişse kendi data/ klasörü
+    KOK = os.path.join(SITE, "..", "data")
 
 
 def oku(ad):
