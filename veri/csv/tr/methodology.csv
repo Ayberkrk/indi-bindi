@@ -1,6 +1,6 @@
 ﻿No,Başlık,Açıklama
 1,Kapsam,"Her yer için bir örnek standart yetişkin ürünü seçildi. Ortak tarife yoksa mod, hat, mesafe veya bölge örneği kullanıldı. Kent ortalaması ve en düşük fiyat iddiası yoktur."
-2,Araştırma kesiti,14 Aralık 2026 • Sürüm 3.1. 81 Türkiye ili ve 219 yurt dışı şehri (95 ekonomi). Seçim olasılıklı örnekleme dayanmıyor. Doğrulama değişiklikleri Doğrulama sayfasında izlenir.
+2,Araştırma kesiti,"Kesit günü 12 Aralık 2026, son kaynak kontrolü 14 Aralık 2026 • Sürüm 3.1. 81 Türkiye ili ve 219 yurt dışı şehri (95 ekonomi). Seçim olasılıklı örnekleme dayanmıyor. Doğrulama değişiklikleri Doğrulama sayfasında izlenir."
 3,Ana fiyat,"Seçili fiyatlar Şehirler sayfasındadır. Kanıt durumu sütunu kurumsal tarihli, tarihi haberden alınan, tarih eksik, ikincil ve dönemsel kayıtları ayırır. İkinci yolcu sınıfı ayrıca değerlendirilir."
 4,Tarih,"Aday, tarih eksik veya dönemsel fiyatlar kent sıralamasına dahil edilmemeli. Bu kayıtlar Şehirler sayfasındaki Kanıt durumu sütunuyla ayrılır."
 5,Hesap,"44 biniş varsayımı: hafta içi 22 gün, sabah ve akşam birer bağımsız normal yolculuk. 44 × tam düz çarpımdır; tavan, paket ve aktarmalar uygulanmaz."

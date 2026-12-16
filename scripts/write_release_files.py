@@ -168,7 +168,7 @@ def readme_tr(k, check):
     q = k["q"]
     return f"""# Global Transit Fare Atlas (GTFA) | sürüm 3.1
 
-14 Aralık 2026 • 81 Türkiye ili, {k['world']} uluslararası şehir, {k['eco']} ekonomi. Seçim küresel nüfusu temsil etmez. Veri bir araştırma kesitidir. Bilet satın almadan önce işletmedeki son fiyatı doğrulayın.
+Kesit günü 12 Aralık 2026 • 81 Türkiye ili, {k['world']} uluslararası şehir, {k['eco']} ekonomi. Seçim küresel nüfusu temsil etmez. Veri bir araştırma kesitidir. Bilet satın almadan önce işletmedeki son fiyatı doğrulayın.
 
 ## Nereden başlanır?
 
@@ -211,7 +211,7 @@ def readme_en(k, check):
     q = k["q"]
     return f"""# Global Transit Fare Atlas (GTFA) | version 3.1
 
-14 December 2026 • 81 provinces of Türkiye, {k['world']} international cities, {k['eco']} economies. The selection does not represent the world population. The data is a research snapshot; confirm the current fare with the operator before buying a ticket.
+Cross-section date 12 December 2026 • 81 provinces of Türkiye, {k['world']} international cities, {k['eco']} economies. The selection does not represent the world population. The data is a research snapshot; confirm the current fare with the operator before buying a ticket.
 
 ## Where to start
 

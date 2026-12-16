@@ -1,6 +1,6 @@
 ﻿id,topic,note
 01,Kapsam,"Her yer için bir örnek standart yetişkin ürünü seçildi. Ortak tarife yoksa mod, hat, mesafe veya bölge örneği kullanıldı. Kent ortalaması ve en düşük fiyat iddiası yoktur."
-02,Araştırma kesiti,14 Aralık 2026 • Sürüm 3.1. 81 Türkiye ili ve 219 yurt dışı şehri (95 ekonomi). Seçim olasılıklı örnekleme dayanmıyor. Doğrulama değişiklikleri verification_log.csv ve second_reviewer_audit.csv içinde izlenir.
+02,Araştırma kesiti,"Kesit günü 12 Aralık 2026, son kaynak kontrolü 14 Aralık 2026 • Sürüm 3.1. 81 Türkiye ili ve 219 yurt dışı şehri (95 ekonomi). Seçim olasılıklı örnekleme dayanmıyor. Doğrulama değişiklikleri verification_log.csv ve second_reviewer_audit.csv içinde izlenir."
 03,Ana fiyat,"Seçili fiyatlar Şehirler sayfasındadır. Kurumsal fiyat ile kurumsal başlangıç kanıtı bulunan, dönemsel uyarı almayan satırlar Tarihli sayfasına ayrıldı. İkinci yolcu sınıfı ayrıca değerlendirilir."
 04,Tarih,"Aday, tarih eksik veya dönemsel fiyatlar kent sıralamasına dahil edilmemeli. Eksik tarih nedeni missing_date_reason alanında ayrıştırılır."
 05,Hesap,"30 günlük varsayımsal dönem pazartesi başlar. Hafta içi 22 gün, sabah ve akşam birer bağımsız normal yolculuk. Tüm 300 şehir scenario_audit.csv içinde denetlenmiştir."

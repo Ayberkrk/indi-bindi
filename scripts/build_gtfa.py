@@ -67,9 +67,9 @@ def release_texts(cities, economies, coverage, checks):
     kept = {c["iso3"] for c in cities if c["source_tier"] != "C"}
     lost = sorted({c["iso3"] for c in cities} - kept)
     administrative = [c["city"] for c in world if c["geography"] == "Administrative city"]
-    cut = max(c["checked_on"] for c in cities)
-    day = f"{int(cut[8:])} Aralık {cut[:4]}"
-    head = (f"{day} • Sürüm {VERSION}. 81 Türkiye ili ve {len(world)} yurt dışı şehri ({len(economies)} ekonomi). "
+    in_turkish = lambda date: f"{int(date[8:])} Aralık {date[:4]}"
+    day = in_turkish(max(c["checked_on"] for c in cities))  # last source check, also the publication day
+    head = (f"Kesit günü {in_turkish(PANEL_DATE_2026)}, son kaynak kontrolü {day} • Sürüm {VERSION}. 81 Türkiye ili ve {len(world)} yurt dışı şehri ({len(economies)} ekonomi). "
             "Seçim olasılıklı örnekleme dayanmıyor. Doğrulama değişiklikleri ")
     scenario = ("30 günlük varsayımsal dönem pazartesi başlar. Hafta içi 22 gün, sabah ve akşam birer bağımsız normal yolculuk. "
                 f"Tüm {len(cities)} şehir scenario_audit.csv içinde denetlenmiştir.")
