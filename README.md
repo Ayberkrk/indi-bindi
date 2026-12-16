@@ -47,7 +47,7 @@ Ana ölçüt satın alma gücüdür: ücretler IMF'nin satın alma gücü parite
 
 Bu veri setini kullanırsanız lütfen şöyle atıf yapın:
 
-> Korkmaz, A. (2026). *Global Transit Fare Atlas (GTFA): Urban Public Transport Fares and Affordability* (Sürüm 3.1.1) [Veri seti]. Zenodo. https://doi.org/10.5281/zenodo.25134323
+> Korkmaz, A. (2026). *Global Transit Fare Atlas (GTFA): Urban Public Transport Fares and Affordability* (Sürüm 3.1.2) [Veri seti]. Zenodo. https://doi.org/10.5281/zenodo.25134323
 
 Bu DOI her zaman en güncel sürüme yönlendirir; belirli bir sürüme atıf için 3.1.1: https://doi.org/10.5281/zenodo.25296802, 3.1.0: https://doi.org/10.5281/zenodo.25206541, 3.0.0: https://doi.org/10.5281/zenodo.25149998, 2.2.0: https://doi.org/10.5281/zenodo.25134324 kullanılabilir. Atıf bilgileri [CITATION.cff](CITATION.cff) dosyasındadır; GitHub'daki "Cite this repository" düğmesi APA ve BibTeX biçimlerini verir. Bir şehrin ücretini kullanırken o şehrin kaynağını (Excel'deki Belge sütunu) da belirtmeniz önerilir.
 
@@ -55,7 +55,7 @@ Bu DOI her zaman en güncel sürüme yönlendirir; belirli bir sürüme atıf i�
 
 ## Lisans
 
-Site kodu MIT lisanslıdır. Veri derlemesi ve belgeleri [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile paylaşılır. Tarife bilgileri ve istatistikler, belirtilen kaynakların kendi koşullarına tabidir. Harita sınırları Natural Earth (kamu malı) verisidir.
+Site kodu ve betikler MIT lisanslıdır. Veri derlemesi ve belgeleri [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr) ile paylaşılır. Tarife bilgileri ve istatistikler, belirtilen kaynakların kendi koşullarına tabidir. Harita sınırları Natural Earth (kamu malı) verisidir.
 
 Ayberk Korkmaz, [ORCID 0009-0009-0699-090X](https://orcid.org/0009-0009-0699-090X)
 
