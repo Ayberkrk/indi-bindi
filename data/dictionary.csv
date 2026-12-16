@@ -1,0 +1,106 @@
+﻿field,definition
+city_id,"Sabit gözlem anahtarı. T plaka kodunu, G ilk uluslararası envanterdeki sırayı izler."
+city,Şehir veya Türkiye il merkezi için çalışma adı.
+country,Ülke veya ekonomi adı.
+iso3,Üç harfli ülke / ekonomi kodu.
+currency,ISO 4217 yerel para birimi.
+fare_local,"Seçili yetişkin ücretinin yerel para tutarı. Minimum, mesafe ve hat koşullarını kontrol edin."
+other_group,"İkinci yolcu sınıfı. İndirimli, genç, eğitim ve öğrenci koşulları farklı olabilir."
+other_fare_local,Aynı ürünün ikinci sınıf fiyatı. Boşsa veri yoktur.
+discount_ratio,"1 − diğer / tam. 0,20 değeri %20 indirimdir."
+gross_44_local,"Tam × 44. Tavan, paket ve aktarmalar uygulanmaz."
+product_scope,"Ürün, hat, saat ve ödeme sınırı. Şehir genelini temsil etmez."
+mode,"bus otobüs, tram tramvay, minibus minibüs, rail tren, metro metro, multi çoklu, unknown belirtilmemiş."
+payment,"Seçili ödeme yöntemi, biliniyorsa."
+basis,"zone bölge, distance mesafe/durak, time süre, volume sıklık, minimum alt sınır, selected diğer seçili ürün."
+limited_scope,1 özel kapsam uyarısıdır. 0 her modun aynı ücretli olduğunu göstermez.
+period_warning,1 dönemsel indirim veya eski belge uyarısı. 0 güncellik garantisi vermez.
+source_tier,"A ana sayfa veya belge, B kurumsal tarama, C ikincil. Kanıt sınıfı ücret içindir."
+review_state,"dated kurumsal fiyat ve tarih, date_secondary tarih haberden, undated tarih eksik, secondary ikincil fiyat, period eski veya dönemsel."
+valid_from,"Belgelenen başlangıç, ISO 8601. Bazı kurumlar yalnızca tablo gününü verir."
+valid_to_exclusive,İlk geçersiz gün. Boşsa bitiş bilinmiyor.
+date_evidence,"institution kurumsal, secondary ikincil tarih kanıtı."
+checked_on,Derleme tarihi. Tarife döneminden ayrıdır.
+source_id,Ücret için kaynak dizini anahtarı.
+fare_url,Ana ücret belgesi.
+date_url,Yürürlük kanıtı veya tarife belgesi.
+other_fare_url,İkinci fiyatın kaynağı.
+amount_type,"listed kaynaktan okundu, derived iki verinin çarpımıyla türetildi."
+population,İl veya kentsel alan nüfusu. Yolcu sayısı değildir.
+area_km2,"Kaynağın verdiği alan, km²."
+density_km2,"Kaynak yoğunluğu, kişi/km². Alan yuvarlaması nedeniyle küçük fark olabilir."
+population_year,"Nüfus referans yılı. Türkiye 2025, diğer yerler 2026 tahmini."
+geography,"TR province il sınırı, UN urban area kesintisiz kentsel alan."
+population_url,Nüfus ve alan tablosu bağlantısı.
+gdp_ppp_lcu_per_intl_2026,"IMF WEO Ekim 2026, 2026 GSYH SGP katsayısı. Yerel para / uluslararası dolar."
+fare_ppp,Tam ücret / SGP katsayısı. Hane tüketim SGP’si veya döviz kuru değildir.
+gross_44_ppp,44 × tam ücret / SGP katsayısı. Güncel olmayan tarifeler için yalnızca örnek hesap.
+gdp_pc_ppp_2026,"IMF WEO 2026 tahmini kişi başı GSYH, uluslararası dolar. Hane geliri yerine kullanılmaz."
+min_wage_local,"Aylık ulusal asgari ücret. Seçili ülkelerde, tarife para biriminde."
+wage_basis,"Ücret tanımı (net_TR_2026 net, gross_EU_Jan2026 / gross_national brüt). Farklı tanımları doğrudan sıralamayın."
+wage_share_44,44 tam biniş / aylık ulusal asgari ücret. Gerçek yolcu harcaması veya şehir geliri oranı değildir.
+wage_url,Asgari ücret kaynağı.
+period_ppp_mismatch,1: tarife 2026 öncesi veya dönemsel uyarı taşırken 2026 SGP katsayısıyla bölündü; 0: uyumlu kesit veya SGP yok.
+work_minutes_per_trip,"Tek yolculuk için gereken çalışma dakikası: 60 × tam ücret / (asgari ücret / 173,333)."
+wage_status,"available, no_statutory_min_wage, subnational_only veya not_researched."
+missing_date_reason,"documented, secondary_only, period_warning veya not_in_source."
+missing_other_fare_reason,"İkinci ücretin durumu. documented: kayıtlı. fare_free: ulaşım ücretsiz. no_single_ride_discount: ücret sayfasında indirim yalnız abonman, kişisel kart veya ücretsiz hak olarak geçiyor. not_on_fare_page: kayıtlı ücret sayfası okundu, aynı ürün için ikinci tutar bulunamadı. fare_page_not_readable: kayıtlı sayfa 14 Aralık 2026'da otomatik okunamadı veya tutarı göstermedi. Son iki kod indirim olmadığı anlamına gelmez."
+product_id + rider,Ürün ve yolcu sınıfı ortak anahtar. Ana fiyat tablosu fares ile birlikte toplanmaz.
+amount_local,Yolcu sınıfı veya kural için yerel tutar. 0 belgeli ücretsiz kullanım veya aktarmadır.
+primary_product,"1 ana fiyat ürünü, 0 alternatif. İlk ürünün diğer yolcu sınıfları da 1 alır."
+window / quota,Süre ve biniş hakkı. Boş kota sınırsız anlamına gelmez.
+modeled_44_local,Sadece belirtilen kural ve aynı ödeme yöntemi için 44 binişlik hesap.
+savings_local,Düz çarpım eksi kurallı hesap. Tüm alternatifler taranmamıştır.
+lowest_tam_pass_local,Kurallar tablosundaki yetişkin Tam abonmanların en düşüğü.
+breakeven_rides,Sınırsız abonman eşitlik noktası: CEIL(abonman / tam ücret).
+first_savings_ride,İlk kesin tasarruf binişi: FLOOR(abonman / tam ücret) + 1.
+card_acquisition_local,Fiziksel ulaşım kartı edinme / iade edilmeyen ilk gün ek maliyeti.
+first_month_44_local,44 binişlik tutar + kart edinme bedeli (ilk ay toplamı).
+rule_availability,"300 şehir için kural kapsam sınıflandırması (modeled_44_rule, has_pass_or_cap_in_rules, transfer_rule_only, no_documented_rule)."
+transit_modes_status,"bus, metro, tram ve ferry için available veya no_service durumu (transit_modes.csv)."
+rider_class,"student, teacher, senior_65, disabled veya companion yolcu hakkı sınıfı (rider_profiles.csv)."
+first_day_extra_local,İlk gün biniş dışı kart bedeli / depozito dışı ek maliyet (payment_channels.csv).
+special_service_type,"peak, off_peak, night, weekend, airport veya express özel tarife türü (special_services.csv)."
+fx_lcu_per_usd_2026,"Döviz kuru (1 USD karşılığı yerel para birimi, yön ve dönem türü açıkça belirtilir)."
+fare_hh_ppp,World Bank / ICP Hanehalkı Tüketim SGP'si (PA.NUS.PRVT.PP) bazlı tek biniş.
+fare_hist_year_ppp,Tarife yürürlük yılına ait tarihsel GSYH SGP katsayısıyla bölünmüş tek biniş.
+burden_44_min_wage_pct,100 × 44 biniş / asgari ücret (%) — il/eyalet tabanları dahil.
+burden_44_avg_earnings_pct,100 × 44 biniş / ortalama aylık işgücü kazancı (%).
+burden_44_household_pct,100 × 44 biniş / kullanılabilir aylık hanehalkı geliri (%).
+change_ratio,İki nominal tarife arasındaki değişim. Ara dönemler atlanabilir.
+observation_type,"Yıllık panelde observed_valid_on_ref_date (doğrulanmış), carried_forward_derived (türetilmiş ileri taşıma) veya missing_no_archive ayrımı (tariff_panel_2015_2026.csv)."
+is_consecutive_verified,1: önceki revizyonla arada başka zam olmadığı doğrulandı; 0: ara zam ihtimali açık.
+survivorship_pop_ratio,Belirli yılda gözlenen şehirlerin ortalama nüfusunun 300 şehir ortalamasına oranı (>1 büyük şehir ağırlığı).
+aligned_population,Aynı coğrafi poligon üzerinde uyumlulaştırılmış kent merkezi/kentsel alan nüfusu (geography_harmonized.csv).
+rail_network_km,Toplam raylı sistem ağı km; rail_length_basis (route_km/line_km/track_km/no_service) belirtilir.
+trips_per_capita_year,Aynı hizmet alanı nüfusuna bölünmüş yıllık yolcu/biniş sayısı (transit_infrastructure.csv).
+subsidy_per_trip_local,Aynı yıl ve işletme eşleşmesiyle yolculuk başına işletme sübvansiyonu (yerel para).
+agreement,"Bağımsız ikinci inceleyici uyumu: agree, minor_diff veya disagree (second_reviewer_audit.csv)."
+cohens_kappa,İkinci inceleyici şans-düzeltilmiş uyum katsayısı (Brennan-Prediger 3 sınıflı kappa).
+redistributable_in_open_mirror,Açık yeniden dağıtım aynasında paylaşılabilirlik durumu (open_subset_manifest.csv).
+fare_5km / fare_10km,Tarife mesafesi (distance.csv). Çıkış/varış örneği ve hesap izi ek sütunlardadır.
+is_fare_free,1 ise şehirde toplu taşıma ücretsizdir (ücret 0). Özet istatistiklere girmez.
+has_second_fare,1 ise ana ürün için ikinci bir yolcu sınıfının ücreti kayıtlıdır.
+income_measure,"Şehirde ücret yükünün hesaplanabildiği en yakın gelir ölçütü. Sıra: ulusal asgari ücret, bölgesel asgari ücret, sektör veya işletme büyüklüğüne göre asgari ücret, ortalama kazanç, hane geliri."
+panel_years_observed,2015-2026 panelinde ücretin doğrudan gözlendiği yıl sayısı.
+panel_years_carried,Panelde önceki değerden ileri taşınan yıl sayısı.
+panel_years_missing,Panelde ücreti bulunmayan yıl sayısı. Boş yıllar tahminle doldurulmaz.
+panel_first_year,Panelde ücreti bulunan ilk yıl.
+balanced_panel,1 ise on iki yılın tamamında ücret vardır (gözlenen veya taşınan). Zaman serisi için önerilen alt küme.
+open_check_topics,Açık kalan kontrol konusu sayısı. Ayrıntısı Açık Kontroller sayfasındadır.
+city_group,"Özetin kapsadığı grup. economies_equal: önce her ekonominin ortancası alınır, sonra ekonomiler eşit ağırlıkla özetlenir."
+metric,Özetlenen gösterge; adı kaynak sütunla aynıdır.
+cities_used,Özete giren ücretli şehir sayısı.
+economies_used,Özete giren ekonomi sayısı.
+free_cities_excluded,Ücretsiz olduğu için dışarıda bırakılan şehir sayısı.
+cities_without_data,Göstergesi bulunmayan veya gelir verisi eski olan ücretli şehir sayısı.
+median,Ortanca.
+mean,Aritmetik ortalama.
+p25,Birinci çeyrek değeri.
+p75,Üçüncü çeyrek değeri.
+check_topic,Kontrolün konusu.
+check_state,Konunun bugünkü durumu. open: son kontrol sonuçsuz. closed: sonraki bir kontrolde doğrulandı veya güncel kaynağı kurumsal.
+unresolved_records,Doğrulama günlüğünde bu konuda sonuçsuz kalan kayıt sayısı.
+last_checked_on,Bu konudaki son kontrolün tarihi.
+last_evidence_url,Son kontrolde bakılan belge.
+last_note,Son kontrolün notu.

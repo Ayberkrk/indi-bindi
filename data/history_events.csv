@@ -1,0 +1,524 @@
+﻿city_id,city,iso3,currency,mode,rider,effective_date,fare_local,prev_fare_local,change_ratio,is_consecutive_verified,source_tier,source_url,note
+T01,Adana,TUR,TRY,multi,Tam,2026-04-17,39.0,,,0,B,https://www.adana.bel.tr/panel/uploads/duyuru_v/dosya/toplu-tasima-ucret-tarifesi--ekim-2026-.pdf#page=1,"Nisan 2026 (17 Nisan 2026) UKOME/Meclis tarifesi: Ekim 2026 PDF'indeki mevcut sütun 39,00 TL"
+T01,Adana,TUR,TRY,multi,Tam,2026-10-30,46.0,39.0,0.179487,1,B,https://www.adana.bel.tr/panel/uploads/duyuru_v/dosya/toplu-tasima-ucret-tarifesi--ekim-2026-.pdf#page=1,Adana BB Ekim 2026 tarifesi (30 Ekim 2026 yürürlük): belediye otobüsü ve metro tam 39 TL'den 46 TL'ye çıktı
+T06,Ankara,TUR,TRY,multi,Tam,2016-02-04,2.35,,,0,C,https://www.hurriyet.com.tr/gundem/ankarada-toplu-tasimaya-zam-geldi-iste-yeni-tarife-40048886,"Ankara UKOME kararıyla EGO tam bilet 2,00 TL'den 2,35 TL'ye çıktı (4 Şubat 2016 yürürlük)"
+T06,Ankara,TUR,TRY,multi,Tam,2017-01-07,2.5,2.35,0.06383,1,A,https://s.ankara.bel.tr/files/4916/4137/9371/9950047_2021_76_Ulam_cret_Tarifesi_Hk..docx,"2017/01 UKOME kararı: tam bilet 2,35 TL'den 2,50 TL'ye yükseldi (7 Ocak 2017 yürürlük)"
+T06,Ankara,TUR,TRY,multi,Tam,2019-09-02,3.25,2.5,0.3,1,C,https://www.yeniankara.com.tr/ankara/mansur-yavas-doneminde-ego-ucretleri-ne-kadar-artti-iste-2019dan-2026ya-ulasim-zamlari-179186,"EGO tam bilet 2,50 TL'den 3,25 TL'ye yükseldi (2018 ve 2020-2021 sabit kaldı)"
+T06,Ankara,TUR,TRY,multi,Tam,2022-01-05,4.5,3.25,0.384615,1,C,https://www.yeniankara.com.tr/ankara/mansur-yavas-doneminde-ego-ucretleri-ne-kadar-artti-iste-2019dan-2026ya-ulasim-zamlari-179186,"EGO tam bilet 3,25 TL'den 4,50 TL'ye çıktı (5 Ocak 2022 yürürlük)"
+T06,Ankara,TUR,TRY,multi,Tam,2022-03-15,6.5,4.5,0.444444,1,A,https://www.ego.gov.tr/tr/haber/5838/toplu-tasima-araclarinda-uygulanan-fiyat-tarifesi-gundeme-alinarak-karara-baglanmistir,"EGO Genel Müdürlüğü duyurusu: tam bilet 4,50 TL'den 6,50 TL'ye yükseldi"
+T06,Ankara,TUR,TRY,multi,Tam,2023-01-15,9.5,6.5,0.461538,1,C,https://www.yeniankara.com.tr/ankara/bes-yilda-bes-buyuk-zam-iste-ankarada-guncel-ego-bilet-fiyatlari-135666,"EGO tam bilet 6,50 TL'den 9,50 TL'ye yükseldi (15 Ocak 2023 yürürlük)"
+T06,Ankara,TUR,TRY,multi,Tam,2023-07-24,15.0,9.5,0.578947,1,C,https://ankahaber.net/haber/detay/ankarada_toplu_ulasima_zam_karari_baska_caremiz_kalmadi_denilerek_aciklandi_tam_15_tl_ogrenci_75_tl_ogrenci_abonmani_220_tl_oldu_147755,"EGO tam bilet 9,50 TL'den 15,00 TL'ye yükseldi (24 Temmuz 2023 yürürlük)"
+T06,Ankara,TUR,TRY,multi,Tam,2024-08-01,21.0,15.0,0.4,1,C,https://www.bizimankara.com.tr/ankarada-toplu-ulasima-zam,"24 Temmuz 2024 UKOME kararı, 1 Ağustos 2024 yürürlük: tam bilet 15,00 TL'den 21,00 TL'ye çıktı"
+T06,Ankara,TUR,TRY,multi,Tam,2025-02-16,26.0,21.0,0.238095,1,A,https://www.ego.gov.tr/haber/6270/toplu-tasima-tarife-degisikligi-hakkinda-basin-aciklamasi,"EGO basın açıklaması: tam bilet 21,00 TL'den 26,00 TL'ye çıktı (16 Şubat 2025)"
+T06,Ankara,TUR,TRY,multi,Tam,2026-01-01,35.0,26.0,0.346154,1,C,https://turkinform.com.tr/ankara-toplu-tasima-ucretleri-2026-ego-bilet-fiyatlari,"1 Ocak 2026 itibarıyla Başkent Kart tam bilet 26,00 TL'den 35,00 TL'ye yükseldi"
+T06,Ankara,TUR,TRY,multi,Tam,2026-08-23,40.0,35.0,0.142857,1,A,https://www.ego.gov.tr/tr/sayfa/2098/ankara-tasima-ucretleri,"EGO güncel tarife: Başkent Kart merkez tam bilet 35,00 TL'den 40,00 TL'ye çıktı"
+T07,Antalya,TUR,TRY,multi,Tam,2015-07-27,1.8,,,0,A,http://www.antalya.bel.tr/Content/UserFiles/Files/Birimler_Basvuru_Rehberi/Guncel_Toplu_Tasima_Ucret_Tarifesi_Ukome_Genel_Kurulu_Karari1.pdf,"27 Temmuz 2015 Antalya UKOME kararı: elektronik tam bilet 1,80 TL"
+T07,Antalya,TUR,TRY,multi,Tam,2017-05-07,2.6,1.8,0.444444,1,C,https://www.hurriyet.com.tr/yerel-haberler/antalya/antalyada-toplu-ulasima-zam-40446723,"7 Mayıs 2017 yürürlük: AntalyaKart tam bilet 1,80 TL'den 2,60 TL'ye yükseldi"
+T07,Antalya,TUR,TRY,multi,Tam,2019-08-15,3.2,2.6,0.230769,1,C,https://www.dha.com.tr/son-dakika/antalyada-toplu-ulasim-ucretleri-artirildi-1698673,"15 Ağustos 2019 UKOME %24 zam kararı: tam bilet 2,60 TL'den 3,20 TL'ye çıktı"
+T07,Antalya,TUR,TRY,multi,Tam,2020-12-08,3.65,3.2,0.140625,1,C,https://www.sabah.com.tr/antalya/2020/12/08/antalyada-toplu-ulasima-yuzde-15-zam,"8 Aralık 2020 UKOME %15 zam kararı: AntalyaKart tam bilet 3,20 TL'den 3,65 TL'ye yükseldi"
+T07,Antalya,TUR,TRY,multi,Tam,2022-03-09,5.2,3.65,0.424658,0,C,https://www.birgun.net/haber/antalya-da-toplu-tasimaya-yuzde-28-zam-379900,"9 Mart 2022 UKOME %28 zam kararı: tam bilet 5,20 TL (2021 ara 4,10 TL kademesi tarihlenemedi)"
+T07,Antalya,TUR,TRY,multi,Tam,2022-06-09,8.0,5.2,0.538462,0,C,https://www.internethaber.com/antalyada-toplu-tasimaya-yuzde-20-zam-geldi-iste-yeni-ucret-tarifesi-2255000h.htm,"9 Haziran 2022 yürürlük: tam bilet 8,00 TL (Mart-Mayıs 2022 arası 6,70 TL ara kademesi tam günlenemedi)"
+T07,Antalya,TUR,TRY,multi,Tam,2023-03-15,9.6,8.0,0.2,1,C,https://www.aa.com.tr/tr/gundem/antalyada-toplu-ulasim-ucretleri-zamlandi/2842080,"15 Mart 2023 yürürlük: AntalyaKart tam bilet 8,00 TL'den 9,60 TL'ye çıktı (AA)"
+T07,Antalya,TUR,TRY,multi,Tam,2023-07-19,15.0,9.6,0.5625,1,C,https://www.ozgurifade.com.tr/haber-antalyada-toplu-ulasimdan-buyuk-kacis-3735.html,"19 Temmuz 2023 UKOME %56 zam kararı: tam bilet 9,60 TL'den 15,00 TL'ye yükseldi"
+T07,Antalya,TUR,TRY,multi,Tam,2024-05-16,20.0,15.0,0.333333,1,C,,"16 Mayıs 2024 yürürlük: tam bilet 15,00 TL'den 20,00 TL'ye yükseldi"
+T07,Antalya,TUR,TRY,multi,Tam,2025-02-01,27.0,20.0,0.35,1,C,https://www.bha.net.tr/antalya/antalyada-ulasima-zam-yapildi/427210,"1 Şubat 2025 yürürlük: tam bilet 20,00 TL'den 27,00 TL'ye çıktı"
+T07,Antalya,TUR,TRY,multi,Tam,2025-09-25,35.0,27.0,0.296296,1,C,https://www.antalyagundem.com.tr/antalyada-toplu-ulasimda-zamli-tarife-basliyor,"25 Eylül 2025 yürürlük (%29,63 zam): tam bilet 27,00 TL'den 35,00 TL'ye yükseldi"
+T07,Antalya,TUR,TRY,multi,Tam,2026-03-23,42.0,35.0,0.2,1,A,https://www.antalyakart.com.tr/Page/Faqs,"23 Mart 2026 yürürlük: AntalyaKart tam bilet 35,00 TL'den 42,00 TL'ye yükseldi"
+T09,Aydın,TUR,TRY,multi,Tam,2025-02-11,25.0,,,0,C,https://gazeteaydin.com/haber/23704625/aydinda-ulasima-yuzde-25-zam,"11 Şubat 2025 UKOME %25 zam yürürlük: Aydın şehir içi tam bilet 25,00 TL"
+T09,Aydın,TUR,TRY,multi,Tam,2025-12-09,30.0,25.0,0.2,1,C,https://gazeteaydin.com/haber/26991870/aydinda-ulasima-zam-yeni-tarife-bugun-basladi,"9 Aralık 2025 Salı yürürlük: Efeler şehir içi tam bilet 25,00 TL'den 30,00 TL'ye çıktı"
+T09,Aydın,TUR,TRY,multi,Tam,2026-05-19,40.0,30.0,0.333333,1,C,https://www.aydinpost.com/aydinda-yeni-ulasim-fiyatlari-uygulamasi-basladi,"19 Mayıs 2026 yürürlük: Aydın şehir içi tam bilet 30,00 TL'den 40,00 TL'ye çıktı"
+T10,Balıkesir,TUR,TRY,bus,Tam,2026-05-18,32.0,,,0,C,https://www.politikam.com/balikesir-toplu-tasima-ucretlerine-zam-geldi-mayis-2026,"18 Mayıs 2026 Pazartesi yürürlük: BTT belediye otobüsü tam bilet 25,00 TL'den 32,00 TL'ye çıktı"
+T10,Balıkesir,TUR,TRY,bus,Tam,2026-10-27,40.0,32.0,0.25,1,B,https://balikesir.bel.tr/Dosyalar/MeclisKararlari/AF_btr_MeclisKararlari_file_Dosya_d1676f58-598c-43d4-b119-9a15ada9cf87/2026_yili_ekim_ayi_2.birlesiminde_alinan_meclis_kararlari.pdf.pdf?v=1#page=22,"27 Ekim 2026 Balıkesir BB Meclis kararı: belediye otobüsü tam bilet 32,00 TL'den 40,00 TL'ye yükseldi"
+T11,Bilecik,TUR,TRY,bus,Tam,2026-06-03,40.0,,,0,B,https://www.bilecik.bel.tr/sources/upload/duyurular/duyuru_3525_03.06.2026%20tarih%20ve%205%20say%C4%B1l%C4%B1%20%C3%9Ccret%20ve%20Tarife%20Komisyonu%20Raporu.pdf,"3 Haziran 2026 Bilecik Ücret ve Tarife Komisyonu raporu: akıllı kart tam 25,00 TL'den 40,00 TL'ye yükseldi"
+T12,Bingöl,TUR,TRY,minibus,Tam,2026-02-07,19.0,,,0,C,https://www.bingolonline.com/haber/binglde-ehir-ii-toplu-tamaya-zam-83559.html,"7 Şubat 2026 Bingöl şehir içi tam bilet 19,00 TL"
+T12,Bingöl,TUR,TRY,minibus,Tam,2026-10-14,35.0,19.0,0.842105,0,C,https://www.bingolkenthaber.com/bingolde-toplu-tasimaya-zam-1-yilda-3-kez-zamlandi,"14 Ekim 2026 Bingöl şehir içi tam bilet 35,00 TL"
+T14,Bolu,TUR,TRY,bus,Tam,2026-04-08,44.0,,,0,A,https://www.bolu.bel.tr/meclis-karar-ozetleri-nisan-2026-2-birlesim/,"8 Nisan 2026 Bolu Belediye Meclisi 2. birleşim kararı: BoluKart tam bilet 34,00 TL'den 44,00 TL'ye çıktı"
+T16,Bursa,TUR,TRY,tram,Tam,2023-02-01,6.25,,,0,C,https://www.scribd.com/document/774289553/Burulas-Fiyat-Listesi,"BURULAŞ 1 Şubat 2023 tarifesi: T1-T3 tramvay tam bilet 6,25 TL"
+T16,Bursa,TUR,TRY,tram,Tam,2024-08-01,15.5,6.25,1.48,0,C,https://www.bursahakimiyet.com.tr/bursa/bursalilar-dikkat-zamli-toplu-tasima-tarifesi-paylasildi-iste-fiyatlar-1306284,"BURULAŞ 1 Ağustos 2024 tarifesi: T1-T3 tramvay tam bilet 15,50 TL (2023 sonu ara artış olabilir)"
+T16,Bursa,TUR,TRY,tram,Tam,2025-02-01,20.15,15.5,0.3,1,C,https://www.bursahakimiyet.com.tr/bursa/bursa-da-toplu-tasimaya-zam-iste-yeni-fiyat-tarifeleri-1384837,"BURULAŞ 1 Şubat 2025 düzenlemesi: T1-T3 tramvay tam bilet 15,50 TL'den 20,15 TL'ye çıktı"
+T16,Bursa,TUR,TRY,tram,Tam,2025-07-07,27.5,20.15,0.364764,1,C,https://www.bursahakimiyet.com.tr/bursa/bursa-da-ulasima-zam-geldi-7-temmuz-2025-ten-itibaren-yeni-ucret-tarifesi-1459311,"BURULAŞ 7 Temmuz 2025 zammı: T1-T3 tramvay tam bilet 20,15 TL'den 27,50 TL'ye yükseldi"
+T16,Bursa,TUR,TRY,tram,Tam,2026-02-03,32.5,27.5,0.181818,1,C,https://www.karar.com/sehir-haberleri/bursa-ulasim-zammi-ne-kadar-bursakart-otobus-bileti-kac-tl-oldu-zamli-2027096,"BURULAŞ 3 Şubat 2026 güncellemesi: T1-T3 tramvay tam bilet 27,50 TL'den 32,50 TL'ye çıktı"
+T16,Bursa,TUR,TRY,tram,Tam,2026-10-01,40.75,32.5,0.253846,1,A,https://www.burulas.com.tr/bilgi-merkezi/fiyat-tarifeleri,"BURULAŞ güncel tarife (1 Ekim 2026 %25 zam): T1-T3 tramvay tam bilet 32,50 TL'den 40,75 TL'ye yükseldi"
+T17,Çanakkale,TUR,TRY,bus,Tam,2026-11-04,42.0,,,0,A,https://www.canakkale.bel.tr/tr/sayfa/1113-ucret-tarifesi,"4 Kasım 2026 Çanakkale Belediye Meclisi 148 sayılı kararı: şehir içi kartlı tam 30,00 TL'den 42,00 TL'ye çıktı"
+T18,Çankırı,TUR,TRY,bus,Tam,2026-09-05,25.0,,,0,C,https://www.sozcu18.com/cankirida-sehirici-ulasim-zammi-kapida-55332h.htm,"5 Eylül 2026 Çankırı merkez belediye otobüsü tam bilet 20,00 TL'den 25,00 TL'ye çıktı"
+T20,Denizli,TUR,TRY,bus,Tam,2020-01-25,3.0,,,0,C,https://habercikus.com/denizlide-otobus-ucretleri-zamlandi-29311.html,"25 Ocak 2020 Denizli UKOME kararı: Denizli Kart sivil tek biniş 2,50 TL'den 3,00 TL'ye çıktı"
+T20,Denizli,TUR,TRY,bus,Tam,2024-11-15,17.0,3.0,4.666667,0,C,https://habercikus.com/denizlide-ulasim-ucretlerine-zam-minibus-ve-otobus-fiyatlari-yenilendi-54025.html,"15 Kasım 2024 UKOME yürürlük: belediye otobüsü sivil biniş 17,00 TL (2022-2023 ara zamlar mevcut)"
+T20,Denizli,TUR,TRY,bus,Tam,2025-07-01,22.5,17.0,0.323529,1,C,https://www.egeyonhaber.com/denizli/denizlide-sehir-ici-ulasima-zam-geldi/,"1 Temmuz 2025 UKOME yürürlük: sivil biniş 17,00 TL'den 22,50 TL'ye yükseldi"
+T20,Denizli,TUR,TRY,bus,Tam,2026-02-01,25.25,22.5,0.122222,1,C,https://d20haber.com/gundem/denizli-ulasima-zam/,"1 Şubat 2026 6 aylık TÜFE güncellemesi: sivil biniş 22,50 TL'den 25,25 TL'ye çıktı"
+T20,Denizli,TUR,TRY,bus,Tam,2026-08-01,30.0,25.25,0.188119,1,C,https://www.haberdenizli.com/denizli-toplu-tasima-ucretlerine-zam-geldi,"1 Ağustos 2026 6 aylık TÜFE güncellemesi: sivil biniş 25,25 TL'den 30,00 TL'ye çıktı"
+T20,Denizli,TUR,TRY,bus,Tam,2026-11-01,35.0,30.0,0.166667,1,A,https://denizliulasim.com.tr/haber/denizli-kart-ucret-tarifeleri-guncellemesi-24,"1 Kasım 2026 yürürlük: Denizli Kart sivil biniş 30,00 TL'den 35,00 TL'ye yükseldi"
+T21,Diyarbakır,TUR,TRY,bus,Tam,2022-02-28,3.5,,,0,C,https://www.evrensel.net/haber/456103/diyarbakirda-ulasima-1-25-tl-zam-yapildi-kazandigimiz-yola-gidiyor,"28 Şubat 2022 UKOME kararı: Diyarbakır belediye otobüsü tam bilet 3,50 TL"
+T21,Diyarbakır,TUR,TRY,bus,Tam,2022-06-21,5.0,3.5,0.428571,1,C,https://www.bismilhaber.com.tr/diyarbakirda-sehir-ici-ulasimda-yuzde-50ye-varan-zam-onaylandi,"21 Haziran 2022 UKOME zammı: belediye otobüsü tam bilet 3,50 TL'den 5,00 TL'ye çıktı"
+T21,Diyarbakır,TUR,TRY,bus,Tam,2025-05-07,20.0,5.0,3.0,0,A,https://diyarbakir.bel.tr/haberler/ulasim-140,"7 Mayıs 2025 UKOME kararı: belediye ve özel halk otobüsü tam bilet 20,00 TL (2023 ara artış mevcut)"
+T21,Diyarbakır,TUR,TRY,bus,Tam,2026-03-10,28.0,20.0,0.4,1,C,https://www.ekonomim.com/gundem/diyarbakirda-toplu-ulasima-zam-iste-yeni-ucret-tarifesi-haberi-880976,"10 Mart 2026 %40 zam: Diyarbakır şehir içi tam bilet 20,00 TL'den 28,00 TL'ye çıktı"
+T25,Erzurum,TUR,TRY,bus,Tam,2026-03-01,27.0,,,0,C,https://erzurumarena.com/2026/02/22/erzurum-buyuksehir-belediyesinden-toplu-ulasima-zam-yeni-tarife-1-martta-yururlukte/,"1 Mart 2026 Erzurum BB kararı: Erzurum Kart tam bilet 23,00 TL'den 27,00 TL'ye çıktı"
+T25,Erzurum,TUR,TRY,bus,Tam,2026-09-15,35.0,27.0,0.296296,1,C,https://erzurumlular.com.tr/haber/erzurumda-toplu-tasimaya-zam-geldi,"15 Eylül 2026 yürürlük: Erzurum Kart tam bilet 27,00 TL'den 35,00 TL'ye yükseldi"
+T26,Eskişehir,TUR,TRY,multi,Tam,2023-10-23,15.0,,,0,C,https://www.esyenigun.com/eskisehirde-88,"23 Ekim 2023 UKOME yürürlük: tam ESKART 15,00 TL"
+T26,Eskişehir,TUR,TRY,multi,Tam,2024-09-23,20.0,15.0,0.333333,1,C,https://www.gzt26.com/eskisehirde-tramvay-ve-otobus-bileti-fiyatlarina-zam-geldi,"23 Eylül 2024 yürürlük: tam ESKART 15,00 TL'den 20,00 TL'ye yükseldi"
+T26,Eskişehir,TUR,TRY,multi,Tam,2025-03-24,25.0,20.0,0.25,1,C,https://www.anadolugazetesi.com/eskart-tam-bilet-fiyati-2025-273388.html,"24 Mart 2025 Pazartesi yürürlük: tam ESKART 20,00 TL'den 25,00 TL'ye yükseldi"
+T26,Eskişehir,TUR,TRY,multi,Tam,2025-10-01,30.0,25.0,0.2,1,C,https://www.net26.com.tr/eskisehirde-tramvay-ve-otobus-ucretlerine-zam-geldi-iste-zammin-uygulanacagi-tarih,"1 Ekim 2025 yürürlük: tam ESKART 25,00 TL'den 30,00 TL'ye yükseldi"
+T26,Eskişehir,TUR,TRY,multi,Tam,2026-03-02,40.0,30.0,0.333333,1,B,https://www.eskisehir.bel.tr/dosyalar/meclis_gundem/2026/20260217_karari.pdf#page=22,"17 Şubat 2026 Meclis kararı, 2 Mart 2026 yürürlük: tam ESKART 30,00 TL'den 40,00 TL'ye çıktı"
+T27,Gaziantep,TUR,TRY,multi,Tam,2023-08-04,14.5,,,0,C,https://telgraf.net/haber/15994061/gaziantepte-toplu-ulasima-yine-zam,"4 Ağustos 2023 yürürlük: Gaziantep Kart şehir içi tam bilet 14,50 TL"
+T27,Gaziantep,TUR,TRY,multi,Tam,2024-05-22,21.0,14.5,0.448276,1,C,https://telgraf.net/haber/20258234/gaziantepte-toplu-tasimaya-zam,"22 Mayıs 2024 yürürlük: tam bilet 14,50 TL'den 21,00 TL'ye yükseldi"
+T27,Gaziantep,TUR,TRY,multi,Tam,2025-04-01,26.0,21.0,0.238095,1,C,https://www.dogushaberajansi.com/gundem/gaziantep-te-ulasim-ucretleri-zam-mi-ne-kadar-oldu-25624,"1 Nisan 2025 yürürlük: tam bilet 21,00 TL'den 26,00 TL'ye çıktı"
+T27,Gaziantep,TUR,TRY,multi,Tam,2025-12-15,33.0,26.0,0.269231,1,C,https://www.reformhaber.com/gaziantepte-toplu-ulasima-zam-iste-yeni-ucretler,"15 Aralık 2025 Pazartesi yürürlük: tam bilet 26,00 TL'den 33,00 TL'ye çıktı"
+T27,Gaziantep,TUR,TRY,multi,Tam,2026-05-14,39.5,33.0,0.19697,1,A,https://gaziulas.com.tr/gaziantepkart/ucret-tarifesi,"14 Mayıs 2026 UKOME kararı: tam bilet 33,00 TL'den 39,50 TL'ye yükseldi"
+T27,Gaziantep,TUR,TRY,multi,Tam,2026-10-19,45.0,39.5,0.139241,1,A,https://gaziulas.com.tr/ucret-tarifesi,"19 Ekim 2026 Gaziantep BB Meclisi yürürlük: şehir içi tam bilet 39,50 TL'den 45,00 TL'ye yükseldi"
+T31,Hatay,TUR,TRY,minibus,Tam,2026-09-16,37.5,,,0,C,https://www.asigazetesi.com/hatayda-toplu-tasima-ucretleri-degisti-iste-yeni-tarife,"16 Eylül 2026 UKOME kararı: Antakya şehir içi kısa mesafe tam bilet 37,50 TL"
+T32,Isparta,TUR,TRY,bus,Tam,2026-08-19,40.0,,,0,A,https://ispartahalkotobusleri.com/ucret-tarifesi,"19 Ağustos 2026 Isparta halk otobüsü kartlı tam bilet 30,00 TL'den 40,00 TL'ye çıktı"
+T33,Mersin,TUR,TRY,bus,Tam,2023-08-14,15.0,,,0,C,https://www.sansasyonelhaber.net/buyuksehir-otobusleri-de-zamli-tarifeye-gecti-sivil-15-tl-oldu.html,"14 Ağustos 2023 yürürlük: Mersin belediye otobüsü sivil tam bilet 10,00 TL'den 15,00 TL'ye çıktı"
+T33,Mersin,TUR,TRY,bus,Tam,2024-06-20,21.5,15.0,0.433333,1,C,https://www.inovatifhaber.com/haber-mersin-buyuksehir-belediyesinden-toplu-tasimaya-zam-22180.html,"20 Haziran 2024 yürürlük: belediye otobüsü tam bilet 15,00 TL'den 21,50 TL'ye çıktı"
+T33,Mersin,TUR,TRY,bus,Tam,2025-10-17,30.0,21.5,0.395349,1,C,https://mersingazetesi.com/index.php/2025/10/17/mersinde-otobus-ucretlerine-zam/,"17 Ekim 2025 Mersin BB Meclisi kararı: belediye otobüsü tam bilet 21,50 TL'den 30,00 TL'ye çıktı"
+T33,Mersin,TUR,TRY,bus,Tam,2026-04-30,36.0,30.0,0.2,1,C,https://mersinhaberci.com/haber/66578/belediye-otobusu-zamlandi.html,"30 Nisan 2026 yürürlük: belediye otobüsü tam bilet 30,00 TL'den 36,00 TL'ye çıktı"
+T33,Mersin,TUR,TRY,bus,Tam,2026-10-26,43.0,36.0,0.194444,1,A,https://ulasim.mersin.bel.tr/ulasimucretleri,"26 Ekim 2026 yürürlük: belediye otobüsü sivil tam bilet 36,00 TL'den 43,00 TL'ye çıktı"
+T34,İstanbul,TUR,TRY,multi,Tam,2016-01-31,2.3,,,0,C,https://halkulasim.com/istanbulda-bilete-zam-7927/,"İstanbulkart tam bilet 2,15 TL'den 2,30 TL'ye yükseldi (UKOME kararı, 2015 boyunca 2,15 TL sabitti)"
+T34,İstanbul,TUR,TRY,multi,Tam,2017-07-01,2.6,2.3,0.130435,1,C,https://www.aa.com.tr/tr/turkiye/istanbul-toplu-ulasiminda-yeni-ucret-tarifesi/851621,"İstanbulkart tam bilet 2,30 TL'den 2,60 TL'ye çıktı (AA)"
+T34,İstanbul,TUR,TRY,multi,Tam,2020-02-10,3.5,2.6,0.346154,1,C,https://www.sozcu.com.tr/istanbulda-toplu-ulasim-zamlandi-wp5615754,"6 Şubat 2020 UKOME %35 zam kararıyla 2,60 TL'den 3,50 TL'ye yükseldi (2018-2019 sabit kaldı)"
+T34,İstanbul,TUR,TRY,multi,Tam,2021-08-03,4.03,3.5,0.151429,1,C,https://www.haberturk.com/iett-ucretleri-2021-zamdan-sonra-iett-ucretleri-ne-kadar-oldu-aylik-akbil-ne-kadar-iste-guncel-fiyatlar-3151713,"29 Temmuz 2021 UKOME %15 zam kararı, 3 Ağustos 2021 yürürlük: tam bilet 4,03 TL"
+T34,İstanbul,TUR,TRY,multi,Tam,2022-01-01,5.48,4.03,0.359801,1,C,https://www.blogarti.com/yillara-gore-istanbul-ulasim-ucretleri.html,"24 Aralık 2021 UKOME %36 zam kararı, 1 Ocak 2022 yürürlük: tam bilet 5,48 TL"
+T34,İstanbul,TUR,TRY,multi,Tam,2022-04-09,7.67,5.48,0.399635,1,A,https://iett.istanbul/arsiv/38023/toplu-ulasm-fyat-tarfes-guncellend,"6 Nisan 2022 UKOME %40 zam kararı, 9 Nisan 2022 yürürlük: İETT tam bilet 7,67 TL"
+T34,İstanbul,TUR,TRY,multi,Tam,2023-01-01,9.9,7.67,0.290743,1,A,https://iett.istanbul/arsiv/38023/toplu-ulasm-fyat-tarfes-guncellend,"27 Aralık 2022 UKOME %29,1 zam kararı, 1 Ocak 2023 yürürlük: tam bilet 9,90 TL"
+T34,İstanbul,TUR,TRY,multi,Tam,2023-08-11,15.0,9.9,0.515152,1,C,https://otobussaatleri.net/2023-agustos-istanbul-iett-toplu-tasima-zammi-yeni-otobus-bileti-fiyatlari/,"8 Ağustos 2023 UKOME %51,52 zam kararı, 11 Ağustos 2023 yürürlük: tam bilet 15,00 TL"
+T34,İstanbul,TUR,TRY,multi,Tam,2024-01-15,17.7,15.0,0.18,1,C,https://www.haberturk.com/zamli-iett-ucretleri-2024-istanbul-toplu-tasima-zammi-ile-otobus-metrobus-metro-ucretleri-ve-ogrenci-abonman-ne-kadar-3653428-ekonomi,"Ocak 2024 UKOME zammıyla 15,00 TL'den 17,70 TL'ye yükseldi (15 Ocak 2024 Pazartesi yürürlük)"
+T34,İstanbul,TUR,TRY,multi,Tam,2024-07-29,20.0,17.7,0.129944,1,C,https://www.aa.com.tr/tr/gundem/istanbulda-toplu-ulasima-yapilan-zamlar-yururluge-girdi/3288461,"25 Temmuz 2024 UKOME %13 zam kararı, 29 Temmuz 2024 Pazartesi yürürlük: tam bilet 20,00 TL (AA)"
+T34,İstanbul,TUR,TRY,multi,Tam,2025-01-18,27.0,20.0,0.35,1,A,https://tuhim.ibb.gov.tr/media/24534/elektronik-bilet-%C3%BCcret-tarifesi.pdf#page=1,"İBB TUHİM elektronik bilet ücret tarifesi: İstanbulkart tam ilk biniş 27,00 TL"
+T34,İstanbul,TUR,TRY,multi,Tam,2025-09-15,35.0,27.0,0.296296,1,C,https://istanbulticaretgazetesi.com/istanbulkart-akbil-fiyatlari-eylul-2025-tam-bilet-aylik-abonman-kac-tl-oldu,"İBB Meclisi %30 zam kararı, 15 Eylül 2025 yürürlük: İstanbulkart tam bilet 35,00 TL"
+T34,İstanbul,TUR,TRY,multi,Tam,2026-02-16,42.0,35.0,0.2,1,C,https://www.cnnturk.com/ekonomi/istanbul-toplu-tasima-ucret-tarifesi-guncel-liste-tam-mavi-kart-ogrenci-aylik-akbili-ne-kadar-oldu-iett-metro-metrobus-marmaray-2385879,"İBB Meclisi %20 zam kararı, 16 Şubat 2026 yürürlük: İstanbulkart tam bilet 42,00 TL"
+T34,İstanbul,TUR,TRY,multi,Tam,2026-07-20,46.2,42.0,0.1,1,A,https://tuhim.ibb.gov.tr/media/27491/%C4%B0stanbulkart.pdf,"İBB TUHİM güncel tarife: İstanbulkart standart İETT tam ilk biniş 46,20 TL"
+T35,İzmir,TUR,TRY,multi,Tam,2015-06-01,2.25,,,0,C,https://www.sabah.com.tr/yasam/izmirde-kagit-bilet-donemi-basladi-3097809,"ESHOT tam biniş ücreti 2,25 TL (1 Haziran 2015 tarifesi)"
+T35,İzmir,TUR,TRY,multi,Tam,2016-01-01,2.4,2.25,0.066667,1,C,https://www.yeniasir.com.tr/izmir/2015/12/19/izmirde-ulasima-yuzde-8-zam,"İzmir BB Meclisi kararı, 1 Ocak 2016 yürürlük: tam biniş 2,25 TL'den 2,40 TL'ye çıktı"
+T35,İzmir,TUR,TRY,multi,Tam,2017-01-01,2.6,2.4,0.083333,1,C,https://www.takvim.com.tr/guncel/2016/12/15/izmirde-ulasima-yuzde-833-zam,"İzmir BB Meclisi kararı, 1 Ocak 2017 yürürlük: tam biniş 2,40 TL'den 2,60 TL'ye çıktı"
+T35,İzmir,TUR,TRY,multi,Tam,2018-01-01,2.86,2.6,0.1,1,C,https://www.hurriyet.com.tr/ekonomi/izmirde-ulasima-yuzde-10-yeni-yil-zammi-40679943,"İzmir BB Meclisi %10 zam kararı, 1 Ocak 2018 yürürlük: tam biniş 2,60 TL'den 2,86 TL'ye çıktı"
+T35,İzmir,TUR,TRY,multi,Tam,2019-11-01,3.56,2.86,0.244755,0,C,https://www.sozcu.com.tr/izmirde-toplu-ulasim-tarifeleri-belli-oldu-wp5393774,"1 Kasım 2019 UKOME kararıyla İzmirim Kart tam biniş 3,56 TL oldu (ara 2018-2019 3,00 TL olası)"
+T35,İzmir,TUR,TRY,multi,Tam,2020-09-01,3.46,3.56,-0.02809,1,C,https://www.hurriyet.com.tr/ekonomi/izmirde-toplu-ulasima-yuzde-35-oraninda-zam-yapildi-41971717,"1 Eylül 2020 düzenlemesiyle tam biniş 3,56 TL'den 3,46 TL'ye indirildi (2021 boyunca sabit)"
+T35,İzmir,TUR,TRY,multi,Tam,2022-01-01,4.7,3.46,0.358382,1,C,,"30 Aralık 2021 UKOME kararı, 1 Ocak 2022 yürürlük: tam biniş 3,46 TL'den 4,70 TL'ye çıktı"
+T35,İzmir,TUR,TRY,multi,Tam,2022-03-20,6.5,4.7,0.382979,1,C,https://www.aa.com.tr/tr/gundem/izmirde-toplu-ulasim-tam-binis-ucreti-6-5-liraya-cikarildi/2538312,"20 Mart 2022 UKOME kararı: tam biniş 4,70 TL'den 6,50 TL'ye yükseldi (AA)"
+T35,İzmir,TUR,TRY,multi,Tam,2023-01-02,8.78,6.5,0.350769,1,A,https://www.izmir.bel.tr/tr/Haberler/toplu-ulasim-ucretlerine-yeni-tarife/47724/156,"29 Aralık 2022 UKOME kararı, 2 Ocak 2023 yürürlük: İzmirim Kart tam biniş 8,78 TL"
+T35,İzmir,TUR,TRY,multi,Tam,2023-07-31,13.0,8.78,0.480638,1,A,https://www.izmir.bel.tr/tr/Haberler/toplu-ulasim-ucretlerine-guncelleme/48884/156,"31 Temmuz 2023 UKOME güncellemesiyle tam biniş 8,78 TL'den 13,00 TL'ye yükseldi"
+T35,İzmir,TUR,TRY,multi,Tam,2024-06-24,17.5,13.0,0.346154,1,C,https://www.pencerehaber.com/haber/toplu-ulasim-ucretlerinde-guncelleme-yapildi-903.html,"24 Haziran 2024 UKOME %34,62 zam kararı: tam biniş 13,00 TL'den 17,50 TL'ye çıktı"
+T35,İzmir,TUR,TRY,multi,Tam,2024-11-07,20.0,17.5,0.142857,1,C,,"7 Kasım 2024 yürürlük: İzmirim Kart tam biniş 17,50 TL'den 20,00 TL'ye yükseldi"
+T35,İzmir,TUR,TRY,multi,Tam,2025-04-12,25.0,20.0,0.25,1,A,https://dev.izmirimkart.com.tr/tarife-ve-ucretlendirme,"12 Nisan 2025 yürürlük: İzmirim Kart tam biniş 20,00 TL'den 25,00 TL'ye çıktı"
+T35,İzmir,TUR,TRY,multi,Tam,2025-09-01,30.0,25.0,0.2,1,A,https://tuhim.izmir.bel.tr/YuklenenDosyalar/TasitlarDosya/02092025_025010_01.09.2025%20%C4%B0tibariyle%20Uygulanan%20Fiyat%20Tarifesi.pdf,"İzmir BB Meclisi kararı, 1 Eylül 2025 yürürlük: merkez A tam biniş 30,00 TL"
+T35,İzmir,TUR,TRY,multi,Tam,2026-04-01,35.0,30.0,0.166667,1,A,https://www.izmirimkart.com.tr/tarife-ve-ucretlendirme,"İzmirim Kart merkez A normal saat tam biniş 30,00 TL'den 35,00 TL'ye çıktı"
+T38,Kayseri,TUR,TRY,multi,Tam,2019-08-26,3.0,,,0,A,https://kayseri.bel.tr/haberler/toplu-ulasima-yeni-tarife,"26 Ağustos 2019 Kayseri UKOME kararı: Kart38 tam bilet 3,00 TL (2020'de genel zam yapılmadı)"
+T38,Kayseri,TUR,TRY,multi,Tam,2022-06-01,5.5,3.0,0.833333,0,C,https://www.kayserianadoluhaber.com.tr/onceden-3-tl-olan-ulasim-ucreti-simdi-39-tl-kayseri-deki-toplu-ulasim-ucretleri-dikkat-cekti/193927/,"1 Haziran 2022 düzenlemesi: tam bilet 5,50 TL (2021 ara kademe olasılığı nedeniyle false)"
+T38,Kayseri,TUR,TRY,multi,Tam,2023-07-15,11.5,5.5,1.090909,0,C,https://www.kayserigunlukhaber.com/kayseride-ulasima-buyuk-zam-tam-bilet-20-lira-oldu-7327669,"15 Temmuz 2023 UKOME yürürlük: tam bilet 11,50 TL (Ağustos 2022 6,50 TL ara kademesi tam günlenemedi)"
+T38,Kayseri,TUR,TRY,multi,Tam,2024-05-23,16.5,11.5,0.434783,1,A,https://www.kayseri.bel.tr/haberler/ukomeden-ulasim-aciklamasi2244022440,"23 Mayıs 2024 UKOME yürürlük: tam bilet 11,50 TL'den 16,50 TL'ye yükseldi"
+T38,Kayseri,TUR,TRY,multi,Tam,2024-09-30,20.0,16.5,0.212121,1,C,https://www.kayserigunlukhaber.com/kayseride-ulasima-buyuk-zam-tam-bilet-20-lira-oldu-7327669,"30 Eylül 2024 yürürlük: tam bilet 16,50 TL'den 20,00 TL'ye yükseldi"
+T38,Kayseri,TUR,TRY,multi,Tam,2025-04-05,25.0,20.0,0.25,1,C,https://www.gazetekayseri.com.tr/toplu-ulasim-ucretlerine-zam/13392,"5 Nisan 2025 yürürlük: tam bilet 20,00 TL'den 25,00 TL'ye çıktı"
+T38,Kayseri,TUR,TRY,multi,Tam,2025-10-18,31.25,25.0,0.25,1,A,https://www.kayseri.bel.tr/haberler/buyuksehir-meclisi-4-maddeyi-goruserek-karara-bagladi27635,"18 Ekim 2025 yürürlük: Kayseri tam bilet 25,00 TL'den 31,25 TL'ye çıktı (data/history.csv'de tarih 2025-10-18 kalıp tutar 39 TL ile karışmıştı)"
+T38,Kayseri,TUR,TRY,multi,Tam,2026-04-19,39.0,31.25,0.248,1,C,https://www.kayseriolay.com/yuzde-53-zamlandi-kayserililerin-314-biletine-ne-oldu/200940/,"19 Nisan 2026 yürürlük: tam bilet 31,25 TL'den 39,00 TL'ye yükseldi"
+T38,Kayseri,TUR,TRY,multi,Tam,2026-10-17,48.0,39.0,0.230769,1,B,https://www.kayseriulasim.com/tr/kayseri-ulasim/online-islemler/fiyat-tarifeleri,"17 Ekim 2026 Kayseri Ulaşım tarife: kontaksız tam bilet 39,00 TL'den 48,00 TL'ye çıktı"
+T39,Kırklareli,TUR,TRY,bus,Tam,2025-09-04,32.5,,,0,C,https://www.kirklareligazetesi.com.tr/kirklarelinde-servis-ve-toplu-tasima-ucretlerine-zam,"4 Eylül 2025 Kırklareli Belediye Meclisi kararı: 39 Kart şehir içi indi-bindi tam bilet 32,50 TL"
+T39,Kırklareli,TUR,TRY,bus,Tam,2026-04-15,39.0,32.5,0.2,1,B,https://www.kirklareli.bel.tr/meclis-belge/meclis/karar/bL1EyvpDssVa0nz3L1eoQ43ouOZ8Wj1ncfqiQwpv.pdf#page=4,"15 Nisan 2026 Meclis kararı: 39 Kart indi-bindi tam bilet 32,50 TL'den 39,00 TL'ye yükseldi"
+T41,Kocaeli,TUR,TRY,bus,Tam,2023-08-07,13.0,,,0,C,https://www.kocaeligazetesi.com.tr/haber/15995904/ulasimda-zamli-tarife-ne-zaman-uygulanacak,"7 Ağustos 2023 Pazartesi UKOME %63 zam yürürlük: Kocaelikart tam bilet 8,00 TL'den 13,00 TL'ye çıktı"
+T41,Kocaeli,TUR,TRY,bus,Tam,2024-06-28,20.0,13.0,0.538462,1,B,https://www.kocaeli.bel.tr/files/uploads/documents/1721198509_ukome-2024_170-ucret-tarifesi_toplu-tasima_ustyazipdf.pdf,"28 Haziran 2024 UKOME kararı: İzmit şehir içi tam bilet 13,00 TL'den 20,00 TL'ye yükseldi"
+T41,Kocaeli,TUR,TRY,bus,Tam,2025-02-10,27.0,20.0,0.35,1,C,https://www.sabah.com.tr/kocaeli/2025/02/06/kocaelide-sehirici-ulasim-ucretlerine-yuzde-35-zam-iste-yeni-tarifeler,"10 Şubat 2025 UKOME %35 zam yürürlük: tam bilet 20,00 TL'den 27,00 TL'ye çıktı"
+T41,Kocaeli,TUR,TRY,bus,Tam,2025-11-27,35.0,27.0,0.296296,1,C,https://www.bugunkocaeli.com.tr/kocaelide-ulasim-ucretlerine-zam-yeni-tarifeler-yururluge-girdi,"27 Kasım 2025 Kocaeli BB Meclis kararı: tam bilet 27,00 TL'den 35,00 TL'ye yükseldi"
+T41,Kocaeli,TUR,TRY,bus,Tam,2026-05-25,42.0,35.0,0.2,1,B,https://www.kocaeli.bel.tr/files/uploads/documents/1780989122_2026-248-sayili-meclis-karari-ekipdf.pdf#page=6,"2026-248 sayılı Meclis kararı (14 Mayıs 2026), uygulama 25 Mayıs 2026: İzmit indi-bindi tam 42,00 TL"
+T42,Konya,TUR,TRY,multi,Tam,2023-07-03,8.5,,,0,C,https://www.memleket.com.tr/konyada-toplu-ulasima-zam-geldi-sivil-binis-ucreti-13-lira-oldu-2328459h.htm,"3 Temmuz 2023 yürürlük: Konyakart şehir içi tam bilet 8,50 TL"
+T42,Konya,TUR,TRY,multi,Tam,2024-06-24,13.0,8.5,0.529412,1,C,https://www.memleket.com.tr/konyada-toplu-ulasima-zam-geldi-sivil-binis-ucreti-13-lira-oldu-2328459h.htm,"24 Haziran 2024 UKOME zammı: tam bilet 8,50 TL'den 13,00 TL'ye yükseldi"
+T42,Konya,TUR,TRY,multi,Tam,2025-02-03,17.5,13.0,0.346154,1,C,https://konyaobjektif.com/2025/ekonomi/konyada-toplu-ulasim-ucretlerine-art-arda-zam/,"3 Şubat 2025 yürürlük: tam bilet 13,00 TL'den 17,50 TL'ye çıktı"
+T42,Konya,TUR,TRY,multi,Tam,2025-08-26,22.5,17.5,0.285714,1,C,https://bbnhaber.com.tr/konya-haber/konyada-ulasima-zam-geldi-tam-bilet-artik-225-tl-oldu/400985,"26 Ağustos 2025 yürürlük: tam bilet 17,50 TL'den 22,50 TL'ye yükseldi"
+T42,Konya,TUR,TRY,multi,Tam,2026-04-29,29.0,22.5,0.288889,1,C,https://www.merhabahaber.com/konyada-toplu-ulasima-dev-zam-yeni-tarife-belli-oldu-1953983h.htm,"29 Nisan 2026 yürürlük: tam bilet 22,50 TL'den 29,00 TL'ye yükseldi"
+T42,Konya,TUR,TRY,multi,Tam,2026-11-01,35.0,29.0,0.206897,1,A,https://konyakart.konya.bel.tr/,"1 Kasım 2026 yürürlük: Konyakart şehir içi tam bilet 29,00 TL'den 35,00 TL'ye yükseldi"
+T44,Malatya,TUR,TRY,multi,Tam,2026-01-01,25.0,,,0,C,https://www.kayisihaber.com/motas-yuzde-25-zam-yapti/84246/,"1 Ocak 2026 yürürlük: MOTAŞ Malatya Kart tam bilet 25,00 TL"
+T44,Malatya,TUR,TRY,multi,Tam,2026-08-01,35.0,25.0,0.4,1,A,https://motas.com.tr/malatya-kart/ucret,"1 Ağustos 2026 Malatya BB Meclisi yürürlük: tam bilet 25,00 TL'den 35,00 TL'ye yükseldi"
+T45,Manisa,TUR,TRY,multi,Tam,2024-07-02,20.0,,,0,C,https://www.manisahaberleri.com/manisada-toplu-ulasima-zam-geldi,"2 Temmuz 2024 UKOME yürürlük: Manisa Kart merkez tam bilet 20,00 TL"
+T45,Manisa,TUR,TRY,multi,Tam,2026-02-20,30.0,20.0,0.5,0,C,https://www.manisahaberleri.com/manisada-toplu-tasima-ucretlerine-zam-geldi-1,"20 Şubat 2026 yürürlük: Manisa Kart tam bilet 25,00 TL'den 30,00 TL'ye çıktı (2025 ara 25 TL tarihlenemedi)"
+T46,Kahramanmaraş,TUR,TRY,multi,Tam,2025-09-05,22.0,,,0,C,https://www.haber46.com.tr/kahramanmarasta-ulasim-maliyeti-artti-yuzde-33-zam,"5 Eylül 2025 UKOME kararı: KahramanKart sivil tam bilet 22,00 TL"
+T46,Kahramanmaraş,TUR,TRY,multi,Tam,2026-10-26,38.0,22.0,0.727273,0,B,https://kahramanmaras.bel.tr/haber/2026/10/22/buyuksehirde-ekim-ayi-olagan-meclisi-toplandi,"26 Ekim 2026 yürürlük: tam bilet 29,00 TL'den 38,00 TL'ye çıktı (ara 29 TL tarihlenemedi)"
+T48,Muğla,TUR,TRY,multi,Tam,2026-11-16,50.0,,,0,A,https://muttas.com.tr/storage/media/ucret-tarifeleri/toplu-tasima-ucret-tarifesi-1794486077.pdf#page=1,"12 Kasım 2026 karar, 16 Kasım 2026 yürürlük: Muğla Kart 0-10 km tam bilet 42,00 TL'den 50,00 TL'ye çıktı"
+T52,Ordu,TUR,TRY,minibus,Tam,2026-10-01,42.0,,,0,C,https://www.orduyorum.com/dolmuslarda-zamli-tarife-basladi,"1 Ekim 2026 yürürlük: Altınordu Ordum Kart dolmuş tam 32,50 TL'den 42,00 TL'ye çıktı (Aralık 2025 32,50 TL tam günlenemedi)"
+T54,Sakarya,TUR,TRY,minibus,Tam,2025-12-15,30.0,,,0,C,https://medyabar.com/haber/28313677/sakaryada-kirmizi-dolmus-ve-mavi-minibuslere-zam-geliyor-iste-beklenen-zam-miktari,"15 Aralık 2025 yürürlük: Sakarya minibüs ve dolmuş sivil bilet 20,00 TL'den 30,00 TL'ye çıktı"
+T54,Sakarya,TUR,TRY,minibus,Tam,2026-07-22,35.0,30.0,0.166667,1,C,https://www.akyazihaber.com/sakarya/minibus-ve-taksi-dolmus-ucretlerine-zam,"22 Temmuz 2026 yürürlük: minibüs sivil bilet 30,00 TL'den 35,00 TL'ye çıktı"
+T54,Sakarya,TUR,TRY,minibus,Tam,2026-10-20,40.0,35.0,0.142857,1,C,https://sakaryapostasi.com/haber/28970450/sakaryada-dolmus-ve-minibuslere-zam-iste-yeni-ucretler,"20 Ekim 2026 yürürlük: minibüs sivil bilet 35,00 TL'den 40,00 TL'ye yükseldi"
+T55,Samsun,TUR,TRY,bus,Tam,2025-07-26,23.5,,,0,C,https://www.haberexpres.com.tr/samsun-da-toplu-ulasim-ucretlerine-yeni-zam,"26 Temmuz 2025 SAMULAŞ yürürlük: kent içi otobüs tam bilet 19,50 TL'den 23,50 TL'ye çıktı"
+T55,Samsun,TUR,TRY,bus,Tam,2026-03-03,30.0,23.5,0.276596,1,C,https://www.gazetearena.com/samsunda-samkart-ucretleri-ve-avantajlari,"3 Mart 2026 yürürlük: SAMULAŞ kent içi otobüs tam bilet 23,50 TL'den 30,00 TL'ye yükseldi"
+T55,Samsun,TUR,TRY,bus,Tam,2026-08-20,34.5,30.0,0.15,1,A,https://samulas.com.tr/ucret-tarifeleri,"20 Ağustos 2026 yürürlük: SAMULAŞ kent içi otobüs (ring hariç) tam 30,00 TL'den 34,50 TL'ye çıktı"
+T58,Sivas,TUR,TRY,bus,Tam,2026-10-01,40.0,,,0,A,https://www.sivas.bel.tr/HaberDetay/7257/belediye-meclisinin-ekim-ayi-toplantisi-01102026-tarihli-birlesiminde-aldigi-kararlar.aspx,"1 Ekim 2026 Sivas Belediye Meclisi kararı: şehir içi tam bilet 30,00 TL'den 40,00 TL'ye çıktı"
+T59,Tekirdağ,TUR,TRY,bus,Tam,2023-01-01,8.5,,,0,C,https://suleymanpasahaber.com/haber/tekirdagda-ulasima-zam-geldi-h9751,"1 Ocak 2023 UKOME yürürlük: TEKULAŞ şehir içi tam bilet 8,50 TL"
+T59,Tekirdağ,TUR,TRY,bus,Tam,2025-11-01,33.0,8.5,2.882353,0,C,https://tekirdagyenihaber.com/2025/10/09/tekirdagda-ulasima-zam-yeni-tarifeler-1-kasimdan-itibaren-gecerli-olacak/,"1 Kasım 2025 yürürlük: Tekirdağ şehir içi tam bilet 33,00 TL (2024-2025 ara zamlar tarihlenemedi)"
+T59,Tekirdağ,TUR,TRY,bus,Tam,2026-08-01,39.0,33.0,0.181818,1,B,https://www.tekirdag.bel.tr/content/WebSource/file/toplu_tasima_rayic_bedel_listeleri/il_ici_ucret_tarife.pdf?v=1796273603#page=7,"8 Temmuz 2026 UKOME kararı, 1 Ağustos 2026 yürürlük: Çorlu-Süleymanpaşa indi-bindi tam 33,00 TL'den 39,00 TL'ye çıktı"
+T61,Trabzon,TUR,TRY,bus,Tam,2026-10-19,35.0,,,0,A,https://www.trabzon.bel.tr/Web/Icerik/trabzon-da-toplu-tasima-ucret-tarifesi-degisti,19 Ekim 2026 zammı: Ortahisar içi belediye otobüsü tam 27 TL → 35 TL
+T63,Şanlıurfa,TUR,TRY,bus,Tam,2026-03-25,25.0,,,0,C,https://www.urfahaberler.com/sanliurfada-ulasima-zam-geldi-iste-yeni,"25 Mart 2026 UKOME yürürlük: Urfa Kart tam bilet 25,00 TL"
+T63,Şanlıurfa,TUR,TRY,bus,Tam,2026-08-10,30.0,25.0,0.2,1,A,https://www.urfakart.com/biletfiyat.html,"10 Ağustos 2026 UKOME yürürlük: Urfa Kart tam bilet 25,00 TL'den 30,00 TL'ye çıktı"
+T65,Van,TUR,TRY,bus,Tam,2026-10-20,35.0,,,0,C,https://www.bolgegazetesivan.com/vanda-taksi-ve-toplu-tasima-ucretlerine-zam-iste-yeni-tarifeler,"13 Ekim 2026 karar, 19 Ekim 2026 yürürlük: Belvan Kart tam bilet 29,00 TL'den 35,00 TL'ye çıktı (Nisan 2026 29 TL tam günlenemedi)"
+T67,Zonguldak,TUR,TRY,bus,Tam,2026-07-07,35.0,,,0,B,https://www.zonguldak.bel.tr/uploads/dokumanlar/documents/GEL-R-TAR-FES----1795759478396-xd55p7.pdf#page=34,"7 Temmuz 2026 Zonguldak Belediye Meclisi kararı: halk otobüsü sivil tam bilet 35,00 TL (Kırat hariç)"
+T73,Şırnak,TUR,TRY,bus,Tam,2026-02-02,25.0,,,0,A,https://www.sirnak.bel.tr/2026-yili-ocak-ayi-meclis-kararlari/,"2 Şubat 2026 Şırnak Belediye Meclisi kararı: Şehri Nuh Kart sivil tam 17,50 TL'den 25,00 TL'ye yükseldi"
+G01,Londra,GBR,GBP,multi,Tam,2014-01-02,1.45,,,0,B,https://content.tfl.gov.uk/adult-fares.pdf#page=1,TfL bus & tram PAYG adult single fare £1.45 (pre-2015 baseline)
+G01,Londra,GBR,GBP,multi,Tam,2015-01-02,1.5,1.45,0.034483,1,B,https://content.tfl.gov.uk/adult-fares.pdf#page=1,TfL bus & tram PAYG adult single fare £1.50 (frozen 2016-2020)
+G01,Londra,GBR,GBP,multi,Tam,2021-03-01,1.55,1.5,0.033333,1,B,https://content.tfl.gov.uk/adult-fares.pdf#page=1,TfL bus & tram PAYG adult single fare £1.55
+G01,Londra,GBR,GBP,multi,Tam,2022-03-01,1.65,1.55,0.064516,1,B,https://content.tfl.gov.uk/adult-fares.pdf#page=1,TfL bus & tram PAYG adult single fare £1.65
+G01,Londra,GBR,GBP,multi,Tam,2023-03-05,1.75,1.65,0.060606,1,B,https://www.london.gov.uk/md3517-july-2026-fare-changes,TfL bus & tram PAYG adult single fare £1.75 (frozen 2024-Oct 2026)
+G01,Londra,GBR,GBP,multi,Tam,2026-11-01,1.85,1.75,0.057143,1,B,https://www.london.gov.uk/md3517-july-2026-fare-changes,TfL bus & tram PAYG adult single fare £1.85
+G02,Manchester,GBR,GBP,tram,Tam,2019-01-13,1.4,,,0,B,https://tfgm.com/tickets-and-passes/tram-peak-single-ticket-adult,Metrolink 1-zone adult single fare £1.40 (unchanged 2019-2026)
+G03,Paris,FRA,EUR,rail,Tam,2015-01-01,1.8,,,0,B,https://omnil.fr/tarification,Legacy IDFM Ticket t+ single fare €1.80 (pre-reform rail/metro single)
+G03,Paris,FRA,EUR,rail,Tam,2023-01-01,2.1,1.8,0.166667,0,B,https://omnil.fr/tarification,Legacy IDFM Ticket t+ single fare €2.10 (2016/2018 intermediate €1.90 date unconfirmed)
+G03,Paris,FRA,EUR,rail,Tam,2024-01-01,2.15,2.1,0.02381,1,B,https://omnil.fr/tarification,Legacy IDFM Ticket t+ single fare €2.15 (final year before reform)
+G03,Paris,FRA,EUR,rail,Tam,2025-01-01,2.5,2.15,0.162791,1,B,https://www.iledefrance-mobilites.fr/en/titres-et-tarifs/detail/ticket-metro-train-rer,IDFM Metro-Train-RER flat single ticket €2.50 (replaced Ticket t+)
+G03,Paris,FRA,EUR,rail,Tam,2026-01-01,2.55,2.5,0.02,1,B,https://www.iledefrance-mobilites.fr/en/tarifs-titre-de-transport-en-commun-2026,IDFM Metro-Train-RER flat single ticket €2.55
+G04,Berlin,DEU,EUR,multi,Tam,2015-01-01,2.7,,,0,B,https://www.vbb.de/tickets/tarifinformationen-services/tarifbroschueren/,BVG/VBB Einzelfahrausweis Berlin AB €2.70
+G04,Berlin,DEU,EUR,multi,Tam,2017-01-01,2.8,2.7,0.037037,1,B,https://www.vbb.de/tickets/tarifinformationen-services/tarifbroschueren/,BVG/VBB Einzelfahrausweis Berlin AB €2.80
+G04,Berlin,DEU,EUR,multi,Tam,2020-01-01,2.9,2.8,0.035714,1,B,https://www.vbb.de/tickets/tarifinformationen-services/tarifbroschueren/,BVG/VBB Einzelfahrausweis Berlin AB €2.90
+G04,Berlin,DEU,EUR,multi,Tam,2021-01-01,3.0,2.9,0.034483,1,B,https://www.vbb.de/tickets/tarifinformationen-services/tarifbroschueren/,BVG/VBB Einzelfahrausweis Berlin AB €3.00
+G04,Berlin,DEU,EUR,multi,Tam,2023-04-01,3.2,3.0,0.066667,1,B,https://www.vbb.de/tickets/tarifinformationen-services/tarifbroschueren/,BVG/VBB Einzelfahrausweis Berlin AB €3.20
+G04,Berlin,DEU,EUR,multi,Tam,2024-01-01,3.5,3.2,0.09375,1,B,https://www.vbb.de/tickets/tarifinformationen-services/tarifbroschueren/,BVG/VBB Einzelfahrausweis Berlin AB €3.50
+G04,Berlin,DEU,EUR,multi,Tam,2025-01-01,3.8,3.5,0.085714,1,B,https://www.vbb.de/tickets/tarifinformationen-services/tarifbroschueren/,BVG/VBB Einzelfahrausweis Berlin AB €3.80
+G04,Berlin,DEU,EUR,multi,Tam,2026-01-01,4.0,3.8,0.052632,1,B,https://viz.berlin.de/aktuelle-meldungen/neue-fahrpreise-im-vbb_ab_januar_2026/,BVG/VBB Einzelfahrausweis Berlin AB €4.00
+G05,Hamburg,DEU,EUR,multi,Tam,2021-01-01,3.4,,,0,B,https://www.hvv.de/en/tickets/single-day-tickets,HVV Einzelkarte Hamburg AB regular €3.40
+G05,Hamburg,DEU,EUR,multi,Tam,2023-01-01,3.6,3.4,0.058824,0,B,https://www.hvv.de/en/tickets/single-day-tickets,HVV Einzelkarte Hamburg AB regular €3.60 (2022 transition unverified)
+G05,Hamburg,DEU,EUR,multi,Tam,2024-01-01,3.8,3.6,0.055556,1,B,https://www.hvv.de/en/tickets/single-day-tickets,HVV Einzelkarte Hamburg AB regular €3.80
+G05,Hamburg,DEU,EUR,multi,Tam,2025-01-01,3.9,3.8,0.026316,1,B,https://www.hvv.de/en/tickets/single-day-tickets,HVV Einzelkarte Hamburg AB regular €3.90
+G05,Hamburg,DEU,EUR,multi,Tam,2026-01-01,4.1,3.9,0.051282,1,B,https://www.hvv.de/resource/blob/83262/eca4d28535d754e4ee9dbbc185ab5ba8/hvv_tarif_bekanntmachung.pdf#page=35,HVV Einzelkarte Hamburg AB regular €4.10
+G06,Münih,DEU,EUR,multi,Tam,2023-12-10,3.9,,,0,B,https://www.mvv-muenchen.de/tickets-abos-preise/rund-um-tickets/ticket-und-preisuebersicht/,MVV Einzelfahrkarte Zone M €3.90
+G06,Münih,DEU,EUR,multi,Tam,2025-01-01,4.1,3.9,0.051282,1,B,https://www.mvv-muenchen.de/tickets-abos-preise/rund-um-tickets/ticket-und-preisuebersicht/,MVV Einzelfahrkarte Zone M €4.10
+G06,Münih,DEU,EUR,multi,Tam,2026-01-01,4.2,4.1,0.02439,1,B,https://www.mvv-muenchen.de/fileadmin/mediapool/downloads/tickets/2026_MVVeasy_Tickets_web.pdf#page=2,MVV Einzelfahrkarte Zone M €4.20
+G07,Madrid,ESP,EUR,bus,Tam,2011-08-08,1.5,,,0,B,https://www.emtmadrid.es/Elementos-Cabecera/Enlaces-Pie-vertical/VIAJAR-EN-BUS/Titulos-y-tarifas.aspx?lang=es-ES,EMT Madrid billete sencillo €1.50 (unchanged 2011-2026; maintained in 2026 BOCM tariff)
+G08,Barselona,ESP,EUR,multi,Tam,2014-01-01,2.15,,,0,B,https://www.tmb.cat/es/tarifas-metro-bus-barcelona/precios-titulos-transporte,TMB/ATM bitllet senzill 1 zona €2.15 (frozen 2014-2017)
+G08,Barselona,ESP,EUR,multi,Tam,2018-01-01,2.2,2.15,0.023256,1,B,https://www.tmb.cat/es/tarifas-metro-bus-barcelona/precios-titulos-transporte,TMB/ATM bitllet senzill 1 zona €2.20
+G08,Barselona,ESP,EUR,multi,Tam,2020-01-01,2.4,2.2,0.090909,1,B,https://www.tmb.cat/es/tarifas-metro-bus-barcelona/precios-titulos-transporte,TMB/ATM bitllet senzill 1 zona €2.40 (frozen 2020-2023)
+G08,Barselona,ESP,EUR,multi,Tam,2024-01-15,2.55,2.4,0.0625,1,A,https://www.tmb.cat/es/tarifas-metro-bus-barcelona/precios-titulos-transporte,TMB/ATM bitllet senzill 1 zona €2.55
+G08,Barselona,ESP,EUR,multi,Tam,2025-01-15,2.65,2.55,0.039216,1,A,https://www.tmb.cat/es/tarifas-metro-bus-barcelona/precios-titulos-transporte,TMB/ATM bitllet senzill 1 zona €2.65
+G08,Barselona,ESP,EUR,multi,Tam,2026-01-15,2.9,2.65,0.09434,1,A,https://www.tmb.cat/es/tarifas-metro-bus-barcelona/precios-titulos-transporte,TMB/ATM bitllet senzill 1 zona €2.90
+G09,Roma,ITA,EUR,multi,Tam,2012-05-25,1.5,,,0,B,https://www.atac.roma.it/en/frequently-asked-questions/i-occasionally-move-by-public-transport-which-ticket-do-i-choose,ATAC Roma BIT 100-min single ticket €1.50 (unchanged 2012-2026)
+G10,Milano,ITA,EUR,multi,Tam,2011-09-01,1.5,,,0,B,https://www.regione.lombardia.it/infrastrutture-trasporti-e-mobilita/trasporto-pubblico/biglietti-e-agevolazioni/adeguamento-tariffe,ATM Milano legacy urban single ticket €1.50 (pre-STIBM)
+G10,Milano,ITA,EUR,multi,Tam,2019-07-15,2.0,1.5,0.333333,1,B,https://www.regione.lombardia.it/infrastrutture-trasporti-e-mobilita/trasporto-pubblico/biglietti-e-agevolazioni/adeguamento-tariffe,STIBM Mi1-Mi3 integrated ordinary ticket €2.00
+G10,Milano,ITA,EUR,multi,Tam,2023-01-09,2.2,2.0,0.1,1,A,https://www.trenord.it/biglietti/titoli-di-viaggio/biglietti-integrati-stibm/tariffe/,STIBM Mi1-Mi3 integrated ordinary ticket €2.20 (unchanged 2023-2026)
+G11,Amsterdam,NLD,EUR,multi,Tam,2015-01-01,2.9,,,0,B,https://gvb.nl/en/prices,GVB 1-hour ticket €2.90 (2015-2017)
+G11,Amsterdam,NLD,EUR,multi,Tam,2018-01-01,3.2,2.9,0.103448,0,B,https://gvb.nl/en/prices,GVB 1-hour ticket €3.20 (2018-2022; secondary sources diverge on 2018 vs 2019 step)
+G11,Amsterdam,NLD,EUR,multi,Tam,2023-01-01,3.4,3.2,0.0625,1,B,https://over.gvb.nl/nieuws/nieuwe-ov-tarieven-2023/,GVB 1-hour ticket €3.40 (unchanged 2023-2026)
+G12,Brüksel,BEL,EUR,multi,Tam,2020-07-01,2.1,,,0,B,https://www.stib-mivb.be/buy/your-bank-card-is-your-ticket?l=en,STIB contactless bank card launch fare €2.10 (launched 2020-07-01)
+G12,Brüksel,BEL,EUR,multi,Tam,2024-09-01,2.4,2.1,0.142857,1,B,https://www.stib-mivb.be/files/live/sites/STIBMIVB/files/Buy/Fares/Publication%20MB%20Tarifs%20au%2001022026.pdf#page=3,STIB contactless bank card single trip €2.40 (maintained in Feb 2026 tariff sheet)
+G13,Viyana,AUT,EUR,multi,Tam,2014-01-01,2.2,,,0,B,https://tramwm.wienerlinien.at/web/guest/einzelfahrten,Wiener Linien advance/printed single ticket €2.20 (2014-2017)
+G13,Viyana,AUT,EUR,multi,Tam,2018-01-01,2.4,2.2,0.090909,1,B,https://tramwm.wienerlinien.at/web/guest/einzelfahrten,Wiener Linien single ticket €2.40 (frozen 2018-2025)
+G13,Viyana,AUT,EUR,multi,Tam,2026-01-01,3.2,2.4,0.333333,1,B,https://www.wienerlinien.at/einzelfahrten,Wiener Linien printed single ticket €3.20
+G14,Zürih,CHE,CHF,multi,Tam,2016-12-11,4.4,,,0,B,https://www.zvv.ch/en/travelcards-and-tickets/tickets/single-tickets.html,ZVV single ticket 1-2 zones 2nd class CHF 4.40 (frozen Dec 2016-Dec 2023)
+G14,Zürih,CHE,CHF,multi,Tam,2023-12-10,4.6,4.4,0.045455,1,B,https://www.zvv.ch/en/travelcards-and-tickets/tickets/single-tickets.html,ZVV single ticket 1-2 zones 2nd class CHF 4.60
+G14,Zürih,CHE,CHF,multi,Tam,2024-12-15,4.7,4.6,0.021739,1,B,https://www.zvv.ch/en/travelcards-and-tickets/tickets/single-tickets.html,ZVV single ticket 1-2 zones 2nd class CHF 4.70 (active through 2026-12-12)
+G14,Zürih,CHE,CHF,multi,Tam,2026-12-13,4.8,4.7,0.021277,1,B,https://www.zvv.ch/content/dam/zvv/publikationen/bestellartikel/pdf/zvv-tickets-und-preise-d-broschuere.pdf,Yürürlükteki tarife
+G16,Stockholm,SWE,SEK,multi,Tam,2017-01-09,30.0,,,0,B,https://sl.se/en/fares-and-tickets/visitor-tickets/single-journey-tickets,SL 75-min flat county-wide enkelbiljett 30 SEK
+G16,Stockholm,SWE,SEK,multi,Tam,2020-01-03,37.0,30.0,0.233333,0,B,https://sl.se/en/fares-and-tickets/visitor-tickets/single-journey-tickets,"SL 75-min enkelbiljett 37 SEK (2018=31, 2019=32 exact Jan days unverified)"
+G16,Stockholm,SWE,SEK,multi,Tam,2024-01-03,42.0,37.0,0.135135,0,B,https://sl.se/en/fares-and-tickets/visitor-tickets/single-journey-tickets,SL 75-min enkelbiljett 42 SEK (2021-2022 exact Jan days unverified)
+G16,Stockholm,SWE,SEK,multi,Tam,2025-01-08,43.0,42.0,0.02381,1,B,https://www.mynewsdesk.com/se/storstockholms-lokaltrafik-sl/pressreleases/nya-priser-pa-vissa-sl-biljetter-aar-2025-3359682,SL 75-min enkelbiljett 43 SEK (unchanged 2025-2026)
+G17,Oslo,NOR,NOK,multi,Tam,2015-02-01,31.0,,,0,B,https://ruter.no/en/about-our-tickets/ticket-prices,Ruter 1-zone adult single ticket 31 NOK
+G17,Oslo,NOR,NOK,multi,Tam,2019-01-27,36.0,31.0,0.16129,0,B,https://ruter.no/en/about-our-tickets/ticket-prices,Ruter 1-zone adult single ticket 36 NOK (2016-2018 exact Jan days unverified)
+G17,Oslo,NOR,NOK,multi,Tam,2020-01-19,38.0,36.0,0.055556,1,B,https://ruter.no/en/about-our-tickets/ticket-prices,Ruter 1-zone adult single ticket 38 NOK
+G17,Oslo,NOR,NOK,multi,Tam,2022-01-30,39.0,38.0,0.026316,0,B,https://ruter.no/en/about-our-tickets/ticket-prices,Ruter 1-zone adult single ticket 39 NOK (2021 exact Jan day unverified)
+G17,Oslo,NOR,NOK,multi,Tam,2023-01-29,40.0,39.0,0.025641,1,B,https://ruter.no/en/about-our-tickets/ticket-prices,Ruter 1-zone adult single ticket 40 NOK
+G17,Oslo,NOR,NOK,multi,Tam,2024-01-28,42.0,40.0,0.05,1,B,https://ruter.no/en/about-our-tickets/ticket-prices,Ruter 1-zone adult single ticket 42 NOK
+G17,Oslo,NOR,NOK,multi,Tam,2025-01-26,44.0,42.0,0.047619,1,B,https://ruter.no/en/about-our-tickets/ticket-prices,Ruter 1-zone adult single ticket 44 NOK
+G17,Oslo,NOR,NOK,multi,Tam,2026-01-25,46.0,44.0,0.045455,1,A,https://ruter.no/en/about-our-tickets/ticket-prices,Ruter 1-zone adult single ticket 46 NOK
+G18,Helsinki,FIN,EUR,multi,Tam,2019-04-27,2.8,,,0,B,https://www.hsl.fi/en/tickets-and-fares/single-tickets/single-ticket-prices-in-the-hsl-area,HSL AB adult single ticket €2.80 (ABCD zone launch; unchanged 2019-2022)
+G18,Helsinki,FIN,EUR,multi,Tam,2023-01-01,3.1,2.8,0.107143,1,B,https://www.hsl.fi/en/tickets-and-fares/single-tickets/single-ticket-prices-in-the-hsl-area,HSL AB adult single ticket €3.10
+G18,Helsinki,FIN,EUR,multi,Tam,2024-01-01,2.95,3.1,-0.048387,1,B,https://www.hsl.fi/en/tickets-and-fares/single-tickets/single-ticket-prices-in-the-hsl-area,HSL AB adult single ticket €2.95 (2024 fare cut)
+G18,Helsinki,FIN,EUR,multi,Tam,2025-01-01,3.2,2.95,0.084746,1,B,https://www.hsl.fi/en/tickets-and-fares/single-tickets/single-ticket-prices-in-the-hsl-area,HSL AB adult single ticket €3.20
+G18,Helsinki,FIN,EUR,multi,Tam,2026-01-01,3.3,3.2,0.03125,1,B,https://www.hsl.fi/en/tickets-and-fares/single-tickets/single-ticket-prices-in-the-hsl-area,HSL AB adult single ticket (app) €3.30
+G19,Varşova,POL,PLN,multi,Tam,2013-01-01,3.4,,,0,B,https://warszawa19115.pl/en/-/bilety-kr%C3%B3tkookresowe-w-komunikacji-miejskiej,ZTM Warsaw 20-min zone 1+2 ticket 3.40 PLN (unchanged 2013-2026)
+G20,Prag,CZE,CZK,multi,Tam,2011-07-01,24.0,,,0,B,https://pid.cz/prehled-vydanych-tarifu-spp-pid/,PID 30-min single ticket 24 CZK (unchanged 2011-Jul 2021)
+G20,Prag,CZE,CZK,multi,Tam,2021-08-01,30.0,24.0,0.25,1,B,https://pid.cz/prehled-vydanych-tarifu-spp-pid/,PID 30-min single ticket 30 CZK
+G20,Prag,CZE,CZK,multi,Tam,2026-01-01,36.0,30.0,0.2,1,B,https://pid.cz/en/new-pid-tariff-from-1-january-2026-dont-pay-more-than-you-have-to/,PID Lítačka app 30-min single ticket 36 CZK (paper 39 CZK)
+G21,Lizbon,PRT,EUR,multi,Tam,2012-01-01,1.4,,,0,B,https://www.metrolisboa.pt/en/wp-content/uploads/sites/3/2025/12/Tarifas_site_2026_UK-1.pdf#page=1,Carris/Metro 1-journey ticket €1.40 (2012-2017)
+G21,Lizbon,PRT,EUR,multi,Tam,2018-01-01,1.45,1.4,0.035714,1,B,https://www.metrolisboa.pt/en/wp-content/uploads/sites/3/2025/12/Tarifas_site_2026_UK-1.pdf#page=1,Carris/Metro 1-journey ticket €1.45
+G21,Lizbon,PRT,EUR,multi,Tam,2020-01-01,1.5,1.45,0.034483,1,B,https://www.metrolisboa.pt/en/wp-content/uploads/sites/3/2025/12/Tarifas_site_2026_UK-1.pdf#page=1,Carris/Metro 1-journey ticket €1.50 (frozen 2020-2022)
+G21,Lizbon,PRT,EUR,multi,Tam,2023-01-01,1.65,1.5,0.1,1,B,https://www.metrolisboa.pt/en/wp-content/uploads/sites/3/2025/12/Tarifas_site_2026_UK-1.pdf#page=1,Carris/Metro 1-journey ticket €1.65
+G21,Lizbon,PRT,EUR,multi,Tam,2024-01-01,1.8,1.65,0.090909,1,B,https://www.metrolisboa.pt/en/wp-content/uploads/sites/3/2025/12/Tarifas_site_2026_UK-1.pdf#page=1,Carris/Metro 1-journey ticket €1.80
+G21,Lizbon,PRT,EUR,multi,Tam,2025-01-01,1.85,1.8,0.027778,1,B,https://www.metrolisboa.pt/en/wp-content/uploads/sites/3/2025/12/Tarifas_site_2026_UK-1.pdf#page=1,Carris/Metro 1-journey ticket €1.85
+G21,Lizbon,PRT,EUR,multi,Tam,2026-01-01,1.9,1.85,0.027027,1,B,https://www.metrolisboa.pt/en/wp-content/uploads/sites/3/2025/12/Tarifas_site_2026_UK-1.pdf#page=1,Carris/Metro 1-journey ticket €1.90
+G22,Atina,GRC,EUR,multi,Tam,2020-06-01,1.2,,,0,B,https://www.oasa.gr/en/tickets/prices/,OASA 90-min single ticket reduced from €1.40 to €1.20 (unchanged 2020-2026)
+G23,Budapeşte,HUN,HUF,multi,Tam,2013-01-01,350.0,,,0,B,https://bkk.hu/en/tickets-and-passes/prices/,BKK single ticket (vonaljegy) 350 HUF (frozen 2013-Aug 2023)
+G23,Budapeşte,HUN,HUF,multi,Tam,2023-09-01,450.0,350.0,0.285714,1,B,https://bkk.hu/en/tickets-and-passes/prices/,BKK single ticket (vonaljegy) 450 HUF
+G23,Budapeşte,HUN,HUF,multi,Tam,2025-06-01,500.0,450.0,0.111111,1,B,https://bkk.hu/en/tickets-and-passes/prices/,BKK single ticket (vonaljegy) 500 HUF (unchanged 2025-2026)
+G24,Dublin,IRL,EUR,multi,Tam,2021-11-28,2.3,,,0,B,https://www.transportforireland.ie/fares/bus-fares/,TFI 90-minute Leap Card adult fare launch €2.30
+G24,Dublin,IRL,EUR,multi,Tam,2022-05-09,2.0,2.3,-0.130435,1,B,https://www.transportforireland.ie/news/public-transport-fares-in-dublin-to-fall-by-20-from-monday/,TFI 90-minute Leap Card adult fare €2.00 (20% reduction; unchanged 2022-2026)
+G25,New York,USA,USD,multi,Tam,2013-03-03,2.5,,,0,A,https://www.mta.info/document/190086#page=1,MTA subway & local bus base fare $2.50
+G25,New York,USA,USD,multi,Tam,2015-03-22,2.75,2.5,0.1,1,A,https://www.mta.info/document/190086#page=1,MTA subway & local bus base fare $2.75
+G25,New York,USA,USD,multi,Tam,2023-08-20,2.9,2.75,0.054545,1,A,https://www.mta.info/document/190086#page=1,MTA subway & local bus base fare $2.90
+G25,New York,USA,USD,multi,Tam,2026-01-04,3.0,2.9,0.034483,1,A,https://omny.info/fares,MTA OMNY subway & local bus base fare $3.00
+G26,Boston,USA,USD,bus,Tam,2014-07-01,1.6,,,0,A,https://www.mbta.com/fares/bus-fares,MBTA local bus CharlieCard fare $1.60
+G26,Boston,USA,USD,bus,Tam,2016-07-01,1.7,1.6,0.0625,1,A,https://www.mbta.com/fares/bus-fares,MBTA local bus CharlieCard fare $1.70 (unchanged 2016-2026)
+G27,Washington DC,USA,USD,bus,Tam,2014-07-01,1.75,,,0,B,https://www.wmata.com/content/dam/wmata-com/migrated-assets/about/records/upload/tariff-48.pdf#page=8,WMATA Metrobus regular SmarTrip fare $1.75
+G27,Washington DC,USA,USD,bus,Tam,2017-06-25,2.0,1.75,0.142857,1,B,https://www.wmata.com/content/dam/wmata-com/migrated-assets/about/records/upload/tariff-48.pdf#page=8,WMATA Metrobus regular base fare $2.00
+G27,Washington DC,USA,USD,bus,Tam,2024-06-30,2.25,2.0,0.125,1,B,https://www.wmata.com/content/dam/wmata-com/migrated-assets/about/records/upload/tariff-48.pdf#page=8,WMATA Metrobus regular base fare $2.25 (unchanged 2024-2026)
+G28,Chicago,USA,USD,bus,Tam,2009-01-01,2.25,,,0,B,https://www.transitchicago.com/fares/default.aspx,CTA bus cash fare $2.25 (2009-Jan 2018; Ventra was $2.00)
+G28,Chicago,USA,USD,bus,Tam,2018-01-07,2.5,2.25,0.111111,1,B,https://www.transitchicago.com/fares/,CTA bus cash fare $2.50 (unchanged 2018-2026; Ventra $2.25)
+G29,San Francisco,USA,USD,multi,Tam,2014-07-01,2.25,,,0,B,https://www.sfmta.com/getting-around/muni/fares,SFMTA Muni adult Clipper single fare $2.25
+G29,San Francisco,USA,USD,multi,Tam,2018-07-01,2.5,2.25,0.111111,0,B,https://www.sfmta.com/getting-around/muni/fares,SFMTA Muni adult Clipper single fare $2.50 (frozen 2020-2024; 2018 vs 2019 date divergence in press)
+G29,San Francisco,USA,USD,multi,Tam,2025-01-01,2.75,2.5,0.1,1,B,https://www.sfmta.com/getting-around/muni/fares,SFMTA Muni adult Clipper single fare $2.75
+G29,San Francisco,USA,USD,multi,Tam,2025-07-01,2.85,2.75,0.036364,1,B,https://www.sfmta.com/muni-fare-changes-effective-july-1-2025,SFMTA Muni adult Clipper single fare $2.85 (unchanged through 2026)
+G30,Los Angeles,USA,USD,multi,Tam,2014-09-15,1.75,,,0,A,https://www.metro.net/fares/,LA Metro TAP adult base fare $1.75 (unchanged 2014-2026)
+G31,Seattle,USA,USD,bus,Tam,2018-07-01,2.75,,,0,A,https://kingcounty.gov/en/dept/metro/fares-and-payment,King County Metro county-wide flat adult bus fare $2.75
+G31,Seattle,USA,USD,bus,Tam,2025-09-01,3.0,2.75,0.090909,1,A,https://kingcounty.gov/en/dept/metro/fares-and-payment,King County Metro adult bus fare $3.00
+G32,Toronto,CAN,CAD,multi,Tam,2015-03-01,2.8,,,0,B,https://www.ttc.ca/Fares-and-passes/,TTC adult PRESTO/token fare $2.80
+G32,Toronto,CAN,CAD,multi,Tam,2016-01-03,2.9,2.8,0.035714,1,B,https://www.ttc.ca/Fares-and-passes/,TTC adult PRESTO fare $2.90
+G32,Toronto,CAN,CAD,multi,Tam,2017-01-01,3.0,2.9,0.034483,1,B,https://www.ttc.ca/Fares-and-passes/,TTC adult PRESTO fare $3.00 (frozen 2018)
+G32,Toronto,CAN,CAD,multi,Tam,2019-04-01,3.1,3.0,0.033333,1,B,https://www.ttc.ca/Fares-and-passes/,TTC adult PRESTO fare $3.10
+G32,Toronto,CAN,CAD,multi,Tam,2020-03-01,3.2,3.1,0.032258,1,B,https://www.ttc.ca/Fares-and-passes/,TTC adult PRESTO fare $3.20 (frozen 2021-2022)
+G32,Toronto,CAN,CAD,multi,Tam,2023-04-03,3.3,3.2,0.03125,1,B,https://www.ttc.ca/riding-the-ttc/Updates/New-TTC-fares,TTC adult PRESTO/contactless fare $3.30 (unchanged 2023-2026)
+G33,Montréal,CAN,CAD,multi,Tam,2019-07-01,3.5,,,0,A,https://www.stm.info/en/fares-pricing,STM/ARTM 1-trip Zone A adult fare $3.50
+G33,Montréal,CAN,CAD,multi,Tam,2023-07-01,3.75,3.5,0.071429,1,A,https://www.stm.info/en/fares-pricing,STM/ARTM 1-trip Zone A adult fare $3.75 (maintained 2023-2026)
+G34,Vancouver,CAN,CAD,multi,Tam,2015-10-05,2.75,,,0,B,https://www.translink.ca/taptopay,TransLink 1-zone adult cash fare $2.75 (Bus Anywhere standardization)
+G34,Vancouver,CAN,CAD,multi,Tam,2017-07-01,2.85,2.75,0.036364,1,B,https://www.translink.ca/taptopay,TransLink 1-zone adult cash fare $2.85
+G34,Vancouver,CAN,CAD,multi,Tam,2018-07-01,2.95,2.85,0.035088,1,B,https://www.translink.ca/taptopay,TransLink 1-zone adult cash fare $2.95
+G34,Vancouver,CAN,CAD,multi,Tam,2019-07-01,3.0,2.95,0.016949,1,B,https://www.translink.ca/taptopay,TransLink 1-zone adult cash fare $3.00 (frozen 2020)
+G34,Vancouver,CAN,CAD,multi,Tam,2021-07-01,3.05,3.0,0.016667,1,B,https://www.translink.ca/taptopay,TransLink 1-zone adult cash fare $3.05
+G34,Vancouver,CAN,CAD,multi,Tam,2022-07-01,3.1,3.05,0.016393,1,B,https://www.translink.ca/taptopay,TransLink 1-zone adult cash fare $3.10
+G34,Vancouver,CAN,CAD,multi,Tam,2023-07-01,3.15,3.1,0.016129,1,B,https://www.translink.ca/taptopay,TransLink 1-zone adult cash fare $3.15
+G34,Vancouver,CAN,CAD,multi,Tam,2024-07-01,3.2,3.15,0.015873,1,B,https://www.translink.ca/taptopay,TransLink 1-zone adult cash fare $3.20
+G34,Vancouver,CAN,CAD,multi,Tam,2025-07-01,3.35,3.2,0.046875,1,B,https://www.translink.ca/taptopay,TransLink 1-zone adult cash fare $3.35
+G34,Vancouver,CAN,CAD,multi,Tam,2026-07-01,3.5,3.35,0.044776,1,B,https://www.translink.ca/kidsridefree,TransLink 1-zone adult cash fare $3.50
+G35,Mexico City,MEX,MXN,bus,Tam,2013-04-03,6.0,,,0,A,https://mexicocity.cdmx.gob.mx/wp-content/uploads/2026/01/guia_barrios_cdmx.pdf#page=74,Metrobús CDMX general fare 6 MXN (unchanged since 2013-04-03; STC Metro 5 MXN)
+G36,São Paulo,BRA,BRL,bus,Tam,2015-01-06,3.5,,,0,B,https://www.sptrans.com.br/tarifas/,SPTrans São Paulo municipal bus fare R$ 3.50
+G36,São Paulo,BRA,BRL,bus,Tam,2016-01-09,3.8,3.5,0.085714,1,B,https://www.sptrans.com.br/tarifas/,SPTrans São Paulo municipal bus fare R$ 3.80 (frozen 2017)
+G36,São Paulo,BRA,BRL,bus,Tam,2018-01-07,4.0,3.8,0.052632,1,B,https://www.sptrans.com.br/tarifas/,SPTrans São Paulo municipal bus fare R$ 4.00
+G36,São Paulo,BRA,BRL,bus,Tam,2019-01-07,4.3,4.0,0.075,1,B,https://www.sptrans.com.br/tarifas/,SPTrans São Paulo municipal bus fare R$ 4.30
+G36,São Paulo,BRA,BRL,bus,Tam,2020-01-01,4.4,4.3,0.023256,1,B,https://www.sptrans.com.br/tarifas/,SPTrans São Paulo municipal bus fare R$ 4.40 (frozen 2020-2024)
+G36,São Paulo,BRA,BRL,bus,Tam,2025-01-06,5.0,4.4,0.136364,1,B,https://www.sptrans.com.br/tarifas/,SPTrans São Paulo municipal bus fare R$ 5.00
+G36,São Paulo,BRA,BRL,bus,Tam,2026-01-06,5.3,5.0,0.06,1,B,https://www.sptrans.com.br/tarifas,SPTrans São Paulo municipal bus fare R$ 5.30
+G37,Rio de Janeiro,BRA,BRL,metro,Tam,2015-04-02,3.7,,,0,A,https://www.agetransp.rj.gov.br/operadoras/metrorio,MetrôRio adult single fare R$ 3.70
+G37,Rio de Janeiro,BRA,BRL,metro,Tam,2016-04-02,4.1,3.7,0.108108,1,A,https://www.agetransp.rj.gov.br/operadoras/metrorio,MetrôRio adult single fare R$ 4.10
+G37,Rio de Janeiro,BRA,BRL,metro,Tam,2017-04-02,4.3,4.1,0.04878,1,A,https://www.agetransp.rj.gov.br/operadoras/metrorio,MetrôRio adult single fare R$ 4.30 (frozen in 2018)
+G37,Rio de Janeiro,BRA,BRL,metro,Tam,2019-04-02,4.6,4.3,0.069767,1,A,https://www.agetransp.rj.gov.br/operadoras/metrorio,MetrôRio adult single fare R$ 4.60
+G37,Rio de Janeiro,BRA,BRL,metro,Tam,2020-06-11,5.0,4.6,0.086957,1,A,https://www.agetransp.rj.gov.br/operadoras/metrorio,MetrôRio adult single fare R$ 5.00 (pandemic deferral to June)
+G37,Rio de Janeiro,BRA,BRL,metro,Tam,2021-05-11,5.8,5.0,0.16,1,A,https://www.agetransp.rj.gov.br/operadoras/metrorio,MetrôRio adult single fare R$ 5.80
+G37,Rio de Janeiro,BRA,BRL,metro,Tam,2022-04-02,6.5,5.8,0.12069,1,A,https://www.agetransp.rj.gov.br/operadoras/metrorio,MetrôRio effective turnstile fare R$ 6.50
+G37,Rio de Janeiro,BRA,BRL,metro,Tam,2023-04-12,6.9,6.5,0.061538,1,A,https://www.agetransp.rj.gov.br/operadoras/metrorio,MetrôRio effective turnstile fare R$ 6.90
+G37,Rio de Janeiro,BRA,BRL,metro,Tam,2024-04-12,7.5,6.9,0.086957,1,A,https://www.agetransp.rj.gov.br/operadoras/metrorio,MetrôRio effective turnstile fare R$ 7.50
+G37,Rio de Janeiro,BRA,BRL,metro,Tam,2025-04-12,7.9,7.5,0.053333,1,A,https://www.agetransp.rj.gov.br/operadoras/metrorio,MetrôRio effective turnstile fare R$ 7.90 (maintained in Apr 2026)
+G38,Buenos Aires,ARG,ARS,metro,Tam,2018-08-03,12.5,,,0,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte general SUBE fare ARS 12.50
+G38,Buenos Aires,ARG,ARS,metro,Tam,2018-11-19,13.5,12.5,0.08,1,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte general SUBE fare ARS 13.50
+G38,Buenos Aires,ARG,ARS,metro,Tam,2019-04-12,19.0,13.5,0.407407,0,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte general SUBE fare ARS 19.00 (early-2019 monthly steps omitted)
+G38,Buenos Aires,ARG,ARS,metro,Tam,2021-04-18,30.0,19.0,0.578947,0,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte general SUBE fare ARS 30.00 (Mar 2021 step omitted)
+G38,Buenos Aires,ARG,ARS,metro,Tam,2022-09-23,42.0,30.0,0.4,1,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte general SUBE fare ARS 42.00
+G38,Buenos Aires,ARG,ARS,metro,Tam,2023-03-07,58.0,42.0,0.380952,1,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte general SUBE fare ARS 58.00
+G38,Buenos Aires,ARG,ARS,metro,Tam,2023-05-14,67.0,58.0,0.155172,1,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte general SUBE fare ARS 67.00
+G38,Buenos Aires,ARG,ARS,metro,Tam,2023-06-05,74.0,67.0,0.104478,1,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte general SUBE fare ARS 74.00
+G38,Buenos Aires,ARG,ARS,metro,Tam,2023-09-25,80.0,74.0,0.081081,1,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte general SUBE fare ARS 80.00
+G38,Buenos Aires,ARG,ARS,metro,Tam,2024-01-05,110.0,80.0,0.375,1,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte general SUBE fare ARS 110.00
+G38,Buenos Aires,ARG,ARS,metro,Tam,2024-02-04,125.0,110.0,0.136364,1,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte general SUBE fare ARS 125.00
+G38,Buenos Aires,ARG,ARS,metro,Tam,2024-05-17,574.0,125.0,3.592,1,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte registered SUBE 1-20 trips ARS 574.00
+G38,Buenos Aires,ARG,ARS,metro,Tam,2024-06-01,650.0,574.0,0.132404,1,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte registered SUBE 1-20 trips ARS 650.00
+G38,Buenos Aires,ARG,ARS,metro,Tam,2024-10-01,757.0,650.0,0.164615,1,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte registered SUBE 1-20 trips ARS 757.00
+G38,Buenos Aires,ARG,ARS,metro,Tam,2026-11-01,1887.0,757.0,1.492734,0,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte registered SUBE 1-20 trips ARS 1887.00 (2025-Oct 2026 monthly IPC adjustments omitted)
+G38,Buenos Aires,ARG,ARS,metro,Tam,2026-12-01,1966.0,1887.0,0.041865,1,B,https://entedelaciudad.gov.ar/tarifas-subte/,Subte registered SUBE 1-20 trips ARS 1966.00
+G39,Santiago,CHL,CLP,bus,Tam,2019-01-26,700.0,,,0,A,https://www.red.cl/tarifas-y-recargas/conoce-las-tarifas/,Transantiago/Red adult bus normal fare CLP 700 (frozen Oct 2019-Aug 2023)
+G39,Santiago,CHL,CLP,bus,Tam,2023-08-20,710.0,700.0,0.014286,1,A,https://www.red.cl/tarifas-y-recargas/conoce-las-tarifas/,Red adult bus normal fare CLP 710
+G39,Santiago,CHL,CLP,bus,Tam,2024-02-04,730.0,710.0,0.028169,1,A,https://www.red.cl/tarifas-y-recargas/conoce-las-tarifas/,Red adult bus normal fare CLP 730
+G39,Santiago,CHL,CLP,bus,Tam,2024-07-14,740.0,730.0,0.013699,1,A,https://www.red.cl/tarifas-y-recargas/conoce-las-tarifas/,Red adult bus normal fare CLP 740
+G39,Santiago,CHL,CLP,bus,Tam,2024-11-20,750.0,740.0,0.013514,1,A,https://www.red.cl/tarifas-y-recargas/conoce-las-tarifas/,Red adult bus normal fare CLP 750
+G39,Santiago,CHL,CLP,bus,Tam,2025-02-09,770.0,750.0,0.026667,1,A,https://www.red.cl/tarifas-y-recargas/conoce-las-tarifas/,Red adult bus normal fare CLP 770
+G39,Santiago,CHL,CLP,bus,Tam,2026-02-22,795.0,770.0,0.032468,1,A,https://www.dtpm.cl/index.php/noticias/tarifas-vigentes-a-partir-del-domingo-22-de-febrero-de-2026,Red adult bus normal fare CLP 795
+G40,Bogotá,COL,COP,multi,Tam,2016-02-03,2000.0,,,0,B,https://www.transmilenio.gov.co/viaje-en-transmi/medios-de-pago/tarifas-del-sistema-transmilenio,"TransMilenio trunk fare COP 2,000 (Decree 046/2016)"
+G40,Bogotá,COL,COP,multi,Tam,2018-02-01,2300.0,2000.0,0.15,0,B,https://www.transmilenio.gov.co/viaje-en-transmi/medios-de-pago/tarifas-del-sistema-transmilenio,"TransMilenio trunk fare COP 2,300 (Apr 2017 COP 2,200 exact day unverified)"
+G40,Bogotá,COL,COP,multi,Tam,2019-02-04,2400.0,2300.0,0.043478,1,B,https://www.transmilenio.gov.co/viaje-en-transmi/medios-de-pago/tarifas-del-sistema-transmilenio,"TransMilenio trunk fare COP 2,400"
+G40,Bogotá,COL,COP,multi,Tam,2020-03-02,2500.0,2400.0,0.041667,1,B,https://www.transmilenio.gov.co/viaje-en-transmi/medios-de-pago/tarifas-del-sistema-transmilenio,"TransMilenio trunk fare COP 2,500 (frozen 2021)"
+G40,Bogotá,COL,COP,multi,Tam,2022-01-11,2650.0,2500.0,0.06,1,B,https://www.transmilenio.gov.co/viaje-en-transmi/medios-de-pago/tarifas-del-sistema-transmilenio,"TransMilenio trunk fare COP 2,650"
+G40,Bogotá,COL,COP,multi,Tam,2023-01-10,2950.0,2650.0,0.113208,1,B,https://www.transmilenio.gov.co/viaje-en-transmi/medios-de-pago/tarifas-del-sistema-transmilenio,"TransMilenio trunk fare COP 2,950 (frozen 2024)"
+G40,Bogotá,COL,COP,multi,Tam,2025-01-18,3200.0,2950.0,0.084746,1,B,https://www.transmilenio.gov.co/viaje-en-transmi/medios-de-pago/tarifas-del-sistema-transmilenio,"TransMilenio general fare COP 3,200"
+G40,Bogotá,COL,COP,multi,Tam,2026-01-14,3550.0,3200.0,0.109375,1,B,https://www.transmilenio.gov.co/comunicaciones/noticias-de-transmilenio/comunicados-oficiales/nueva-tarifa-del-sitp,"TransMilenio general fare COP 3,550"
+G41,Lima,PER,PEN,metro,Tam,2012-04-05,1.5,,,1,B,https://www.lineauno.pe/tarifas/,Lima Metro Line 1 adult social fare 1.50 PEN (unchanged since commercial launch 2012-04-05 through 2026)
+G42,Tokyo,JPN,JPY,metro,Tam,2014-04-01,170.0,,,1,B,https://www.tokyometro.jp/ticket/types/regular/index.html,Tokyo Metro regular paper ticket 1-6 km 170 JPY (consumption tax 5%->8%; paper ticket 1-6 km kept at 170 JPY in Oct 2019)
+G42,Tokyo,JPN,JPY,metro,Tam,2023-03-18,180.0,170.0,0.058824,1,B,https://www.tokyometro.jp/support/guide/operation/pdf/fare_202603.pdf#page=2,Tokyo Metro regular paper ticket 1-6 km raised from 170 JPY to 180 JPY (+10 JPY barrier-free station surcharge)
+G43,Osaka,JPN,JPY,metro,Tam,2014-04-01,180.0,,,1,B,https://subway.osakametro.co.jp/guide/fare/fare/price.php/1000,Osaka Metro Zone 1 (up to 3 km) adult fare 180 JPY (consumption tax 5%->8%; absorbed Oct 2019 tax hike at 180 JPY)
+G43,Osaka,JPN,JPY,metro,Tam,2023-04-01,190.0,180.0,0.055556,1,B,https://subway.osakametro.co.jp/news/news_release/20220826_barrierfree_unchin.php,Osaka Metro Zone 1 (up to 3 km) adult fare raised from 180 JPY to 190 JPY (+10 JPY barrier-free surcharge)
+G44,Seul,KOR,KRW,metro,Tam,2015-06-27,1250.0,,,1,B,https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/,"Seoul Metro adult card base fare (up to 10 km) raised from 1,050 KRW to 1,250 KRW"
+G44,Seul,KOR,KRW,metro,Tam,2023-10-07,1400.0,1250.0,0.12,1,B,https://english.seoul.go.kr/policy/transportation/modes-of-transport/subway/,"Seoul Metro adult card base fare (up to 10 km) Phase 1 hike from 1,250 KRW to 1,400 KRW"
+G44,Seul,KOR,KRW,metro,Tam,2025-06-28,1550.0,1400.0,0.107143,1,B,https://english.seoul.go.kr/policy/transportation/modes-of-transport/,"Seoul Metro adult card base fare (up to 10 km) Phase 2 hike from 1,400 KRW to 1,550 KRW"
+G45,Hong Kong,HKG,HKD,tram,Tam,2011-06-07,2.3,,,1,B,https://www.hktramways.com/en/schedules-fares,Hong Kong Tramways adult flat fare raised from 2.00 HKD to 2.30 HKD
+G45,Hong Kong,HKG,HKD,tram,Tam,2018-07-02,2.6,2.3,0.130435,1,B,https://www.hktramways.com/en/schedules-fares,Hong Kong Tramways adult flat fare raised from 2.30 HKD to 2.60 HKD
+G45,Hong Kong,HKG,HKD,tram,Tam,2022-07-11,3.0,2.6,0.153846,1,B,https://www.hktramways.com/en/schedules-fares,Hong Kong Tramways adult flat fare raised from 2.60 HKD to 3.00 HKD
+G45,Hong Kong,HKG,HKD,tram,Tam,2025-05-12,3.3,3.0,0.1,1,B,https://www.hktramways.com/en/service-updates-detail/131/1/,Hong Kong Tramways adult flat fare raised from 3.00 HKD to 3.30 HKD
+G46,Singapur,SGP,SGD,bus,Tam,2015-04-05,0.79,,,1,B,https://www.ptc.gov.sg/fares/public-transport-fares-and-passes/,PTC 2014 FRE rollover: adult card bus fare up to 3.2 km at 0.79 SGD
+G46,Singapur,SGP,SGD,bus,Tam,2015-12-27,0.78,0.79,-0.012658,1,B,https://www.ptc.gov.sg/fares/public-transport-fares-and-passes/,PTC 2015 FRE (-1.9% overall): adult card bus fare up to 3.2 km reduced by 1 cent to 0.78 SGD
+G46,Singapur,SGP,SGD,bus,Tam,2016-12-30,0.77,0.78,-0.012821,1,B,https://www.ptc.gov.sg/fares/public-transport-fares-and-passes/,PTC 2016 FRE (-4.2% overall): adult card bus fare up to 3.2 km reduced by 1 cent to 0.77 SGD (unchanged in 2017)
+G46,Singapur,SGP,SGD,bus,Tam,2018-12-29,0.83,0.77,0.077922,1,B,https://www.ptc.gov.sg/fares/public-transport-fares-and-passes/,PTC 2018 FRE (+4.3% overall): adult card bus fare up to 3.2 km increased by 6 cents to 0.83 SGD
+G46,Singapur,SGP,SGD,bus,Tam,2019-12-28,0.92,0.83,0.108434,1,B,https://www.ptc.gov.sg/fares/public-transport-fares-and-passes/,PTC 2019 FRE (+7.0% overall): adult card bus fare up to 3.2 km increased by 9 cents to 0.92 SGD (frozen in 2020)
+G46,Singapur,SGP,SGD,bus,Tam,2021-12-26,0.95,0.92,0.032609,1,B,https://www.ptc.gov.sg/fares/public-transport-fares-and-passes/,PTC 2021 FRE (+3.2% overall): adult card bus fare up to 3.2 km increased by 3 cents to 0.95 SGD
+G46,Singapur,SGP,SGD,bus,Tam,2022-12-26,0.99,0.95,0.042105,1,B,https://www.ptc.gov.sg/fares/public-transport-fares-and-passes/,PTC 2022 FRE (+2.9% overall): adult card bus fare up to 3.2 km increased by 4 cents to 0.99 SGD
+G46,Singapur,SGP,SGD,bus,Tam,2023-12-23,1.09,0.99,0.10101,1,B,https://www.ptc.gov.sg/fares/public-transport-fares-and-passes/,PTC 2023 FRE (+7.0% overall): adult card bus fare up to 3.2 km increased by 10 cents to 1.09 SGD
+G46,Singapur,SGP,SGD,bus,Tam,2024-12-28,1.19,1.09,0.091743,1,B,https://www.ptc.gov.sg/fares/public-transport-fares-and-passes/,PTC 2024 FRE (+6.0% overall): adult card bus fare up to 3.2 km increased by 10 cents to 1.19 SGD
+G46,Singapur,SGP,SGD,bus,Tam,2025-12-27,1.28,1.19,0.07563,1,B,https://www.ptc.gov.sg/docs/default-source/2023-fmmr/fre-2025-annexes-a-b.pdf#page=7,PTC 2025 FRE (+5.0% overall): adult card bus fare up to 3.2 km increased by 9 cents to 1.28 SGD
+G47,Taipei,TWN,TWD,metro,Tam,1996-03-28,20.0,,,1,B,https://m.metro.taipei/en/ticketinfo.asp,Taipei Metro minimum single-journey base fare 20 TWD (unchanged since 1996-03-28 opening through 2026)
+G48,Pekin,CHN,CNY,metro,Tam,2014-12-28,3.0,,,1,B,https://english.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202504/t20250423_4072294.html,Beijing Subway 0-6 km base fare 3.00 CNY (unchanged since 2014-12-28 distance-based reform through 2026)
+G49,Şanghay,CHN,CNY,metro,Tam,2005-09-15,3.0,,,1,B,https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261124/4aca2228b08a463c8dd110794cb5fb0d.html,Shanghai Metro 0-6 km starting fare 3.00 CNY (unchanged for 21 years from 2005-09-15 until 2026-12-01)
+G49,Şanghay,CHN,CNY,metro,Tam,2026-12-01,3.0,3.0,0.0,1,B,https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261124/4aca2228b08a463c8dd110794cb5fb0d.html,Shanghai Metro base fare retained at 3.00 CNY while base distance tier shortened from 0-6 km to 0-4 km
+G50,Delhi,IND,INR,bus,Tam,2009-11-04,5.0,,,1,B,https://delhitourism.gov.in/transport/city_bus.html,DTC ordinary non-AC bus 0-4 km minimum fare 5 INR (unchanged since 2009-11-04 through 2026; AC bus min 10 INR)
+G51,Mumbai,IND,INR,bus,Tam,2019-07-09,5.0,,,0,B,https://www.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Whats%20New/English%20Year%20Book%202025%20Portal.pdf#page=221,BEST non-AC bus up to 5 km minimum fare reduced from 8 INR to 5 INR (pre-2019 start date of 8 INR tariff unpinned)
+G51,Mumbai,IND,INR,bus,Tam,2025-05-09,10.0,5.0,1.0,1,B,https://www.mcgm.gov.in/irj/go/km/docs/documents/HomePage%20Data/Whats%20New/English%20Year%20Book%202025%20Portal.pdf#page=221,BEST non-AC bus up to 5 km minimum fare doubled from 5 INR to 10 INR
+G52,Bengaluru,IND,INR,bus,Tam,2026-11-05,10.0,,,0,B,https://mybmtc.karnataka.gov.in,BMTC ordinary bus minimum fare raised from 6 INR to 10 INR (earlier 5->6 INR revision date unresolved)
+G53,Bangkok,THA,THB,metro,Tam,2024-07-03,17.0,,,0,C,https://www.nationthailand.com/news/general/40066727,MRT Blue Line biennial CPI review: 1-station minimum fare maintained at 17 THB (earlier 16->17 THB date unresolved)
+G53,Bangkok,THA,THB,metro,Tam,2026-07-03,17.0,17.0,0.0,1,B,https://metro.bemplc.co.th/Metro-News-Detail?id=40995&lang=th,MRT Blue Line biennial CPI review: 1-station minimum fare maintained at 17 THB (max cap adjusted from 45 to 44 THB)
+G54,Kuala Lumpur,MYS,MYR,bus,Tam,2017-01-17,1.0,,,1,B,https://www.myrapid.com.my/mrt-recorded-more-than-1-2-million-in-ridership-for-first-month/,RapidKL LRT/MRT feeder bus base fare 1.00 MYR (unchanged since 2017-01-17 through 2026)
+G55,Cakarta,IDN,IDR,bus,Tam,2005-10-05,3500.0,,,1,B,https://www.jakarta.go.id/transjakarta,"Transjakarta regular daytime fare 3,500 IDR (unchanged since 2005-10-05 through 2026)"
+G56,Manila,PHL,PHP,metro,Tam,2023-08-02,15.0,,,0,B,https://ppp.gov.ph/wp-content/uploads/2014/08/LRT1_2025-Fare-Matrix-16.25_SJT.pdf#page=1,LRT-1 fare matrix adjustment: Single Journey Ticket minimum fare maintained at 15 PHP (pre-2023 SJT history partial)
+G56,Manila,PHL,PHP,metro,Tam,2025-04-02,20.0,15.0,0.333333,1,B,https://ppp.gov.ph/wp-content/uploads/2014/08/LRT1_2025-Fare-Matrix-16.25_SJT.pdf#page=1,LRT-1 fare hike: Single Journey Ticket minimum fare raised from 15 PHP to 20 PHP (Dr. Santos-Ninoy Aquino)
+G57,Dubai,ARE,AED,multi,Tam,2014-11-11,4.0,,,1,A,https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares,RTA Nol Red Ticket 1-zone normal fare 4.00 AED (unchanged since 2014-11-11 through 2026)
+G58,Doha,QAT,QAR,metro,Tam,2019-05-08,2.0,,,1,B,https://www.qr.com.qa/media/Qatar%20Rail%20Fares%20Policy%20-%20ENG-04-05-2023.pdf#page=2,Doha Metro standard single journey 2.00 QAR (unchanged since 2019-05-08 launch through 2026)
+G59,Riyad,SAU,SAR,multi,Tam,2023-03-19,4.0,,,1,B,https://www.rcrc.gov.sa/en/faqs/,Riyadh Bus / Metro standard 2-hour ticket 4.00 SAR (unchanged since 2023-03-19 launch through 2026)
+G60,Tel Aviv,ISR,ILS,bus,Tam,2021-02-01,6.0,,,0,B,https://ravkavonline.co.il/en/public-transport-in-israel,Israel MoT index rounding raised urban bus single fare from 5.90 ILS to 6.00 ILS (pre-2021 5.90 start date unpinned)
+G60,Tel Aviv,ISR,ILS,bus,Tam,2022-08-01,5.5,6.0,-0.083333,1,B,https://ravkavonline.co.il/en/public-transport-in-israel,Derekh Shava reform set 0-15 km urban bus fare at 5.50 ILS (eliminating 20% Rav-Kav stored-value bonus)
+G60,Tel Aviv,ISR,ILS,bus,Tam,2024-07-01,6.0,5.5,0.090909,1,B,https://ravkavonline.co.il/en/public-transport-in-israel,Israel MoT transport indexation raised 0-15 km urban fare from 5.50 ILS to 6.00 ILS
+G60,Tel Aviv,ISR,ILS,bus,Tam,2025-04-25,8.0,6.0,0.333333,1,B,https://ravkavonline.co.il/en/public-transport-in-israel,Transportation Justice Phase 2 hike raised 0-15 km urban fare from 6.00 ILS to 8.00 ILS (unchanged through 2026)
+G61,Tiflis,GEO,GEL,multi,Tam,2022-02-01,1.0,,,0,B,https://ttc.com.ge/en/tariff/10,"Tbilisi integrated 90-minute metro/bus fare introduced at 1.00 GEL (replacing long-standing 0.50 GEL per-ride tariff, unchanged through 2026)"
+G62,Bakü,AZE,AZN,metro,Tam,2018-08-01,0.3,,,0,B,https://mincom.gov.az/en/media-en/news/approval-of-new-fares-for-metro-and-bus-routes-with-cashless-payment-systems-and-modern-standards,Baku Metro fare raised from 0.20 AZN to 0.30 AZN (Tariff Council; pre-2018 0.20 AZN start date pre-2015 unpinned)
+G62,Bakü,AZE,AZN,metro,Tam,2023-02-03,0.4,0.3,0.333333,1,B,https://mincom.gov.az/en/media-en/news/approval-of-new-fares-for-metro-and-bus-routes-with-cashless-payment-systems-and-modern-standards,Baku Metro fare raised from 0.30 AZN to 0.40 AZN
+G62,Bakü,AZE,AZN,metro,Tam,2024-07-01,0.5,0.4,0.25,1,B,https://mincom.gov.az/en/media-en/news/approval-of-new-fares-for-metro-and-bus-routes-with-cashless-payment-systems-and-modern-standards,Baku Metro fare raised from 0.40 AZN to 0.50 AZN (Decision No. 3-27/3-7-10/2024/1)
+G62,Bakü,AZE,AZN,metro,Tam,2025-10-01,0.6,0.5,0.2,1,B,https://mincom.gov.az/en/media-en/news/approval-of-new-fares-for-metro-and-bus-routes-with-cashless-payment-systems-and-modern-standards,Baku Metro fare raised from 0.50 AZN to 0.60 AZN
+G63,Cape Town,ZAF,ZAR,bus,Tam,2023-07-01,11.9,,,0,B,https://www.myciti.org.za/en/contact/media-releases/fare-adjustments-2026/,MyCiTi Mover peak 0-5 km fare 11.90 ZAR (2023/24 municipal cycle; pre-2023 Mover peak archive partial)
+G63,Cape Town,ZAF,ZAR,bus,Tam,2024-07-01,12.5,11.9,0.05042,1,B,https://www.myciti.org.za/en/contact/media-releases/fare-adjustments-2026/,MyCiTi Mover peak 0-5 km fare raised from 11.90 ZAR to 12.50 ZAR (2024/25 municipal cycle)
+G63,Cape Town,ZAF,ZAR,bus,Tam,2024-10-01,11.5,12.5,-0.08,1,B,https://www.myciti.org.za/en/contact/media-releases/fare-adjustments-2026/,MyCiTi mid-year diesel reduction lowered Mover peak 0-5 km fare from 12.50 ZAR to 11.50 ZAR
+G63,Cape Town,ZAF,ZAR,bus,Tam,2025-07-01,13.5,11.5,0.173913,1,B,https://www.myciti.org.za/en/contact/media-releases/fare-adjustments-2026/,MyCiTi Mover peak 0-5 km fare raised from 11.50 ZAR to 13.50 ZAR (2025/26 municipal cycle)
+G63,Cape Town,ZAF,ZAR,bus,Tam,2026-07-01,19.5,13.5,0.444444,1,B,https://www.myciti.org.za/en/contact/media-releases/fare-adjustments-2026/,MyCiTi Mover peak 0-5 km fare raised from 13.50 ZAR to 19.50 ZAR (2026/27 municipal cycle)
+G64,Johannesburg,ZAF,ZAR,bus,Tam,2019-07-01,8.0,,,0,B,https://reavaya.org.za/fares/,Rea Vaya peak <5 km fare 8.00 ZAR (2019/20 tariff; pre-2019 & 2020-2021 intermediate tables partial)
+G64,Johannesburg,ZAF,ZAR,bus,Tam,2022-07-01,9.5,8.0,0.1875,0,B,https://reavaya.org.za/fares/,Rea Vaya peak 0-5 km fare 9.50 ZAR (2022/23 tariff)
+G64,Johannesburg,ZAF,ZAR,bus,Tam,2025-07-01,11.0,9.5,0.157895,0,B,https://reavaya.org.za/fares/,Rea Vaya peak <5 km fare 11.00 ZAR (2025/26 tariff; 2023/24-2024/25 municipal gazettes partial)
+G64,Johannesburg,ZAF,ZAR,bus,Tam,2026-07-01,11.5,11.0,0.045455,1,B,https://reavaya.org.za/fares/,Rea Vaya peak <5 km fare raised from 11.00 ZAR to 11.50 ZAR (2026/27 tariff)
+G65,Kahire,EGY,EGP,metro,Tam,2017-03-24,2.0,,,1,B,https://sis.gov.eg/en/media-center/news/railway-metro-ticket-prices-to-change-starting-friday/,Cairo Metro flat base ticket doubled from 1.00 EGP to 2.00 EGP
+G65,Kahire,EGY,EGP,metro,Tam,2018-05-11,3.0,2.0,0.5,1,B,https://sis.gov.eg/en/media-center/news/railway-metro-ticket-prices-to-change-starting-friday/,Cairo Metro distance-based pricing introduced: up to 9 stations 3.00 EGP
+G65,Kahire,EGY,EGP,metro,Tam,2020-08-17,5.0,3.0,0.666667,1,B,https://sis.gov.eg/en/media-center/news/railway-metro-ticket-prices-to-change-starting-friday/,Cairo Metro up to 9 stations raised from 3.00 EGP to 5.00 EGP
+G65,Kahire,EGY,EGP,metro,Tam,2024-01-01,6.0,5.0,0.2,1,B,https://sis.gov.eg/en/media-center/news/railway-metro-ticket-prices-to-change-starting-friday/,Cairo Metro up to 9 stations raised from 5.00 EGP to 6.00 EGP
+G65,Kahire,EGY,EGP,metro,Tam,2024-08-01,8.0,6.0,0.333333,1,B,https://sis.gov.eg/en/media-center/news/railway-metro-ticket-prices-to-change-starting-friday/,Cairo Metro up to 9 stations raised from 6.00 EGP to 8.00 EGP
+G65,Kahire,EGY,EGP,metro,Tam,2026-03-27,10.0,8.0,0.25,1,B,https://sis.gov.eg/en/media-center/news/railway-metro-ticket-prices-to-change-starting-friday/,Cairo Metro up to 9 stations raised from 8.00 EGP to 10.00 EGP
+G66,Kazablanka,MAR,MAD,tram,Tam,2017-01-01,8.0,,,1,B,https://www.casatramway.ma/titres/tickets/titre-de-voyage/ticket-unitaire,Casa Tramway single-use rechargeable paper ticket 8.00 MAD (6 MAD ride + 2 MAD ticket; unchanged 2017-2026)
+G67,Nairobi,KEN,KES,rail,Tam,2020-11-10,50.0,,,1,B,https://krc.co.ke/ncr-passenger-train/,Kenya Railways Nairobi Commuter Rail Embakasi route 50.00 KES (unchanged since Nov 2020 DMU launch through 2026)
+G68,Sidney,AUS,AUD,bus,Tam,2016-07-04,2.1,,,0,B,https://transportnsw.info/tickets-fares/fares/adult-opal-fares,Opal adult 0-3 km bus fare 2.10 AUD (2015 baseline omitted)
+G68,Sidney,AUS,AUD,bus,Tam,2017-07-03,2.15,2.1,0.02381,1,B,https://transportnsw.info/tickets-fares/fares/adult-opal-fares,Opal adult 0-3 km bus fare indexed from 2.10 AUD to 2.15 AUD
+G68,Sidney,AUS,AUD,bus,Tam,2019-07-01,2.24,2.15,0.04186,0,B,https://transportnsw.info/tickets-fares/fares/adult-opal-fares,Opal adult 0-3 km bus fare indexed to 2.24 AUD (2018 CPI adjustment unverified separately)
+G68,Sidney,AUS,AUD,bus,Tam,2020-07-06,3.2,2.24,0.428571,1,B,https://transportnsw.info/tickets-fares/fares/adult-opal-fares,Opal 0-3 km adult peak bus fare raised to 3.20 AUD (2.24 AUD became 30% off-peak bus fare; unchanged in Oct 2023)
+G68,Sidney,AUS,AUD,bus,Tam,2025-07-14,3.3,3.2,0.03125,1,B,https://transportnsw.info/news/2025/opal-fare-changes-from-14-july,Opal 0-3 km adult peak bus fare raised from 3.20 AUD to 3.30 AUD
+G69,Melbourne,AUS,AUD,multi,Tam,2015-01-01,3.76,,,1,B,https://transport.vic.gov.au/tickets-and-payments/fares/metropolitan-train-tram-and-bus-fares,Myki Zone 1+2 2-hour full fare capped at Zone 1 rate of 3.76 AUD
+G69,Melbourne,AUS,AUD,multi,Tam,2016-01-01,3.9,3.76,0.037234,1,B,https://transport.vic.gov.au/tickets-and-payments/fares/metropolitan-train-tram-and-bus-fares,Myki Zone 1+2 2-hour full fare raised from 3.76 AUD to 3.90 AUD
+G69,Melbourne,AUS,AUD,multi,Tam,2017-01-01,4.1,3.9,0.051282,1,B,https://transport.vic.gov.au/tickets-and-payments/fares/metropolitan-train-tram-and-bus-fares,Myki Zone 1+2 2-hour full fare raised from 3.90 AUD to 4.10 AUD
+G69,Melbourne,AUS,AUD,multi,Tam,2018-01-01,4.3,4.1,0.04878,1,B,https://transport.vic.gov.au/tickets-and-payments/fares/metropolitan-train-tram-and-bus-fares,Myki Zone 1+2 2-hour full fare raised from 4.10 AUD to 4.30 AUD
+G69,Melbourne,AUS,AUD,multi,Tam,2019-01-01,4.4,4.3,0.023256,1,B,https://transport.vic.gov.au/tickets-and-payments/fares/metropolitan-train-tram-and-bus-fares,Myki Zone 1+2 2-hour full fare raised from 4.30 AUD to 4.40 AUD
+G69,Melbourne,AUS,AUD,multi,Tam,2020-01-01,4.5,4.4,0.022727,1,B,https://transport.vic.gov.au/tickets-and-payments/fares/metropolitan-train-tram-and-bus-fares,Myki Zone 1+2 2-hour full fare raised from 4.40 AUD to 4.50 AUD (frozen in 2021)
+G69,Melbourne,AUS,AUD,multi,Tam,2022-01-01,4.6,4.5,0.022222,1,B,https://transport.vic.gov.au/tickets-and-payments/fares/metropolitan-train-tram-and-bus-fares,Myki Zone 1+2 2-hour full fare raised from 4.50 AUD to 4.60 AUD
+G69,Melbourne,AUS,AUD,multi,Tam,2023-07-01,5.0,4.6,0.086957,1,B,https://transport.vic.gov.au/tickets-and-payments/fares/metropolitan-train-tram-and-bus-fares,Myki Zone 1+2 2-hour full fare raised from 4.60 AUD to 5.00 AUD
+G69,Melbourne,AUS,AUD,multi,Tam,2024-01-01,5.3,5.0,0.06,1,B,https://transport.vic.gov.au/tickets-and-payments/fares/metropolitan-train-tram-and-bus-fares,Myki Zone 1+2 2-hour full fare raised from 5.00 AUD to 5.30 AUD
+G69,Melbourne,AUS,AUD,multi,Tam,2025-01-01,5.5,5.3,0.037736,1,B,https://transport.vic.gov.au/tickets-and-payments/fares/metropolitan-train-tram-and-bus-fares,Myki Zone 1+2 2-hour full fare raised from 5.30 AUD to 5.50 AUD
+G69,Melbourne,AUS,AUD,multi,Tam,2026-01-01,5.7,5.5,0.036364,1,B,https://transport.vic.gov.au/tickets-and-payments/fares/metropolitan-train-tram-and-bus-fares,Myki Zone 1+2 2-hour full fare raised from 5.50 AUD to 5.70 AUD (regular non-discounted baseline)
+G69,Melbourne,AUS,AUD,multi,Tam,2026-06-01,2.85,5.7,-0.5,1,B,https://www.gazette.vic.gov.au/gazette/Gazettes2026/GG2026S141.pdf#page=100,Temporary 50% Victoria-wide discount reduced Myki Zone 1+2 2-hour full fare from 5.70 AUD to 2.85 AUD (valid 2026-06-01 to 2027-01-01)
+G70,Brisbane,AUS,AUD,multi,Tam,2024-08-05,0.5,,,0,B,https://translink.com.au/tickets-and-fares/50-cent-fares,Queensland 6-month 50-cent flat fare trial replaced 3.55 AUD Zone 1 Go Card peak fare (2017-2024 CPI dates partial)
+G70,Brisbane,AUS,AUD,multi,Tam,2025-02-10,0.5,0.5,0.0,1,B,https://statements.qld.gov.au/statements/102377,Translink 0.50 AUD flat fare made permanent across South East Queensland
+G71,Perth,AUS,AUD,multi,Tam,2023-07-01,3.4,,,0,B,https://www.transperth.wa.gov.au/tickets-fares/fares,Transperth 1-zone adult cash fare raised from 3.30 AUD to 3.40 AUD (maintained through 2025; pre-2023 partial)
+G71,Perth,AUS,AUD,multi,Tam,2026-01-01,3.5,3.4,0.029412,1,B,https://www.transperth.wa.gov.au/tickets-fares/fares,Transperth Go Anywhere flat fare overhaul set network-wide adult cash fare at 3.50 AUD
+G72,Auckland,NZL,NZD,multi,Tam,2016-10-30,1.8,,,1,B,https://at.govt.nz/bus-train-ferry/fares-and-discounts/bus-and-train-fares,AT HOP integrated 1-zone adult bus/train fare launched at 1.80 NZD (frozen 2020-2022)
+G72,Auckland,NZL,NZD,multi,Tam,2023-04-02,2.37,1.8,0.316667,0,B,https://at.govt.nz/bus-train-ferry/fares-and-discounts/bus-and-train-fares,AT HOP 1-zone adult fare adjusted to 2.37 NZD (2018-2019 minor pre-COVID adjustments unpinned)
+G72,Auckland,NZL,NZD,multi,Tam,2024-02-04,2.6,2.37,0.097046,1,B,https://at.govt.nz/bus-train-ferry/fares-and-discounts/bus-and-train-fares,AT HOP 1-zone adult fare raised from 2.37 NZD to 2.60 NZD
+G72,Auckland,NZL,NZD,multi,Tam,2025-02-09,3.0,2.6,0.153846,1,B,https://at.govt.nz/bus-train-ferry/fares-and-discounts/bus-and-train-fares,AT HOP 1-zone adult fare at 3.00 NZD (valid_from 2025-02-09 per cities_161.csv institutional record; media also cites 2.80 NZD on 2025-02-02)
+G73,Wellington,NZL,NZD,multi,Tam,2024-07-01,2.02,,,0,A,https://www.metlink.org.nz/tickets-and-fares/tickets-and-fares,Metlink 10% annual fare review set 1-zone adult Snapper peak fare at 2.02 NZD (pre-2024 half-price subsidy era omitted)
+G73,Wellington,NZL,NZD,multi,Tam,2025-07-01,2.06,2.02,0.019802,1,A,https://www.metlink.org.nz/tickets-and-fares/tickets-and-fares,Metlink 2.2% annual fare review raised 1-zone adult Snapper peak fare from 2.02 NZD to 2.06 NZD
+G73,Wellington,NZL,NZD,multi,Tam,2026-05-15,2.12,2.06,0.029126,1,A,https://www.metlink.org.nz/news-and-updates/news/metlink-fares-to-increase-3-1-percent-from-15-may-2026,Metlink 3.1% fare increase raised 1-zone adult Snapper peak fare from 2.06 NZD to 2.12 NZD
+G74,Tunis,TUN,TND,multi,Tam,2021-06-01,0.5,,,1,B,https://www.transtu.tn/fr/tarifs,Transtu unified 1-3 sections tariff at 0.500 TND (from 0.320/0.470 TND; unchanged through 2026)
+G75,Lagos,NGA,NGN,bus,Tam,2026-03-02,450.0,,,0,B,https://www.lamata-ng.com/bus-fare/,LAMATA 13% annual BRI/BRT fare review set Ikorodu-Mile 12 at 450 NGN (prior 18% hike 2025-02-17 and 100 NGN hike 2022-07-13 lacked itemized Ikorodu-Mile 12 table)
+G76,Addis Ababa,ETH,ETB,bus,Tam,2024-10-16,10.0,,,0,C,https://wahidbusinessnews.com/news/addis-ababa-revises-transport-tariffs-as-fuel-costs-rise/,Addis Ababa city bus short-distance (up to 8 km) tariff set at 10.00 ETB (pre-2024 archive unavailable)
+G76,Addis Ababa,ETH,ETB,bus,Tam,2026-03-16,10.0,10.0,0.0,1,C,https://wahidbusinessnews.com/news/addis-ababa-revises-transport-tariffs-as-fuel-costs-rise/,Addis Ababa Transport Bureau codified city bus 0-7.5 km minimum tier at 10.00 ETB
+G77,Dakar,SEN,XOF,bus,Tam,2024-05-15,400.0,,,1,B,https://www.sunubrt.sn/titres-et-tarifs/quel-titre-choisir/,SunuBRT 1-zone fare 400 XOF (system launched in 2024; no pre-2024 BRT history)
+G78,Accra,GHA,GHS,minibus,Tam,2026-09-26,7.1,,,0,C,https://www.isd.gov.gh/road-transport-operators-announce-8-fare-increase-effective-september-26/,Circle-Madina trotro 7.10 GHS benchmark in cities_161.csv (isd.gov.gh announced 8% operator hike effective 2026-09-26; no official historical route table)
+G79,Panama City,PAN,PAB,metro,Tam,2014-06-15,0.35,,,1,A,https://elmetrodepanama.com/tarifa-del-metro/,Panama Metro Line 1 regular single fare 0.35 PAB (unchanged since June 2014 commercial collection through 2026)
+G80,Medellín,COL,COP,metro,Tam,2015-01-01,1750.0,,,1,B,https://www.metrodemedellin.gov.co/usuarios,"Metro de Medellin Civica Frecuente 2015 tariff 1,750 COP"
+G80,Medellín,COL,COP,metro,Tam,2016-01-01,1880.0,1750.0,0.074286,1,B,https://www.metrodemedellin.gov.co/usuarios,"Metro de Medellin Civica Frecuente 2016 tariff 1,880 COP"
+G80,Medellín,COL,COP,metro,Tam,2017-01-01,2000.0,1880.0,0.06383,1,B,https://www.metrodemedellin.gov.co/usuarios,"Metro de Medellin Civica Frecuente 2017 tariff 2,000 COP"
+G80,Medellín,COL,COP,metro,Tam,2018-01-01,2125.0,2000.0,0.0625,1,B,https://www.metrodemedellin.gov.co/usuarios,"Metro de Medellin Civica Frecuente 2018 tariff 2,125 COP"
+G80,Medellín,COL,COP,metro,Tam,2019-01-01,2255.0,2125.0,0.061176,1,B,https://www.metrodemedellin.gov.co/usuarios,"Metro de Medellin Civica Frecuente 2019 tariff 2,255 COP"
+G80,Medellín,COL,COP,metro,Tam,2020-01-01,2355.0,2255.0,0.044346,1,B,https://www.metrodemedellin.gov.co/usuarios,"Metro de Medellin Civica Frecuente 2020 tariff 2,355 COP"
+G80,Medellín,COL,COP,metro,Tam,2021-01-01,2430.0,2355.0,0.031847,1,B,https://www.metrodemedellin.gov.co/usuarios,"Metro de Medellin Civica Frecuente 2021 tariff 2,430 COP"
+G80,Medellín,COL,COP,metro,Tam,2022-01-01,2555.0,2430.0,0.05144,1,B,https://www.metrodemedellin.gov.co/usuarios,"Metro de Medellin Civica Frecuente 2022 tariff 2,555 COP"
+G80,Medellín,COL,COP,metro,Tam,2023-01-01,2880.0,2555.0,0.127202,1,B,https://www.metrodemedellin.gov.co/usuarios,"Metro de Medellin Civica Frecuente 2023 tariff 2,880 COP"
+G80,Medellín,COL,COP,metro,Tam,2024-01-01,3210.0,2880.0,0.114583,1,B,https://www.metrodemedellin.gov.co/usuarios,"Metro de Medellin Civica Frecuente 2024 tariff 3,210 COP"
+G80,Medellín,COL,COP,metro,Tam,2025-01-01,3440.0,3210.0,0.071651,1,B,https://www.metrodemedellin.gov.co/usuarios,"Metro de Medellin Civica Frecuente 2025 tariff 3,440 COP"
+G80,Medellín,COL,COP,metro,Tam,2026-01-10,3820.0,3440.0,0.110465,1,B,https://www.metrodemedellin.gov.co/viaja-con-nosotros/tarifas,"Metro de Medellin Civica Frecuente 2026 tariff 3,820 COP"
+G81,Birmingham,GBR,GBP,bus,Tam,2026-06-28,3.0,,,0,A,https://www.tfwm.org.uk/plan-your-journey/ways-to-travel/buses-in-the-west-midlands/changes-to-bus-tickets-from-28-june-2026/,Yürürlükteki tarife
+G82,Edinburgh,GBR,GBP,multi,Tam,2026-02-22,2.4,,,0,A,https://www.lothianbuses.com/news/2026/01/fares-revision/,Yürürlükteki tarife
+G83,Glasgow,GBR,GBP,metro,Tam,2026-01-05,1.8,,,0,A,https://www.spt.co.uk/about-us/news/subway-fares-revised-for-2026/,Yürürlükteki tarife
+G84,Liverpool,GBR,GBP,bus,Tam,2022-09-18,2.0,,,0,C,https://www.liverpoolcityregion-ca.gov.uk/mayor-rotherams-2-bus-fare-now-available-across-the-liverpool-city-region/,Yürürlükteki tarife
+G85,Bristol,GBR,GBP,bus,Tam,2026-01-01,2.6,,,0,A,https://www.firstbus.co.uk/bristol-bath-and-west/tickets/tap-tap,Yürürlükteki tarife
+G87,Lyon,FRA,EUR,multi,Tam,2025-01-01,2.1,,,0,A,https://www.lyonmag.com/article/139575/les-tarifs-tcl-augmenteront-en-2025-et-en-2026-plus-de-95-des-usagers-sont-gagnants-jure-bruno-bernard,Yürürlükteki tarife
+G88,Marsilya,FRA,EUR,multi,Tam,2026-11-01,1.6,,,0,A,https://www.rtm.fr/nouveaux-tarifs,Yürürlükteki tarife
+G89,Toulouse,FRA,EUR,multi,Tam,2026-07-01,1.9,1.8,0.055556,1,C,https://www.lejournaltoulousain.fr/occitanie/haute-garonne/toulouse/tisseo-ticket-a-190-e-abonnement-a-59-e-nouveaux-tarifs-1er-juillet-toulouse-389189/,Yürürlükteki tarife
+G90,Lille,FRA,EUR,multi,Tam,2026-08-01,1.9,1.8,0.055556,1,C,https://mobilille.fr/2026/07/02/hausse-du-titre-unitaire-et-des-abonnements-ilevia-va-appliquer-une-nouvelle-grille-tarifaire-des-le-1er-aout-2026/,Yürürlükteki tarife
+G91,Bordeaux,FRA,EUR,multi,Tam,2024-07-01,1.9,,,0,C,https://www.bordeaux-metropole.fr/sites/MET-BXMETRO-DRUPAL/files/bm_actes/organismes/bordeaux-metropole/conseils/2024-06-07/d18504235827690720_3449.pdf,Yürürlükteki tarife
+G93,Köln,DEU,EUR,multi,Tam,2026-06-01,4.0,,,0,A,https://www.vrs.de/tickets/ticketsortiment/einzelticket,Yürürlükteki tarife
+G94,Stuttgart,DEU,EUR,multi,Tam,2026-09-01,3.7,,,0,A,https://www.ssb-ag.de/tickets/einzelne-fahrten/einzelticket/,Yürürlükteki tarife
+G96,Leipzig,DEU,EUR,multi,Tam,2026-08-01,3.8,3.6,0.055556,1,C,https://www.l-iz.de/der-tag/2026/07/hallo-leipzig-so-startet-freitag-der-31-juli-2026-ins-wochenende-665791,Yürürlükteki tarife
+G98,Lahey,NLD,EUR,multi,Tam,2026-01-01,4.85,,,0,A,https://www.htm.nl/en/tickets-and-subscriptions/products-rates,Yürürlükteki tarife
+G99,Anvers,BEL,EUR,multi,Tam,2025-04-01,3.0,,,0,A,https://newmobility.news/en/2025/03/03/de-lijns-standard-ticket-price-increases-to-3-euros/,Yürürlükteki tarife
+G100,Cenevre,CHE,CHF,multi,Tam,2014-12-14,3.0,,,0,A,https://www.unireso.com/wp-content/uploads/2018/05/rapport-gestion-2014.pdf,Yürürlükteki tarife
+G101,Basel,CHE,CHF,multi,Tam,2026-12-13,4.5,,,0,A,https://www.tnw.ch/tickets-preise/billette/einzelbillette,Yürürlükteki tarife
+G102,Graz,AUT,EUR,multi,Tam,2026-07-01,3.3,,,0,A,https://www.holding-graz.at/wp-content/uploads/2026/06/Tarifbestimmungen-und-Befoerderungsbedingungen-ab-1.7.2026.pdf,Yürürlükteki tarife
+G103,Lüksemburg,LUX,EUR,multi,Tam,2020-03-01,0.0,,,0,A,https://transports.public.lu/en/se-deplacer/transports-publics/mobilite-gratuite.html,Yürürlükteki tarife
+G104,Reykjavik,ISL,ISK,bus,Tam,2026-01-06,690.0,,,0,A,https://www.straeto.is/en/news/changes-in-price-list-at-straeto-5,Yürürlükteki tarife
+G105,Valensiya,ESP,EUR,bus,Tam,2025-01-01,2.0,,,1,C,https://www.elperiodic.com/valencia/billete-sencillo-valencia-pasa-costar-euros-oposicion-municipal-califica-como-castigo_995402,Yürürlükteki tarife
+G107,Bilbao,ESP,EUR,bus,Tam,2026-02-01,1.7,1.5,0.133333,1,A,https://orain.eus/es/actualidad/economia/2026/01/29/bilbobus-actualizara-sus-tarifas-partir-del-1-febrero-cada-viaje-barik-costara-073-euros/,Yürürlükteki tarife
+G111,Floransa,ITA,EUR,multi,Tam,2026-08-01,2.0,1.7,0.176471,1,C,https://www.lanazione.it/firenze/cronaca/scattano-i-rincari-per-bus-8548c85e,Yürürlükteki tarife
+G115,Kraków,POL,PLN,multi,Tam,2021-02-01,6.0,,,0,B,https://ztp.krakow.pl/kmk/przewodnik-po-biletach-kmk,Prior 2021 KMK tariff featured 20-min ticket at 4.00 PLN and 60-min/single at 6.00 PLN.
+G115,Kraków,POL,PLN,multi,Tam,2026-03-02,6.0,6.0,0.0,0,A,https://www.radiokrakow.pl/aktualnosci/krakow/od-poniedzialku-nowe-ceny-biletow-komunikacji-w-krakowie-sprawdz,Yürürlükteki tarife
+G116,Gdańsk,POL,PLN,multi,Tam,2023-04-03,6.0,,,0,A,"https://ztm.gda.pl/bilety/bilety-jednorazowe,a,3019",Yürürlükteki tarife
+G118,Göteborg,SWE,SEK,multi,Tam,2026-06-09,38.0,,,0,A,https://via.tt.se/pressmeddelande/4326082/vasttrafiks-biljettpriser-forandras-9-juni?lang=sv,Yürürlükteki tarife
+G119,Bergen,NOR,NOK,multi,Tam,2026-11-01,51.0,,,0,A,https://www.skyss.no/billett-og-pris/prisar/buss-bybanen-og-nokre-batruter/,Yürürlükteki tarife
+G121,Sofya,BGR,EUR,multi,Tam,2026-01-01,0.8,,,0,C,https://www.novinite.com/articles/236189/Public+Transport+in+Sofia%3A+Tickets+Now+%E2%82%AC0.80%2C+Annual+Pass+%E2%82%AC185,Yürürlükteki tarife
+G122,Belgrad,SRB,RSD,multi,Tam,2025-01-01,0.0,,,0,A,https://www.beograd.rs/lat/beoinfo-vesti/a89200/Beograd-najveci-evropski-grad-sa-besplatnim-javnim-prevozom-za-sve-gradjane.html,Yürürlükteki tarife
+G124,Bratislava,SVK,EUR,multi,Tam,2025-06-01,1.09,,,0,A,https://www.idsbk.sk/listky-ceny/jedna-cesta/,Yürürlükteki tarife
+G125,Ljubljana,SVN,EUR,bus,Tam,2025-10-01,1.5,1.3,0.153846,1,A,https://n1info.si/novice/slovenija/za-voznjo-z-ljubljanskim-mestnim-avtobusom-boste-odslej-placali-vec/,Yürürlükteki tarife
+G129,Philadelphia,USA,USD,multi,Tam,2025-09-14,2.9,,,0,C,https://6abc.com/post/septa-riders-prepare-fare-increase-sunday/17811934/,Yürürlükteki tarife
+G132,Dallas,USA,USD,multi,Tam,2025-03-01,3.0,,,0,A,https://www.dart.org/about/news-and-events/newsreleases/newsrelease-detail/dart-announces-streamlined-fare-structure-effective-march-1--2025,Yürürlükteki tarife
+G133,Houston,USA,USD,multi,Tam,2008-11-02,1.25,,,1,C,https://www.ridemetro.org/fares,Yerel taban tarife $1.00'dan $1.25'a yükseldi ve 2026 itibarıyla değişmeden kaldı.
+G135,Minneapolis,USA,USD,multi,Tam,2025-01-01,2.0,,,0,A,https://patch.com/minnesota/minneapolis/lower-fares-metro-transit-just-went-effect,Yürürlükteki tarife
+G136,Portland,USA,USD,multi,Tam,2024-01-01,2.8,,,0,A,https://www.trimet.org/fares,Yürürlükteki tarife
+G138,San Diego,USA,USD,multi,Tam,2026-10-01,3.0,,,0,A,https://www.sandag.org/news/news-release-sandag-transportation-committee-approves-transit-fare-increase-2026-07-17,Yürürlükteki tarife
+G140,Baltimore,USA,USD,multi,Tam,2022-06-26,2.0,,,0,A,https://www.mta.maryland.gov/fares,Yürürlükteki tarife
+G141,Pittsburgh,USA,USD,multi,Tam,2022-01-01,2.75,,,0,C,https://www.cbsnews.com/pittsburgh/news/port-authority-2022-fare-changes,"ConnectCard ve nakit icin tek 2.75 standart ucret, 3 saatlik sinirsiz aktarma. Haber Ocak ayini bekleniyor diye yaziyor, kesin gun okunmadi."
+G143,Ottawa,CAN,CAD,multi,Tam,2026-01-01,4.1,,,0,A,https://www.octranspo.com/en/news/article/fare-change-takes-effect-january-1-2026/,Yürürlükteki tarife
+G144,Calgary,CAN,CAD,multi,Tam,2026-01-01,4.0,3.8,0.052632,1,A,https://www.calgarytransit.com/news/calgary-transit-fares-changing-for-2026.html,Yürürlükteki tarife
+G145,Edmonton,CAN,CAD,multi,Tam,2025-02-01,3.0,,,0,A,https://www.todocanada.ca/new-ets-fares-from-february-1-2025/,Yürürlükteki tarife
+G146,Winnipeg,CAN,CAD,bus,Tam,2026-01-01,3.1,,,0,A,https://manitoba.ca/fs/eia/pubs/eia-circular-2025-25-transit-increase.pdf,Yürürlükteki tarife
+G147,Québec,CAN,CAD,bus,Tam,2026-07-01,3.85,,,0,A,https://www.rtcquebec.ca/tarifs-et-achat/tarifs-et-titres/grille-des-tarifs,Yürürlükteki tarife
+G149,Monterrey,MEX,MXN,metro,Tam,2026-12-01,10.9,,,0,C,https://www.posta.com.mx/nuevo-leon/metrorrey-esta-es-la-nueva-tarifa-al-arranque-del-2026/vl2145804,Yürürlükteki tarife
+G152,Belo Horizonte,BRA,BRL,bus,Tam,2026-01-01,6.25,5.75,0.086957,1,A,https://prefeitura.pbh.gov.br/sumob/onibus/tarifas-e-integracoes,Yürürlükteki tarife
+G153,Curitiba,BRA,BRL,bus,Tam,2023-03-01,6.0,,,0,A,https://www.curitiba.pr.gov.br/noticias/tarifa-de-onibus-da-capital-passa-para-r-6-nesta-quarta-feira/67474,Yürürlükteki tarife
+G154,Porto Alegre,BRA,BRL,bus,Tam,2026-02-19,5.3,,,0,A,https://prefeitura.poa.br/smmu/noticias/onibus-e-taxi-passam-operar-com-novas-tarifas-partir-desta-quinta,Yürürlükteki tarife
+G155,Salvador,BRA,BRL,multi,Tam,2026-01-05,5.9,5.6,0.053571,1,A,https://salvador.ba.gov.br/tarifa-de-onibus-de-salvador-sera-de-r-590-a-partir-da-proxima-segunda-5-reajuste-e-o-menor-entre-capitais/,Yürürlükteki tarife
+G157,Recife,BRA,BRL,bus,Tam,2026-02-01,4.5,4.3,0.046512,1,C,https://tribunaonline.com.br/pernambuco/cotidiano/passagem-mais-cara-governo-homologa-reajuste-e-bilhete-unico-vai-a-r-450/,Yürürlükteki tarife
+G158,Córdoba,ARG,ARS,bus,Tam,2026-07-18,2150.0,1720.0,0.25,1,A,https://cordoba.gob.ar/la-tarifa-del-transporte-urbano-pasara-a-ser-de-2-150/,Yürürlükteki tarife
+G159,Rosario,ARG,ARS,bus,Tam,2026-10-05,2150.0,,,0,A,https://www.rosario.gob.ar/inicio/transporte-urbano-de-pasajeros,Yürürlükteki tarife
+G160,Valparaíso,CHL,CLP,rail,Tam,2026-01-03,610.0,,,0,A,https://www.efe.cl/el-3-de-enero-se-aplicara-el-reajuste-de-tarifas-del-tren-limache-puerto/,Yürürlükteki tarife
+G161,Cali,COL,COP,bus,Tam,2026-01-10,3500.0,3200.0,0.09375,1,A,https://metrocali.gov.co/wp-content/uploads/2026/01/BOLETIN-01-PASAJE-DEL-MIO.pdf,Yürürlükteki tarife
+G162,Barranquilla,COL,COP,bus,Tam,2026-01-19,3700.0,3300.0,0.121212,1,A,https://www.ambq.gov.co/desde-el-19-de-enero-de-2026-regira-nuevo-valor-del-pasaje-de-bus-en-barranquilla/,Yürürlükteki tarife
+G163,Arequipa,PER,PEN,bus,Tam,2026-03-25,1.3,,,1,C,https://elbuho.pe/2026/03/atencion-pasajeros-de-arequipa-aprueban-nuevo-pasaje-de-transporte-aqui-detalles/,"Trato directo kapanış tutanağı ile SIT yetişkin tek bilet 1,30 (25 Mart 2026). Önceki tarife 1,00 (belediye başkanı Mart 2026'da 1 Sol'de kalmasını istedi)."
+G163,Arequipa,PER,PEN,bus,Tam,2026-08-03,1.0,1.3,-0.230769,1,C,https://diariocorreo.pe/edicion/arequipa/conozca-las-seis-empresas-del-sit-obligadas-a-cobrar-pasaje-a-s100-en-arequipa-noticia/,Yürürlükteki tarife
+G164,Montevideo,URY,UYU,bus,Tam,2025-07-12,50.0,,,0,C,https://www.montevideo.com.uy/Noticias/Intendencia-de-Montevideo-resolvio-una-nueva-suba-de-boletos-la-segunda-en-el-ano-uc929641,"Montevideo Portal: 12 Temmuz 2025 ile STM 1 saatlik bilet 50 (nakit 61), önceki 49 haberde doğrudan okunmadı, +1 artıştan çıkarıldı."
+G164,Montevideo,URY,UYU,bus,Tam,2026-01-05,52.0,50.0,0.04,1,C,https://www.montevideo.com.uy/Noticias/Rigen-desde-este-lunes-los-nuevos-precios-del-boleto-en-Montevideo-los-detalles-uc948550,Yürürlükteki tarife
+G165,Quito,ECU,USD,metro,Tam,2023-05-02,0.45,,,0,A,https://www.quitoinforma.gob.ec/2023/05/01/guia-de-uso-para-el-inicio-de-la-prestacion-del-servicio-con-cobro-del-metro-de-quito/,Yürürlükteki tarife
+G166,Guayaquil,ECU,USD,bus,Tam,2025-01-02,0.45,,,0,C,https://www.expreso.ec/guayaquil/metrovia-guayaquil-pasaje-alza-pasaje-troncal-servicio-usuarios-queja-226762.html,Yürürlükteki tarife
+G167,San José,CRI,CRC,bus,Tam,2026-10-28,330.0,,,0,C,https://delfino.cr/2026/10/pasajes-de-autobus-subiran-687-este-miercoles-y-taxis-aumentaran-desde-el-martes,Yürürlükteki tarife
+G169,La Paz,BOL,BOB,bus,Tam,2025-12-24,2.5,,,0,C,https://erbol.com.bo/gente/alcald%C3%ADa-de-la-paz-choferes-y-juntas-vecinales-fijan-que-el-pasaje-en-minibuses-ser%C3%A1-entre-bs,Yürürlükteki tarife
+G172,Fortaleza,BRA,BRL,bus,Tam,2026-01-01,5.4,4.5,0.2,1,C,https://mais.opovo.com.br/jornal/economia/2026/01/08/fortaleza-entre-as-tarifas-de-onibus-mais-caras-do-brasil-em-2026.html,Yürürlükteki tarife
+G173,Manaus,BRA,BRL,bus,Tam,2025-04-20,5.0,,,0,A,https://www.manaus.am.gov.br/noticia/nota/nova-tarifa-de-onibus-em-manaus/,Yürürlükteki tarife
+G177,Fukuoka,JPN,JPY,metro,Tam,2019-10-01,210.0,,,0,A,https://subway.city.fukuoka.lg.jp/subway_webapp/files/uploads/fukuokashichikatetsunoryokinkaiteinitomonauninkashinseinitsuite__2.pdf,Yürürlükteki tarife
+G179,Busan,KOR,KRW,metro,Tam,2024-05-03,1600.0,,,0,C,https://www.khan.co.kr/article/202405020956001,Yürürlükteki tarife
+G180,Incheon,KOR,KRW,metro,Tam,2025-06-28,1550.0,,,0,C,https://www.hankyung.com/article/202506196359Y,Yürürlükteki tarife
+G190,Haydarabad,IND,INR,metro,Tam,2025-05-24,11.0,,,0,C,https://www.bizzbuzz.news/national/hyderabad-metro-updates-fares-new-rates-between-11-and-69-start-may-24-1362902,Yürürlükteki tarife
+G191,Pune,IND,INR,multi,Tam,2025-06-01,10.0,,,0,C,https://english.lokshahi.com/latest-news/pune-pmpml-bus-fare-hiked-after-ten-years-new-rates-effective-from-june-1,Yürürlükteki tarife
+G192,Hanoi,VNM,VND,metro,Tam,2025-08-01,8595,,,0,C,https://vietnamnews.vn/society/1721022/ha-noi-metro-to-raise-fares-on-two-urban-rail-lines.html,Yürürlükteki tarife
+G193,Ho Chi Minh City,VNM,VND,metro,Tam,2025-01-21,6000.0,,,0,C,https://dtinews.dantri.com.vn/print/20250121092122355.htm,Yürürlükteki tarife
+G196,Adelaide,AUS,AUD,multi,Tam,2026-10-01,4.75,4.55,0.043956,1,A,https://www.adelaidemetro.com.au/about-us/news/news-items/2026/public-transport-fares-are-changing-this-october,Yürürlükteki tarife
+G197,Christchurch,NZL,NZD,bus,Tam,2025-07-07,3.0,2.0,0.5,1,A,https://www.ecan.govt.nz/get-involved/news-and-events/2025/greater-christchurch-bus-fares-to-increase-from-7-july-2025,Yürürlükteki tarife
+G202,Rabat,MAR,MAD,tram,Tam,2025-07-01,7.0,6.0,0.166667,1,A,"https://en.bladi.net/rabat-sale-tramway-hikes-fares-commuters-face-higher-costs-from-july-1st,115458.html",Yürürlükteki tarife
+G207,Kiev,UKR,UAH,multi,Tam,2026-07-15,30.0,8.0,2.75,1,A,https://kyivcity.gov.ua/news/iz_15_lipnya_vartist_razovogo_prozdu_v_komunalnomu_transporti_stanovitime_30_grn_dlya_postiynikh_pasazhiriv_diyatime_sistema_znizhok/,Yürürlükteki tarife
+G208,Moskova,RUS,RUB,multi,Tam,2026-01-02,75.0,67.0,0.119403,1,C,https://msk1.ru/text/transport/2026/01/01/76149552/,Yürürlükteki tarife
+G209,Sankt-Peterburg,RUS,RUB,multi,Tam,2026-01-01,65.0,,,0,C,https://www.dp.ru/a/2025/12/29/zheton-v-metro-za-95-rublej,Yürürlükteki tarife
+G212,Taşkent,UZB,UZS,multi,Tam,2026-10-01,2500.0,1700.0,0.470588,1,A,https://gov.uz/ru/uztn/news/view/225587,Yürürlükteki tarife
+G216,Pretoria,ZAF,ZAR,bus,Tam,2026-07-01,14.0,13.0,0.076923,1,A,https://www.areyeng.co.za/upload/2026/07/Bus-Fares-2026_27-booklet.pdf,Yürürlükteki tarife
+G217,Darüsselam,TZA,TZS,bus,Tam,2023-01-16,750.0,,,1,C,https://dailynews.co.tz/increased-brt-fare-starts-to-bite-today/,16 Ocak 2023'te DART ana koridor ücreti 650 TZS'den 750 TZS'ye yükseldi (Daily News).
+G217,Darüsselam,TZA,TZS,bus,Tam,2025-08-29,1000.0,750.0,0.333333,1,A,https://ippmedia.co.tz/the-guardian/news/read/rapid-transit-1000-fare-temporary-says-regulator-2025-12-19-093532,Yürürlükteki tarife
+G218,Kigali,RWA,RWF,bus,Tam,2026-04-06,237.0,,,0,A,https://www.newtimes.co.rw/article/34640/news/rwanda/here-are-new-transport-fares-from-kigali-to-provinces,Yürürlükteki tarife
+G220,Saraybosna,BIH,BAM,multi,Tam,2025-07-01,2.2,1.8,0.222222,1,A,https://www.euronews.ba/bosna-i-hercegovina/drustvo/28091/nove-cijene-javnog-prevoza-u-sarajevu-sta-je-poskupilo-sta-pojeftinilo-i-ko-se-vozi-besplatno,Yürürlükteki tarife
+G221,Minsk,BLR,BYN,multi,Tam,2026-11-25,1.2,,,0,A,https://metropoliten.by/information/fare/tarif/,Yürürlükteki tarife
+G222,Kişinev,MDA,MDL,bus,Tam,2022-07-01,6.0,,,1,C,https://newsmaker.md/ro/calatoria-cu-troleibuzul-si-autobuzul-va-costa-7-lei-in-chisinau-din-1-mai-de-ce-se-scumpeste,1 Temmuz 2022'de 2 lei'den 6 lei'ye çıktı.
+G222,Kişinev,MDA,MDL,bus,Tam,2026-05-01,7.0,6.0,0.166667,0,C,https://radiomoldova.md/p/75475/o-calatorie-cu-transportul-public-in-capitala-va-costa-7-lei-incepand-cu-1-mai-se-scumpesc-si-abonamentele,Yürürlükteki tarife
+G225,Lefkoşa,CYP,EUR,bus,Tam,2026-08-03,2.0,,,0,A,https://www.publictransport.com.cy/cms/page/cash-tickets,Yürürlükteki tarife
+G226,Valletta,MLT,EUR,bus,Tam,2026-10-18,2.0,,,0,A,https://www.publictransport.com.mt/fares-and-tickets/,Yürürlükteki tarife
+G227,Katmandu,NPL,NPR,bus,Tam,2023-08-24,19.0,,,1,C,https://kathmandupost.com/province-no-3/2026/04/12/bagmati-revises-public-transport-fares-after-fuel-price-hike,Nisan 2026'ya kadar geçerli taban ücret.
+G227,Katmandu,NPL,NPR,bus,Tam,2026-04-11,24.0,19.0,0.263158,0,C,https://kathmandupost.com/province-no-3/2026/04/12/bagmati-revises-public-transport-fares-after-fuel-price-hike,Yürürlükteki tarife
+G228,Kolombo,LKA,LKR,bus,Tam,2026-07-06,34.0,30.0,0.133333,1,C,https://adaderana.lk/news/cmr4mu97r0007356qgy6rbawn,Yürürlükteki tarife
+G231,Luanda,AGO,AOA,bus,Tam,2025-07-07,200.0,,,0,A,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,Yürürlükteki tarife

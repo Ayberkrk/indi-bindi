@@ -1,0 +1,301 @@
+﻿city_id,name_tr,country_tr,name_en,country_en,search_aliases,longitude,latitude
+T01,Adana,Türkiye,Adana,Türkiye,,,
+T02,Adıyaman,Türkiye,Adıyaman,Türkiye,,,
+T03,Afyonkarahisar,Türkiye,Afyonkarahisar,Türkiye,afyon,,
+T04,Ağrı,Türkiye,Ağrı,Türkiye,,,
+T05,Amasya,Türkiye,Amasya,Türkiye,,,
+T06,Ankara,Türkiye,Ankara,Türkiye,,,
+T07,Antalya,Türkiye,Antalya,Türkiye,alanya,,
+T08,Artvin,Türkiye,Artvin,Türkiye,,,
+T09,Aydın,Türkiye,Aydın,Türkiye,,,
+T10,Balıkesir,Türkiye,Balıkesir,Türkiye,,,
+T11,Bilecik,Türkiye,Bilecik,Türkiye,,,
+T12,Bingöl,Türkiye,Bingöl,Türkiye,,,
+T13,Bitlis,Türkiye,Bitlis,Türkiye,,,
+T14,Bolu,Türkiye,Bolu,Türkiye,,,
+T15,Burdur,Türkiye,Burdur,Türkiye,,,
+T16,Bursa,Türkiye,Bursa,Türkiye,,,
+T17,Çanakkale,Türkiye,Çanakkale,Türkiye,,,
+T18,Çankırı,Türkiye,Çankırı,Türkiye,,,
+T19,Çorum,Türkiye,Çorum,Türkiye,,,
+T20,Denizli,Türkiye,Denizli,Türkiye,,,
+T21,Diyarbakır,Türkiye,Diyarbakır,Türkiye,,,
+T22,Edirne,Türkiye,Edirne,Türkiye,,,
+T23,Elazığ,Türkiye,Elazığ,Türkiye,,,
+T24,Erzincan,Türkiye,Erzincan,Türkiye,,,
+T25,Erzurum,Türkiye,Erzurum,Türkiye,,,
+T26,Eskişehir,Türkiye,Eskişehir,Türkiye,,,
+T27,Gaziantep,Türkiye,Gaziantep,Türkiye,antep,,
+T28,Giresun,Türkiye,Giresun,Türkiye,,,
+T29,Gümüşhane,Türkiye,Gümüşhane,Türkiye,,,
+T30,Hakkâri,Türkiye,Hakkâri,Türkiye,,,
+T31,Hatay,Türkiye,Hatay,Türkiye,antakya,,
+T32,Isparta,Türkiye,Isparta,Türkiye,,,
+T33,Mersin,Türkiye,Mersin,Türkiye,icel,,
+T34,İstanbul,Türkiye,Istanbul,Türkiye,stanbul,,
+T35,İzmir,Türkiye,Izmir,Türkiye,,,
+T36,Kars,Türkiye,Kars,Türkiye,,,
+T37,Kastamonu,Türkiye,Kastamonu,Türkiye,,,
+T38,Kayseri,Türkiye,Kayseri,Türkiye,,,
+T39,Kırklareli,Türkiye,Kırklareli,Türkiye,,,
+T40,Kırşehir,Türkiye,Kırşehir,Türkiye,,,
+T41,Kocaeli,Türkiye,Kocaeli,Türkiye,izmit,,
+T42,Konya,Türkiye,Konya,Türkiye,,,
+T43,Kütahya,Türkiye,Kütahya,Türkiye,,,
+T44,Malatya,Türkiye,Malatya,Türkiye,,,
+T45,Manisa,Türkiye,Manisa,Türkiye,,,
+T46,Kahramanmaraş,Türkiye,Kahramanmaraş,Türkiye,maras,,
+T47,Mardin,Türkiye,Mardin,Türkiye,,,
+T48,Muğla,Türkiye,Muğla,Türkiye,bodrum fethiye,,
+T49,Muş,Türkiye,Muş,Türkiye,,,
+T50,Nevşehir,Türkiye,Nevşehir,Türkiye,,,
+T51,Niğde,Türkiye,Niğde,Türkiye,,,
+T52,Ordu,Türkiye,Ordu,Türkiye,,,
+T53,Rize,Türkiye,Rize,Türkiye,,,
+T54,Sakarya,Türkiye,Sakarya,Türkiye,adapazari,,
+T55,Samsun,Türkiye,Samsun,Türkiye,,,
+T56,Siirt,Türkiye,Siirt,Türkiye,,,
+T57,Sinop,Türkiye,Sinop,Türkiye,,,
+T58,Sivas,Türkiye,Sivas,Türkiye,,,
+T59,Tekirdağ,Türkiye,Tekirdağ,Türkiye,,,
+T60,Tokat,Türkiye,Tokat,Türkiye,,,
+T61,Trabzon,Türkiye,Trabzon,Türkiye,,,
+T62,Tunceli,Türkiye,Tunceli,Türkiye,dersim,,
+T63,Şanlıurfa,Türkiye,Şanlıurfa,Türkiye,urfa,,
+T64,Uşak,Türkiye,Uşak,Türkiye,,,
+T65,Van,Türkiye,Van,Türkiye,,,
+T66,Yozgat,Türkiye,Yozgat,Türkiye,,,
+T67,Zonguldak,Türkiye,Zonguldak,Türkiye,,,
+T68,Aksaray,Türkiye,Aksaray,Türkiye,,,
+T69,Bayburt,Türkiye,Bayburt,Türkiye,,,
+T70,Karaman,Türkiye,Karaman,Türkiye,,,
+T71,Kırıkkale,Türkiye,Kırıkkale,Türkiye,,,
+T72,Batman,Türkiye,Batman,Türkiye,,,
+T73,Şırnak,Türkiye,Şırnak,Türkiye,,,
+T74,Bartın,Türkiye,Bartın,Türkiye,,,
+T75,Ardahan,Türkiye,Ardahan,Türkiye,,,
+T76,Iğdır,Türkiye,Iğdır,Türkiye,,,
+T77,Yalova,Türkiye,Yalova,Türkiye,,,
+T78,Karabük,Türkiye,Karabük,Türkiye,,,
+T79,Kilis,Türkiye,Kilis,Türkiye,,,
+T80,Osmaniye,Türkiye,Osmaniye,Türkiye,,,
+T81,Düzce,Türkiye,Düzce,Türkiye,,,
+G01,Londra,Birleşik Krallık,London,United Kingdom,London london,-0.119,51.502
+G02,Manchester,Birleşik Krallık,Manchester,United Kingdom,Manchester,-2.25,53.502
+G03,Paris,Fransa,Paris,France,Paris,2.331,48.869
+G04,Berlin,Almanya,Berlin,Germany,Berlin,13.4,52.524
+G05,Hamburg,Almanya,Hamburg,Germany,Hamburg,9.998,53.552
+G06,Münih,Almanya,Munich,Germany,Munich munich munchen,11.573,48.132
+G07,Madrid,İspanya,Madrid,Spain,Madrid,-3.685,40.402
+G08,Barselona,İspanya,Barcelona,Spain,Barcelona barcelona,2.181,41.385
+G09,Roma,İtalya,Rome,Italy,Rome rome roma,12.481,41.898
+G10,Milano,İtalya,Milan,Italy,Milan milan,9.203,45.472
+G11,Amsterdam,Hollanda,Amsterdam,Netherlands,Amsterdam,4.915,52.352
+G12,Brüksel,Belçika,Brussels,Belgium,Brussels brussels bruksel,4.331,50.835
+G13,Viyana,Avusturya,Vienna,Austria,Vienna vienna wien,16.365,48.202
+G14,Zürih,İsviçre,Zurich,Switzerland,Zurich zurich,8.548,47.382
+G15,Kopenhag,Danimarka,Copenhagen,Denmark,København copenhagen,12.562,55.681
+G16,Stockholm,İsveç,Stockholm,Sweden,Stockholm stokholm,18.095,59.353
+G17,Oslo,Norveç,Oslo,Norway,Oslo,10.748,59.919
+G18,Helsinki,Finlandiya,Helsinki,Finland,Helsinki,24.932,60.178
+G19,Varşova,Polonya,Warsaw,Poland,Warsaw warsaw,20.998,52.252
+G20,Prag,Çekya,Prague,Czechia,Prague prague praha,14.464,50.085
+G21,Lizbon,Portekiz,Lisbon,Portugal,Lisbon lisbon lisboa,-9.147,38.725
+G22,Atina,Yunanistan,Athens,Greece,Athens athens,23.731,37.985
+G23,Budapeşte,Macaristan,Budapest,Hungary,Budapest budapest,19.081,47.502
+G24,Dublin,İrlanda,Dublin,Ireland,Dublin,-6.251,53.335
+G25,New York,ABD,New York,United States,New York nyc,-73.982,40.752
+G26,Boston,ABD,Boston,United States,Boston,-71.072,42.332
+G27,Washington DC,ABD,Washington DC,United States,"Washington, D.C. washington",-77.011,38.901
+G28,Chicago,ABD,Chicago,United States,Chicago sikago,-87.752,41.832
+G29,San Francisco,ABD,San Francisco,United States,San Francisco,-122.417,37.769
+G30,Los Angeles,ABD,Los Angeles,United States,Los Angeles la,-118.182,33.992
+G31,Seattle,ABD,Seattle,United States,Seattle,-122.342,47.572
+G32,Toronto,Kanada,Toronto,Canada,Toronto,-79.422,43.702
+G33,Montréal,Kanada,Montréal,Canada,Montréal montreal,-73.585,45.502
+G34,Vancouver,Kanada,Vancouver,Canada,Vancouver,-123.124,49.275
+G35,Mexico City,Meksika,Mexico City,Mexico,Mexico City meksika,-99.133,19.444
+G36,São Paulo,Brezilya,São Paulo,Brazil,São Paulo sao paulo,-46.627,-23.557
+G37,Rio de Janeiro,Brezilya,Rio de Janeiro,Brazil,Rio de Janeiro,-43.227,-22.923
+G38,Buenos Aires,Arjantin,Buenos Aires,Argentina,Buenos Aires,-58.399,-34.601
+G39,Santiago,Şili,Santiago,Chile,Santiago,-70.669,-33.448
+G40,Bogotá,Kolombiya,Bogotá,Colombia,Bogota bogota,-74.085,4.598
+G41,Lima,Peru,Lima,Peru,Lima,-77.052,-12.046
+G42,Tokyo,Japonya,Tokyo,Japan,Tokyo,139.749,35.687
+G43,Osaka,Japonya,Osaka,Japan,Osaka,135.458,34.752
+G44,Seul,Güney Kore,Seoul,South Korea,Seoul seoul,126.998,37.568
+G45,Hong Kong,Çin,Hong Kong,China,Hong Kong,114.183,22.307
+G46,Singapur,Singapur,Singapore,Singapore,Singapore singapore,103.854,1.295
+G47,Taipei,Tayvan,Taipei,Taiwan,Taipei,121.568,25.036
+G48,Pekin,Çin,Beijing,China,Beijing beijing,116.386,39.931
+G49,Şanghay,Çin,Shanghai,China,Shanghai shanghai,121.435,31.218
+G50,Delhi,Hindistan,Delhi,India,New Delhi yeni delhi,77.2,28.6
+G51,Mumbai,Hindistan,Mumbai,India,Mumbai bombay,72.855,19.019
+G52,Bengaluru,Hindistan,Bengaluru,India,Bengaluru bangalore,77.558,12.972
+G53,Bangkok,Tayland,Bangkok,Thailand,Bangkok,100.515,13.752
+G54,Kuala Lumpur,Malezya,Kuala Lumpur,Malaysia,Kuala Lumpur,101.698,3.169
+G55,Cakarta,Endonezya,Jakarta,Indonesia,Jakarta jakarta,106.827,-6.172
+G56,Manila,Filipinler,Manila,Philippines,Manila,120.98,14.606
+G57,Dubai,BAE,Dubai,United Arab Emirates,Dubai,55.278,25.232
+G58,Doha,Katar,Doha,Qatar,Doha,51.533,25.287
+G59,Riyad,Suudi Arabistan,Riyadh,Saudi Arabia,Riyadh riyadh,46.771,24.643
+G60,Tel Aviv,İsrail,Tel Aviv,Israel,Tel Aviv-Yafo,34.768,32.082
+G61,Tiflis,Gürcistan,Tbilisi,Georgia,Tbilisi tbilisi,44.789,41.727
+G62,Bakü,Azerbaycan,Baku,Azerbaijan,Baku baku,49.86,40.397
+G63,Cape Town,Güney Afrika,Cape Town,South Africa,Cape Town,18.433,-33.918
+G64,Johannesburg,Güney Afrika,Johannesburg,South Africa,Johannesburg,28.028,-26.168
+G65,Kahire,Mısır,Cairo,Egypt,Cairo cairo,31.248,30.052
+G66,Kazablanka,Fas,Casablanca,Morocco,Casablanca casablanca,-7.618,33.602
+G67,Nairobi,Kenya,Nairobi,Kenya,Nairobi,36.815,-1.281
+G68,Sidney,Avustralya,Sydney,Australia,Sydney sydney,151.183,-33.918
+G69,Melbourne,Avustralya,Melbourne,Australia,Melbourne,144.973,-37.818
+G70,Brisbane,Avustralya,Brisbane,Australia,Brisbane,153.033,-27.453
+G71,Perth,Avustralya,Perth,Australia,Perth,115.838,-31.953
+G72,Auckland,Yeni Zelanda,Auckland,New Zealand,Auckland,174.763,-36.848
+G73,Wellington,Yeni Zelanda,Wellington,New Zealand,Wellington,174.783,-41.3
+G74,Tunis,Tunus,Tunis,Tunisia,Tunis,10.18,36.803
+G75,Lagos,Nijerya,Lagos,Nigeria,Lagos,3.39,6.445
+G76,Addis Ababa,Etiyopya,Addis Ababa,Ethiopia,Addis Ababa,38.698,9.035
+G77,Dakar,Senegal,Dakar,Senegal,Dakar,-17.475,14.718
+G78,Accra,Gana,Accra,Ghana,Accra,-0.219,5.552
+G79,Panama City,Panama,Panama City,Panama,Panama City panama,-79.535,8.97
+G80,Medellín,Kolombiya,Medellín,Colombia,Medellín medellin,-75.577,6.277
+G81,Birmingham,Birleşik Krallık,Birmingham,United Kingdom,Birmingham West Midlands TfWM NXWM National Express West Midlands nBus,-1.8998,52.4814
+G82,Edinburgh,Birleşik Krallık,Edinburgh,United Kingdom,Edinburgh Lothian Buses Edinburgh Trams Ridacard,-3.1965,55.9521
+G83,Glasgow,Birleşik Krallık,Glasgow,United Kingdom,Glasgow SPT Glasgow Subway First Glasgow,-4.2576,55.8652
+G84,Liverpool,Birleşik Krallık,Liverpool,United Kingdom,Liverpool Merseytravel Merseyrail Saveaway MyTicket,-2.9901,53.4115
+G85,Bristol,Birleşik Krallık,Bristol,United Kingdom,Bristol First Bus First West of England Metrobus,-2.5879,51.4545
+G86,Leeds,Birleşik Krallık,Leeds,United Kingdom,Leeds West Yorkshire WY Metro MCard Mayor's Fares,-1.5479,53.7965
+G87,Lyon,Fransa,Lyon,France,Lyon TCL SYTRAL Rhônexpress Navigône,4.8357,45.764
+G88,Marsilya,Fransa,Marseille,France,Marsilya Marseille RTM La Métropole Mobilité lacarte,5.381,43.2976
+G89,Toulouse,Fransa,Toulouse,France,Toulouse Tisséo Tisseo Pastel,1.4437,43.6043
+G90,Lille,Fransa,Lille,France,Lille ilévia ilevia MEL Pass Pass,3.0583,50.6278
+G91,Bordeaux,Fransa,Bordeaux,France,Bordeaux TBM infotbm Le Bato,-0.5805,44.8404
+G92,Frankfurt,Almanya,Frankfurt,Germany,Frankfurt Frankfurt am Main RMV VGF traffiQ,8.6821,50.1109
+G93,Köln,Almanya,Cologne,Germany,Köln Cologne Koeln KVB VRS Rheinlandtarif,6.9528,50.9364
+G94,Stuttgart,Almanya,Stuttgart,Germany,Stuttgart VVS SSB Stadtbahn Stuttgart,9.177,48.7823
+G95,Düsseldorf,Almanya,Düsseldorf,Germany,Düsseldorf Dusseldorf Duesseldorf Rheinbahn VRR,6.7762,51.2217
+G96,Leipzig,Almanya,Leipzig,Germany,Leipzig LVB MDV Zone 110,12.375,51.34
+G97,Rotterdam,Hollanda,Rotterdam,Netherlands,Rotterdam RET OVpay OV-chipkaart OV-pas,4.4777,51.9244
+G98,Lahey,Hollanda,The Hague,Netherlands,Lahey The Hague Den Haag HTM OVpay,4.2986,52.0767
+G99,Anvers,Belçika,Antwerp,Belgium,Anvers Antwerp Antwerpen De Lijn Lijnkaart,4.4029,51.2192
+G100,Cenevre,İsviçre,Geneva,Switzerland,Cenevre Geneva Genève TPG unireso Tout Genève,6.1432,46.2044
+G101,Basel,İsviçre,Basel,Switzerland,Basel BVB TNW BLT U-Abo,7.5733,47.5584
+G102,Graz,Avusturya,Graz,Austria,Graz Holding Graz Graz Linien Verbund Linie Zone 101,15.4395,47.0707
+G103,Lüksemburg,Lüksemburg,Luxembourg,Luxembourg,Lüksemburg Luxembourg Luxembourg City Mobilitéit AVL Luxtram CFL,6.13,49.6114
+G104,Reykjavik,İzlanda,Reykjavik,Iceland,Reykjavik Reykjavík Strætó Straeto Klapp Klappið,-21.8955,64.1458
+G105,Valensiya,İspanya,Valencia,Spain,Valencia Valensiya EMT Valencia Metrovalencia SUMA,-0.3768,39.4702
+G106,Sevilla,İspanya,Seville,Spain,Sevilla Seville TUSSAM Metro de Sevilla,-5.9888,37.3844
+G107,Bilbao,İspanya,Bilbao,Spain,Bilbao Bilbo Bilbobus CTB Barik,-2.9253,43.2627
+G110,Torino,İtalya,Turin,Italy,Torino Turin GTT City 100,7.6868,45.0705
+G111,Floransa,İtalya,Florence,Italy,Floransa Florence Firenze Autolinee Toscane,11.2558,43.7696
+G112,Bologna,İtalya,Bologna,Italy,Bologna TPER,11.3388,44.4938
+G113,Porto,Portekiz,Porto,Portugal,Porto Andante STCP Metro do Porto,-8.611,41.1496
+G114,Selanik,Yunanistan,Thessaloniki,Greece,Selanik Thessaloniki OASTH ThessMetro,22.9444,40.6401
+G115,Kraków,Polonya,Kraków,Poland,Kraków Krakow KMK MPK Kraków ZTP,19.9366,50.0614
+G116,Gdańsk,Polonya,Gdańsk,Poland,Gdańsk Gdansk ZTM Gdańsk,18.6464,54.3521
+G117,Brno,Çekya,Brno,Czechia,Brno DPMB IDS JMK,16.608,49.1952
+G118,Göteborg,İsveç,Gothenburg,Sweden,Göteborg Gothenburg Västtrafik,11.9746,57.7089
+G119,Bergen,Norveç,Bergen,Norway,Bergen Skyss Bybanen,5.3221,60.3913
+G120,Bükreş,Romanya,Bucharest,Romania,Bükreş Bucharest București STB Metrorex,26.1063,44.4323
+G121,Sofya,Bulgaristan,Sofia,Bulgaria,Sofya Sofia CGM Sofia Traffic,23.3242,42.6975
+G122,Belgrad,Sırbistan,Belgrade,Serbia,Belgrad Belgrade Beograd GSP BG Voz,20.4651,44.804
+G123,Zagreb,Hırvatistan,Zagreb,Croatia,Zagreb ZET,15.978,45.8144
+G124,Bratislava,Slovakya,Bratislava,Slovakia,Bratislava IDS BK DPB,17.1067,48.1482
+G125,Ljubljana,Slovenya,Ljubljana,Slovenia,Ljubljana LPP Urbana,14.5051,46.0511
+G126,Tallinn,Estonya,Tallinn,Estonia,Tallinn TLT Ühiskaart pilet.ee,24.7535,59.437
+G128,Vilnius,Litvanya,Vilnius,Lithuania,Vilnius JUDU,25.2798,54.6892
+G129,Philadelphia,ABD,Philadelphia,United States,"Philadelphia Philly SEPTA Philadelphia, PA",-75.1652,39.9526
+G130,Atlanta,ABD,Atlanta,United States,"Atlanta MARTA Atlanta, GA",-84.388,33.749
+G131,Miami,ABD,Miami,United States,"Miami Miami-Dade Transit Metrorail Miami, FL",-80.1918,25.7617
+G132,Dallas,ABD,Dallas,United States,"Dallas DART Dallas, TX",-96.797,32.7767
+G133,Houston,ABD,Houston,United States,"Houston Houston METRO METRORail Houston, TX",-95.3698,29.7604
+G134,Denver,ABD,Denver,United States,"Denver RTD Denver Denver, CO",-104.9903,39.7392
+G135,Minneapolis,ABD,Minneapolis,United States,"Minneapolis Twin Cities Metro Transit Minneapolis, MN",-93.265,44.9778
+G136,Portland,ABD,Portland,United States,"Portland TriMet MAX Portland, OR",-122.6784,45.5152
+G137,Phoenix,ABD,Phoenix,United States,"Phoenix Valley Metro Phoenix, AZ",-112.074,33.4484
+G138,San Diego,ABD,San Diego,United States,"San Diego MTS San Diego Trolley San Diego, CA",-117.1611,32.7157
+G139,Austin,ABD,Austin,United States,"Austin CapMetro Austin, TX",-97.7431,30.2672
+G140,Baltimore,ABD,Baltimore,United States,"Baltimore MDOT MTA Baltimore, MD",-76.6122,39.2904
+G141,Pittsburgh,ABD,Pittsburgh,United States,"Pittsburgh PRT Pittsburgh Regional Transit Pittsburgh, PA",-80.0028,40.4406
+G142,Salt Lake City,ABD,Salt Lake City,United States,"Salt Lake City UTA TRAX Salt Lake City, UT",-111.891,40.7608
+G143,Ottawa,Kanada,Ottawa,Canada,"Ottawa OC Transpo O-Train Ottawa, ON",-75.6972,45.4215
+G144,Calgary,Kanada,Calgary,Canada,"Calgary Calgary Transit CTrain Calgary, AB",-114.069,51.0478
+G145,Edmonton,Kanada,Edmonton,Canada,"Edmonton ETS Edmonton Transit Service Edmonton, AB",-113.4903,53.5344
+G146,Winnipeg,Kanada,Winnipeg,Canada,"Winnipeg Winnipeg Transit Peggo Winnipeg, MB",-97.1464,49.8844
+G147,Québec,Kanada,Quebec City,Canada,"Quebec City Québec Ville de Québec RTC Québec Quebec, QC",-71.208,46.8139
+G148,Guadalajara,Meksika,Guadalajara,Mexico,"Guadalajara SITEUR Mi Tren Mi Transporte Guadalajara, JAL",-103.3496,20.6597
+G149,Monterrey,Meksika,Monterrey,Mexico,"Monterrey Metrorrey Monterrey, NL",-100.3161,25.6866
+G150,Puebla,Meksika,Puebla,Mexico,"Puebla RUTA Puebla Puebla de Zaragoza Puebla, PUE",-98.2062,19.0413
+G151,Querétaro,Meksika,Querétaro,Mexico,Queretaro Qrobús Qrobus Santiago de Querétaro,-100.3881,20.5881
+G152,Belo Horizonte,Brezilya,Belo Horizonte,Brazil,Belo Horizonte BH SUMOB BHTrans BHBUS MOVE Metrô BH,-43.9378,-19.9208
+G153,Curitiba,Brezilya,Curitiba,Brazil,Curitiba URBS RIT Curitiba Rede Integrada de Transporte,-49.2731,-25.4278
+G154,Porto Alegre,Brezilya,Porto Alegre,Brazil,Porto Alegre EPTC Cartão TRI Trensurb CatSul,-51.23,-30.0331
+G155,Salvador,Brezilya,Salvador,Brazil,Salvador SEMOB Salvador SalvadorCard Metrô Bahia CCR Metrô Bahia,-38.5014,-12.9722
+G156,Brasília,Brezilya,Brasília,Brazil,Brasília Brasilia SEMOB-DF BRB Mobilidade Metrô-DF,-47.9297,-15.7797
+G157,Recife,Brezilya,Recife,Brazil,Recife Grande Recife CTM Recife Cartão VEM Metrorec,-34.8813,-8.0543
+G158,Córdoba,Arjantin,Córdoba,Argentina,Córdoba Cordoba TAMSE SUBE Córdoba Coniferal,-64.1811,-31.4135
+G159,Rosario,Arjantin,Rosario,Argentina,Rosario EMR Rosario Movi Rosario SUBE Rosario TUP Rosario,-60.6393,-32.9468
+G160,Valparaíso,Şili,Valparaíso,Chile,Valparaíso Valparaiso EFE Valparaíso Tren Limache-Puerto Merval,-71.6273,-33.0393
+G161,Cali,Kolombiya,Cali,Colombia,Cali Santiago de Cali MIO Cali Metro Cali,-76.5225,3.4372
+G162,Barranquilla,Kolombiya,Barranquilla,Colombia,Barranquilla Transmetro AMB Barranquilla,-74.7813,10.9685
+G163,Arequipa,Peru,Arequipa,Peru,Arequipa SIT Arequipa SITransporte MPA Arequipa,-71.535,-16.3989
+G164,Montevideo,Uruguay,Montevideo,Uruguay,Montevideo STM Montevideo Intendencia de Montevideo CUTCSA,-56.1882,-34.9033
+G165,Quito,Ekvador,Quito,Ecuador,Quito Metro de Quito Trolebús Quito Ecovía Tarjeta Ciudad,-78.525,-0.2299
+G166,Guayaquil,Ekvador,Guayaquil,Ecuador,Guayaquil Metrovía ATM Guayaquil La Guayaca Aerovía,-79.908,-2.2058
+G167,San José,Kosta Rika,San José,Costa Rica,San José San Jose ARESEP CTP Costa Rica INCOFER,-84.0833,9.9333
+G168,Santo Domingo,Dominik Cumhuriyeti,Santo Domingo,Dominican Republic,Santo Domingo OPRET Metro de Santo Domingo OMSA SDGO,-69.9886,18.5001
+G169,La Paz,Bolivya,La Paz,Bolivia,La Paz PumaKatari La Paz Bus Mi Teleférico ChikiTiti,-68.15,-16.5
+G170,Asunción,Paraguay,Asunción,Paraguay,Asunción Asuncion VMT Paraguay Jaha Tarjeta Más,-57.6359,-25.3007
+G171,Guatemala City,Guatemala,Guatemala City,Guatemala,Guatemala City Ciudad de Guatemala Transmetro TuBus Tarjeta Ciudadana,-90.5133,14.6407
+G172,Fortaleza,Brezilya,Fortaleza,Brazil,Fortaleza ETUFOR Bilhete Único Fortaleza Metrofor,-38.5431,-3.7172
+G173,Manaus,Brezilya,Manaus,Brazil,Manaus IMMU Manaus Sinetram PassaFácil,-60.025,-3.1019
+G174,Mérida,Meksika,Mérida,Mexico,Mérida Merida Va y Ven ATY Yucatán Ie-Tram,-89.617,20.9754
+G175,Nagoya,Japonya,Nagoya,Japan,Nagoya Nagoya Municipal Subway manaca 名古屋,136.9064,35.1814
+G176,Sapporo,Japonya,Sapporo,Japan,Sapporo Sapporo Municipal Subway SAPICA 札幌,141.347,43.0642
+G177,Fukuoka,Japonya,Fukuoka,Japan,Fukuoka Fukuoka City Subway Hayakaken 福岡,130.4017,33.5904
+G178,Kyoto,Japonya,Kyoto,Japan,Kyoto Kyoto City Bus Kyoto Municipal Subway 京都,135.7539,35.0211
+G179,Busan,Güney Kore,Busan,South Korea,Busan Humetro Busan Metro 부산,129.0403,35.1028
+G180,Incheon,Güney Kore,Incheon,South Korea,Incheon Incheon Metro ICTR T-money 인천,126.7052,37.4565
+G181,Kaohsiung,Tayvan,Kaohsiung,Taiwan,Kaohsiung KRTC Kaohsiung Metro iPASS 高雄,120.3133,22.6163
+G182,Taichung,Tayvan,Taichung,Taiwan,Taichung Taichung MRT TMRT Double Ten Bus 台中,120.6839,24.1469
+G183,Guangzhou,Çin,Guangzhou,China,Guangzhou Guangzhou Metro Canton 广州,113.2644,23.1292
+G184,Shenzhen,Çin,Shenzhen,China,Shenzhen Shenzhen Metro SZMC ShenzhenTong 深圳,114.0579,22.5431
+G185,Chengdu,Çin,Chengdu,China,Chengdu Chengdu Metro TianfuTong 成都,104.0668,30.5728
+G186,Hangzhou,Çin,Hangzhou,China,Hangzhou Hangzhou Metro 杭州,120.1551,30.2741
+G187,Wuhan,Çin,Wuhan,China,Wuhan Wuhan Metro Wuhantong 武汉,114.3054,30.5931
+G189,Chennai,Hindistan,Chennai,India,Chennai CMRL Chennai Metro MTC Bus சென்னை,80.2707,13.0827
+G190,Haydarabad,Hindistan,Hyderabad,India,Hyderabad Haydarabad Hyderabad Metro L&T Metro TGSRTC హైదరాబాద్,78.4867,17.385
+G191,Pune,Hindistan,Pune,India,Pune Pune Metro PMPML पुणे,73.8567,18.5204
+G192,Hanoi,Vietnam,Hanoi,Vietnam,Hanoi Hà Nội Hanoi Metro TRAMOC,105.8539,21.0283
+G193,Ho Chi Minh City,Vietnam,Ho Chi Minh City,Vietnam,Ho Chi Minh City Saigon HCMC HURC1 Thành phố Hồ Chí Minh,106.6297,10.8231
+G196,Adelaide,Avustralya,Adelaide,Australia,Adelaide Adelaide Metro metroCARD South Australia,138.6008,-34.9285
+G197,Christchurch,Yeni Zelanda,Christchurch,New Zealand,Christchurch Metro Christchurch Motu Move Environment Canterbury,172.6362,-43.5321
+G198,Abu Dabi,BAE,Abu Dhabi,United Arab Emirates,Abu Dhabi Abu Dabi Hafilat Abu Dhabi Mobility ITC Darb,54.3773,24.4539
+G199,Cidde,Suudi Arabistan,Jeddah,Saudi Arabia,Jeddah Cidde Jeddah Buses SAPTCO Jeddah Transport,39.1925,21.4858
+G200,Kudüs,İsrail,Jerusalem,Israel,Jerusalem Kudüs Yerushalayim Rav-Kav Jerusalem Light Rail JLR,35.2137,31.7683
+G202,Rabat,Fas,Rabat,Morocco,Rabat Salé Rabat-Salé Tramway Rabat-Salé Alsa Irtiyah,-6.8498,34.0209
+G205,Kuveyt,Kuveyt,Kuwait City,Kuwait,Kuwait City Kuveyt KPTC CityBus Kuwait,47.9774,29.3759
+G206,Manama,Bahreyn,Manama,Bahrain,Manama Bahrain Bus GO Card BPTC MTT Bahrain,50.586,26.2285
+G207,Kiev,Ukrayna,Kyiv,Ukraine,Kyiv Kiev Kyiv Metro Kyivpastrans Kyiv Digital,30.5234,50.4501
+G208,Moskova,Rusya,Moscow,Russia,Moscow Moskova Moskva Troika Moscow Metro MCC MCD,37.6173,55.7558
+G209,Sankt-Peterburg,Rusya,Saint Petersburg,Russia,Saint Petersburg Sankt-Peterburg St. Petersburg Podorozhnik EKP,30.3351,59.9343
+G210,Almatı,Kazakistan,Almaty,Kazakhstan,Almaty Almatı ONAY Онай Almaty Metro,76.8512,43.222
+G211,Astana,Kazakistan,Astana,Kazakhstan,Astana Nur-Sultan CTS Transcard Avtobys Tarlan Astana LRT,71.4704,51.1605
+G212,Taşkent,Özbekistan,Tashkent,Uzbekistan,Tashkent Taşkent Toshkent ATTO Toshshahartransxizmat Tashkent Metro,69.2401,41.2995
+G215,Durban,Güney Afrika,Durban,South Africa,Durban eThekwini People Mover Muvo GO!Durban,31.0218,-29.8587
+G216,Pretoria,Güney Afrika,Pretoria,South Africa,Pretoria Tshwane A Re Yeng Tshwane Bus Service Connector Card Gautrain,28.2293,-25.7479
+G217,Darüsselam,Tanzanya,Dar es Salaam,Tanzania,Dar es Salaam Darüsselam DART UDART Mwendokasi LATRA,39.2083,-6.7924
+G218,Kigali,Ruanda,Kigali,Rwanda,Kigali Tap&Go RURA AC Mobility KBS,30.0619,-1.9441
+G220,Saraybosna,Bosna-Hersek,Sarajevo,Bosnia and Herzegovina,Sarajevo GRAS,18.4131,43.8563
+G221,Minsk,Belarus,Minsk,Belarus,Minsk Минск Мінск,27.5615,53.9045
+G222,Kişinev,Moldova,Chișinău,Moldova,Chisinau Chișinău Kishinev,28.8638,47.0105
+G223,Bişkek,Kırgızistan,Bishkek,Kyrgyzstan,Bishkek Бишкек Tulpar,74.5698,42.8746
+G224,Tiran,Arnavutluk,Tirana,Albania,Tirana Tiranë,19.8187,41.3275
+G225,Lefkoşa,Kıbrıs,Nicosia,Cyprus,Nicosia Lefkosia Λευκωσία Motion Card,33.3823,35.1856
+G226,Valletta,Malta,Valletta,Malta,Malta Valletta tallinja,14.5146,35.8989
+G227,Katmandu,Nepal,Kathmandu,Nepal,Kathmandu काठमाडौं,85.324,27.7172
+G228,Kolombo,Sri Lanka,Colombo,Sri Lanka,Colombo කොළඹ,79.8612,6.9271
+G229,Dakka,Bangladeş,Dhaka,Bangladesh,Dhaka ঢাকা,90.4125,23.8103
+G230,Phnom Penh,Kamboçya,Phnom Penh,Cambodia,Phnom Penh ភ្នំពេញ,104.9282,11.5564
+G231,Luanda,Angola,Luanda,Angola,Luanda,13.2344,-8.8383

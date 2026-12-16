@@ -1,0 +1,106 @@
+﻿field,definition_en
+city_id,Fixed city observation ID. T follows Turkish plate codes; G follows global inventory order.
+city,Working name for city or Turkish provincial center.
+country,Country or economy name.
+iso3,Three-letter ISO 3166-1 alpha-3 economy code.
+currency,ISO 4217 local tariff currency code.
+fare_local,"Selected adult single fare in local currency. Check minimum, distance, and route scope."
+other_group,"Second passenger class (e.g., Student, Reduced); eligibility rules vary by city."
+other_fare_local,Second passenger class fare for the same product; blank if unavailable.
+discount_ratio,Discount ratio computed as 1 − other_fare / adult_fare.
+gross_44_local,"Flat 44 × adult_fare without caps, passes, or transfers."
+product_scope,"Product, line, time, and payment scope; does not imply city-wide uniformity."
+mode,"Transport mode: bus, tram, minibus, rail, metro, multi, or unknown."
+payment,"Selected payment medium, where documented."
+basis,"Tariff structure basis: zone, distance, time, volume, minimum, or selected."
+limited_scope,1 flags explicit scope restriction; 0 does not guarantee network-wide uniformity.
+period_warning,1 flags temporary discount or dated/historical document warning.
+source_tier,"Source evidence tier for the fare: A direct official page/PDF, B official crawl/index, C secondary."
+review_state,"Verification classification: dated, date_secondary, undated, secondary, or period."
+valid_from,Documented tariff effective start date (ISO 8601 YYYY-MM-DD).
+valid_to_exclusive,Exclusive end date (first invalid day) when documented; blank if open/unknown.
+date_evidence,Source type for valid_from: institution or secondary.
+checked_on,"Verification access date (ISO 8601), separate from tariff effective date."
+source_id,Foreign key into source_index.csv for the main fare URL.
+fare_url,Primary URL supporting the selected adult fare.
+date_url,URL supporting the documented effective date.
+other_fare_url,URL supporting the second passenger fare.
+amount_type,"listed if directly published, derived if computed from published discount rule."
+population,Province (TR) or UN urban area (global) population; not transit ridership.
+area_km2,Land area in square kilometers matching the population boundary.
+density_km2,Reported population density (persons/km²).
+population_year,"Population reference year (2025 for TR provinces, 2026 UN projection elsewhere)."
+geography,Geographic boundary definition: TR province or UN urban area.
+population_url,Reference URL for population and area statistics.
+gdp_ppp_lcu_per_intl_2026,IMF WEO Oct 2026 GDP-based PPP conversion factor (LCU per international dollar).
+fare_ppp,Single fare divided by GDP PPPEX; not household consumption PPP or FX.
+gross_44_ppp,44 × adult_fare divided by GDP PPPEX (illustrative metric).
+gdp_pc_ppp_2026,IMF WEO 2026 GDP per capita (PPP international dollars); not city household income.
+min_wage_local,Monthly statutory minimum wage in local tariff currency where documented.
+wage_basis,"Minimum wage definition (e.g., net_TR_2026 vs gross_EU_Jan2026 / gross_national); do not rank net vs gross directly."
+wage_share_44,Ratio of 44 flat single rides to statutory monthly minimum wage.
+wage_url,Reference URL for the minimum wage figure or statutory status.
+period_ppp_mismatch,1 if pre-2026 or period-warning fare is paired with 2026 PPPEX; 0 otherwise.
+work_minutes_per_trip,Work minutes required per single trip: 60 × fare_local / (min_wage_local / 173.333).
+wage_status,"Minimum wage availability status: available, no_statutory_min_wage, subnational_only, or not_researched."
+missing_date_reason,"Reason code for effective date status: documented, secondary_only, period_warning, or not_in_source."
+missing_other_fare_reason,"State of the second fare. documented: recorded. fare_free: travel is free. no_single_ride_discount: the fare page offers discounts only as passes, personal cards or free entitlements. not_on_fare_page: the recorded fare page was read and no second amount was found for the same product. fare_page_not_readable: the recorded page could not be read automatically on 14 December 2026 or did not show the fare. The last two codes do not mean that no discount exists."
+product_id + rider,Composite key in fares.csv; do not sum cities_161.csv with fares.csv primary rows.
+amount_local,Local currency amount for fare or rule; 0 denotes documented free transfer/service.
+primary_product,"1 for primary selected product (including its other rider class), 0 for alternatives."
+window / quota,Time window and ride quota; blank quota does not mean unlimited.
+modeled_44_local,Modeled 44-ride monthly cost under the documented pass/cap/tier rule.
+savings_local,Flat 44-ride cost minus modeled_44_local.
+lowest_tam_pass_local,Lowest documented adult Tam monthly pass price in rules.csv.
+breakeven_rides,Break-even rides for unlimited pass: CEIL(pass / fare).
+first_savings_ride,First ride achieving strict savings: FLOOR(pass / fare) + 1.
+card_acquisition_local,Non-refundable transit card acquisition fee / initial extra cost.
+first_month_44_local,First-month total cost including 44-ride cost plus card acquisition fee.
+rule_availability,Rule availability class across all 300 cities in scenario_audit.csv.
+transit_modes_status,"Service availability (available vs no_service) per city for bus, metro, tram, and ferry."
+rider_class,"Concession rider category (student, teacher, senior_65, disabled, companion)."
+first_day_extra_local,First-day non-refundable card acquisition cost separate from consumed fare.
+special_service_type,"Special service fare category (peak, off_peak, night, weekend, airport, express)."
+fx_lcu_per_usd_2026,Exchange rate (LCU per 1 USD with explicit direction and basis).
+fare_hh_ppp,Single fare converted via World Bank / ICP Private Consumption PPP.
+fare_hist_year_ppp,Single fare converted using historical-year GDP PPP matching valid_from.
+burden_44_min_wage_pct,Monthly 44-ride transit burden as % of effective statutory minimum wage.
+burden_44_avg_earnings_pct,Monthly 44-ride transit burden as % of average monthly labor earnings.
+burden_44_household_pct,Monthly 44-ride transit burden as % of disposable household income.
+change_ratio,Nominal percentage change between two observed fares; intermediate changes may exist.
+observation_type,Panel cell status: observed_valid_on_ref_date vs carried_forward_derived vs missing_no_archive.
+is_consecutive_verified,1 if consecutive tariff revisions with no missing intermediate hikes were verified; 0 otherwise.
+survivorship_pop_ratio,Mean population of observed cities in year divided by full 300-city mean (>1 indicates large-city survivorship bias).
+aligned_population,Population reconciled onto a matched urban-core or UN urban-area polygon.
+rail_network_km,Urban rail network length in km with explicit route/line/track/no_service basis.
+trips_per_capita_year,Annual ridership divided by matched transit service-area population.
+subsidy_per_trip_local,Operating subsidy divided by annual ridership for the matching year and operator.
+agreement,"Independent second-reviewer audit agreement: agree, minor_diff, or disagree."
+cohens_kappa,Chance-corrected second-reviewer agreement coefficient (3-class Brennan-Prediger kappa).
+redistributable_in_open_mirror,Redistribution status in strict open-license mirror packages.
+fare_5km / fare_10km,Distance-bracket fares at 5 km and 10 km with origin/destination trace.
+is_fare_free,1 when public transport is free of charge (fare 0). Such cities are left out of the summary statistics.
+has_second_fare,1 when a second rider class has a recorded fare for the main product.
+income_measure,"First income measure available for the fare burden, in this order: national minimum wage, subnational minimum wage, minimum wage by sector or company size, average earnings, household income."
+panel_years_observed,Years in the 2015-2026 panel with a directly observed fare.
+panel_years_carried,Years in the panel carried forward from an earlier value.
+panel_years_missing,Years in the panel without a fare. Gaps are not imputed.
+panel_first_year,First panel year with a fare.
+balanced_panel,1 when all twelve years have a fare (observed or carried forward). Recommended subset for time series.
+open_check_topics,Number of check topics still open. See the Açık Kontroller sheet.
+city_group,"Group covered by the summary. economies_equal takes the median of each economy first, then weights economies equally."
+metric,"Summarised indicator, named after its source column."
+cities_used,Number of fare-charging cities in the summary.
+economies_used,Number of economies in the summary.
+free_cities_excluded,Cities left out because public transport is free.
+cities_without_data,Fare-charging cities without the indicator or with outdated income data.
+median,Median.
+mean,Arithmetic mean.
+p25,First quartile.
+p75,Third quartile.
+check_topic,Subject of the check.
+check_state,"Current state of the topic. open: latest check unresolved. closed: verified in a later check, or the current source is institutional."
+unresolved_records,Unresolved records on this topic in the verification log.
+last_checked_on,Date of the latest check on this topic.
+last_evidence_url,Document consulted in the latest check.
+last_note,Note of the latest check.

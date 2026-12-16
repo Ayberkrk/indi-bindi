@@ -8,9 +8,9 @@ Türkiye'nin 81 ili ve dünyadan 219 şehir için toplu taşıma ücretlerini, s
 
 **Site:** https://ayberkrk.github.io/indi-bindi/
 
-**Veri seti:** [Global Transit Fare Atlas (GTFA)](veri/Global_Transit_Fare_Atlas_GTFA.xlsx), sürüm 3.1. İngilizce sürümü: [Global_Transit_Fare_Atlas_GTFA_EN.xlsx](veri/Global_Transit_Fare_Atlas_GTFA_EN.xlsx). Her iki sürümün sayfaları CSV olarak da var: [veri/csv/tr](veri/csv/tr), [veri/csv/en](veri/csv/en) (29 sayfa, 14 Aralık 2026 kesiti). Her sütunun açıklaması, birimi ve kod değerleri dosyadaki Sözlük sayfasındadır. Veri seti Hugging Face'te de yayımlanmıştır: [Ayberkkr/global-transit-fare-atlas](https://huggingface.co/datasets/Ayberkkr/global-transit-fare-atlas) (her tablo `datasets` kitaplığıyla ayrı yüklenebilir); site de [Hugging Face Spaces](https://huggingface.co/spaces/Ayberkkr/indi-bindi) üzerinde açılabilir.
+**Veri seti:** [Global Transit Fare Atlas (GTFA)](veri/Global_Transit_Fare_Atlas_GTFA.xlsx), sürüm 3.1. İngilizce sürümü: [Global_Transit_Fare_Atlas_GTFA_EN.xlsx](veri/Global_Transit_Fare_Atlas_GTFA_EN.xlsx). Her iki sürümün sayfaları CSV olarak da var: [veri/csv/tr](veri/csv/tr), [veri/csv/en](veri/csv/en) (29 sayfa, 14 Aralık 2026 kesiti). Excel'in üretildiği 38 ana tablo [data](data) klasöründedir; ikinci okuma kayıtları, aylık maliyet senaryoları ve şehir koordinatları gibi Excel'de bulunmayan tabloları da içerir. Her sütunun açıklaması, birimi ve kod değerleri dosyadaki Sözlük sayfasındadır. Veri seti Hugging Face'te de yayımlanmıştır: [Ayberkkr/global-transit-fare-atlas](https://huggingface.co/datasets/Ayberkkr/global-transit-fare-atlas) (her tablo `datasets` kitaplığıyla ayrı yüklenebilir); site de [Hugging Face Spaces](https://huggingface.co/spaces/Ayberkkr/indi-bindi) üzerinde açılabilir.
 
-*Public transport fares in 300 cities (81 provinces of Türkiye and 219 world cities), with purchasing power comparisons and an interactive map. Available in Turkish and [English](https://ayberkrk.github.io/indi-bindi/?lang=en). The full dataset, Global Transit Fare Atlas (GTFA), is in the Excel file above, with an [English edition](veri/Global_Transit_Fare_Atlas_GTFA_EN.xlsx); the Sözlük sheet documents every column in Turkish and English. The dataset is also on [Hugging Face](https://huggingface.co/datasets/Ayberkkr/global-transit-fare-atlas), and the site runs on [Hugging Face Spaces](https://huggingface.co/spaces/Ayberkkr/indi-bindi).*
+*Public transport fares in 300 cities (81 provinces of Türkiye and 219 world cities), with purchasing power comparisons and an interactive map. Available in Turkish and [English](https://ayberkrk.github.io/indi-bindi/?lang=en). The full dataset, Global Transit Fare Atlas (GTFA), is in the Excel file above, with an [English edition](veri/Global_Transit_Fare_Atlas_GTFA_EN.xlsx); the Sözlük sheet documents every column in Turkish and English. The 38 source tables behind the workbook are in [data](data). The dataset is also on [Hugging Face](https://huggingface.co/datasets/Ayberkkr/global-transit-fare-atlas), and the site runs on [Hugging Face Spaces](https://huggingface.co/spaces/Ayberkkr/indi-bindi).*
 
 ## Dünya geneli analiz
 
@@ -19,6 +19,7 @@ Türkiye'nin 81 ili ve dünyadan 219 şehir için toplu taşıma ücretlerini, s
 ## Klasörler
 
 - `site/`: web sitesinin tüm kodu
+- `data/`: veri setinin 38 ana tablosu (CSV); sütun açıklamaları için [data/README.md](data/README.md)
 - `veri/`: Excel veri seti (Türkçe ve İngilizce), aynı sayfaların CSV dosyaları ve kaynak kontrolleri
 
 ## Çalıştırma
@@ -40,7 +41,7 @@ npm run dev
 
 Ana ölçüt satın alma gücüdür: ücretler IMF'nin satın alma gücü paritesiyle uluslararası dolara çevrilir. Hesaplama yöntemi ve şehirlere göre kaynaklar sitedeki "Kaynaklar ve yöntem" sayfasındadır.
 
-`site/araclar/` klasöründeki betikler sitenin veri ve harita dosyalarını üretir. Girdi olarak kullandıkları CSV tabloları depoda yer almaz.
+`site/araclar/` klasöründeki betikler sitenin veri ve harita dosyalarını üretir. Girdi olarak `data/` klasöründeki CSV tablolarını kullanırlar; betikler bu klasörü deponun bir üst dizininde arar.
 
 ## Atıf
 

@@ -1,0 +1,199 @@
+﻿city_id,city,channel,fare_local,currency,card_fee_local,refundable_deposit_local,initial_load_local,renewal_fee_local,first_day_extra_local,source_url,note
+T01,Adana,cash,70.0,TRY,0.0,0.0,0.0,0.0,0.0,https://www.adana.bel.tr/panel/uploads/duyuru_v/dosya/toplu-tasima-ucret-tarifesi--ekim-2026-.pdf#page=1,Dolmus/minibus cash boarding 70.0 TRY (vs 50.0 TRY with electronic card).
+T01,Adana,transit_card,46.0,TRY,,0.0,,0.0,,https://www.adana.bel.tr/panel/uploads/duyuru_v/dosya/toplu-tasima-ucret-tarifesi--ekim-2026-.pdf#page=1,"Adana Kentkart municipal bus & metro 46.0 TRY (private public bus 49.0 TRY, dolmus card 50.0 TRY). Personalized student card 70.0 TRY, teacher/65+ 100.0 TRY, abonman student 200.0 TRY, vizeleme 0 TRY; anonymous adult card fee not listed in Oct 2026 PDF."
+T06,Ankara,bank_card,46.0,TRY,0.0,0.0,0.0,0.0,0.0,https://www.ego.gov.tr/tr/sayfa/2098/ankara-tasima-ucretleri,Contactless credit/debit card 46.0 TRY (includes 6.0 TRY bank/commission surcharge over BaskentKart).
+T06,Ankara,mobile_qr,45.0,TRY,0.0,0.0,0.0,0.0,0.0,https://www.ego.gov.tr/tr/sayfa/2098/ankara-tasima-ucretleri,Mobile NFC boarding 45.0 TRY on EGO transit.
+T06,Ankara,transit_card,40.0,TRY,113.0,0.0,0.0,,113.0,https://www.ego.gov.tr/tr/sayfa/2098/ankara-tasima-ucretleri,BaskentKart card fee 113.0 TRY; lost/damaged replacement 226.0 TRY. Standard EGO bus/metro/Ankaray fare 40.0 TRY (2026-08-23).
+T07,Antalya,bank_card,50.0,TRY,0.0,0.0,0.0,0.0,0.0,https://www.antalyakart.com.tr/Page/Faqs,Contactless credit/debit card fare 50.0 TRY; no free transfer.
+T07,Antalya,single_ticket,46.0,TRY,0.0,0.0,0.0,0.0,0.0,https://www.antalyakart.com.tr/Page/Faqs,Kullan-At single-ride disposable ticket 46.0 TRY; no transfer or discount.
+T07,Antalya,transit_card,42.0,TRY,100.0,0.0,0.0,,100.0,https://www.antalyakart.com.tr/Page/Faqs,Physical anonymous AntalyaKart fee 100.0 TRY (personalized card 200.0 TRY). Standard fare 42.0 TRY.
+T16,Bursa,mobile_qr,100.0,TRY,0.0,0.0,0.0,0.0,0.0,https://www.burulas.com.tr/bilgi-merkezi/fiyat-tarifeleri,Single-use QR (Karekod) ticket 100.0 TRY on BURULAS network.
+T16,Bursa,transit_card,40.75,TRY,150.0,0.0,0.0,0.0,150.0,https://www.burulas.com.tr/bilgi-merkezi/fiyat-tarifeleri,"Blank anonymous BursaKart fee 150.0 TRY (personalized 350.0 TRY, discounted card types 190-350 TRY, annual vizeleme 200.0 TRY, lost replacement 50.0 TRY). Base fare reflects T1-T3 tram 40.75 TRY (BursaRay 50.0 TRY, short bus 47.0 TRY)."
+T20,Denizli,transit_card,35.0,TRY,150.0,0.0,0.0,,150.0,https://denizliulasim.com.tr/haberler/denizli-kart-ucret-tarifeleri-guncellemesi,Denizli Kart card fee 150.0 TRY; standard sivil boarding 35.0 TRY (2026-11-01).
+T26,Eskişehir,bank_card,42.0,TRY,0.0,0.0,0.0,0.0,0.0,https://www.eskisehir.bel.tr/dosyalar/meclis_gundem/2026/20260217_karari.pdf#page=22,Contactless debit/credit card 42.0 TRY without transfer discount.
+T26,Eskişehir,mobile_qr,40.0,TRY,0.0,0.0,0.0,0.0,0.0,https://www.eskisehir.bel.tr/dosyalar/meclis_gundem/2026/20260217_karari.pdf#page=22,Sanal Eskart 40.0 TRY (distinct from disposable single-use QR Bilet at 56.0 TRY).
+T26,Eskişehir,single_ticket,56.0,TRY,0.0,0.0,0.0,0.0,0.0,https://www.eskisehir.bel.tr/dosyalar/meclis_gundem/2026/20260217_karari.pdf#page=22,"Disposable QR Bilet 56.0 TRY (2-ride 120 TRY, 3-ride 180 TRY, 4-ride 224 TRY, 5-ride 280 TRY); no transfer."
+T26,Eskişehir,transit_card,40.0,TRY,,0.0,,,,https://www.eskisehir.bel.tr/dosyalar/meclis_gundem/2026/20260217_karari.pdf#page=22,Tam Eskart 40.0 TRY (2026-03-02). Discounted Eskart application fee 80.0 TRY; anonymous Tam Eskart physical card fee not listed in council decision.
+T27,Gaziantep,bank_card,48.15,TRY,0.0,0.0,0.0,0.0,0.0,https://gaziulas.com.tr/ucret-tarifesi,Contactless credit/debit card 48.15 TRY (includes bank/system commission over 45.0 TRY).
+T27,Gaziantep,transit_card,45.0,TRY,,0.0,,,,https://gaziulas.com.tr/ucret-tarifesi,Gaziantep Kart urban bus/tram/Gaziray adult fare 45.0 TRY; physical card acquisition fee not listed on fare table.
+T33,Mersin,transit_card,43.0,TRY,,0.0,,,,https://www.mersin.bel.tr/dokumanlar/2026-yili-mbb-ukome-kararlari-482421564,"Mersin 33 Kart municipal bus adult fare 43.0 TRY (student 30.0 TRY, teacher 41.0 TRY); blank card fee not published in summary notice."
+T34,İstanbul,bank_card,65.0,TRY,0.0,0.0,0.0,0.0,0.0,https://istanbulkart.istanbul,Contactless credit/debit card at turnstiles/validators is billed at the single-use ticket rate (65.0 TRY) with no transfer discount.
+T34,İstanbul,mobile_qr,46.2,TRY,0.0,0.0,0.0,0.0,0.0,https://istanbulkart.istanbul,Istanbulkart Mobil app QR boarding charges standard electronic fare (46.20 TRY) with zero card acquisition fee.
+T34,İstanbul,single_ticket,65.0,TRY,0.0,0.0,0.0,0.0,0.0,https://istanbulkart.istanbul,"BIRgec / SMS QR single-use ticket 65.0 TRY (IKIgec 120.0 TRY, UCgec 185.0 TRY); no transfer rights."
+T34,İstanbul,transit_card,46.2,TRY,165.0,0.0,0.0,0.0,165.0,https://istanbulkart.istanbul,Anonim Istanbulkart card fee 165.0 TRY (non-refundable); personalized/Blue/student card fee 140.0 TRY; student annual vizeleme 65.0 TRY. Standard IETT/metro fare 46.20 TRY (2026-07-20 UKOME tariff).
+T35,İzmir,bank_card,39.0,TRY,0.0,0.0,0.0,0.0,0.0,https://www.izmirimkart.com.tr/tarife-ve-ucretlendirme,"Contactless credit/debit card on Tariff A is 39.0 TRY; 90-min free transfer does not apply, though Halk Tasit 50% off-peak discount applies on eligible lines."
+T35,İzmir,single_ticket,70.0,TRY,0.0,0.0,70.0,0.0,0.0,https://www.izmirimkart.com.tr/tarife-ve-ucretlendirme,"Bilet 35 disposable electronic ticket sold in minimum 2-ride pack for 140.0 TRY (70.0 TRY/ride incl. ticket fee; 3-ride 205 TRY, 5-ride 310 TRY, 10-ride 540 TRY); valid 35 days, no transfer."
+T35,İzmir,transit_card,35.0,TRY,200.0,0.0,0.0,,200.0,https://www.izmirimkart.com.tr/tarife-ve-ucretlendirme,Izmirim Kart (both bearer/hamiline and personalized/replacement) card fee 200.0 TRY. Center Tariff A standard fare 35.0 TRY (2026-04-01).
+T38,Kayseri,transit_card,48.0,TRY,,0.0,,,,https://www.kayseriulasim.com/tr/kayseri-ulasim/online-islemler/fiyat-tarifeleri,Kart38 contactless standard fare 48.0 TRY (2026-10-17). Lost/damaged 2nd production adds 90.0 TRY surcharge to base card cost.
+T41,Kocaeli,transit_card,42.0,TRY,70.0,0.0,0.0,,70.0,https://www.kocaeli.bel.tr/files/uploads/documents/1780989122_2026-248-sayili-meclis-karari-ekipdf.pdf#page=3,Standard anonymous Kocaelikart (Kentkart) issuance fee 70.0 TRY; Izmit short-hop adult fare 42.0 TRY.
+T42,Konya,bank_card,35.0,TRY,0.0,0.0,0.0,0.0,0.0,https://konyakart.konya.bel.tr/,Contactless bank card 35.0 TRY with partner banks; 38.0 TRY with non-partner banks.
+T42,Konya,transit_card,35.0,TRY,,0.0,,,,https://konyakart.konya.bel.tr/,Konyakart standard urban fare 35.0 TRY (2026-11-01). Student initial card fee 70.0 TRY (replacement 100.0 TRY); anonymous adult card fee not confirmed on Konyakart portal.
+T54,Sakarya,transit_card,40.0,TRY,0.0,0.0,100.0,0.0,0.0,https://ulasim.sakarya.bel.tr/ulasim/ucret-tarifeleri,"Tam Kart54 standard card fee is 100.0 TRY (vizeleme 40.0 TRY), both waived through 2026-12-31 upon 100.0 TRY initial balance load; fare_local reflects city reference minibus tariff 40.0 TRY."
+T55,Samsun,transit_card,34.5,TRY,110.0,0.0,0.0,70.0,110.0,https://samulas.com.tr/ucret-tarifeleri,"Tam Samkart sale fee 110.0 TRY (personalization 120.0 TRY, annual vizeleme 70.0 TRY, lost replacement 150.0 TRY). Urban bus fare 34.50 TRY (rail 1-24 stations 30.0 TRY)."
+T61,Trabzon,transit_card,35.0,TRY,,0.0,5.0,,,https://www.trabzon.bel.tr/Web/Icerik/trabzon-da-toplu-tasima-ucret-tarifesi-degisti,"Trabzon Kart / AKUS Ortahisar şehir içi otobüs 35.0 TRY (2026-10-19); minimum online top-up 5.0 TRY (max 1,500 TRY); physical card fee not specified."
+G01,Londra,bank_card,1.85,GBP,0.0,0.0,0.0,0.0,0.0,https://content.tfl.gov.uk/adult-fares.pdf#page=1,Contactless bank card / mobile device avoids the 10.50 GBP Oyster fee and charges identical PAYG fares and daily/weekly caps.
+G01,Londra,single_ticket,7.0,GBP,0.0,0.0,0.0,0.0,0.0,https://content.tfl.gov.uk/adult-fares.pdf#page=1,Paper cash single ticket (Zones 1-6 Tube/rail flat) 7.00 GBP; cash is not accepted on London buses.
+G01,Londra,transit_card,1.85,GBP,10.5,0.0,0.0,0.0,10.5,https://www.tfl.gov.uk,Oyster card non-refundable purchase fee 10.50 GBP; bus & tram Hopper PAYG 1.85 GBP (daily bus/tram cap 5.55 GBP).
+G03,Paris,transit_card,2.55,EUR,2.0,0.0,0.0,0.0,2.0,https://www.iledefrance-mobilites.fr/en/tarifs-titre-de-transport-en-commun-2026,Navigo Easy card costs 2.00 EUR (Navigo Decouverte for weekly/monthly passes costs 5.00 EUR). Metro-Train-RER standard single ticket 2.55 EUR.
+G04,Berlin,bank_card,4.0,EUR,0.0,0.0,0.0,0.0,0.0,https://www.bvg.de/en/subscriptions-and-tickets/all-tickets/single-tickets/single-ticket,Cash payments eliminated on BVG buses; contactless bank card / mobile wallet accepted onboard at standard 4.00 EUR AB fare.
+G04,Berlin,single_ticket,4.0,EUR,0.0,0.0,0.0,0.0,0.0,https://www.bvg.de/en/subscriptions-and-tickets/all-tickets/single-tickets/single-ticket,"BVG Einzelfahrschein Zone AB 4.00 EUR (valid 120 min, one direction)."
+G06,Münih,single_ticket,4.2,EUR,0.0,0.0,0.0,0.0,0.0,https://www.mvv-muenchen.de/fileadmin/mediapool/downloads/tickets/2026_MVVeasy_Tickets_web.pdf#page=2,MVV Single Ticket Zone M 4.20 EUR (2026-01-01).
+G07,Madrid,transit_card,1.5,EUR,2.5,0.0,0.0,0.0,2.5,https://crtm.es/media/sjqj4ggj/bocm-20251231-tarifas_transporte.pdf#page=3,"Tarjeta Multi contactless card fee 2.50 EUR (required for Metro Zone A & 10-trip Metrobús); EMT bus single ticket 1.50 EUR, Metro Zone A single 1.50-2.00 EUR by distance in 2026."
+G09,Roma,bank_card,1.5,EUR,0.0,0.0,0.0,0.0,0.0,https://www.atac.roma.it/customer-experience/condizioni-generali-di-trasporto/biglietti-e-abbonamenti,ATAC Tap & Go contactless bank card / smart device 1.50 EUR per 100-min trip.
+G09,Roma,single_ticket,1.5,EUR,0.0,0.0,0.0,0.0,0.0,https://www.atac.roma.it/en/frequently-asked-questions/i-occasionally-move-by-public-transport-which-ticket-do-i-choose,ATAC BIT paper ticket 1.50 EUR (100-min validity).
+G11,Amsterdam,bank_card,3.4,EUR,0.0,0.0,0.0,0.0,0.0,https://gvb.nl/en/prices,OVpay contactless bank card / mobile wallet avoids the 7.50 EUR card fee (distance-based fare with 10.00 EUR GVB daily cap; 3.40 EUR is disposable 1-hour GVB ticket reference).
+G11,Amsterdam,transit_card,3.4,EUR,7.5,0.0,0.0,0.0,7.5,https://www.gvb.nl/en/travel-products/hour-and-day-tickets/gvb-1-hour-ticket,Anonymous OV-chipkaart non-refundable purchase fee 7.50 EUR (being phased out in favor of OVpay/OV-pas); reference fare reflects GVB 1-hour ticket 3.40 EUR (OV-chipkaart check-in/out uses distance-based pricing).
+G12,Brüksel,bank_card,2.4,EUR,0.0,0.0,0.0,0.0,0.0,https://www.stib-mivb.be/buy/your-bank-card-is-your-ticket?l=en,"STIB contactless bank card 2.40 EUR (60-min free transfer, 8.50 EUR daily cap)."
+G12,Brüksel,transit_card,2.4,EUR,6.0,0.0,0.0,0.0,6.0,https://www.stib-mivb.be/files/live/sites/STIBMIVB/files/Buy/Fares/Publication%20MB%20Tarifs%20au%2001022026.pdf#page=3,MOBIB card issuance fee 6.00 EUR (required for season passes / multi-trip Brupass); single ride 2.40 EUR.
+G13,Viyana,mobile_qr,3.0,EUR,0.0,0.0,0.0,0.0,0.0,https://tramwm.wienerlinien.at/web/guest/einzelfahrten,WienMobil app / online shop digital single ticket discounted to 3.00 EUR (valid 80 min in Vienna core zone).
+G13,Viyana,single_ticket,3.2,EUR,0.0,0.0,0.0,0.0,0.0,https://tramwm.wienerlinien.at/web/guest/einzelfahrten,Wiener Linien paper single ticket (Einzelfahrt) 3.20 EUR effective 2026-01-01.
+G14,Zürih,single_ticket,4.8,CHF,0.0,0.0,0.0,0.0,0.0,https://www.zvv.ch/en/travelcards-and-tickets/tickets/single-tickets.html,ZVV 1-2 Zone 2nd-class single ticket 4.80 CHF (paper machine or ZVV/SBB app).
+G14,Zürih,transit_card,4.8,CHF,0.0,0.0,0.0,0.0,0.0,https://www.zvv.ch/en/travelcards-and-tickets.html,SwissPass card issued free with travelcard/pass and auto-renewed free; lost/damaged replacement fee 30.0 CHF.
+G16,Stockholm,bank_card,43.0,SEK,0.0,0.0,0.0,0.0,0.0,https://sl.se/en/fares-and-tickets/visitor-tickets/single-journey-tickets,Contactless bank card / SL App charges same 43.0 SEK single fare with zero card acquisition fee.
+G16,Stockholm,transit_card,43.0,SEK,50.0,0.0,0.0,0.0,50.0,https://sl.se/en/fares-and-tickets/visitor-tickets/single-journey-tickets,Green SL smart card costs 50.0 SEK; 75-min adult single journey 43.0 SEK.
+G17,Oslo,mobile_qr,46.0,NOK,0.0,0.0,0.0,0.0,0.0,https://ruter.no/en/about-our-tickets/ticket-prices,Ruter App Zone 1 single ticket 46.0 NOK; onboard bus/boat cash purchases incur an onboard surcharge.
+G17,Oslo,transit_card,46.0,NOK,50.0,0.0,0.0,0.0,50.0,https://ruter.no/en/about-our-tickets/ticket-prices,Ruter physical travel card (Reisekort) costs 50.0 NOK; Zone 1 single ticket 46.0 NOK (2026-01-25).
+G25,New York,bank_card,3.0,USD,0.0,0.0,0.0,0.0,0.0,https://omny.info/fares,OMNY contactless bank card / Apple Pay / Google Pay avoids 2.00 USD card fee and includes 35.00 USD 7-day rolling cap.
+G25,New York,transit_card,3.0,USD,2.0,0.0,0.0,0.0,2.0,https://www.mta.info/document/190086#page=1,Physical OMNY card purchase fee increased to 2.00 USD (from 1.00 USD introductory fee); subway & local bus fare 3.00 USD (2026-01-04).
+G26,Boston,bank_card,1.7,USD,0.0,0.0,0.0,0.0,0.0,https://www.mbta.com/fares/bus-fares,MBTA Tap to Ride contactless bank card / mobile wallet charges same 1.70 USD local bus (2.40 USD subway) base fare.
+G26,Boston,transit_card,1.7,USD,0.0,0.0,0.0,0.0,0.0,https://www.mbta.com/fares/bus-fares,MBTA plastic CharlieCard is free; local bus fare 1.70 USD (subway 2.40 USD).
+G28,Chicago,bank_card,2.5,USD,0.0,0.0,0.0,0.0,0.0,https://www.transitchicago.com/fares/default.aspx,Contactless bank card PAYG 2.50 USD on CTA L train (2.25 USD on CTA bus).
+G28,Chicago,cash,2.5,USD,0.0,0.0,0.0,0.0,0.0,https://www.transitchicago.com/fares/default.aspx,"CTA bus cash boarding 2.50 USD (0.25 USD surcharge over Ventra; exact change, no transfers)."
+G28,Chicago,transit_card,2.25,USD,5.0,0.0,0.0,0.0,5.0,https://www.transitchicago.com/fares/default.aspx,"Ventra card costs 5.00 USD upfront (converted/refunded as transit value if registered within 90 days; un-registered purchase incurs 5.00 USD extra). CTA bus 2.25 USD, CTA L train 2.50 USD."
+G29,San Francisco,cash,3.0,USD,0.0,0.0,0.0,0.0,0.0,https://www.sfmta.com/getting-around/muni/fares,Muni onboard cash / single ticket 3.00 USD (0.15 USD surcharge over Clipper in 2026).
+G29,San Francisco,mobile_qr,2.85,USD,0.0,0.0,0.0,0.0,0.0,https://www.sfmta.com/getting-around/muni/fares,Digital Clipper in Apple/Google Wallet avoids the 3.00 USD physical card fee; Muni fare 2.85 USD.
+G29,San Francisco,transit_card,2.85,USD,3.0,0.0,0.0,0.0,3.0,https://www.sfmta.com/getting-around/muni/fares,Physical Clipper card fee 3.00 USD; Muni Clipper single fare 2.85 USD (scheduled to equalize to 3.00 USD on 2027-01-04).
+G30,Los Angeles,bank_card,1.75,USD,0.0,0.0,0.0,0.0,0.0,https://www.metro.net/fares/,Contactless bank card / mobile TAP 1.75 USD with 5.00 USD daily cap and 18.00 USD 7-day cap.
+G30,Los Angeles,transit_card,1.75,USD,2.0,0.0,0.0,0.0,2.0,https://www.metro.net/fares/,Physical TAP card fee 2.00 USD; LA Metro base fare 1.75 USD with 120-min free transfer.
+G32,Toronto,bank_card,3.3,CAD,0.0,0.0,0.0,0.0,0.0,https://www.ttc.ca/Fares-and-passes/,Contactless credit/debit tap 3.30 CAD with monthly fare capping (47 rides = 155.10 CAD) effective Sept 2026.
+G32,Toronto,cash,3.35,CAD,0.0,0.0,0.0,0.0,0.0,https://www.ttc.ca/Fares-and-passes/,TTC adult cash fare 3.35 CAD (0.05 CAD above PRESTO/contactless).
+G32,Toronto,transit_card,3.3,CAD,4.0,0.0,0.0,0.0,4.0,https://www.ttc.ca/Fares-and-passes/,Physical PRESTO card fee 4.00 CAD (digital PRESTO in Apple/Google Wallet 0 CAD); TTC adult fare 3.30 CAD.
+G33,Montréal,transit_card,3.75,CAD,6.0,0.0,0.0,0.0,6.0,https://www.stm.info/en/fares-pricing,Standard non-photo OPUS card issuance fee 6.00 CAD (photo reduced-fare OPUS 15.00 CAD); Zone A single trip 3.75 CAD.
+G34,Vancouver,bank_card,3.5,CAD,0.0,0.0,0.0,0.0,0.0,https://www.translink.ca/taptopay,Contactless bank card tap-to-pay is billed at the 1-Zone cash/single-ticket rate (3.50 CAD) rather than the 2.85 CAD Compass Stored Value rate.
+G34,Vancouver,cash,3.5,CAD,0.0,0.0,0.0,0.0,0.0,https://www.translink.ca/kidsridefree,TransLink 1-Zone cash / single ticket fare 3.50 CAD (2026-07-01).
+G34,Vancouver,transit_card,2.85,CAD,0.0,6.0,0.0,0.0,0.0,https://www.translink.ca/taptopay,Compass Card requires a 6.00 CAD refundable deposit (first_day_extra_local excludes refundable deposit); 1-Zone Stored Value adult fare 2.85 CAD.
+G42,Tokyo,single_ticket,180.0,JPY,0.0,0.0,0.0,0.0,0.0,https://www.tokyometro.jp/en/ticket/regular/index.html,Tokyo Metro paper single ticket (1-6 km) 180 JPY (2 JPY above IC card fare).
+G42,Tokyo,transit_card,178.0,JPY,0.0,500.0,1500.0,0.0,0.0,https://www.jreast.co.jp,"Regular Suica/PASMO has a 500 JPY refundable deposit (typical initial purchase 2,000 JPY = 500 JPY deposit + 1,500 JPY stored value); Welcome Suica has 0 deposit and expires in 28 days. Tokyo Metro 1-6 km IC fare 178 JPY."
+G44,Seul,single_ticket,1650.0,KRW,0.0,500.0,0.0,0.0,0.0,https://english.seoul.go.kr/policy/transportation/modes-of-transport/,"Single-journey subway ticket costs 1,650 KRW (100 KRW surcharge over T-money) plus 500 KRW refundable deposit reclaimed at exit machines."
+G44,Seul,transit_card,1550.0,KRW,3000.0,0.0,0.0,0.0,3000.0,https://english.seoul.go.kr/policy/transportation/modes-of-transport/,"T-money physical card non-refundable cost typically 3,000-4,000 KRW (Climate Card physical card 3,000 KRW + short-term pass 5,000-20,000 KRW). Metro base 10 km card fare 1,550 KRW (2025-06-28)."
+G45,Hong Kong,transit_card,3.3,HKD,0.0,50.0,,0.0,0.0,https://www.octopus.com.hk,Standard On-Loan Octopus card requires a 50.0 HKD refundable deposit (tourist sold Octopus cards carry non-refundable purchase fees); reference adult tramway fare 3.30 HKD (https://www.hktramways.com/en/schedules-fares).
+G46,Singapur,cash,2.1,SGD,0.0,0.0,0.0,0.0,0.0,https://www.ptc.gov.sg/fares/public-transport-fares-and-passes/,Standard bus cash fare <=3.2 km is 2.10 SGD (0.82 SGD higher than card/SimplyGo).
+G46,Singapur,transit_card,1.28,SGD,5.0,0.0,5.0,0.0,5.0,https://www.ptc.gov.sg/fares/public-transport-fares-and-passes/,Adult EZ-Link / SimplyGo card purchase costs 10.00 SGD (5.00 SGD non-refundable card fee + 5.00 SGD stored value); standard bus <=3.2 km card fare 1.28 SGD.
+G57,Dubai,single_ticket,4.0,AED,2.0,0.0,0.0,0.0,2.0,https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares,"Nol Red paper ticket costs 2.00 AED ticket medium fee plus 4.00 AED for a 1-zone trip (2 zones 6.00 AED, >2 zones 8.50 AED)."
+G57,Dubai,transit_card,3.0,AED,6.0,0.0,19.0,0.0,6.0,https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares,Nol Silver Card costs 25.0 AED upfront (6.0 AED non-refundable card fee + 19.0 AED initial e-purse credit); 1-zone Silver fare 3.00 AED.
+G68,Sidney,bank_card,3.3,AUD,0.0,0.0,0.0,0.0,0.0,https://transportnsw.info/tickets-fares/fares/adult-opal-fares,"Contactless Visa/Mastercard/Amex or mobile wallet receives identical Opal fares, off-peak discounts, and daily/weekly caps."
+G68,Sidney,transit_card,3.3,AUD,0.0,0.0,,0.0,0.0,https://transportnsw.info/tickets-fares/fares/adult-opal-fares,Adult Opal card has zero card issue fee (requires initial minimum top-up at purchase); peak bus 0-3 km fare 3.30 AUD.
+G69,Melbourne,bank_card,2.85,AUD,0.0,0.0,0.0,0.0,0.0,https://transport.vic.gov.au/tickets-and-payments/fares/metropolitan-train-tram-and-bus-fares,"Contactless tap-and-go bank card and mobile wallet accepted across metropolitan trains, trams, and buses."
+G69,Melbourne,transit_card,2.85,AUD,6.0,0.0,0.0,0.0,6.0,https://transport.vic.gov.au/tickets-and-payments/fares/metropolitan-train-tram-and-bus-fares,Physical full-fare myki card costs 6.00 AUD non-refundable (concession 3.00 AUD); temporary 50% fare discount (2026-06-01 to 2027-01-01) reduces Zones 1+2 2-hour fare from 5.70 AUD to 2.85 AUD.
+G83,Glasgow,transit_card,1.8,GBP,0.0,0.0,0.0,0.0,0.0,https://www.spt.co.uk/about-us/news/subway-fares-revised-for-2026/,"SPT Subway Smartcard tek biniş £1.80, günlük tavan £3.40."
+G83,Glasgow,single_ticket,1.85,GBP,0.0,0.0,0.0,0.0,0.0,https://www.spt.co.uk/about-us/news/subway-fares-revised-for-2026/,Tek kullanımlık kağıt bilet £1.85 (günlük kağıt £4.45).
+G88,Marsilya,transit_card,1.6,EUR,0.0,0.0,0.0,0.0,0.0,https://www.rtm.fr/tarifs?page=3,Lacarte / 10'lu paket (€16.00) ile biniş başına €1.60.
+G88,Marsilya,cash,2.5,EUR,0.0,0.0,0.0,0.0,0.0,https://www.rtm.fr/tarifs?page=2,Otobüs içinde sürücüden alım €2.50.
+G89,Toulouse,single_ticket,1.9,EUR,0.0,0.0,0.0,0.0,0.0,https://libetoulouse.fr/tarifs-tisseo-choisir-un-titre-selon-ses-trajets/,Billet 1 déplacement €1.90.
+G91,Bordeaux,cash,2.1,EUR,0.0,0.0,0.0,0.0,0.0,https://www.infotbm.com/en/node/585,Otobüs içinde sürücüden alım €2.10.
+G92,Frankfurt,single_ticket,3.8,EUR,0.0,0.0,0.0,0.0,0.0,https://www.rmv.de/c/en/tickets/your-ticket/tickets-overview/single-tickets/single-ticket,Otomat veya araç içi Einzelfahrkarte €3.80.
+G92,Frankfurt,mobile_qr,3.8,EUR,0.0,0.0,0.0,0.0,0.0,https://www.rmv.de/c/en/tickets/your-ticket/tickets-overview/single-tickets/single-ticket,RMVgo uygulaması mobil bilet.
+G93,Köln,single_ticket,4.0,EUR,0.0,0.0,0.0,0.0,0.0,https://www.vrs.de/tickets/ticketsortiment/einzelticket,Otomat / satış noktası EinzelTicket €4.00.
+G94,Stuttgart,single_ticket,3.7,EUR,0.0,0.0,0.0,0.0,0.0,https://www.ssb-ag.de/tickets/einzelne-fahrten/einzelticket/,Otomat / sürücüden alım €3.70.
+G94,Stuttgart,mobile_qr,3.45,EUR,0.0,0.0,0.0,0.0,0.0,https://www.ssb-ag.de/tickets/einzelne-fahrten/einzelticket/,VVS Mobil / SSB Move HandyTicket indirimli €3.45 (çocuk €1.67).
+G95,Düsseldorf,single_ticket,3.8,EUR,0.0,0.0,0.0,0.0,0.0,https://www.vrr.de/en/tickets-fares/ticket-overview/ticket/vrr/einzelticket-single-ticket/,Bilet otomatı veya araç içi EinzelTicket €3.80.
+G99,Anvers,transit_card,2.2,EUR,10.0,0.0,0.0,0.0,10.0,https://www.delijn.be/nl/content/tarieven/,MOBIB kartı yönetim ücreti €10.00; 10-rittenkaart Lijnkaart ile €2.20/biniş.
+G100,Cenevre,single_ticket,3.0,CHF,0.0,0.0,0.0,0.0,0.0,https://www.unireso.com/titres-de-transport/,Durak otomatı / SMS / uygulama CHF 3.00 (3 durağa kadar kısa mesafe Saut de puce CHF 2.00).
+G101,Basel,single_ticket,4.5,CHF,0.0,0.0,0.0,0.0,0.0,https://www.tnw.ch/tickets-preise/billette/einzelbillette,Otomat / TNW Tickets / SBB Mobile CHF 4.50.
+G102,Graz,single_ticket,3.3,EUR,0.0,0.0,0.0,0.0,0.0,https://www.holding-graz.at/wp-content/uploads/2026/06/Tarifbestimmungen-und-Befoerderungsbedingungen-ab-1.7.2026.pdf,Tramvay/otobüs otomatları ve satış noktaları €3.30.
+G103,Lüksemburg,single_ticket,0.0,EUR,0.0,0.0,0.0,0.0,0.0,https://www.mobiliteit.lu/en/fares-and-practical-information/free-public-transport-and-fares/,2. sınıf toplu taşımada bilet ve ödeme gerekmez (€0.00). Sadece CFL 1. sınıf 2 saatlik €3.00 / günlük €6.00'dır.
+G104,Reykjavik,bank_card,690.0,ISK,0.0,0.0,0.0,0.0,0.0,https://www.straeto.is/en/fares/pricing,Araç içi temassız banka kartı/telefon 690 ISK (günlük 3 biniş / haftalık 9 biniş tavanı).
+G105,Valensiya,single_ticket,2.0,EUR,0.0,0.0,0.0,0.0,0.0,https://www.elperiodic.com/valencia/billete-sencillo-valencia-pasa-costar-euros-oposicion-municipal-califica-como-castigo_995402,EMT València single bus ticket €2.00.
+G106,Sevilla,single_ticket,1.4,EUR,0.0,0.0,0.0,0.0,0.0,https://sevillasecreta.co/en/tussam-prices-sevilla-discounts-2026/,TUSSAM Billete Univiaje €1.40 (excluded from state discount).
+G107,Bilbao,single_ticket,1.7,EUR,0.0,0.0,0.0,0.0,0.0,https://www.ctb.eus/es/tarifas-bilbobus,Bilbobus occasional single ticket €1.70 (Metro Bilbao 1-zone €2.00).
+G110,Torino,mobile_qr,1.9,EUR,0.0,0.0,0.0,0.0,0.0,https://www.gtt.to.it/cms/biglietti-abbonamenti/biglietti/biglietti-carnet,TO Move app digital City 100 ticket €1.90.
+G110,Torino,single_ticket,2.0,EUR,0.0,0.0,0.0,0.0,0.0,https://www.gtt.to.it/cms/biglietti-abbonamenti/biglietti/biglietti-carnet,Chip-on-paper City 100 ticket €2.00 at tobacconists/machines.
+G111,Floransa,single_ticket,2.0,EUR,0.0,0.0,0.0,0.0,0.0,https://www.lanazione.it/firenze/cronaca/stangata-sui-trasporti-biglietti-piu-cari-per-tram-e-bus-spiraglio-per-gli-studenti-i01r3ni7,Urbano Capoluogo paper/app ticket €2.00 (SMS €2.40 + operator fee).
+G112,Bologna,single_ticket,2.3,EUR,0.0,0.0,0.0,0.0,0.0,https://www.tper.it/tariffe,TPER urban ticket €2.30 at retailers/Roger app (€2.50 onboard coin machine).
+G112,Bologna,bank_card,2.3,EUR,0.0,0.0,0.0,0.0,0.0,https://www.tper.it/tariffe,Onboard EMV Tap&Go €2.30 with daily best-fare capping at €9.00.
+G113,Porto,transit_card,1.4,EUR,0.6,0.0,1.4,0.0,0.6,https://andante.pt/en/comprar/andante-azul/,Andante Azul reloadable paper card (€0.60 card fee) + €1.40 Z2 single trip.
+G114,Selanik,single_ticket,0.6,EUR,0.0,0.0,0.0,0.0,0.0,https://oseth.com.gr/en/thessticket-buses,Single ticket €0.60 at station machines/kiosks.
+G115,Kraków,single_ticket,6.0,PLN,0.0,0.0,0.0,0.0,0.0,https://ztp.krakow.pl/kmk/przewodnik-po-biletach-kmk,30-min / single-ride ticket 6.00 PLN (15-min short ticket 4.00 PLN; 60-min 8.00 PLN; 90-min 9.00 PLN).
+G116,Gdańsk,single_ticket,6.0,PLN,0.0,0.0,0.0,0.0,0.0,"https://ztm.gda.pl/bilety/bilety-jednorazowe,a,3019",Single-ride ZTM paper/app/FALA ticket 4.80 PLN.
+G117,Brno,bank_card,25.0,CZK,0.0,0.0,0.0,0.0,0.0,https://www.dpmb.cz/papirove-jizdenky,Beep & Go contactless EMV card onboard: 25 CZK for 60 min (20 CZK if tapped out within 15 min).
+G117,Brno,single_ticket,25.0,CZK,0.0,0.0,0.0,0.0,0.0,https://www.dpmb.cz/papirove-jizdenky,Paper / mobile 60-min ticket 25 CZK.
+G122,Belgrad,single_ticket,0.0,RSD,0.0,0.0,0.0,0.0,0.0,https://www.beograd.rs/lat/beoinfo-vesti/a89200/Beograd-najveci-evropski-grad-sa-besplatnim-javnim-prevozom-za-sve-gradjane.html,No ticket or payment required on regular municipal network (0 RSD); only A1 airport minibus and E-express minibuses remain paid.
+G123,Zagreb,single_ticket,0.53,EUR,0.0,0.0,0.0,0.0,0.0,https://www.zet.hr/vrste-karata/papirnata-karta/55,Pre-purchased paper kiosk ticket €0.53 for 30 min (€0.80 from driver).
+G124,Bratislava,mobile_qr,1.09,EUR,0.0,0.0,0.0,0.0,0.0,https://www.idsbk.sk/listky-ceny/jedna-cesta/,IDS BK mobile app €1.09 (30-min Zones 100+101).
+G124,Bratislava,single_ticket,1.2,EUR,0.0,0.0,0.0,0.0,0.0,https://www.idsbk.sk/listky-ceny/jedna-cesta/,Paper single ticket €1.20 (30-min Zones 100+101).
+G137,Phoenix,transit_card,2.0,USD,4.0,0.0,0.0,0.0,4.0,https://web.archive.org/web/20261116063148/https://valleymetro.org/fares,Ağustos 2024'te devreye alınan Copper Card ücreti $4.00; ücretsiz aktarma yok ancak günlük $4.00 tavan uygulanır.
+G140,Baltimore,cash,2.0,USD,0.0,0.0,0.0,0.0,0.0,https://www.mta.maryland.gov/regular-fares,Otobüs ve istasyon makinelerinde nakit geçerlidir.
+G141,Pittsburgh,transit_card,2.75,USD,0.0,0.0,0.0,0.0,0.0,https://web.archive.org/web/20261120120321/https://www.rideprt.org/fares-and-payment/,ConnectCard akıllı kartı ile 3 saatlik ücretsiz aktarma.
+G141,Pittsburgh,mobile_qr,2.75,USD,0.0,0.0,0.0,0.0,0.0,https://web.archive.org/web/20261120120321/https://www.rideprt.org/fares-and-payment/,Ready2Ride / READYFARE mobil QR bileti $2.75.
+G143,Ottawa,transit_card,4.1,CAD,4.0,0.0,0.0,0.0,4.0,https://web.archive.org/web/20261208033827/https://www.octranspo.com/en/fares/,Yeni PRESTO kart satın alma ücreti CAD 4.00.
+G143,Ottawa,bank_card,4.1,CAD,0.0,0.0,0.0,0.0,0.0,https://web.archive.org/web/20261208033827/https://www.octranspo.com/en/fares/,O-Payment ile temassız kredi/banka kartı ve mobil cüzdan CAD 4.10.
+G143,Ottawa,cash,4.15,CAD,0.0,0.0,0.0,0.0,0.0,https://web.archive.org/web/20261208033827/https://www.octranspo.com/en/fares/,Otobüste ve bilet makinelerinde nakit CAD 4.15.
+G144,Calgary,cash,4.0,CAD,0.0,0.0,0.0,0.0,0.0,https://www.calgary.ca/content/transit/en/home/fares---passes.html,Otobüste nakit ve istasyon otomatlarında bilet CAD 4.00.
+G145,Edmonton,transit_card,3.0,CAD,6.0,0.0,0.0,0.0,6.0,https://www.edmonton.ca/ets/fares-passes,Arc akıllı kart satın alma ücreti CAD 6.00; 90 dk biniş CAD 3.00.
+G145,Edmonton,bank_card,3.0,CAD,0.0,0.0,0.0,0.0,0.0,https://www.edmonton.ca/ets/fares-passes,Temassız banka/kredi kartı ve mobil cüzdan ile CAD 3.00 (kart ücreti yok).
+G145,Edmonton,cash,3.75,CAD,0.0,0.0,0.0,0.0,0.0,https://www.edmonton.ca/ets/fares-passes,Otobüste nakit ve kağıt Arc bileti CAD 3.75.
+G146,Winnipeg,transit_card,3.1,CAD,5.0,0.0,0.0,0.0,5.0,https://web.archive.org/web/20261205100623/https://www.winnipeg.ca/services-programs/transportation-roads-parking/transit/fares,Peggo akıllı kart satın alma ücreti CAD 5.00; e-Cash tek biniş CAD 3.10.
+G146,Winnipeg,single_ticket,3.1,CAD,0.0,0.0,0.0,0.0,0.0,https://web.archive.org/web/20261205100623/https://www.winnipeg.ca/services-programs/transportation-roads-parking/transit/fares,5'li veya 10'lu kağıt bilet destesinde birim ücret CAD 3.10.
+G146,Winnipeg,cash,3.45,CAD,0.0,0.0,0.0,0.0,0.0,https://web.archive.org/web/20261205100623/https://www.winnipeg.ca/services-programs/transportation-roads-parking/transit/fares,Otobüste nakit tek biniş CAD 3.45.
+G147,Québec,transit_card,3.85,CAD,0.0,0.0,0.0,0.0,0.0,https://www.rtcquebec.ca/tarifs-et-achat/tarifs-et-titres/grille-des-tarifs,OPUS kartı üzerine yüklenen tek bilet CAD 3.85.
+G147,Québec,cash,4.0,CAD,0.0,0.0,0.0,0.0,0.0,https://www.rtcquebec.ca/tarifs-et-achat/tarifs-et-titres/grille-des-tarifs,Araç içi tam nakit ödeme CAD 4.00 (dondurulmuş).
+G148,Guadalajara,transit_card,11.0,MXN,30.0,0.0,0.0,0.0,30.0,https://www.siteur.gob.mx/index.php/forma-de-pago/tarifas-y-transferencias,Mi Movilidad plastik kart ücreti MXN 30.00.
+G148,Guadalajara,cash,11.0,MXN,0.0,0.0,0.0,0.0,0.0,https://www.siteur.gob.mx/index.php/forma-de-pago/tarifas-y-transferencias,Otobüste tam para nakit veya istasyonda tek binişlik bilet MXN 11.00.
+G149,Monterrey,transit_card,10.9,MXN,20.0,0.0,0.0,0.0,20.0,https://www.metrorrey.mx/,Nakit gişelerde kaldırılmıştır; fiziksel Me Muevo kartı MXN 20.00.
+G161,Cali,transit_card,3500.0,COP,0.0,0.0,0.0,0.0,0.0,https://metrocali.gov.co/wp-content/uploads/2026/01/BOLETIN-01-PASAJE-DEL-MIO.pdf,"Tarjeta MIO ile COP 3,500."
+G164,Montevideo,transit_card,52.0,UYU,0.0,0.0,100.0,0.0,0.0,https://www.montevideo.com.uy/Noticias/Rigen-desde-este-lunes-los-nuevos-precios-del-boleto-en-Montevideo-los-detalles-uc948550,Tarjeta STM ile UYU 52 (asgari yükleme UYU 100).
+G164,Montevideo,cash,64.0,UYU,0.0,0.0,0.0,0.0,0.0,https://www.montevideo.com.uy/Noticias/Rigen-desde-este-lunes-los-nuevos-precios-del-boleto-en-Montevideo-los-detalles-uc948550,Araç içi nakit ödeme UYU 64 (STM kartına göre UYU 12 daha pahalı).
+G173,Manaus,transit_card,5.0,BRL,0.0,0.0,0.0,0.0,0.0,https://www.manaus.am.gov.br/noticia/nota/nova-tarifa-de-onibus-em-manaus/,PassaFácil Comum / Vale-Transporte BRL 5.00; CadÚnico Sosyal kart BRL 4.50.
+G173,Manaus,cash,5.0,BRL,0.0,0.0,0.0,0.0,0.0,https://www.manaus.am.gov.br/noticia/nota/nova-tarifa-de-onibus-em-manaus/,Nakit biniş BRL 5.00.
+G175,Nagoya,single_ticket,210.0,JPY,0.0,0.0,0.0,0.0,0.0,https://www.kotsu.city.nagoya.jp/rp/Jassets/pdf/lang/city_bus_subway_guide.pdf,İstasyon bilet makinelerinden nakit tek binişlik bilet.
+G175,Nagoya,cash,210.0,JPY,0.0,0.0,0.0,0.0,0.0,https://www.kotsu.city.nagoya.jp/rp/Jassets/pdf/lang/city_bus_subway_guide.pdf,Şehir otobüslerinde nakit ödeme kutusu mevcuttur.
+G176,Sapporo,single_ticket,210.0,JPY,0.0,0.0,0.0,0.0,0.0,https://www.city.sapporo.jp/st/josyaken/ryokin/ryoukin.html,İstasyon makinelerinden nakit tek binişlik kağıt bilet.
+G177,Fukuoka,single_ticket,210.0,JPY,0.0,0.0,0.0,0.0,0.0,https://subway.city.fukuoka.lg.jp/fare/futuken/,İstasyon makinelerinden nakit tek binişlik bilet.
+G178,Kyoto,transit_card,230.0,JPY,0.0,500.0,1500.0,0.0,500.0,https://www.city.kyoto.lg.jp/kotsu/page/0000240682.html,"ICOCA, PiTaPa, Suica, PASMO vb. ulusal IC kartlar geçerlidir (yeni kartta ¥500 depozito)."
+G178,Kyoto,single_ticket,220.0,JPY,0.0,0.0,0.0,0.0,0.0,https://www2.city.kyoto.lg.jp/kotsu/webguide/ja/fare/fare_tika.html,Metro istasyon makinelerinde nakit tek biniş bileti (¥220–¥360).
+G178,Kyoto,cash,230.0,JPY,0.0,0.0,0.0,0.0,0.0,https://www.city.kyoto.lg.jp/kotsu/page/0000240682.html,Şehir otobüslerinde biniş/inişte nakit ödeme kutusu mevcuttur.
+G180,Incheon,transit_card,1550.0,KRW,3000.0,0.0,0.0,0.0,3000.0,https://www.hankyung.com/article/202506196359Y,"T-money kartı (boş kart ücreti ~₩3,000 iadesiz)."
+G180,Incheon,single_ticket,1650.0,KRW,0.0,500.0,0.0,0.0,500.0,https://www.hankyung.com/article/202506196359Y,"Tek kullanımlık bilet ₩1,650 + ₩500 iade edilebilir kart depozitosu."
+G184,Shenzhen,transit_card,1.9,CNY,0.0,20.0,0.0,0.0,20.0,https://www.sz.gov.cn/ztfw/jtly/wyc_184756/ggjtcx/csgdjtcx/content/post_7750833.html,ShenzhenTong kartı ¥20 iade edilebilir depozito; metroda %5 indirim sağlar.
+G184,Shenzhen,bank_card,2.0,CNY,0.0,0.0,0.0,0.0,0.0,https://www.sz.gov.cn/ztfw/jtly/wyc_184756/ggjtcx/csgdjtcx/content/post_7750833.html,"Tüm metro turnikelerinde temassız Visa, Mastercard, Amex, JCB, UnionPay ve e-CNY geçerli."
+G184,Shenzhen,mobile_qr,2.0,CNY,0.0,0.0,0.0,0.0,0.0,https://www.sz.gov.cn/ztfw/jtly/wyc_184756/ggjtcx/csgdjtcx/content/post_7750833.html,"WeChat Pay, Alipay ve UnionPay QR kodları."
+G187,Wuhan,transit_card,1.8,CNY,20.0,0.0,0.0,0.0,20.0,https://fgw.wuhan.gov.cn/xwzx/fgyw/202001/t20200115_855792.html,"Wuhantong akıllı kartı (~¥20–¥25); metroda %10, otobüste %20 indirim."
+G192,Hanoi,transit_card,8595,VND,0.0,0.0,0.0,0.0,0.0,https://tapchicongthuong.vn/tu-ngay-1-8--gia-ve-duong-sat-do-thi-ha-noi-tang-30-40-142576.htm,ThevegiaothongHN entegre akıllı kart ve sanal kart platformu.
+G192,Hanoi,mobile_qr,8595,VND,0.0,0.0,0.0,0.0,0.0,https://tapchicongthuong.vn/tu-ngay-1-8--gia-ve-duong-sat-do-thi-ha-noi-tang-30-40-142576.htm,Hanoi Metro / birleşik ulaşım uygulaması QR biletleri.
+G192,Hanoi,cash,9000,VND,0.0,0.0,0.0,0.0,0.0,https://tapchicongthuong.vn/tu-ngay-1-8--gia-ve-duong-sat-do-thi-ha-noi-tang-30-40-142576.htm,Otobüs içinde muavine ve metro gişelerinde nakit ödeme.
+G193,Ho Chi Minh City,cash,7000.0,VND,0.0,0.0,0.0,0.0,0.0,https://hochiminhcitymetro.com/tickets,"Nakit/gişe tek biniş biletleri ₫7,000–₫20,000."
+G196,Adelaide,bank_card,4.75,AUD,0.0,0.0,0.0,0.0,0.0,https://www.adelaidemetro.com.au/about-us/news/news-items/2026/public-transport-fares-are-changing-this-october,Temassız banka/kredi kartı ve akıllı telefon Tap & Pay.
+G196,Adelaide,mobile_qr,4.75,AUD,0.0,0.0,0.0,0.0,0.0,https://www.adelaidemetro.com.au/about-us/news/news-items/2026/public-transport-fares-are-changing-this-october,Adelaide Metro Buy & Go mobil uygulaması.
+G196,Adelaide,single_ticket,6.8,AUD,0.0,0.0,0.0,0.0,0.0,https://www.adelaidemetro.com.au/about-us/news/news-items/2026/public-transport-fares-are-changing-this-october,"Tek binişlik kağıt/Singletrip uygulama bileti yoğun saat $6.80, dışı $4.50."
+G197,Christchurch,bank_card,3.0,NZD,0.0,0.0,0.0,0.0,0.0,https://www.metroinfo.co.nz/fares/,23 Kas 2026 itibarıyla eski Metrocard ve nakit kaldırıldı; temassız banka kartı/Apple-Google Pay doğrudan geçerli.
+G197,Christchurch,transit_card,3.0,NZD,0.0,0.0,0.0,0.0,0.0,https://www.metroinfo.co.nz/fares/,Ön ödemeli Motu Move ulusal ulaşım kartı.
+G198,Abu Dabi,transit_card,2.0,AED,10.0,0.0,0.0,0.0,10.0,https://admobility.gov.ae/en/Hafilat,Anonim Hafilat kart ücreti AED 10; kişiselleştirilmiş Emirates ID bağlantılı kart ücretsizdir. Nakit kabul edilmez.
+G199,Cidde,mobile_qr,3.45,SAR,0.0,0.0,0.0,0.0,0.0,https://www.argaam.com/en/article/articledetail/id/1811336,Jeddah Buses mobil uygulaması üzerinden QR kod biletleme.
+G199,Cidde,bank_card,3.45,SAR,0.0,0.0,0.0,0.0,0.0,https://www.argaam.com/en/article/articledetail/id/1811336,"Visa, Mastercard ve Mada temassız banka kartı doğrudan geçerlidir."
+G200,Kudüs,mobile_qr,8.0,ILS,0.0,0.0,0.0,0.0,0.0,https://web.archive.org/web/20260628043901/https://pti.org.il/DerekhShava/eng/?culture=en,"Moovit, Rav-Pass, Pango ve Cello uygulamaları ile QR/konum doğrulama."
+G202,Rabat,single_ticket,7.0,MAD,0.0,0.0,0.0,0.0,0.0,https://www.tram-way.ma/en/ticket-and-fines,İstasyon otomatları ve gişelerden tek binişlik tramvay bileti 7.00 MAD.
+G202,Rabat,mobile_qr,7.0,MAD,0.0,0.0,0.0,0.0,0.0,https://www.tram-way.ma/en/ticket-and-fines,Tramway mobil uygulaması ile dijital bilet 7.00 MAD.
+G206,Manama,cash,0.3,BHD,0.0,0.0,0.0,0.0,0.0,https://www.mtt.gov.bh/bus-fares-and-go-cards,Sürücüye tam nakit ödeme ile tek binişlik kağıt bilet 0.300 BHD.
+G207,Kiev,transit_card,25.0,UAH,0.0,0.0,1250.0,0.0,0.0,https://web.archive.org/web/2026/https://kyivcity.gov.ua/news/iz_15_lipnya_vartist_razovogo_prozdu_v_komunalnomu_transporti_stanovitime_30_grn_dlya_postiynikh_pasazhiriv_diyatime_sistema_znizhok/,Kyiv Smart Card ile 50 biniş paketi alındığında birim biniş 25.00 UAH'a düşer.
+G208,Moskova,bank_card,83.0,RUB,0.0,0.0,0.0,0.0,0.0,https://msk1.ru/text/transport/2026/01/01/76149552/,Rusya çıkışlı temassız banka kartı (Mir vb.) ile tek biniş 83 RUB.
+G208,Moskova,single_ticket,90.0,RUB,0.0,0.0,0.0,0.0,0.0,https://msk1.ru/text/transport/2026/01/01/76149552/,Tek/iki binişlik kağıt Edinyi bileti 90 RUB (2 biniş 180 RUB).
+G209,Sankt-Peterburg,bank_card,95.0,RUB,0.0,0.0,0.0,0.0,0.0,https://www.fontanka.ru/2026/04/11/76353952/,"Misafir / yerel banka kartı metroda 95 RUB, kara taşımacılığında 88 RUB."
+G209,Sankt-Peterburg,single_ticket,95.0,RUB,0.0,0.0,0.0,0.0,0.0,https://www.fontanka.ru/2026/04/11/76353952/,Tek binişlik metro jetonu 95 RUB.
+G212,Taşkent,transit_card,2500.0,UZS,0.0,0.0,0.0,0.0,0.0,https://gov.uz/ru/uztn/news/view/225587,"ATTO ulaşım kartı ile biniş 2,500 UZS ve 60 dk aktarma indirimi geçerlidir."
+G212,Taşkent,bank_card,2500.0,UZS,0.0,0.0,0.0,0.0,0.0,https://gov.uz/ru/uztn/news/view/225587,"Temassız banka kartı ile biniş 2,500 UZS."
+G212,Taşkent,single_ticket,3000.0,UZS,0.0,0.0,0.0,0.0,0.0,https://gov.uz/ru/uztn/news/view/225587,"Kiosk/gişeden alınan tek kullanımlık QR bilet 3,000 UZS (araç içi nakit kaldırılmıştır)."
+G215,Durban,cash,7.0,ZAR,0.0,0.0,0.0,0.0,0.0,https://www.durban.gov.za/uploads/0000/13/2026/05/18/fares.pdf,People Mover araçlarında nakit tek biniş R7.00.
+G216,Pretoria,transit_card,14.0,ZAR,30.0,0.0,0.0,0.0,30.0,https://www.areyeng.co.za/upload/2026/07/Bus-Fares-2026_27-booklet.pdf,Yalnızca Connector akıllı kart geçerlidir (yeni kart ücreti R30.00–R65.00 arası pakete göre değişir; nakit kabul edilmez).
+G220,Saraybosna,single_ticket,2.2,BAM,,,,,,https://gras.ba/karte/,
+G221,Minsk,single_ticket,1.2,BYN,,,,,,https://metropoliten.by/information/fare/tarif/,
+G223,Bişkek,transit_card,17.0,KGS,,,,,,https://kaktus.media/doc/548976_bgk_odobril_vvedenie_besplatnoy_peresadki_v_avtobysah.html,
+G223,Bişkek,cash,20.0,KGS,,,,,,https://kaktus.media/doc/548976_bgk_odobril_vvedenie_besplatnoy_peresadki_v_avtobysah.html,Yalnız kontrolörlü araçlarda.
+G224,Tiran,cash,40.0,ALL,,,,,,https://howalbania.com/tirana-bus-map-and-ticket-prices/,
+G225,Lefkoşa,transit_card,2.0,EUR,5.0,,,,,https://www.publictransport.com.cy/cms/page/cash-tickets,"Kişisel ve anonim kart bedeli 5,00 EUR."
+G225,Lefkoşa,cash,2.7,EUR,,,,,,https://www.publictransport.com.cy/cms/page/cash-tickets,
+G226,Valletta,cash,2.0,EUR,,,,,,https://www.publictransport.com.mt/fares-and-tickets/,
+G226,Valletta,bank_card,2.0,EUR,,,,,,https://www.publictransport.com.mt/fares-and-tickets/,
+G227,Katmandu,cash,24.0,NPR,,,,,,https://kathmandupost.com/province-no-3/2026/04/12/bagmati-revises-public-transport-fares-after-fuel-price-hike,
+G228,Kolombo,cash,34.0,LKR,,,,,,https://adaderana.lk/news/cmr4mu97r0007356qgy6rbawn,
+G229,Dakka,cash,10.0,BDT,,,,,,https://www.tbsnews.net/bangladesh/transport/city-bus-fares-rise-tk270km-long-route-fares-tk240-after-fuel-price-hike,
+G230,Phnom Penh,cash,1500.0,KHR,,,,,,https://alluranest.com/phnom-penh-city-bus/,
