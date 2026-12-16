@@ -171,9 +171,11 @@ def ratio(part, whole, digits):
 
 
 def historical_ppp():
-    """IMF PPP by year, recorded for the economies of v1.3."""
-    data = read_json(INPUT / "v1_3_macro_fx_ppp.json")["economies"]
-    return {iso: e.get("historical_gdp_ppp") or {} for iso, e in data.items()}
+    """PPP conversion factors by economy and year (World Bank PA.NUS.PPP; IMF for Taiwan)."""
+    years = defaultdict(dict)
+    for r in read_table("historical_ppp", INPUT)[1]:
+        years[r["iso3"]][r["year"]] = r["ppp_lcu_per_intl"]
+    return years
 
 
 # ---------------------------------------------------------------- derived values

@@ -21,8 +21,8 @@ OUT = gtfa.REPO / "veri" / "csv"
 TABLES = gtfa.REPO / "data"
 PUBLISHED = {  # build files copied to the repository; README.md files there are written by hand
     "scripts": ["build_gtfa.py", "write_workbook.py", "write_english_edition.py", "site_ceviri.mjs", "export_csv.py",
-                "write_release_files.py", "verify_gtfa.py"],
-    "input": ["v3_1_coverage_schema.json"],
+                "write_release_files.py", "verify_gtfa.py", "recompute_gtfa.py"],
+    "input": ["v3_1_coverage_schema.json", "historical_ppp.csv"],
 }
 EDITIONS = {"tr": write_workbook.TARGETS[0], "en": write_english_edition.TARGETS[0]}
 CELL = re.compile(r"\b([A-Z]{1,2})(\d+)\b")
