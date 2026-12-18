@@ -49,6 +49,21 @@ abstract: >-
   population and harmonised boundaries, transit infrastructure, and affordability
   indicators based on purchasing power parities, minimum wages, earnings and
   household income.
+preferred-citation:
+  type: article
+  status: preprint
+  title: "A Global Public Transport Fare and Affordability Dataset for 300 Cities in Türkiye and Worldwide"
+  authors:
+    - family-names: Korkmaz
+      given-names: Ayberk
+      affiliation: Eskişehir Osmangazi University
+      orcid: "https://orcid.org/0009-0009-0699-090X"
+  publisher:
+    name: Research Square
+  year: 2026
+  date-published: 2026-12-18
+  doi: 10.21203/rs.3.rs-12141502/v1
+  url: "https://www.researchsquare.com/article/rs-12141502/v1"
 keywords:
   - public transport
   - transit fares

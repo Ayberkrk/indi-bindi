@@ -51,7 +51,11 @@ Bu veri setini kullanırsanız lütfen şöyle atıf yapın:
 
 Bu DOI her zaman en güncel sürüme yönlendirir; belirli bir sürüme atıf için 3.1.3: https://doi.org/10.5281/zenodo.25304814, 3.1.2: https://doi.org/10.5281/zenodo.25298824, 3.1.1: https://doi.org/10.5281/zenodo.25296802, 3.1.0: https://doi.org/10.5281/zenodo.25206541, 3.0.0: https://doi.org/10.5281/zenodo.25149998, 2.2.0: https://doi.org/10.5281/zenodo.25134324 kullanılabilir. Atıf bilgileri [CITATION.cff](CITATION.cff) dosyasındadır; GitHub'daki "Cite this repository" düğmesi APA ve BibTeX biçimlerini verir. Bir şehrin ücretini kullanırken o şehrin kaynağını (Excel'deki Belge sütunu) da belirtmeniz önerilir.
 
-*If you use this dataset, please cite it as above. Citation metadata is in [CITATION.cff](CITATION.cff).*
+Veri setinin yöntemini ve doğrulamasını anlatan makale ön baskı olarak yayımlandı (hakem değerlendirmesinden geçmedi). Veri setiyle birlikte bu makaleye de atıf yapılması önerilir:
+
+> Korkmaz, A. (2026). A Global Public Transport Fare and Affordability Dataset for 300 Cities in Türkiye and Worldwide [Ön baskı]. Research Square. https://doi.org/10.21203/rs.3.rs-12141502/v1
+
+*If you use this dataset, please cite it as above, together with the data descriptor preprint (not peer reviewed): Korkmaz, A. (2026). A Global Public Transport Fare and Affordability Dataset for 300 Cities in Türkiye and Worldwide [Preprint]. Research Square. https://doi.org/10.21203/rs.3.rs-12141502/v1. Citation metadata is in [CITATION.cff](CITATION.cff).*
 
 ## Lisans
 
