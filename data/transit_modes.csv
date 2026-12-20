@@ -27,7 +27,7 @@ T07,Antalya,Türkiye,TRY,bus,available,Antalya Büyükşehir Belediyesi / Antaly
 T07,Antalya,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
 T07,Antalya,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
 T07,Antalya,Türkiye,TRY,tram,available,Antalya Ulaşım A.Ş. (Antray & Nostaljik Tramvay),1,1,42.0,https://www.antalyakart.com.tr/Page/Faqs,Antray (T1/T3) ve Nostaljik Tramvay (T2); AntalyaKart ile entegre.
-T08,Artvin,Türkiye,TRY,bus,available,Artvin Belediyesi Halk Otobüsleri & Dolmuş Kooperatifi,0,unknown,40.0,https://gundemartvin.com/artvinde-yeni-dolmus-tarifesi-belli-oldu,Ana tablo ürünü: Dolmuş • tam yol. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
+T08,Artvin,Türkiye,TRY,bus,available,Artvin Belediyesi Halk Otobüsleri & Dolmuş Kooperatifi,0,unknown,40.0,https://www.artvin.bel.tr/kurumlar/artvin.bel.tr/meclis-kararlar/2026/Karar-Ozeti-agustos.pdf,Ana tablo ürünü: Dolmuş • tam yol. İl merkezinde belediye/halk otobüsleriyle birlikte minibüs/dolmuş hatları da yaygındır.
 T08,Artvin,Türkiye,TRY,ferry,no_service,,,,,,Düzenli şehir içi toplu taşıma vapur/deniz otobüsü hattı bulunmamaktadır.
 T08,Artvin,Türkiye,TRY,metro,no_service,,,,,,İl sınırlarında işletmede olan metro hattı bulunmamaktadır.
 T08,Artvin,Türkiye,TRY,tram,no_service,,,,,,İl sınırlarında işletmede olan şehir içi raylı tramvay hattı bulunmamaktadır.
@@ -655,7 +655,7 @@ G83,Glasgow,Birleşik Krallık,GBP,bus,available,First Glasgow / Strathclyde ope
 G83,Glasgow,Birleşik Krallık,GBP,metro,available,SPT Glasgow Subway,0,1,1.8,https://www.spt.co.uk/about-us/news/subway-fares-revised-for-2026/,"15 istasyonlu halka metro; Smartcard/temassız £1.80, kağıt tek bilet £1.85."
 G83,Glasgow,Birleşik Krallık,GBP,tram,no_service,,,,,,Modern şehir içi tramvay hattı bulunmamaktadır.
 G83,Glasgow,Birleşik Krallık,GBP,ferry,no_service,,,,,,Clyde üzerinde düzenli şehir içi tarifeli toplu taşıma vapur entegrasyonu yoktur.
-G84,Liverpool,Birleşik Krallık,GBP,bus,available,Merseytravel / LCR Franchised & Local Bus,1,0,2.0,https://eyeonsouthport.co.uk/transport/liverpool-city-region-proposes-2027-bus-and-ferry-fare-freezes,Liverpool City Region bölgesel £2.00 tek biniş tavanı (2026 boyunca uzatıldı).
+G84,Liverpool,Birleşik Krallık,GBP,bus,available,Merseytravel / LCR Franchised & Local Bus,1,0,2.0,https://www.merseytravel.gov.uk/tickets-and-pricing/ticket-types/adult-single-fare/,Liverpool City Region bölgesel £2.00 tek biniş tavanı (2026 boyunca uzatıldı).
 G84,Liverpool,Birleşik Krallık,GBP,metro,no_service,,,,,,Ağır yeraltı metrosu yoktur; merkezdeki yeraltı tünelleri Merseyrail banliyö demiryolu ağının parçasıdır.
 G84,Liverpool,Birleşik Krallık,GBP,tram,no_service,,,,,,Şehir içi tramvay sistemi bulunmamaktadır.
 G84,Liverpool,Birleşik Krallık,GBP,ferry,available,Mersey Ferries (Merseytravel),1,0,,https://www.merseytravel.gov.uk/tickets-passes/trio-ticket/,Pier Head–Seacombe/Woodside feribotları Saveaway ve Trio biletlerine entegre.
@@ -707,9 +707,9 @@ G96,Leipzig,Almanya,EUR,bus,available,LVB (Leipziger Verkehrsbetriebe),1,1,3.8,h
 G96,Leipzig,Almanya,EUR,metro,no_service,,,,,,Ağır metro yoktur; S-Bahn Mitteldeutschland City-Tunnel yeraltı bağlantısı vardır.
 G96,Leipzig,Almanya,EUR,tram,available,LVB Straßenbahn,1,1,3.8,https://www.l.de/mobilitaet/abo-und-tickets/einzelfahrkarte/,13 gündüz tramvay hattı (~216 km hat ağı).
 G96,Leipzig,Almanya,EUR,ferry,no_service,,,,,,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
-G97,Rotterdam,Hollanda,EUR,bus,available,RET,1,1,5.5,https://www.rotterdam.info/en/visit/good-to-know/travelling-in-rotterdam,58 otobüs hattı; RET 2 uur (€5.50) veya OVpay (€1.16 başlangıç + €0.178/km).
-G97,Rotterdam,Hollanda,EUR,metro,available,RET,1,1,5.5,https://www.rotterdam.info/en/visit/good-to-know/travelling-in-rotterdam,"5 metro hattı (A–E, 78.3 km güzergah, 71 istasyon); metro/tramvay/otobüs tam entegre."
-G97,Rotterdam,Hollanda,EUR,tram,available,RET,1,1,5.5,https://www.rotterdam.info/en/visit/good-to-know/travelling-in-rotterdam,"9 tramvay hattı (~75 km, 322 durak); tam aktarma."
+G97,Rotterdam,Hollanda,EUR,bus,available,RET,1,1,5.5,https://www.ret.nl/home/reisproducten/tarieven.html?tx_retproducts_products%5Bcontroller%5D=Product&tx_retproducts_products%5BselectedCategory%5D=44&cHash=80d197fca16fb5248d13e3f024f8f91f,58 otobüs hattı; RET 2 uur (€5.50) veya OVpay (€1.16 başlangıç + €0.178/km).
+G97,Rotterdam,Hollanda,EUR,metro,available,RET,1,1,5.5,https://www.ret.nl/home/reisproducten/tarieven.html?tx_retproducts_products%5Bcontroller%5D=Product&tx_retproducts_products%5BselectedCategory%5D=44&cHash=80d197fca16fb5248d13e3f024f8f91f,"5 metro hattı (A–E, 78.3 km güzergah, 71 istasyon); metro/tramvay/otobüs tam entegre."
+G97,Rotterdam,Hollanda,EUR,tram,available,RET,1,1,5.5,https://www.ret.nl/home/reisproducten/tarieven.html?tx_retproducts_products%5Bcontroller%5D=Product&tx_retproducts_products%5BselectedCategory%5D=44&cHash=80d197fca16fb5248d13e3f024f8f91f,"9 tramvay hattı (~75 km, 322 durak); tam aktarma."
 G97,Rotterdam,Hollanda,EUR,ferry,no_service,,,,,,Waterbus / Fast Ferry RET tarifesinden ayrı işletilmektedir.
 G98,Lahey,Hollanda,EUR,bus,available,HTM,1,1,4.85,https://www.htm.nl/en/tickets-and-subscriptions/products-rates,10 şehir içi otobüs + gece hatları; tramvayla HTM 2-uurskaart (€4.85) ve OVpay'de tam entegre.
 G98,Lahey,Hollanda,EUR,metro,no_service,,,,,,Bağımsız yeraltı metrosu yoktur; RandstadRail hafif raylı sistemi yeraltı tramvay tünelinden geçer.
@@ -911,7 +911,7 @@ G150,Puebla,Meksika,MXN,bus,available,RUTA Puebla,1,1,8.5,https://intoleranciadi
 G150,Puebla,Meksika,MXN,metro,no_service,,,,,https://intoleranciadiario.com/articles/gobierno/2026/11/18/1060606-aumento-al-pasaje-en-puebla-sigue-sin-definirse-armenta-pide-esperar-analisis.html,Metro hattı bulunmamaktadır.
 G150,Puebla,Meksika,MXN,tram,no_service,,,,,https://intoleranciadiario.com/articles/gobierno/2026/11/18/1060606-aumento-al-pasaje-en-puebla-sigue-sin-definirse-armenta-pide-esperar-analisis.html,Şehir içi tramvay hattı bulunmamaktadır.
 G150,Puebla,Meksika,MXN,ferry,no_service,,,,,https://intoleranciadiario.com/articles/gobierno/2026/11/18/1060606-aumento-al-pasaje-en-puebla-sigue-sin-definirse-armenta-pide-esperar-analisis.html,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
-G151,Querétaro,Meksika,MXN,bus,available,Qrobús (AMEQ),1,1,11.0,https://queretaro.quadratin.com.mx/para-el-2026-no-incrementara-la-tarifa-de-qrobus/,"Aktarma 5,50 MXN."
+G151,Querétaro,Meksika,MXN,bus,available,Qrobús (AMEQ),1,1,11.0,https://qrobus.gob.mx/Tarjetas,"Aktarma 5,50 MXN."
 G151,Querétaro,Meksika,MXN,metro,no_service,,,,,https://www.tvazteca.com/aztecanoticias/rutas-nocturnas-qrobus-horarios-costos/,Metro hattı bulunmamaktadır.
 G151,Querétaro,Meksika,MXN,tram,no_service,,,,,https://www.tvazteca.com/aztecanoticias/rutas-nocturnas-qrobus-horarios-costos/,Tramvay/hafif raylı hat bulunmamaktadır.
 G151,Querétaro,Meksika,MXN,ferry,no_service,,,,,https://www.tvazteca.com/aztecanoticias/rutas-nocturnas-qrobus-horarios-costos/,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
@@ -963,7 +963,7 @@ G163,Arequipa,Peru,PEN,bus,available,SIT Arequipa (MPA),0,0,1.0,https://elbuho.p
 G163,Arequipa,Peru,PEN,metro,no_service,,,,,https://www.muniarequipa.gob.pe,Metro hattı bulunmamaktadır.
 G163,Arequipa,Peru,PEN,tram,no_service,,,,,https://www.muniarequipa.gob.pe,Şehir içi tramvay hattı bulunmamaktadır.
 G163,Arequipa,Peru,PEN,ferry,no_service,,,,,https://www.muniarequipa.gob.pe,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
-G164,Montevideo,Uruguay,UYU,bus,available,Intendencia de Montevideo (STM / CUTCSA / Coetc / Ucot / Raincoop),1,1,52.0,https://www.montevideo.com.uy/Noticias/Rigen-desde-este-lunes-los-nuevos-precios-del-boleto-en-Montevideo-los-detalles-uc948550,Tarjeta STM ile 1 saatlik bilet UYU 52 (nakit UYU 64); 2 saatlik bilet UYU 78 (nakit UYU 97).
+G164,Montevideo,Uruguay,UYU,bus,available,Intendencia de Montevideo (STM / CUTCSA / Coetc / Ucot / Raincoop),1,1,52.0,https://montevideo.gub.uy/tipo/area-tematica/sistema-de-transporte-metropolitano/tarifas-del-transporte-colectivo-urbano,Tarjeta STM ile 1 saatlik bilet UYU 52 (nakit UYU 64); 2 saatlik bilet UYU 78 (nakit UYU 97).
 G164,Montevideo,Uruguay,UYU,metro,no_service,,,,,https://montevideo.gub.uy,Metro hattı bulunmamaktadır.
 G164,Montevideo,Uruguay,UYU,tram,no_service,,,,,https://montevideo.gub.uy,Şehir içi tramvay hattı bulunmamaktadır.
 G164,Montevideo,Uruguay,UYU,ferry,no_service,,,,,https://montevideo.gub.uy,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
@@ -987,7 +987,7 @@ G169,La Paz,Bolivya,BOB,bus,available,GAMLP (La Paz Bus: PumaKatari & ChikiTiti)
 G169,La Paz,Bolivya,BOB,metro,no_service,,,,,https://www.miteleferico.bo,Yeraltı metrosu yoktur; şehir içi kentsel teleferik ağı Mi Teleférico ilk hat BOB 3.00 (+BOB 2.00 aktarma) ile omurga görevi görür.
 G169,La Paz,Bolivya,BOB,tram,no_service,,,,,https://www.vision360.bo/noticias/2026/01/30/39200-en-la-paz-acuerdan-tarifa-del-transporte-escolar-de-bs-2_50-en-minibuses-y-de-bs-1_80-en-micros,Şehir içi tramvay hattı bulunmamaktadır.
 G169,La Paz,Bolivya,BOB,ferry,no_service,,,,,https://www.vision360.bo/noticias/2026/01/30/39200-en-la-paz-acuerdan-tarifa-del-transporte-escolar-de-bs-2_50-en-minibuses-y-de-bs-1_80-en-micros,Şehir içi toplu taşıma vapur hattı bulunmamaktadır.
-G170,Asunción,Paraguay,PYG,bus,available,VMT / MOPC (Özel imtiyazlılar),1,0,2300.0,https://www.ratioparaguay.com.py/el-pasaje-ya-cuesta-hasta-g-6-669-por-pasajero-y-el-estado-pone-cada-vez-mas-dinero-para-que-los-usuarios-sigan-pagando-g-3-400/,"Konvansiyonel hatlar PYG 2,300; klimalı Diferencial hatlar PYG 3,400 (teknik maliyet devlet sübvansiyonuyla karşılanır)."
+G170,Asunción,Paraguay,PYG,bus,available,VMT / MOPC (Özel imtiyazlılar),1,0,2300.0,https://mopc.gov.py/uplmoo9eib8eefou3ooze4y/2024/03/DECRETO-N%C2%B0-710-2023.pdf,"Konvansiyonel hatlar PYG 2,300; klimalı Diferencial hatlar PYG 3,400 (teknik maliyet devlet sübvansiyonuyla karşılanır)."
 G170,Asunción,Paraguay,PYG,metro,no_service,,,,,https://www.mopc.gov.py,Metro hattı bulunmamaktadır.
 G170,Asunción,Paraguay,PYG,tram,no_service,,,,,https://www.mopc.gov.py,Şehir içi tramvay hattı bulunmamaktadır.
 G170,Asunción,Paraguay,PYG,ferry,no_service,,,,,https://www.mopc.gov.py,Şehir içi düzenli toplu taşıma vapur hattı bulunmamaktadır.
@@ -1032,7 +1032,7 @@ G180,Incheon,Güney Kore,KRW,metro,available,Incheon Transit Corporation (ICTR),
 G180,Incheon,Güney Kore,KRW,tram,no_service,Yok,,,,https://www.hankyung.com/article/202506196359Y,Aktif cadde tramvayı yok.
 G180,Incheon,Güney Kore,KRW,ferry,no_service,Yok,,,,https://www.hankyung.com/article/202506196359Y,Belediye entegre şehir içi yolcu feribot ağı yok (adalar arası ticari hatlar ayrı).
 G181,Kaohsiung,Tayvan,TWD,bus,available,Kaohsiung Transportation Bureau,1,0,,https://www.krtc.com.tw,Bu türün ayrı ücreti doğrulanmadı.
-G181,Kaohsiung,Tayvan,TWD,metro,available,KRTC (Kaohsiung MRT),1,0,20.0,https://todolist-taiwan.com/en/kaohsiung-transportation-guide-en/,"Kırmızı ve Turuncu hatlar (42.7 km, 38 istasyon); mesafeye göre NT$20–NT$60."
+G181,Kaohsiung,Tayvan,TWD,metro,available,KRTC (Kaohsiung MRT),1,0,20.0,https://www.krtc.com.tw/kr/Service/faq_more?id=6dabb0fbebd6410f85c022224046d245,"Kırmızı ve Turuncu hatlar (42.7 km, 38 istasyon); mesafeye göre NT$20–NT$60."
 G181,Kaohsiung,Tayvan,TWD,tram,available,Kaohsiung Circular LRT,1,0,20.0,https://www.krtc.com.tw,"22.1 km, 38 istasyonlu çember hafif raylı; ilk 5 km NT$20 (maks. NT$35), e-kart/QR %15 indirimli."
 G181,Kaohsiung,Tayvan,TWD,ferry,available,Kaohsiung City Ferry (Gushan–Cijin),1,0,,https://www.krtc.com.tw,Bu türün ayrı ücreti doğrulanmadı.
 G182,Taichung,Tayvan,TWD,bus,available,Taichung City Transportation Bureau,1,0,20.0,https://www.tmrt.com.tw,"Standart nakit taban NT$20; kayıtlı Taichung sakinleri/APRC sahipleri için Double Ten politikası ilk 10 km ücretsiz, sonrası maks. NT$10."
@@ -1067,7 +1067,7 @@ G190,Haydarabad,Hindistan,INR,bus,available,TGSRTC,0,0,,https://news24online.com
 G190,Haydarabad,Hindistan,INR,metro,available,L&T Metro Rail (Hyderabad),1,0,11.0,https://news24online.com/cities/hyderabad/hyderabad-metro-travel-just-got-cheaper-new-fare-chart-with-10-discount-released-check-revised-prices-timings-and-more/569625/,"3 hat, 69.2 km, 57 istasyon; 24 Mayıs 2025 revizyonuyla ₹11–₹69."
 G190,Haydarabad,Hindistan,INR,tram,no_service,Yok,,,,https://news24online.com/cities/hyderabad/hyderabad-metro-travel-just-got-cheaper-new-fare-chart-with-10-discount-released-check-revised-prices-timings-and-more/569625/,Tramvay bulunmuyor.
 G190,Haydarabad,Hindistan,INR,ferry,no_service,Yok,,,,https://news24online.com/cities/hyderabad/hyderabad-metro-travel-just-got-cheaper-new-fare-chart-with-10-discount-released-check-revised-prices-timings-and-more/569625/,Kentsel yolcu feribotu bulunmuyor.
-G191,Pune,Hindistan,INR,bus,available,PMPML,1,0,10.0,https://english.lokshahi.com/latest-news/pune-pmpml-bus-fare-hiked-after-ten-years-new-rates-effective-from-june-1,"1 Haz 2025'te 11 aşamalı sisteme geçildi (AC/non-AC tek tarife): 0–5 km ₹10, 5–10 km ₹20, 30 km'ye kadar her 5 km +₹10."
+G191,Pune,Hindistan,INR,bus,available,PMPML,1,0,10.0,https://www.punemetrorail.org/download/fare-chart/fare-chart.pdf,"1 Haz 2025'te 11 aşamalı sisteme geçildi (AC/non-AC tek tarife): 0–5 km ₹10, 5–10 km ₹20, 30 km'ye kadar her 5 km +₹10."
 G191,Pune,Hindistan,INR,metro,available,Maha-Metro (Pune Metro),1,0,10.0,https://www.punemetrorail.org/fare-chart,"Purple & Aqua hatları (~32.3 km, 29–30 istasyon); ₹10–₹35 (One Pune kartı %10 indirim)."
 G191,Pune,Hindistan,INR,tram,no_service,Yok,,,,https://www.punemetrorail.org,Tramvay bulunmuyor.
 G191,Pune,Hindistan,INR,ferry,no_service,Yok,,,,https://www.punemetrorail.org,Kentsel yolcu feribotu bulunmuyor.
@@ -1076,8 +1076,8 @@ G192,Hanoi,Vietnam,VND,metro,available,Hanoi Metro,1,0,8595,https://tapchicongth
 G192,Hanoi,Vietnam,VND,tram,no_service,Yok,,,,https://metrohanoi.vn/,Modern cadde tramvayı bulunmuyor.
 G192,Hanoi,Vietnam,VND,ferry,no_service,Yok,,,,https://metrohanoi.vn/,Kentsel yolcu feribot hattı bulunmuyor.
 G193,Ho Chi Minh City,Vietnam,VND,bus,available,HCMC Public Transport Management Center,1,0,,https://buyttphcm.com.vn,Bu türün ayrı ücreti doğrulanmadı.
-G193,Ho Chi Minh City,Vietnam,VND,metro,available,HURC1 (Metro Line 1 Ben Thanh–Suoi Tien),1,0,6000.0,https://hochiminhcitymetro.com/tickets,"19.7 km, 14 istasyon; 22 Ara 2024 açılış ve 1 Oca 2025 ücretli işletim; nakitsiz ₫6,000–₫19,000, nakit ₫7,000–₫20,000."
-G193,Ho Chi Minh City,Vietnam,VND,tram,no_service,Yok,,,,https://hochiminhcitymetro.com/tickets,Tramvay bulunmuyor.
+G193,Ho Chi Minh City,Vietnam,VND,metro,available,HURC1 (Metro Line 1 Ben Thanh–Suoi Tien),1,0,6000.0,https://hcmcpv.org.vn/tin-tuc/t%C3%B9-ngay-21-1-2025-metro-s%C3%B3-1-ch%C3%ADnh-th%C3%BAc-thu-ph%C3%AD-voi-nhieu-loai-ve-va-phuong-thuc-thanh-toan-l-1491933370,"19.7 km, 14 istasyon; 22 Ara 2024 açılış ve 1 Oca 2025 ücretli işletim; nakitsiz ₫6,000–₫19,000, nakit ₫7,000–₫20,000."
+G193,Ho Chi Minh City,Vietnam,VND,tram,no_service,Yok,,,,https://hcmcpv.org.vn/tin-tuc/t%C3%B9-ngay-21-1-2025-metro-s%C3%B3-1-ch%C3%ADnh-th%C3%BAc-thu-ph%C3%AD-voi-nhieu-loai-ve-va-phuong-thuc-thanh-toan-l-1491933370,Tramvay bulunmuyor.
 G193,Ho Chi Minh City,Vietnam,VND,ferry,no_service,Yok,,,,https://buyttphcm.com.vn,Saigon Waterbus turistik/tekil nehir hattı entegre değil.
 G196,Adelaide,Avustralya,AUD,bus,available,Adelaide Metro (Torrens Transit/Busways/SouthLink),1,1,4.75,https://www.adelaidemetro.com.au,"300+ hat (O-Bahn guided busway dahil); yoğun saat $4.75, dışı $2.70; 2 saat aktarma."
 G196,Adelaide,Avustralya,AUD,metro,available,Adelaide Metro Suburban Rail,1,1,4.75,https://www.adelaidemetro.com.au,"7 banliyö raylı hattı (132 km, 89 istasyon); otobüs ve tramvayla tamamen entegre sabit ücret."
@@ -1119,15 +1119,15 @@ G208,Moskova,Rusya,RUB,bus,available,Mosgortrans,1,1,75.0,https://www.interfax.r
 G208,Moskova,Rusya,RUB,metro,available,Moscow Metro (ГУП «Московский метрополитен»),1,1,75.0,https://www.interfax.ru/moscow/1060092,"450+ km metro + MCC/MCD merkez bölge; Troika cüzdan 75 RUB, Face Pay 71 RUB, banka kartı 83 RUB."
 G208,Moskova,Rusya,RUB,tram,available,Mosgortrans / Moscow Metro Tramway,1,1,75.0,https://www.interfax.ru/moscow/1060092,~418 km tramvay ağı (T1 tramvay çapı dahil); yıllık 190M+ yolcu; Troika 75 RUB.
 G208,Moskova,Rusya,RUB,ferry,no_service,,,,,,Moskova Nehri elektrikli nehir tramvayları ayrı mevsimsel/özel tarife ile işler; ana toplu taşıma kara ve raylı ağdır.
-G209,Sankt-Peterburg,Rusya,RUB,bus,available,Passazhiravtotrans,1,1,65.0,https://www.fontanka.ru/2026/04/11/76353952/,"~650 otobüs hattı; Podorozhnik/EKP ile 65 RUB, misafir/banka kartı 88 RUB; 60 dk içinde 2. biniş 14 RUB, 3.+ ücretsiz."
-G209,Sankt-Peterburg,Rusya,RUB,metro,available,Saint Petersburg Metro,1,0,65.0,https://www.fontanka.ru/2026/04/11/76353952/,"5 hat, 75 istasyon, 131 km; Podorozhnik/EKP 65 RUB, tek jeton/banka kartı 95 RUB."
-G209,Sankt-Peterburg,Rusya,RUB,tram,available,Gorelektrotrans,1,1,65.0,https://www.fontanka.ru/2026/04/11/76353952/,"231–239 km tramvay ağı (~40 hat); Podorozhnik 65 RUB, 'Час гостя' 60 dk aktarma indirimine dahil."
+G209,Sankt-Peterburg,Rusya,RUB,bus,available,Passazhiravtotrans,1,1,65.0,https://orgp.spb.ru/%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%D0%BD%D1%8B%D0%B5/,"~650 otobüs hattı; Podorozhnik/EKP ile 65 RUB, misafir/banka kartı 88 RUB; 60 dk içinde 2. biniş 14 RUB, 3.+ ücretsiz."
+G209,Sankt-Peterburg,Rusya,RUB,metro,available,Saint Petersburg Metro,1,0,65.0,https://orgp.spb.ru/%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%D0%BD%D1%8B%D0%B5/,"5 hat, 75 istasyon, 131 km; Podorozhnik/EKP 65 RUB, tek jeton/banka kartı 95 RUB."
+G209,Sankt-Peterburg,Rusya,RUB,tram,available,Gorelektrotrans,1,1,65.0,https://orgp.spb.ru/%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%D0%BD%D1%8B%D0%B5/,"231–239 km tramvay ağı (~40 hat); Podorozhnik 65 RUB, 'Час гостя' 60 dk aktarma indirimine dahil."
 G209,Sankt-Peterburg,Rusya,RUB,ferry,no_service,,,,,,Neva Nehri tekneleri turistik/mevsimsel işler; ana toplu taşıma metro ve kara ağındadır.
-G210,Almatı,Kazakistan,KZT,bus,available,AlmatyElektroTrans & Özel Operatörler (ONAY!),1,0,120.0,https://travelto.ru/blog/blogskolko-stoit-proezd-v-kazakhstane/,130+ otobüs ve troleybüs hattı; ONAY!/temassız/QR 120 KZT (araç içi nakit kaldırılmıştır).
-G210,Almatı,Kazakistan,KZT,metro,available,Almaty Metro (КГП «Метрополитен»),1,0,120.0,https://travelto.ru/blog/blogskolko-stoit-proezd-v-kazakhstane/,"1 hat, 12 istasyon, 15.4 km; ONAY! ve temassız ile 120 KZT."
+G210,Almatı,Kazakistan,KZT,bus,available,AlmatyElektroTrans & Özel Operatörler (ONAY!),1,0,120.0,https://metroalmaty.kz/ru/poor-vision/news/oplata-za-proezd-s-3-avgusta-120-tenge,130+ otobüs ve troleybüs hattı; ONAY!/temassız/QR 120 KZT (araç içi nakit kaldırılmıştır).
+G210,Almatı,Kazakistan,KZT,metro,available,Almaty Metro (КГП «Метрополитен»),1,0,120.0,https://metroalmaty.kz/ru/poor-vision/news/oplata-za-proezd-s-3-avgusta-120-tenge,"1 hat, 12 istasyon, 15.4 km; ONAY! ve temassız ile 120 KZT."
 G210,Almatı,Kazakistan,KZT,tram,no_service,,,,,,Eski tramvay ağı 2015'te kapandı; yeni LRT projesi planlama aşamasındadır.
 G210,Almatı,Kazakistan,KZT,ferry,no_service,,,,,,Kara şehri olduğu için feribot yoktur.
-G211,Astana,Kazakistan,KZT,bus,available,City Transportation Systems (CTS),1,0,110.0,https://ru.sputnik.kz/20261110/proezd-v-astane-podorozhaet-no-chut-pozzhe-chem-obeschali--68344073.html,105+ şehir içi hat (140 km otobüs şeridi); 1 Ağustos 2024 tarifesi 110 KZT (Aralık 2026 ortasında 150 KZT / nakit 300 KZT'ye geçiş planlanmıştır).
+G211,Astana,Kazakistan,KZT,bus,available,City Transportation Systems (CTS),1,0,110.0,https://cts.gov.kz/ru/press-center/news/v-astane-stoimost-proezda-v-obshchestvennom-transporte-s-1-avgusta-povysitsya-s-90-do-110-tenge/,105+ şehir içi hat (140 km otobüs şeridi); 1 Ağustos 2024 tarifesi 110 KZT (Aralık 2026 ortasında 150 KZT / nakit 300 KZT'ye geçiş planlanmıştır).
 G211,Astana,Kazakistan,KZT,metro,no_service,,,,,,Ağır metro yoktur; raylı sistem Tarlan Astana LRT yükseltilmiş hafif raylı hattıdır.
 G211,Astana,Kazakistan,KZT,tram,available,Tarlan Astana LRT (CTS),0,0,,https://cts.gov.kz,Bu türün ayrı ücreti doğrulanmadı.
 G211,Astana,Kazakistan,KZT,ferry,no_service,,,,,,Kara şehri olduğu için feribot yoktur.
@@ -1159,18 +1159,18 @@ G221,Minsk,Belarus,BYN,bus,available,Minsktrans,0,unknown,1.2,https://metropolit
 G221,Minsk,Belarus,BYN,metro,available,Minsk Metrosu,0,unknown,1.25,https://metropoliten.by/information/fare/tarif/,"Metro jetonu 1,25 BYN, ayrı ücretlidir."
 G221,Minsk,Belarus,BYN,tram,available,Minsktrans,0,unknown,1.2,https://metropoliten.by/information/fare/tarif/,
 G221,Minsk,Belarus,BYN,ferry,no_service,,,,,https://metropoliten.by/information/fare/tarif/,Okunan tarifede şehir içi vapur hattı yer almıyor.
-G222,Kişinev,Moldova,MDL,bus,available,RTEC / PUA Chișinău,1,unknown,7.0,https://radiomoldova.md/p/75475/o-calatorie-cu-transportul-public-in-capitala-va-costa-7-lei-incepand-cu-1-mai-se-scumpesc-si-abonamentele,Otobüs ve troleybüs aynı fiyat.
-G222,Kişinev,Moldova,MDL,metro,no_service,,,,,https://radiomoldova.md/p/75475/o-calatorie-cu-transportul-public-in-capitala-va-costa-7-lei-incepand-cu-1-mai-se-scumpesc-si-abonamentele,Metro hattı bulunmamaktadır.
-G222,Kişinev,Moldova,MDL,tram,no_service,,,,,https://radiomoldova.md/p/75475/o-calatorie-cu-transportul-public-in-capitala-va-costa-7-lei-incepand-cu-1-mai-se-scumpesc-si-abonamentele,Tramvay hattı bulunmamaktadır.
-G222,Kişinev,Moldova,MDL,ferry,no_service,,,,,https://radiomoldova.md/p/75475/o-calatorie-cu-transportul-public-in-capitala-va-costa-7-lei-incepand-cu-1-mai-se-scumpesc-si-abonamentele,Okunan tarifede şehir içi vapur hattı yer almıyor.
-G223,Bişkek,Kırgızistan,KGS,bus,available,Bişkek Belediyesi ulaşım işletmeleri,1,1,17.0,https://kaktus.media/doc/548976_bgk_odobril_vvedenie_besplatnoy_peresadki_v_avtobysah.html,Tulpar kartla 60 dakika içinde dört ücretsiz aktarma.
-G223,Bişkek,Kırgızistan,KGS,metro,no_service,,,,,https://kaktus.media/doc/548976_bgk_odobril_vvedenie_besplatnoy_peresadki_v_avtobysah.html,Metro hattı bulunmamaktadır.
-G223,Bişkek,Kırgızistan,KGS,tram,no_service,,,,,https://kaktus.media/doc/548976_bgk_odobril_vvedenie_besplatnoy_peresadki_v_avtobysah.html,Tramvay hattı bulunmamaktadır.
-G223,Bişkek,Kırgızistan,KGS,ferry,no_service,,,,,https://kaktus.media/doc/548976_bgk_odobril_vvedenie_besplatnoy_peresadki_v_avtobysah.html,Okunan tarifede şehir içi vapur hattı yer almıyor.
-G224,Tiran,Arnavutluk,ALL,bus,available,Belediye denetiminde özel işletmeciler,0,0,40.0,https://howalbania.com/tirana-bus-map-and-ticket-prices/,Her binişte yeni bilet gerekir.
-G224,Tiran,Arnavutluk,ALL,metro,no_service,,,,,https://howalbania.com/tirana-bus-map-and-ticket-prices/,Metro hattı bulunmamaktadır.
-G224,Tiran,Arnavutluk,ALL,tram,no_service,,,,,https://howalbania.com/tirana-bus-map-and-ticket-prices/,Tramvay hattı bulunmamaktadır.
-G224,Tiran,Arnavutluk,ALL,ferry,no_service,,,,,https://howalbania.com/tirana-bus-map-and-ticket-prices/,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G222,Kişinev,Moldova,MDL,bus,available,RTEC / PUA Chișinău,1,unknown,7.0,https://rtec.md/tarife/,Otobüs ve troleybüs aynı fiyat.
+G222,Kişinev,Moldova,MDL,metro,no_service,,,,,https://rtec.md/tarife/,Metro hattı bulunmamaktadır.
+G222,Kişinev,Moldova,MDL,tram,no_service,,,,,https://rtec.md/tarife/,Tramvay hattı bulunmamaktadır.
+G222,Kişinev,Moldova,MDL,ferry,no_service,,,,,https://rtec.md/tarife/,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G223,Bişkek,Kırgızistan,KGS,bus,available,Bişkek Belediyesi ulaşım işletmeleri,1,1,17.0,https://www.bishkek.gov.kg/ru/tariffs/1,Tulpar kartla 60 dakika içinde dört ücretsiz aktarma.
+G223,Bişkek,Kırgızistan,KGS,metro,no_service,,,,,https://www.bishkek.gov.kg/ru/tariffs/1,Metro hattı bulunmamaktadır.
+G223,Bişkek,Kırgızistan,KGS,tram,no_service,,,,,https://www.bishkek.gov.kg/ru/tariffs/1,Tramvay hattı bulunmamaktadır.
+G223,Bişkek,Kırgızistan,KGS,ferry,no_service,,,,,https://www.bishkek.gov.kg/ru/tariffs/1,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G224,Tiran,Arnavutluk,ALL,bus,available,Belediye denetiminde özel işletmeciler,0,0,40.0,https://tirana.al/uploads/files/Strolling-Tirana-A-sustainable-Mobility-Guide-for-Tirana-2021-08.pdf,Her binişte yeni bilet gerekir.
+G224,Tiran,Arnavutluk,ALL,metro,no_service,,,,,https://tirana.al/uploads/files/Strolling-Tirana-A-sustainable-Mobility-Guide-for-Tirana-2021-08.pdf,Metro hattı bulunmamaktadır.
+G224,Tiran,Arnavutluk,ALL,tram,no_service,,,,,https://tirana.al/uploads/files/Strolling-Tirana-A-sustainable-Mobility-Guide-for-Tirana-2021-08.pdf,Tramvay hattı bulunmamaktadır.
+G224,Tiran,Arnavutluk,ALL,ferry,no_service,,,,,https://tirana.al/uploads/files/Strolling-Tirana-A-sustainable-Mobility-Guide-for-Tirana-2021-08.pdf,Okunan tarifede şehir içi vapur hattı yer almıyor.
 G225,Lefkoşa,Kıbrıs,EUR,bus,available,Cyprus Public Transport,1,1,2.0,https://www.publictransport.com.cy/cms/page/cash-tickets,"Kartla 60 dakika içinde iki aktarma toplam 2,00 EUR ile sınırlı."
 G225,Lefkoşa,Kıbrıs,EUR,metro,no_service,,,,,https://www.publictransport.com.cy/cms/page/cash-tickets,Metro hattı bulunmamaktadır.
 G225,Lefkoşa,Kıbrıs,EUR,tram,no_service,,,,,https://www.publictransport.com.cy/cms/page/cash-tickets,Tramvay hattı bulunmamaktadır.
@@ -1179,23 +1179,751 @@ G226,Valletta,Malta,EUR,bus,available,Malta Public Transport,1,1,2.0,https://www
 G226,Valletta,Malta,EUR,metro,no_service,,,,,https://www.publictransport.com.mt/fares-and-tickets/,Metro hattı bulunmamaktadır.
 G226,Valletta,Malta,EUR,tram,no_service,,,,,https://www.publictransport.com.mt/fares-and-tickets/,Tramvay hattı bulunmamaktadır.
 G226,Valletta,Malta,EUR,ferry,available,Valletta Ferry Services,0,unknown,,https://www.publictransport.com.mt/fares-and-tickets/,Valletta ile Sliema ve Üç Şehir arasında vapur çalışır; ücreti bu kesitte doğrulanmadı.
-G227,Katmandu,Nepal,NPR,bus,available,Özel işletmeciler ve Sajha Yatayat,0,unknown,24.0,https://kathmandupost.com/province-no-3/2026/04/12/bagmati-revises-public-transport-fares-after-fuel-price-hike,Ücret mesafeye göre 24 ile 50 NPR arasında.
-G227,Katmandu,Nepal,NPR,metro,no_service,,,,,https://kathmandupost.com/province-no-3/2026/04/12/bagmati-revises-public-transport-fares-after-fuel-price-hike,Metro hattı bulunmamaktadır.
-G227,Katmandu,Nepal,NPR,tram,no_service,,,,,https://kathmandupost.com/province-no-3/2026/04/12/bagmati-revises-public-transport-fares-after-fuel-price-hike,Tramvay hattı bulunmamaktadır.
-G227,Katmandu,Nepal,NPR,ferry,no_service,,,,,https://kathmandupost.com/province-no-3/2026/04/12/bagmati-revises-public-transport-fares-after-fuel-price-hike,Okunan tarifede şehir içi vapur hattı yer almıyor.
-G228,Kolombo,Sri Lanka,LKR,bus,available,SLTB ve özel işletmeciler,0,unknown,34.0,https://adaderana.lk/news/cmr4mu97r0007356qgy6rbawn,Ücret mesafe kademesine göre artar; banliyö treni ayrı ücretlidir.
-G228,Kolombo,Sri Lanka,LKR,metro,no_service,,,,,https://adaderana.lk/news/cmr4mu97r0007356qgy6rbawn,Metro hattı bulunmamaktadır.
-G228,Kolombo,Sri Lanka,LKR,tram,no_service,,,,,https://adaderana.lk/news/cmr4mu97r0007356qgy6rbawn,Tramvay hattı bulunmamaktadır.
-G228,Kolombo,Sri Lanka,LKR,ferry,no_service,,,,,https://adaderana.lk/news/cmr4mu97r0007356qgy6rbawn,Okunan tarifede şehir içi vapur hattı yer almıyor.
-G229,Dakka,Bangladeş,BDT,bus,available,Özel işletmeciler ve BRTC,0,unknown,10.0,https://www.tbsnews.net/bangladesh/transport/city-bus-fares-rise-tk270km-long-route-fares-tk240-after-fuel-price-hike,Minibüslerde taban 8 BDT.
+G227,Katmandu,Nepal,NPR,bus,available,Özel işletmeciler ve Sajha Yatayat,0,unknown,24.0,https://giwmscdnone.gov.np/media/pdf_upload/final-12.27-%E0%A4%AD%E0%A4%BE%E0%A4%A1%E0%A4%BE-%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8_dpbccid.pdf,Ücret mesafeye göre 24 ile 50 NPR arasında.
+G227,Katmandu,Nepal,NPR,metro,no_service,,,,,https://giwmscdnone.gov.np/media/pdf_upload/final-12.27-%E0%A4%AD%E0%A4%BE%E0%A4%A1%E0%A4%BE-%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8_dpbccid.pdf,Metro hattı bulunmamaktadır.
+G227,Katmandu,Nepal,NPR,tram,no_service,,,,,https://giwmscdnone.gov.np/media/pdf_upload/final-12.27-%E0%A4%AD%E0%A4%BE%E0%A4%A1%E0%A4%BE-%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8_dpbccid.pdf,Tramvay hattı bulunmamaktadır.
+G227,Katmandu,Nepal,NPR,ferry,no_service,,,,,https://giwmscdnone.gov.np/media/pdf_upload/final-12.27-%E0%A4%AD%E0%A4%BE%E0%A4%A1%E0%A4%BE-%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8_dpbccid.pdf,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G228,Kolombo,Sri Lanka,LKR,bus,available,SLTB ve özel işletmeciler,0,unknown,34.0,https://www.ntc.gov.lk/bus_fare/2026/July/Normal%20Fares%20(Effect%20from%202026-07-06).pdf,Ücret mesafe kademesine göre artar; banliyö treni ayrı ücretlidir.
+G228,Kolombo,Sri Lanka,LKR,metro,no_service,,,,,https://www.ntc.gov.lk/bus_fare/2026/July/Normal%20Fares%20(Effect%20from%202026-07-06).pdf,Metro hattı bulunmamaktadır.
+G228,Kolombo,Sri Lanka,LKR,tram,no_service,,,,,https://www.ntc.gov.lk/bus_fare/2026/July/Normal%20Fares%20(Effect%20from%202026-07-06).pdf,Tramvay hattı bulunmamaktadır.
+G228,Kolombo,Sri Lanka,LKR,ferry,no_service,,,,,https://www.ntc.gov.lk/bus_fare/2026/July/Normal%20Fares%20(Effect%20from%202026-07-06).pdf,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G229,Dakka,Bangladeş,BDT,bus,available,Özel işletmeciler ve BRTC,0,unknown,10.0,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-brta/2026/8/105993ce-3474-4649-bb30-be8f13767227.pdf,Minibüslerde taban 8 BDT.
 G229,Dakka,Bangladeş,BDT,metro,available,DMTCL,0,unknown,20.0,https://en.prothomalo.com/bangladesh/krw4tueak0,"MRT Line 6 taban ücreti 20 BDT, uçtan uca 90 BDT."
-G229,Dakka,Bangladeş,BDT,tram,no_service,,,,,https://www.tbsnews.net/bangladesh/transport/city-bus-fares-rise-tk270km-long-route-fares-tk240-after-fuel-price-hike,Tramvay hattı bulunmamaktadır.
-G229,Dakka,Bangladeş,BDT,ferry,available,Özel işletmeciler,0,unknown,35.0,https://www.tbsnews.net/bangladesh/transport/city-bus-fares-rise-tk270km-long-route-fares-tk240-after-fuel-price-hike,Yolcu teknelerinde taban 35 BDT; hatların çoğu şehirlerarasıdır.
-G230,Phnom Penh,Kamboçya,KHR,bus,available,Phnom Penh City Bus,1,unknown,1500.0,https://alluranest.com/phnom-penh-city-bus/,Mesafeden bağımsız sabit ücret.
-G230,Phnom Penh,Kamboçya,KHR,metro,no_service,,,,,https://alluranest.com/phnom-penh-city-bus/,Metro hattı bulunmamaktadır.
-G230,Phnom Penh,Kamboçya,KHR,tram,no_service,,,,,https://alluranest.com/phnom-penh-city-bus/,Tramvay hattı bulunmamaktadır.
-G230,Phnom Penh,Kamboçya,KHR,ferry,no_service,,,,,https://alluranest.com/phnom-penh-city-bus/,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G229,Dakka,Bangladeş,BDT,tram,no_service,,,,,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-brta/2026/8/105993ce-3474-4649-bb30-be8f13767227.pdf,Tramvay hattı bulunmamaktadır.
+G229,Dakka,Bangladeş,BDT,ferry,available,Özel işletmeciler,0,unknown,35.0,https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-brta/2026/8/105993ce-3474-4649-bb30-be8f13767227.pdf,Yolcu teknelerinde taban 35 BDT; hatların çoğu şehirlerarasıdır.
+G230,Phnom Penh,Kamboçya,KHR,bus,available,Phnom Penh City Bus,1,unknown,1500.0,https://citybus.phnompenh.gov.kh/en/citybus-guide,Mesafeden bağımsız sabit ücret.
+G230,Phnom Penh,Kamboçya,KHR,metro,no_service,,,,,https://citybus.phnompenh.gov.kh/en/citybus-guide,Metro hattı bulunmamaktadır.
+G230,Phnom Penh,Kamboçya,KHR,tram,no_service,,,,,https://citybus.phnompenh.gov.kh/en/citybus-guide,Tramvay hattı bulunmamaktadır.
+G230,Phnom Penh,Kamboçya,KHR,ferry,no_service,,,,,https://citybus.phnompenh.gov.kh/en/citybus-guide,Okunan tarifede şehir içi vapur hattı yer almıyor.
 G231,Luanda,Angola,AOA,bus,available,Kent içi otobüs işletmecileri,0,unknown,200.0,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,Ortak taksi (minibüs) 300 AOA.
 G231,Luanda,Angola,AOA,metro,no_service,,,,,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,Metro hattı bulunmamaktadır.
 G231,Luanda,Angola,AOA,tram,no_service,,,,,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,Tramvay hattı bulunmamaktadır.
 G231,Luanda,Angola,AOA,ferry,no_service,,,,,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G232,Las Vegas,ABD,USD,bus,available,RTC Southern Nevada,1,0,2.0,https://www.rtcsnv.com/ways-to-travel/fares-passes/,"Yerleşim hatları tek biniş 2,00 USD; Strip hatları (Deuce) 4,00 USD."
+G232,Las Vegas,ABD,USD,metro,no_service,,,,,,
+G232,Las Vegas,ABD,USD,tram,no_service,,,,,,
+G232,Las Vegas,ABD,USD,ferry,no_service,,,,,,
+G233,San Antonio,ABD,USD,bus,available,VIA Metropolitan Transit,1,1,1.3,https://www.viainfo.net/fares/,"Düzenli hatlar, Prímo ve VIA Link tek biniş 1,30 USD; 2,5 saat ücretsiz aktarma."
+G233,San Antonio,ABD,USD,metro,no_service,,,,,,
+G233,San Antonio,ABD,USD,tram,no_service,,,,,,
+G233,San Antonio,ABD,USD,ferry,no_service,,,,,,
+G234,Sacramento,ABD,USD,bus,available,SacRT,1,0,2.5,https://www.sacrt.com/fares/,"Nakit otobüs aktarması 0,25 USD."
+G234,Sacramento,ABD,USD,metro,no_service,,,,,,
+G234,Sacramento,ABD,USD,tram,available,SacRT Light Rail,1,0,2.5,https://www.sacrt.com/fares/,Hafif raylı tek bilet 90 dakika geçerli.
+G234,Sacramento,ABD,USD,ferry,no_service,,,,,,
+G235,Napoli,İtalya,EUR,bus,available,ANM,1,1,1.9,https://www.unicocampania.it/uploads/testistatici/schema_tariffario.pdf,"ANM tek biniş otobüs 1,30 EUR; entegre TIC Urbano 90 dk 1,90 EUR."
+G235,Napoli,İtalya,EUR,metro,available,ANM (Linea 1 & 6) / Trenitalia,1,1,1.9,https://www.unicocampania.it/uploads/testistatici/schema_tariffario.pdf,"ANM metro tek biniş 1,50 EUR; entegre TIC Urbano 90 dk 1,90 EUR."
+G235,Napoli,İtalya,EUR,tram,available,ANM,1,1,1.9,https://www.unicocampania.it/uploads/testistatici/schema_tariffario.pdf,Tramvay ve füniküler hatlarında da TIC geçerli.
+G235,Napoli,İtalya,EUR,ferry,no_service,,,,,,
+G236,Sendai,Japonya,JPY,bus,available,Sendai City Bus,0,0,190.0,https://www.kotsu.city.sendai.jp/fare/unchin/,Belediye otobüsü başlangıç ücreti 190 JPY; merkez 150 JPY sabit bölge var.
+G236,Sendai,Japonya,JPY,metro,available,Sendai City Subway,0,0,210.0,https://www.kotsu.city.sendai.jp/fare/unchin/,Nanboku ve Tozai hatları başlangıç (1. bölge) 210 JPY.
+G236,Sendai,Japonya,JPY,tram,no_service,,,,,,
+G236,Sendai,Japonya,JPY,ferry,no_service,,,,,,
+G237,Hiroşima,Japonya,JPY,bus,available,Hiroden Bus / Şehir içi otobüsler,0,0,240.0,https://www.hiroden.co.jp/topics/2024/1224-busfare.html,Şehir içi sabit tarife bölgesinde otobüs de 240 JPY.
+G237,Hiroşima,Japonya,JPY,metro,no_service,,,,,,
+G237,Hiroşima,Japonya,JPY,tram,available,Hiroshima Electric Railway (Hiroden),0,0,240.0,https://www.hiroden.co.jp/topics/2024/1216-trainfare.html,1 Şubat 2025'ten itibaren tüm hatlarda 240 JPY sabit ücret (MOBIRY DAYS ile 220 JPY).
+G237,Hiroşima,Japonya,JPY,ferry,no_service,,,,,,
+G238,Naha,Japonya,JPY,bus,no_service,,,,,,
+G238,Naha,Japonya,JPY,metro,available,Okinawa Urban Monorail (Yui Rail),0,0,250.0,https://www.yui-rail.co.jp/ticketinfo-ticket/ticketinfo/ticket/,"1. bölge tam 250 JPY, çocuk 130 JPY (komşu 1 durak OKICA indirimi 200 JPY)."
+G238,Naha,Japonya,JPY,tram,no_service,,,,,,
+G238,Naha,Japonya,JPY,ferry,no_service,,,,,,
+G239,Daegu,Güney Kore,KRW,bus,no_service,,,,,,
+G239,Daegu,Güney Kore,KRW,metro,available,Daegu Transportation Corporation (DTRO),1,1,1500.0,https://www.daegu.go.kr/,"Ulaşım kartıyla 1.500 KRW, tek kullanımlık jetonla 1.700 KRW."
+G239,Daegu,Güney Kore,KRW,tram,no_service,,,,,,
+G239,Daegu,Güney Kore,KRW,ferry,no_service,,,,,,
+G240,Daejeon,Güney Kore,KRW,bus,no_service,,,,,,
+G240,Daejeon,Güney Kore,KRW,metro,available,Daejeon Transportation Corporation (DJTC),1,1,1550.0,https://www.djtc.kr/,1. bölge kartla 1.550 KRW (2. bölge 1.650 KRW); tek kullanımlık bilet 1.700 KRW.
+G240,Daejeon,Güney Kore,KRW,tram,no_service,,,,,,
+G240,Daejeon,Güney Kore,KRW,ferry,no_service,,,,,,
+G241,Gwangju,Güney Kore,KRW,bus,no_service,,,,,,
+G241,Gwangju,Güney Kore,KRW,metro,available,Gwangju Transportation Corporation (GRTC),1,1,1250.0,https://www.grtc.co.kr/,"Ulaşım kartıyla 1.250 KRW, tek kullanımlık bilet 1.400 KRW; 30 dk içinde otobüse ücretsiz aktarma."
+G241,Gwangju,Güney Kore,KRW,tram,no_service,,,,,,
+G241,Gwangju,Güney Kore,KRW,ferry,no_service,,,,,,
+G242,Dammam,Suudi Arabistan,SAR,bus,available,SAPTCO (Eastern Region Bus),0,0,3.45,https://saudigazette.com.sa/article/631703/SAUDI-ARABIA/Dammam-and-Qatif-bus-fare-fixed-at-SR345,"Dammam, Khobar, Dhahran ve Qatif şehir içi ağı tek biniş 3,45 SAR (KDV dahil)."
+G242,Dammam,Suudi Arabistan,SAR,metro,no_service,,,,,,
+G242,Dammam,Suudi Arabistan,SAR,tram,no_service,,,,,,
+G242,Dammam,Suudi Arabistan,SAR,ferry,no_service,,,,,,
+G243,Mekke,Suudi Arabistan,SAR,bus,available,Makkah Bus (Makkah Mass Rail Transit),0,0,4.0,https://www.makkahtransit.sa/,"Normal hatlarda (1-12) tek biniş 4,00 SAR (KDV dahil)."
+G243,Mekke,Suudi Arabistan,SAR,metro,no_service,,,,,,
+G243,Mekke,Suudi Arabistan,SAR,tram,no_service,,,,,,
+G243,Mekke,Suudi Arabistan,SAR,ferry,no_service,,,,,,
+G244,Medine,Suudi Arabistan,SAR,bus,available,SAPTCO (Madinah Bus),0,0,3.45,https://medina.city/,"Şehir içi hatlarda tek biniş 3,45 SAR (KDV dahil); ekspres havalimanı/tren istasyonu hatları farklı ücretlidir."
+G244,Medine,Suudi Arabistan,SAR,metro,no_service,,,,,,
+G244,Medine,Suudi Arabistan,SAR,tram,no_service,,,,,,
+G244,Medine,Suudi Arabistan,SAR,ferry,no_service,,,,,,
+G245,Harkiv,Ukrayna,UAH,bus,available,Kharkiv Belediyesi,1,1,0.0,https://kharkivmetro.org/oplata-proizdu/,Belediye otobüsleri ücretsiz.
+G245,Harkiv,Ukrayna,UAH,metro,available,Kharkiv Metrosu,1,1,0.0,https://kharkivmetro.org/oplata-proizdu/,24 Mayıs 2022'den beri tamamen ücretsiz.
+G245,Harkiv,Ukrayna,UAH,tram,available,Kharkiv Belediyesi,1,1,0.0,https://kharkivmetro.org/oplata-proizdu/,Tramvay ve troleybüsler ücretsiz.
+G245,Harkiv,Ukrayna,UAH,ferry,no_service,,,,,,
+G246,Çimkent,Kazakistan,KZT,bus,available,Çimkent şehir içi otobüs işletmeleri (Tolem),1,0,70.0,https://www.gov.kz/org/shymkent/press/news/details/946189?lang=ru,"Tolem/QR ile 70 KZT, nakit 100 KZT. 1 Ocak 2027'den itibaren 100 KZT zam planlanıyor."
+G246,Çimkent,Kazakistan,KZT,metro,no_service,,,,,https://www.gov.kz/org/shymkent/press/news/details/946189?lang=ru,
+G246,Çimkent,Kazakistan,KZT,tram,no_service,,,,,https://www.gov.kz/org/shymkent/press/news/details/946189?lang=ru,
+G246,Çimkent,Kazakistan,KZT,ferry,no_service,,,,,https://www.gov.kz/org/shymkent/press/news/details/946189?lang=ru,
+G247,Novosibirsk,Rusya,RUB,bus,available,PATP / Belediye,1,unknown,45.0,https://www.novo-sibirsk.ru/news/335805/,"Otobüs, tramvay ve troleybüs 45 RUB."
+G247,Novosibirsk,Rusya,RUB,metro,available,Novosibirsk Metro,0,unknown,48.0,https://www.novo-sibirsk.ru/news/335805/,Metro tek biniş 48 RUB.
+G247,Novosibirsk,Rusya,RUB,tram,available,Gorelektrotrans,1,unknown,45.0,https://www.novo-sibirsk.ru/news/335805/,
+G247,Novosibirsk,Rusya,RUB,ferry,no_service,,,,,https://www.novo-sibirsk.ru/news/335805/,Şehir içi vapur hattı bulunmamaktadır.
+G248,Nijniy Novgorod,Rusya,RUB,bus,available,Nizhny Novgorod Municipal,1,unknown,50.0,https://siticard.ru/news/izmenilis-tarify-na-proezd-v-nizhnem-novgorode/,Nakitsiz ödeme zorunlu.
+G248,Nijniy Novgorod,Rusya,RUB,metro,available,Nizhny Novgorod Metro,1,unknown,50.0,https://siticard.ru/news/izmenilis-tarify-na-proezd-v-nizhnem-novgorode/,
+G248,Nijniy Novgorod,Rusya,RUB,tram,available,Nizhny Novgorod Municipal,1,unknown,50.0,https://siticard.ru/news/izmenilis-tarify-na-proezd-v-nizhnem-novgorode/,
+G248,Nijniy Novgorod,Rusya,RUB,ferry,no_service,,,,,https://siticard.ru/news/izmenilis-tarify-na-proezd-v-nizhnem-novgorode/,Şehir içi vapur hattı bulunmamaktadır.
+G249,Yekaterinburg,Rusya,RUB,bus,available,Yekaterinburg Municipal,1,unknown,42.0,https://metro-ektb.ru/oplata_proesda/,
+G249,Yekaterinburg,Rusya,RUB,metro,available,Yekaterinburg Metro,1,unknown,42.0,https://metro-ektb.ru/oplata_proesda/,
+G249,Yekaterinburg,Rusya,RUB,tram,available,ETTU,1,unknown,42.0,https://metro-ektb.ru/oplata_proesda/,
+G249,Yekaterinburg,Rusya,RUB,ferry,no_service,,,,,https://metro-ektb.ru/oplata_proesda/,Şehir içi vapur hattı bulunmamaktadır.
+G250,Kazan,Rusya,RUB,bus,available,Kazan Municipal,1,unknown,46.0,https://kzn.ru/meriya/press-tsentr/poleznaya-informatsiya/kakova-stoimost-proezda-v-obshchestvennom-transporte-kazani/,
+G250,Kazan,Rusya,RUB,metro,available,Metroelektrotrans,1,unknown,46.0,https://kzn.ru/meriya/press-tsentr/poleznaya-informatsiya/kakova-stoimost-proezda-v-obshchestvennom-transporte-kazani/,
+G250,Kazan,Rusya,RUB,tram,available,Metroelektrotrans,1,unknown,46.0,https://kzn.ru/meriya/press-tsentr/poleznaya-informatsiya/kakova-stoimost-proezda-v-obshchestvennom-transporte-kazani/,
+G250,Kazan,Rusya,RUB,ferry,no_service,,,,,https://kzn.ru/meriya/press-tsentr/poleznaya-informatsiya/kakova-stoimost-proezda-v-obshchestvennom-transporte-kazani/,Şehir içi vapur hattı bulunmamaktadır.
+G251,Rostov-na-Donu,Rusya,RUB,bus,available,Rostov Municipal,1,unknown,41.0,https://donday.ru/obshhestvo/141540-v-rostove-za-pjat-let-ceny-na-proezd-vyrosli-pochti-v-dva-raza.html,"Ulaşım kartı 41, banka kartı 44, nakit 48 RUB."
+G251,Rostov-na-Donu,Rusya,RUB,metro,no_service,,,,,https://donday.ru/obshhestvo/141540-v-rostove-za-pjat-let-ceny-na-proezd-vyrosli-pochti-v-dva-raza.html,Metro hattı bulunmamaktadır.
+G251,Rostov-na-Donu,Rusya,RUB,tram,available,Rostov Gorelektrotrans,1,unknown,41.0,https://donday.ru/obshhestvo/141540-v-rostove-za-pjat-let-ceny-na-proezd-vyrosli-pochti-v-dva-raza.html,
+G251,Rostov-na-Donu,Rusya,RUB,ferry,no_service,,,,,https://donday.ru/obshhestvo/141540-v-rostove-za-pjat-let-ceny-na-proezd-vyrosli-pochti-v-dva-raza.html,Şehir içi vapur hattı bulunmamaktadır.
+G252,Goiânia,Brezilya,BRL,bus,available,RMTC Goiânia,1,unknown,4.3,https://rmtcgoiania.com.br/,
+G252,Goiânia,Brezilya,BRL,metro,no_service,,,,,https://rmtcgoiania.com.br/,Metro hattı bulunmamaktadır.
+G252,Goiânia,Brezilya,BRL,tram,no_service,,,,,https://rmtcgoiania.com.br/,Tramvay hattı bulunmamaktadır.
+G252,Goiânia,Brezilya,BRL,ferry,no_service,,,,,https://rmtcgoiania.com.br/,Şehir içi vapur hattı bulunmamaktadır.
+G253,Belém,Brezilya,BRL,bus,available,Semob Belém,1,unknown,4.6,https://www.legisweb.com.br/legislacao/?id=474704,Otobüs ve BRT aynı tarife.
+G253,Belém,Brezilya,BRL,metro,no_service,,,,,https://www.legisweb.com.br/legislacao/?id=474704,Metro hattı bulunmamaktadır.
+G253,Belém,Brezilya,BRL,tram,no_service,,,,,https://www.legisweb.com.br/legislacao/?id=474704,Tramvay hattı bulunmamaktadır.
+G253,Belém,Brezilya,BRL,ferry,no_service,,,,,https://www.legisweb.com.br/legislacao/?id=474704,Şehir içi vapur hattı kapsamda değil.
+G254,Campinas,Brezilya,BRL,bus,available,EMDEC / Transurc,1,1,6.0,https://www.emdec.com.br/consultas/transporte-publico/bilhetes-e-tarifas/,2 saat içinde ilk aktarma ücretsiz.
+G254,Campinas,Brezilya,BRL,metro,no_service,,,,,https://www.emdec.com.br/consultas/transporte-publico/bilhetes-e-tarifas/,Metro hattı bulunmamaktadır.
+G254,Campinas,Brezilya,BRL,tram,no_service,,,,,https://www.emdec.com.br/consultas/transporte-publico/bilhetes-e-tarifas/,Tramvay hattı bulunmamaktadır.
+G254,Campinas,Brezilya,BRL,ferry,no_service,,,,,https://www.emdec.com.br/consultas/transporte-publico/bilhetes-e-tarifas/,Şehir içi vapur hattı bulunmamaktadır.
+G255,São Luís,Brezilya,BRL,bus,available,SMTT São Luís,1,unknown,4.2,https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/177/zQ8uxVFi2qtU2ypu4Nocio-IPAYBOmPC.pdf,
+G255,São Luís,Brezilya,BRL,metro,no_service,,,,,https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/177/zQ8uxVFi2qtU2ypu4Nocio-IPAYBOmPC.pdf,Metro hattı bulunmamaktadır.
+G255,São Luís,Brezilya,BRL,tram,no_service,,,,,https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/177/zQ8uxVFi2qtU2ypu4Nocio-IPAYBOmPC.pdf,Tramvay hattı bulunmamaktadır.
+G255,São Luís,Brezilya,BRL,ferry,no_service,,,,,https://diariooficial.saoluis.ma.gov.br/uploads/Digitalizados/diario_oficial/177/zQ8uxVFi2qtU2ypu4Nocio-IPAYBOmPC.pdf,Şehir içi vapur hattı kapsamda değil.
+G256,Vitória,Brezilya,BRL,bus,available,CETURB-ES / Transcol,1,1,5.1,https://ceturb.es.gov.br/GrupodeArquivos/quadro-de-tarifas-2,
+G256,Vitória,Brezilya,BRL,metro,no_service,,,,,https://ceturb.es.gov.br/GrupodeArquivos/quadro-de-tarifas-2,Metro hattı bulunmamaktadır.
+G256,Vitória,Brezilya,BRL,tram,no_service,,,,,https://ceturb.es.gov.br/GrupodeArquivos/quadro-de-tarifas-2,Tramvay hattı bulunmamaktadır.
+G256,Vitória,Brezilya,BRL,ferry,available,CETURB-ES / Aquaviário,1,1,5.1,https://ceturb.es.gov.br/GrupodeArquivos/quadro-de-tarifas-2,Transcol ile entegre.
+G257,Natal,Brezilya,BRL,bus,available,STTU Natal,1,unknown,5.2,https://natal.rn.gov.br/sttu,
+G257,Natal,Brezilya,BRL,metro,no_service,,,,,https://natal.rn.gov.br/sttu,Metro hattı bulunmamaktadır.
+G257,Natal,Brezilya,BRL,tram,no_service,,,,,https://natal.rn.gov.br/sttu,Tramvay hattı bulunmamaktadır.
+G257,Natal,Brezilya,BRL,ferry,no_service,,,,,https://natal.rn.gov.br/sttu,Şehir içi vapur hattı bulunmamaktadır.
+G258,João Pessoa,Brezilya,BRL,bus,available,Semob-JP,1,unknown,5.45,https://jornaldaparaiba.com.br/parai/preco-da-passagem-de-onibus-de-joao-pessoa-sobe-para-r-545-e-comeca-a-valer-neste-domingo-25,
+G258,João Pessoa,Brezilya,BRL,metro,no_service,,,,,https://jornaldaparaiba.com.br/parai/preco-da-passagem-de-onibus-de-joao-pessoa-sobe-para-r-545-e-comeca-a-valer-neste-domingo-25,Metro hattı bulunmamaktadır.
+G258,João Pessoa,Brezilya,BRL,tram,no_service,,,,,https://jornaldaparaiba.com.br/parai/preco-da-passagem-de-onibus-de-joao-pessoa-sobe-para-r-545-e-comeca-a-valer-neste-domingo-25,Tramvay hattı bulunmamaktadır.
+G258,João Pessoa,Brezilya,BRL,ferry,no_service,,,,,https://jornaldaparaiba.com.br/parai/preco-da-passagem-de-onibus-de-joao-pessoa-sobe-para-r-545-e-comeca-a-valer-neste-domingo-25,Şehir içi vapur hattı bulunmamaktadır.
+G259,Maceió,Brezilya,BRL,bus,available,DMTT / Vamu,1,unknown,3.49,https://vamumobilidade.com.br/tag/tarifa/,"Vamu Cidadão kartıyla R$ 3,49; nakit/temassız R$ 4,00."
+G259,Maceió,Brezilya,BRL,metro,no_service,,,,,https://vamumobilidade.com.br/tag/tarifa/,Metro hattı bulunmamaktadır.
+G259,Maceió,Brezilya,BRL,tram,no_service,,,,,https://vamumobilidade.com.br/tag/tarifa/,Tramvay hattı bulunmamaktadır.
+G259,Maceió,Brezilya,BRL,ferry,no_service,,,,,https://vamumobilidade.com.br/tag/tarifa/,Şehir içi vapur hattı bulunmamaktadır.
+G260,Tijuana,Meksika,MXN,bus,available,SITT / IMOS,1,unknown,14.0,https://sitt.tijuana.gob.mx/preguntas-frecuentes.aspx,
+G260,Tijuana,Meksika,MXN,metro,no_service,,,,,https://sitt.tijuana.gob.mx/preguntas-frecuentes.aspx,Metro hattı bulunmamaktadır.
+G260,Tijuana,Meksika,MXN,tram,no_service,,,,,https://sitt.tijuana.gob.mx/preguntas-frecuentes.aspx,Tramvay hattı bulunmamaktadır.
+G260,Tijuana,Meksika,MXN,ferry,no_service,,,,,https://sitt.tijuana.gob.mx/preguntas-frecuentes.aspx,Şehir içi vapur hattı bulunmamaktadır.
+G261,León,Meksika,MXN,bus,available,SIT Optibús,1,1,13.0,https://www.pagobus.com/,"Pagobús 13 MXN, nakit 14 MXN."
+G261,León,Meksika,MXN,metro,no_service,,,,,https://www.pagobus.com/,Metro hattı bulunmamaktadır.
+G261,León,Meksika,MXN,tram,no_service,,,,,https://www.pagobus.com/,Tramvay hattı bulunmamaktadır.
+G261,León,Meksika,MXN,ferry,no_service,,,,,https://www.pagobus.com/,Şehir içi vapur hattı bulunmamaktadır.
+G262,Torreón,Meksika,MXN,bus,available,Torreón Municipal,0,unknown,13.0,https://www.meganoticias.mx/laguna/noticia/en-sesi%C3%B3n-fast-track-cabildo-de-torre%C3%B3n-aprueba-aumento-del-transporte-p%C3%BAblico/798676,
+G262,Torreón,Meksika,MXN,metro,no_service,,,,,https://www.meganoticias.mx/laguna/noticia/en-sesi%C3%B3n-fast-track-cabildo-de-torre%C3%B3n-aprueba-aumento-del-transporte-p%C3%BAblico/798676,Metro hattı bulunmamaktadır.
+G262,Torreón,Meksika,MXN,tram,no_service,,,,,https://www.meganoticias.mx/laguna/noticia/en-sesi%C3%B3n-fast-track-cabildo-de-torre%C3%B3n-aprueba-aumento-del-transporte-p%C3%BAblico/798676,Tramvay hattı bulunmamaktadır.
+G262,Torreón,Meksika,MXN,ferry,no_service,,,,,https://www.meganoticias.mx/laguna/noticia/en-sesi%C3%B3n-fast-track-cabildo-de-torre%C3%B3n-aprueba-aumento-del-transporte-p%C3%BAblico/798676,Şehir içi vapur hattı bulunmamaktadır.
+G263,Ciudad Juárez,Meksika,MXN,bus,available,JuárezBus,1,unknown,12.0,https://noro.mx/juarez-bus-ubican-modulos-moviles-para-tramitar-la-tarjeta/,
+G263,Ciudad Juárez,Meksika,MXN,metro,no_service,,,,,https://noro.mx/juarez-bus-ubican-modulos-moviles-para-tramitar-la-tarjeta/,Metro hattı bulunmamaktadır.
+G263,Ciudad Juárez,Meksika,MXN,tram,no_service,,,,,https://noro.mx/juarez-bus-ubican-modulos-moviles-para-tramitar-la-tarjeta/,Tramvay hattı bulunmamaktadır.
+G263,Ciudad Juárez,Meksika,MXN,ferry,no_service,,,,,https://noro.mx/juarez-bus-ubican-modulos-moviles-para-tramitar-la-tarjeta/,Şehir içi vapur hattı bulunmamaktadır.
+G264,Santa Cruz de la Sierra,Bolivya,BOB,bus,available,Sindicatos / Micros,0,0,3.5,https://eldeber.com.bo/santa-cruz/ley-ajuste-tarifa-pasaje-micros-santa-cruz-sierra-sube-bs-3-50_1791225803,
+G264,Santa Cruz de la Sierra,Bolivya,BOB,metro,no_service,,,,,https://eldeber.com.bo/santa-cruz/ley-ajuste-tarifa-pasaje-micros-santa-cruz-sierra-sube-bs-3-50_1791225803,Metro hattı bulunmamaktadır.
+G264,Santa Cruz de la Sierra,Bolivya,BOB,tram,no_service,,,,,https://eldeber.com.bo/santa-cruz/ley-ajuste-tarifa-pasaje-micros-santa-cruz-sierra-sube-bs-3-50_1791225803,Tramvay hattı bulunmamaktadır.
+G264,Santa Cruz de la Sierra,Bolivya,BOB,ferry,no_service,,,,,https://eldeber.com.bo/santa-cruz/ley-ajuste-tarifa-pasaje-micros-santa-cruz-sierra-sube-bs-3-50_1791225803,Şehir içi vapur hattı bulunmamaktadır.
+G265,Cochabamba,Bolivya,BOB,bus,available,Sindicatos / Trufis,0,0,3.0,https://eju.tv/2026/02/estas-son-las-tarifas-provisionales-del-pasaje-del-transporte-publico-en-cochabamba/,
+G265,Cochabamba,Bolivya,BOB,metro,no_service,,,,,https://eju.tv/2026/02/estas-son-las-tarifas-provisionales-del-pasaje-del-transporte-publico-en-cochabamba/,Metro hattı bulunmamaktadır.
+G265,Cochabamba,Bolivya,BOB,tram,no_service,,,,,https://eju.tv/2026/02/estas-son-las-tarifas-provisionales-del-pasaje-del-transporte-publico-en-cochabamba/,Tramvay hattı bulunmamaktadır.
+G265,Cochabamba,Bolivya,BOB,ferry,no_service,,,,,https://eju.tv/2026/02/estas-son-las-tarifas-provisionales-del-pasaje-del-transporte-publico-en-cochabamba/,Şehir içi vapur hattı bulunmamaktadır.
+G266,Bandung,Endonezya,IDR,bus,available,Metro Jabar Trans (Pemprov Jabar),1,unknown,4900.0,https://jabarprov.go.id/berita/metro-jabar-trans-resmi-diluncurkan-transportasi-massal-modern-bandung-raya-11005,Bandung Raya genelinde sabit tarife.
+G266,Bandung,Endonezya,IDR,metro,no_service,,,,,https://jabarprov.go.id/berita/metro-jabar-trans-resmi-diluncurkan-transportasi-massal-modern-bandung-raya-11005,Metro hattı bulunmamaktadır.
+G266,Bandung,Endonezya,IDR,tram,no_service,,,,,https://jabarprov.go.id/berita/metro-jabar-trans-resmi-diluncurkan-transportasi-massal-modern-bandung-raya-11005,Tramvay hattı bulunmamaktadır.
+G266,Bandung,Endonezya,IDR,ferry,no_service,,,,,https://jabarprov.go.id/berita/metro-jabar-trans-resmi-diluncurkan-transportasi-massal-modern-bandung-raya-11005,Şehir içi vapur hattı bulunmamaktadır.
+G267,Surabaya,Endonezya,IDR,bus,available,Dishub Surabaya (Suroboyo Bus),1,1,5000.0,https://news.detik.com/berita/d-6891961/tarif-dan-rute-suroboyo-bus-lengkap-cara-bayarnya,Wira Wiri besleme hatlarıyla 2 saat içinde aktarma dahil.
+G267,Surabaya,Endonezya,IDR,metro,no_service,,,,,https://news.detik.com/berita/d-6891961/tarif-dan-rute-suroboyo-bus-lengkap-cara-bayarnya,Metro hattı bulunmamaktadır.
+G267,Surabaya,Endonezya,IDR,tram,no_service,,,,,https://news.detik.com/berita/d-6891961/tarif-dan-rute-suroboyo-bus-lengkap-cara-bayarnya,Tramvay hattı bulunmamaktadır.
+G267,Surabaya,Endonezya,IDR,ferry,no_service,,,,,https://news.detik.com/berita/d-6891961/tarif-dan-rute-suroboyo-bus-lengkap-cara-bayarnya,Şehir içi vapur hattı bu tarifede yer almıyor.
+G268,Medan,Endonezya,IDR,bus,available,Dishub Medan (Bus Listrik Medan),1,1,5000.0,https://news.detik.com/berita/d-7711466/tidak-lagi-gratis-segini-tarif-bus-listrik-di-medan-tahun-2025,75 dakika içinde durak içi aktarma ücretsiz.
+G268,Medan,Endonezya,IDR,metro,no_service,,,,,https://news.detik.com/berita/d-7711466/tidak-lagi-gratis-segini-tarif-bus-listrik-di-medan-tahun-2025,Metro hattı bulunmamaktadır.
+G268,Medan,Endonezya,IDR,tram,no_service,,,,,https://news.detik.com/berita/d-7711466/tidak-lagi-gratis-segini-tarif-bus-listrik-di-medan-tahun-2025,Tramvay hattı bulunmamaktadır.
+G268,Medan,Endonezya,IDR,ferry,no_service,,,,,https://news.detik.com/berita/d-7711466/tidak-lagi-gratis-segini-tarif-bus-listrik-di-medan-tahun-2025,Şehir içi vapur hattı bulunmamaktadır.
+G269,Yogyakarta,Endonezya,IDR,bus,available,Trans Jogja (Dishub DIY),1,unknown,3500.0,https://travel.detik.com/domestic-destination/d-8280629/perubahan-rute-trans-jogja-mulai-januari-2026-dan-tarif-terbarunya,Normal nakit ücret 3.500 IDR; nakitsiz kart/QRIS ile 2.700 IDR.
+G269,Yogyakarta,Endonezya,IDR,metro,no_service,,,,,https://travel.detik.com/domestic-destination/d-8280629/perubahan-rute-trans-jogja-mulai-januari-2026-dan-tarif-terbarunya,Metro hattı bulunmamaktadır.
+G269,Yogyakarta,Endonezya,IDR,tram,no_service,,,,,https://travel.detik.com/domestic-destination/d-8280629/perubahan-rute-trans-jogja-mulai-januari-2026-dan-tarif-terbarunya,Tramvay hattı bulunmamaktadır.
+G269,Yogyakarta,Endonezya,IDR,ferry,no_service,,,,,https://travel.detik.com/domestic-destination/d-8280629/perubahan-rute-trans-jogja-mulai-januari-2026-dan-tarif-terbarunya,Şehir içi vapur hattı bulunmamaktadır.
+G270,Semarang,Endonezya,IDR,bus,available,BLU Trans Semarang,1,unknown,3500.0,https://jdih.semarangkota.go.id/dokumen/view/peraturan-wali-kota-semarang-nomor-50-tahun-2025-tentang-peninjauan-tarif-retribusi-daerah-pada-jasa-pelayanan-bus-rapid-transit-trans-semarang-2823,Nakitsiz ödeme 3.500 IDR; nakit ödeme 4.000 IDR.
+G270,Semarang,Endonezya,IDR,metro,no_service,,,,,https://jdih.semarangkota.go.id/dokumen/view/peraturan-wali-kota-semarang-nomor-50-tahun-2025-tentang-peninjauan-tarif-retribusi-daerah-pada-jasa-pelayanan-bus-rapid-transit-trans-semarang-2823,Metro hattı bulunmamaktadır.
+G270,Semarang,Endonezya,IDR,tram,no_service,,,,,https://jdih.semarangkota.go.id/dokumen/view/peraturan-wali-kota-semarang-nomor-50-tahun-2025-tentang-peninjauan-tarif-retribusi-daerah-pada-jasa-pelayanan-bus-rapid-transit-trans-semarang-2823,Tramvay hattı bulunmamaktadır.
+G270,Semarang,Endonezya,IDR,ferry,no_service,,,,,https://jdih.semarangkota.go.id/dokumen/view/peraturan-wali-kota-semarang-nomor-50-tahun-2025-tentang-peninjauan-tarif-retribusi-daerah-pada-jasa-pelayanan-bus-rapid-transit-trans-semarang-2823,Şehir içi vapur hattı bulunmamaktadır.
+G271,Makassar,Endonezya,IDR,bus,available,Teman Bus / Trans Mamminasata,1,unknown,4600.0,https://makassar.antaranews.com/berita/319022/pemprov-sulsel-menetapkan-tarif-teman-bus-trans-mamminasata,Tüm koridorlarda mesafeden bağımsız sabit ücret.
+G271,Makassar,Endonezya,IDR,metro,no_service,,,,,https://makassar.antaranews.com/berita/319022/pemprov-sulsel-menetapkan-tarif-teman-bus-trans-mamminasata,Metro hattı bulunmamaktadır.
+G271,Makassar,Endonezya,IDR,tram,no_service,,,,,https://makassar.antaranews.com/berita/319022/pemprov-sulsel-menetapkan-tarif-teman-bus-trans-mamminasata,Tramvay hattı bulunmamaktadır.
+G271,Makassar,Endonezya,IDR,ferry,no_service,,,,,https://makassar.antaranews.com/berita/319022/pemprov-sulsel-menetapkan-tarif-teman-bus-trans-mamminasata,Şehir içi vapur hattı bu tarifede yer almıyor.
+G272,Palembang,Endonezya,IDR,bus,available,Trans Musi Jaya,0,unknown,4000.0,https://www.detik.com/sumbagsel/berita/d-8446219/jadwal-lrt-palembang-2026-lengkap-daftar-stasiun-harga-dan-cara-beli-tiket,Şehir içi otobüs hatları ayrıca ücretlendirilir.
+G272,Palembang,Endonezya,IDR,metro,available,KAI / LRT Sumsel,0,0,5000.0,https://www.detik.com/sumbagsel/berita/d-8446219/jadwal-lrt-palembang-2026-lengkap-daftar-stasiun-harga-dan-cara-beli-tiket,Havalimanı dışı istasyonlar arası 5.000 IDR; havalimanı istasyonu 10.000 IDR.
+G272,Palembang,Endonezya,IDR,tram,no_service,,,,,https://www.detik.com/sumbagsel/berita/d-8446219/jadwal-lrt-palembang-2026-lengkap-daftar-stasiun-harga-dan-cara-beli-tiket,Tramvay hattı bulunmamaktadır.
+G272,Palembang,Endonezya,IDR,ferry,no_service,,,,,https://www.detik.com/sumbagsel/berita/d-8446219/jadwal-lrt-palembang-2026-lengkap-daftar-stasiun-harga-dan-cara-beli-tiket,Şehir içi vapur hattı bu tarifede yer almıyor.
+G273,İskenderiye,Mısır,EGP,bus,available,APTA (Alexandria Passenger Transport Authority),0,0,5.5,https://www.youm7.com/story/2025/12/26/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D8%AA%D8%AE%D9%81%D9%8A%D8%B6%D8%A7%D8%AA-%D9%81%D9%89-%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D8%A9-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%84%D8%A3%D8%AA%D9%88%D8%A8%D9%8A%D8%B3-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%85/7243008,"Normal şehir içi otobüslerde başlangıç ücreti 5,50 EGP; hatta göre 7 EGP ve üzeri."
+G273,İskenderiye,Mısır,EGP,metro,no_service,,,,,https://www.youm7.com/story/2025/12/26/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D8%AA%D8%AE%D9%81%D9%8A%D8%B6%D8%A7%D8%AA-%D9%81%D9%89-%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D8%A9-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%84%D8%A3%D8%AA%D9%88%D8%A8%D9%8A%D8%B3-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%85/7243008,"Metro dönüşüm projesi aşamasında, aktif değil."
+G273,İskenderiye,Mısır,EGP,tram,available,APTA (Alexandria Tram),0,0,4.5,https://www.youm7.com/story/2025/12/26/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D8%AA%D8%AE%D9%81%D9%8A%D8%B6%D8%A7%D8%AA-%D9%81%D9%89-%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D8%A9-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%84%D8%A3%D8%AA%D9%88%D8%A8%D9%8A%D8%B3-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%85/7243008,"Tramvayda hizmet sınıfına göre 4,50 EGP ve üzeri."
+G273,İskenderiye,Mısır,EGP,ferry,no_service,,,,,https://www.youm7.com/story/2025/12/26/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D8%AA%D8%AE%D9%81%D9%8A%D8%B6%D8%A7%D8%AA-%D9%81%D9%89-%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D8%A9-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%84%D8%A3%D8%AA%D9%88%D8%A8%D9%8A%D8%B3-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%85/7243008,Şehir içi vapur hattı bulunmamaktadır.
+G274,Cebu City,Filipinler,PHP,bus,available,LTFRB (Geleneksel ve Modern Jeepney),0,0,14.0,https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28,"İlk 4 km taban ücret 14 PHP (modern jeepney 17 PHP), sonraki km 2,00 PHP."
+G274,Cebu City,Filipinler,PHP,metro,no_service,,,,,https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28,Metro hattı bulunmamaktadır.
+G274,Cebu City,Filipinler,PHP,tram,no_service,,,,,https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28,Tramvay hattı bulunmamaktadır.
+G274,Cebu City,Filipinler,PHP,ferry,no_service,,,,,https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28,Şehir içi vapur bu tarifede yer almıyor.
+G275,Davao City,Filipinler,PHP,bus,available,LTFRB (Geleneksel ve Modern Jeepney),0,0,14.0,https://www.sunstar.com.ph/davao/rising-fuel-costs-force-fare-hikes-across-davao-region,İlk 4 km taban ücret 14 PHP (modern jeepney 17 PHP).
+G275,Davao City,Filipinler,PHP,metro,no_service,,,,,https://www.sunstar.com.ph/davao/rising-fuel-costs-force-fare-hikes-across-davao-region,Metro hattı bulunmamaktadır.
+G275,Davao City,Filipinler,PHP,tram,no_service,,,,,https://www.sunstar.com.ph/davao/rising-fuel-costs-force-fare-hikes-across-davao-region,Tramvay hattı bulunmamaktadır.
+G275,Davao City,Filipinler,PHP,ferry,no_service,,,,,https://www.sunstar.com.ph/davao/rising-fuel-costs-force-fare-hikes-across-davao-region,Şehir içi vapur bu tarifede yer almıyor.
+G276,Da Nang,Vietnam,VND,bus,available,DanaBus,1,unknown,8000.0,https://laodong.vn/gt-vt/da-nang-tang-gia-ve-xe-buyt-tu-dau-nam-2024-1276067.ldo,1 Ocak 2024'ten itibaren şehir içi sübvansiyonlu hatlarda 8.000 VND.
+G276,Da Nang,Vietnam,VND,metro,no_service,,,,,https://www.danangbus.vn/,Metro hattı bulunmamaktadır.
+G276,Da Nang,Vietnam,VND,tram,no_service,,,,,https://www.danangbus.vn/,Tramvay hattı bulunmamaktadır.
+G276,Da Nang,Vietnam,VND,ferry,no_service,,,,,https://www.danangbus.vn/,Şehir içi vapur hattı bu tarifede yer almıyor.
+G277,Marakeş,Fas,MAD,bus,available,ALSA Marrakech,0,0,4.0,https://www.alsa.ma/en/marrakech,Standart şehir içi hatlarda tek biniş 4 MAD; havalimanı L19 hattı 30 MAD.
+G277,Marakeş,Fas,MAD,metro,no_service,,,,,https://www.alsa.ma/en/marrakech,Metro hattı bulunmamaktadır.
+G277,Marakeş,Fas,MAD,tram,no_service,,,,,https://www.alsa.ma/en/marrakech,Tramvay hattı bulunmamaktadır.
+G277,Marakeş,Fas,MAD,ferry,no_service,,,,,https://www.alsa.ma/en/marrakech,Şehir içi vapur hattı bulunmamaktadır.
+G278,Suzhou,Çin,CNY,bus,no_service,,,,,https://www.suzhou.gov.cn/678ktzt/gdjtzd/202406/ea674ddfade24b16830e87f42a954a7f.shtml,Otobüs tarifesi bu sürümde derlenmedi.
+G278,Suzhou,Çin,CNY,metro,available,Suzhou Rail Transit,0,unknown,2.0,https://www.suzhou.gov.cn/678ktzt/gdjtzd/202406/ea674ddfade24b16830e87f42a954a7f.shtml,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G278,Suzhou,Çin,CNY,tram,no_service,,,,,https://www.suzhou.gov.cn/678ktzt/gdjtzd/202406/ea674ddfade24b16830e87f42a954a7f.shtml,Tramvay tarifesi bu sürümde derlenmedi.
+G278,Suzhou,Çin,CNY,ferry,no_service,,,,,https://www.suzhou.gov.cn/678ktzt/gdjtzd/202406/ea674ddfade24b16830e87f42a954a7f.shtml,Vapur tarifesi bu sürümde derlenmedi.
+G279,Tianjin,Çin,CNY,bus,no_service,,,,,https://www.dongjiang.gov.cn/contents/110/5454.html,Otobüs tarifesi bu sürümde derlenmedi.
+G279,Tianjin,Çin,CNY,metro,available,Tianjin Metro,0,unknown,2.0,https://www.dongjiang.gov.cn/contents/110/5454.html,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G279,Tianjin,Çin,CNY,tram,no_service,,,,,https://www.dongjiang.gov.cn/contents/110/5454.html,Tramvay tarifesi bu sürümde derlenmedi.
+G279,Tianjin,Çin,CNY,ferry,no_service,,,,,https://www.dongjiang.gov.cn/contents/110/5454.html,Vapur tarifesi bu sürümde derlenmedi.
+G280,Chongqing,Çin,CNY,bus,no_service,,,,,https://relaxinchina.com/travel-guide/chongqing-subway/,Otobüs tarifesi bu sürümde derlenmedi.
+G280,Chongqing,Çin,CNY,metro,available,Chongqing Rail Transit (CRT),0,unknown,2.0,https://relaxinchina.com/travel-guide/chongqing-subway/,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G280,Chongqing,Çin,CNY,tram,no_service,,,,,https://relaxinchina.com/travel-guide/chongqing-subway/,Tramvay tarifesi bu sürümde derlenmedi.
+G280,Chongqing,Çin,CNY,ferry,no_service,,,,,https://relaxinchina.com/travel-guide/chongqing-subway/,Vapur tarifesi bu sürümde derlenmedi.
+G281,Nanjing,Çin,CNY,bus,no_service,,,,,https://zh.wikipedia.org/zh-cn/%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81,Otobüs tarifesi bu sürümde derlenmedi.
+G281,Nanjing,Çin,CNY,metro,available,Nanjing Metro,0,unknown,2.0,https://zh.wikipedia.org/zh-cn/%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G281,Nanjing,Çin,CNY,tram,no_service,,,,,https://zh.wikipedia.org/zh-cn/%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81,Tramvay tarifesi bu sürümde derlenmedi.
+G281,Nanjing,Çin,CNY,ferry,no_service,,,,,https://zh.wikipedia.org/zh-cn/%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81,Vapur tarifesi bu sürümde derlenmedi.
+G282,Shenyang,Çin,CNY,bus,no_service,,,,,https://fgw.shenyang.gov.cn/files/ueditor/SYFGW/jsp/upload/file/20190522/1558484990147089947.pdf,Otobüs tarifesi bu sürümde derlenmedi.
+G282,Shenyang,Çin,CNY,metro,available,Shenyang Metro,0,unknown,2.0,https://fgw.shenyang.gov.cn/files/ueditor/SYFGW/jsp/upload/file/20190522/1558484990147089947.pdf,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G282,Shenyang,Çin,CNY,tram,no_service,,,,,https://fgw.shenyang.gov.cn/files/ueditor/SYFGW/jsp/upload/file/20190522/1558484990147089947.pdf,Tramvay tarifesi bu sürümde derlenmedi.
+G282,Shenyang,Çin,CNY,ferry,no_service,,,,,https://fgw.shenyang.gov.cn/files/ueditor/SYFGW/jsp/upload/file/20190522/1558484990147089947.pdf,Vapur tarifesi bu sürümde derlenmedi.
+G283,Xi'an,Çin,CNY,bus,no_service,,,,,https://www.xaztgdjt.com/home-fuwu-info-id-521-catId-18.html,Otobüs tarifesi bu sürümde derlenmedi.
+G283,Xi'an,Çin,CNY,metro,available,Xi'an Rail Transit Group,0,unknown,2.0,https://www.xaztgdjt.com/home-fuwu-info-id-521-catId-18.html,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G283,Xi'an,Çin,CNY,tram,no_service,,,,,https://www.xaztgdjt.com/home-fuwu-info-id-521-catId-18.html,Tramvay tarifesi bu sürümde derlenmedi.
+G283,Xi'an,Çin,CNY,ferry,no_service,,,,,https://www.xaztgdjt.com/home-fuwu-info-id-521-catId-18.html,Vapur tarifesi bu sürümde derlenmedi.
+G284,Zhengzhou,Çin,CNY,bus,no_service,,,,,https://en.wikipedia.org/wiki/Zhengzhou_Metro,Otobüs tarifesi bu sürümde derlenmedi.
+G284,Zhengzhou,Çin,CNY,metro,available,Zhengzhou Metro,0,unknown,2.0,https://en.wikipedia.org/wiki/Zhengzhou_Metro,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G284,Zhengzhou,Çin,CNY,tram,no_service,,,,,https://en.wikipedia.org/wiki/Zhengzhou_Metro,Tramvay tarifesi bu sürümde derlenmedi.
+G284,Zhengzhou,Çin,CNY,ferry,no_service,,,,,https://en.wikipedia.org/wiki/Zhengzhou_Metro,Vapur tarifesi bu sürümde derlenmedi.
+G285,Hefei,Çin,CNY,bus,no_service,,,,,https://www.travelchinaguide.com/cityguides/anhui/hefei/subway/,Otobüs tarifesi bu sürümde derlenmedi.
+G285,Hefei,Çin,CNY,metro,available,Hefei Rail Transit,0,unknown,2.0,https://www.travelchinaguide.com/cityguides/anhui/hefei/subway/,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G285,Hefei,Çin,CNY,tram,no_service,,,,,https://www.travelchinaguide.com/cityguides/anhui/hefei/subway/,Tramvay tarifesi bu sürümde derlenmedi.
+G285,Hefei,Çin,CNY,ferry,no_service,,,,,https://www.travelchinaguide.com/cityguides/anhui/hefei/subway/,Vapur tarifesi bu sürümde derlenmedi.
+G286,Harbin,Çin,CNY,bus,no_service,,,,,https://en.wikipedia.org/wiki/Harbin_Metro,Otobüs tarifesi bu sürümde derlenmedi.
+G286,Harbin,Çin,CNY,metro,available,Harbin Metro,0,unknown,2.0,https://en.wikipedia.org/wiki/Harbin_Metro,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G286,Harbin,Çin,CNY,tram,no_service,,,,,https://en.wikipedia.org/wiki/Harbin_Metro,Tramvay tarifesi bu sürümde derlenmedi.
+G286,Harbin,Çin,CNY,ferry,no_service,,,,,https://en.wikipedia.org/wiki/Harbin_Metro,Vapur tarifesi bu sürümde derlenmedi.
+G287,Wenzhou,Çin,CNY,bus,no_service,,,,,http://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1902/site/attach/0/d61b089003754df8b203e1b3844b0644.pdf,Otobüs tarifesi bu sürümde derlenmedi.
+G287,Wenzhou,Çin,CNY,metro,available,Wenzhou Rail Transit,0,unknown,2.0,http://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1902/site/attach/0/d61b089003754df8b203e1b3844b0644.pdf,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G287,Wenzhou,Çin,CNY,tram,no_service,,,,,http://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1902/site/attach/0/d61b089003754df8b203e1b3844b0644.pdf,Tramvay tarifesi bu sürümde derlenmedi.
+G287,Wenzhou,Çin,CNY,ferry,no_service,,,,,http://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1902/site/attach/0/d61b089003754df8b203e1b3844b0644.pdf,Vapur tarifesi bu sürümde derlenmedi.
+G288,Taiyuan,Çin,CNY,bus,no_service,,,,,http://www.goshanxi.com.cn/taiyuan/2024-12/13/c_1057022.htm,Otobüs tarifesi bu sürümde derlenmedi.
+G288,Taiyuan,Çin,CNY,metro,available,Taiyuan Metro,0,unknown,2.0,http://www.goshanxi.com.cn/taiyuan/2024-12/13/c_1057022.htm,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G288,Taiyuan,Çin,CNY,tram,no_service,,,,,http://www.goshanxi.com.cn/taiyuan/2024-12/13/c_1057022.htm,Tramvay tarifesi bu sürümde derlenmedi.
+G288,Taiyuan,Çin,CNY,ferry,no_service,,,,,http://www.goshanxi.com.cn/taiyuan/2024-12/13/c_1057022.htm,Vapur tarifesi bu sürümde derlenmedi.
+G289,Ürümqi,Çin,CNY,bus,no_service,,,,,https://www.urumqimtr.com/pwxx,Otobüs tarifesi bu sürümde derlenmedi.
+G289,Ürümqi,Çin,CNY,metro,available,Urumqi Rail Transit,0,unknown,2.0,https://www.urumqimtr.com/pwxx,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G289,Ürümqi,Çin,CNY,tram,no_service,,,,,https://www.urumqimtr.com/pwxx,Tramvay tarifesi bu sürümde derlenmedi.
+G289,Ürümqi,Çin,CNY,ferry,no_service,,,,,https://www.urumqimtr.com/pwxx,Vapur tarifesi bu sürümde derlenmedi.
+G290,Qingdao,Çin,CNY,bus,no_service,,,,,https://www.ndrc.gov.cn/fzggw/jgsj/jgs/sjdt/201601/t20160113_1109929_ext.html,Otobüs tarifesi bu sürümde derlenmedi.
+G290,Qingdao,Çin,CNY,metro,available,Qingdao Metro,0,unknown,2.0,https://www.ndrc.gov.cn/fzggw/jgsj/jgs/sjdt/201601/t20160113_1109929_ext.html,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G290,Qingdao,Çin,CNY,tram,no_service,,,,,https://www.ndrc.gov.cn/fzggw/jgsj/jgs/sjdt/201601/t20160113_1109929_ext.html,Tramvay tarifesi bu sürümde derlenmedi.
+G290,Qingdao,Çin,CNY,ferry,no_service,,,,,https://www.ndrc.gov.cn/fzggw/jgsj/jgs/sjdt/201601/t20160113_1109929_ext.html,Vapur tarifesi bu sürümde derlenmedi.
+G291,Jinan,Çin,CNY,bus,no_service,,,,,https://www.jinan.gov.cn/api-gateway/jpaas-jpolicy-web-server/front/info/detail?iid=111535_3900,Otobüs tarifesi bu sürümde derlenmedi.
+G291,Jinan,Çin,CNY,metro,available,Jinan Rail Transit,0,unknown,2.0,https://www.jinan.gov.cn/api-gateway/jpaas-jpolicy-web-server/front/info/detail?iid=111535_3900,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G291,Jinan,Çin,CNY,tram,no_service,,,,,https://www.jinan.gov.cn/api-gateway/jpaas-jpolicy-web-server/front/info/detail?iid=111535_3900,Tramvay tarifesi bu sürümde derlenmedi.
+G291,Jinan,Çin,CNY,ferry,no_service,,,,,https://www.jinan.gov.cn/api-gateway/jpaas-jpolicy-web-server/front/info/detail?iid=111535_3900,Vapur tarifesi bu sürümde derlenmedi.
+G292,Changsha,Çin,CNY,bus,no_service,,,,,http://www.enghunan.gov.cn/SP/ChangshaMetroLine2/,Otobüs tarifesi bu sürümde derlenmedi.
+G292,Changsha,Çin,CNY,metro,available,Changsha Metro Group,0,unknown,2.0,http://www.enghunan.gov.cn/SP/ChangshaMetroLine2/,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G292,Changsha,Çin,CNY,tram,no_service,,,,,http://www.enghunan.gov.cn/SP/ChangshaMetroLine2/,Tramvay tarifesi bu sürümde derlenmedi.
+G292,Changsha,Çin,CNY,ferry,no_service,,,,,http://www.enghunan.gov.cn/SP/ChangshaMetroLine2/,Vapur tarifesi bu sürümde derlenmedi.
+G293,Changchun,Çin,CNY,bus,no_service,,,,,http://wglj.changchun.gov.cn/sy_44789/tzsx/202609/t20260929_3515910.html,Otobüs tarifesi bu sürümde derlenmedi.
+G293,Changchun,Çin,CNY,metro,available,Changchun Rail Transit,0,unknown,2.0,http://wglj.changchun.gov.cn/sy_44789/tzsx/202609/t20260929_3515910.html,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G293,Changchun,Çin,CNY,tram,no_service,,,,,http://wglj.changchun.gov.cn/sy_44789/tzsx/202609/t20260929_3515910.html,Tramvay tarifesi bu sürümde derlenmedi.
+G293,Changchun,Çin,CNY,ferry,no_service,,,,,http://wglj.changchun.gov.cn/sy_44789/tzsx/202609/t20260929_3515910.html,Vapur tarifesi bu sürümde derlenmedi.
+G294,Nanchang,Çin,CNY,bus,no_service,,,,,https://www.ncmtr.com/yyfw/1.html,Otobüs tarifesi bu sürümde derlenmedi.
+G294,Nanchang,Çin,CNY,metro,available,Nanchang Rail Transit,0,unknown,2.0,https://www.ncmtr.com/yyfw/1.html,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G294,Nanchang,Çin,CNY,tram,no_service,,,,,https://www.ncmtr.com/yyfw/1.html,Tramvay tarifesi bu sürümde derlenmedi.
+G294,Nanchang,Çin,CNY,ferry,no_service,,,,,https://www.ncmtr.com/yyfw/1.html,Vapur tarifesi bu sürümde derlenmedi.
+G295,Nanning,Çin,CNY,bus,no_service,,,,,https://www.urbanrail.net/as/cn/nanning/nanning.htm,Otobüs tarifesi bu sürümde derlenmedi.
+G295,Nanning,Çin,CNY,metro,available,Nanning Rail Transit,0,unknown,2.0,https://www.urbanrail.net/as/cn/nanning/nanning.htm,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G295,Nanning,Çin,CNY,tram,no_service,,,,,https://www.urbanrail.net/as/cn/nanning/nanning.htm,Tramvay tarifesi bu sürümde derlenmedi.
+G295,Nanning,Çin,CNY,ferry,no_service,,,,,https://www.urbanrail.net/as/cn/nanning/nanning.htm,Vapur tarifesi bu sürümde derlenmedi.
+G296,Kunming,Çin,CNY,bus,no_service,,,,,https://peking.bjd.com.cn/content/s67ff89dce4b068c68f127522.html,Otobüs tarifesi bu sürümde derlenmedi.
+G296,Kunming,Çin,CNY,metro,available,Kunming Rail Transit,0,unknown,2.0,https://peking.bjd.com.cn/content/s67ff89dce4b068c68f127522.html,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G296,Kunming,Çin,CNY,tram,no_service,,,,,https://peking.bjd.com.cn/content/s67ff89dce4b068c68f127522.html,Tramvay tarifesi bu sürümde derlenmedi.
+G296,Kunming,Çin,CNY,ferry,no_service,,,,,https://peking.bjd.com.cn/content/s67ff89dce4b068c68f127522.html,Vapur tarifesi bu sürümde derlenmedi.
+G297,Ningbo,Çin,CNY,bus,no_service,,,,,https://www.travelchinaguide.com/cityguides/zhejiang/ningbo/subway/,Otobüs tarifesi bu sürümde derlenmedi.
+G297,Ningbo,Çin,CNY,metro,available,Ningbo Rail Transit,0,unknown,2.0,https://www.travelchinaguide.com/cityguides/zhejiang/ningbo/subway/,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G297,Ningbo,Çin,CNY,tram,no_service,,,,,https://www.travelchinaguide.com/cityguides/zhejiang/ningbo/subway/,Tramvay tarifesi bu sürümde derlenmedi.
+G297,Ningbo,Çin,CNY,ferry,no_service,,,,,https://www.travelchinaguide.com/cityguides/zhejiang/ningbo/subway/,Vapur tarifesi bu sürümde derlenmedi.
+G298,Shijiazhuang,Çin,CNY,bus,no_service,,,,,http://www.sjzmetro.cn/service/ticket.html,Otobüs tarifesi bu sürümde derlenmedi.
+G298,Shijiazhuang,Çin,CNY,metro,available,Shijiazhuang Rail Transit,0,unknown,2.0,http://www.sjzmetro.cn/service/ticket.html,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G298,Shijiazhuang,Çin,CNY,tram,no_service,,,,,http://www.sjzmetro.cn/service/ticket.html,Tramvay tarifesi bu sürümde derlenmedi.
+G298,Shijiazhuang,Çin,CNY,ferry,no_service,,,,,http://www.sjzmetro.cn/service/ticket.html,Vapur tarifesi bu sürümde derlenmedi.
+G299,Fuzhou,Çin,CNY,bus,no_service,,,,,https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202509/t20250924_5082149.htm,Otobüs tarifesi bu sürümde derlenmedi.
+G299,Fuzhou,Çin,CNY,metro,available,Fuzhou Metro,0,unknown,2.0,https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202509/t20250924_5082149.htm,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G299,Fuzhou,Çin,CNY,tram,no_service,,,,,https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202509/t20250924_5082149.htm,Tramvay tarifesi bu sürümde derlenmedi.
+G299,Fuzhou,Çin,CNY,ferry,no_service,,,,,https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202509/t20250924_5082149.htm,Vapur tarifesi bu sürümde derlenmedi.
+G300,Dalian,Çin,CNY,bus,no_service,,,,,https://www.dltransgrp.com/subway/subwayShow.do?columnId=serviceCenter3link&newsId=0ed3313608eb4ed4bd23b9ee8cf57478,Otobüs tarifesi bu sürümde derlenmedi.
+G300,Dalian,Çin,CNY,metro,available,Dalian Metro,0,unknown,2.0,https://www.dltransgrp.com/subway/subwayShow.do?columnId=serviceCenter3link&newsId=0ed3313608eb4ed4bd23b9ee8cf57478,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G300,Dalian,Çin,CNY,tram,no_service,,,,,https://www.dltransgrp.com/subway/subwayShow.do?columnId=serviceCenter3link&newsId=0ed3313608eb4ed4bd23b9ee8cf57478,Tramvay tarifesi bu sürümde derlenmedi.
+G300,Dalian,Çin,CNY,ferry,no_service,,,,,https://www.dltransgrp.com/subway/subwayShow.do?columnId=serviceCenter3link&newsId=0ed3313608eb4ed4bd23b9ee8cf57478,Vapur tarifesi bu sürümde derlenmedi.
+G301,Guiyang,Çin,CNY,bus,no_service,,,,,https://en.wikipedia.org/wiki/Guiyang_Metro,Otobüs tarifesi bu sürümde derlenmedi.
+G301,Guiyang,Çin,CNY,metro,available,Guiyang Urban Rail Transit (GYURT),0,unknown,2.0,https://en.wikipedia.org/wiki/Guiyang_Metro,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G301,Guiyang,Çin,CNY,tram,no_service,,,,,https://en.wikipedia.org/wiki/Guiyang_Metro,Tramvay tarifesi bu sürümde derlenmedi.
+G301,Guiyang,Çin,CNY,ferry,no_service,,,,,https://en.wikipedia.org/wiki/Guiyang_Metro,Vapur tarifesi bu sürümde derlenmedi.
+G302,Changzhou,Çin,CNY,bus,no_service,,,,,https://www.changzhou.gov.cn/ns_news/494176837581243,Otobüs tarifesi bu sürümde derlenmedi.
+G302,Changzhou,Çin,CNY,metro,available,Changzhou Metro,0,unknown,2.0,https://www.changzhou.gov.cn/ns_news/494176837581243,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY.
+G302,Changzhou,Çin,CNY,tram,no_service,,,,,https://www.changzhou.gov.cn/ns_news/494176837581243,Tramvay tarifesi bu sürümde derlenmedi.
+G302,Changzhou,Çin,CNY,ferry,no_service,,,,,https://www.changzhou.gov.cn/ns_news/494176837581243,Vapur tarifesi bu sürümde derlenmedi.
+G303,Kalküta,Hindistan,INR,bus,available,,0,unknown,,https://www.thestatesman.com/india/at-40-kolkata-metro-remains-the-cheapest-mode-of-transport-in-the-country-1503357177.html,Şehir içi otobüs hatları ayrı operatör/tarife ile çalışmaktadır.
+G303,Kalküta,Hindistan,INR,metro,available,Kolkata Metro Railway (Indian Railways),1,unknown,5.0,https://www.thestatesman.com/india/at-40-kolkata-metro-remains-the-cheapest-mode-of-transport-in-the-country-1503357177.html,Mesafe/istasyon bazlı metro tarifesi.
+G303,Kalküta,Hindistan,INR,tram,available,WBTC,0,unknown,,https://www.thestatesman.com/india/at-40-kolkata-metro-remains-the-cheapest-mode-of-transport-in-the-country-1503357177.html,Kalküta tramvay ağı ayrı tarifeye tabidir.
+G303,Kalküta,Hindistan,INR,ferry,available,,0,unknown,,https://www.thestatesman.com/india/at-40-kolkata-metro-remains-the-cheapest-mode-of-transport-in-the-country-1503357177.html,Şehir içi vapur hatları ayrı tarifeye tabidir.
+G304,Ahmedabad,Hindistan,INR,bus,available,,0,unknown,,https://www.gujaratmetrorail.com/ahmedabad/fare-rules/,Şehir içi otobüs hatları ayrı operatör/tarife ile çalışmaktadır.
+G304,Ahmedabad,Hindistan,INR,metro,available,GMRC (Gujarat Metro Rail Corporation),1,unknown,5.0,https://www.gujaratmetrorail.com/ahmedabad/fare-rules/,Mesafe/istasyon bazlı metro tarifesi.
+G304,Ahmedabad,Hindistan,INR,tram,no_service,,,,,https://www.gujaratmetrorail.com/ahmedabad/fare-rules/,Tramvay hattı bulunmamaktadır.
+G304,Ahmedabad,Hindistan,INR,ferry,no_service,,,,,https://www.gujaratmetrorail.com/ahmedabad/fare-rules/,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G305,Surat,Hindistan,INR,bus,available,Surat Sitilink (SMC),1,unknown,5.0,https://www.suratsitilink.org/GetFare.aspx,Şehir içi otobüs/BRTS taban ücreti.
+G305,Surat,Hindistan,INR,metro,no_service,,,,,https://www.suratsitilink.org/GetFare.aspx,Metro hattı bulunmamaktadır.
+G305,Surat,Hindistan,INR,tram,no_service,,,,,https://www.suratsitilink.org/GetFare.aspx,Tramvay hattı bulunmamaktadır.
+G305,Surat,Hindistan,INR,ferry,no_service,,,,,https://www.suratsitilink.org/GetFare.aspx,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G306,Kozhikode,Hindistan,INR,bus,available,KSRTC (Kerala State Road Transport Corporation),1,unknown,10.0,https://www.keralartc.com/about-us/fare,Şehir içi otobüs/BRTS taban ücreti.
+G306,Kozhikode,Hindistan,INR,metro,no_service,,,,,https://www.keralartc.com/about-us/fare,Metro hattı bulunmamaktadır.
+G306,Kozhikode,Hindistan,INR,tram,no_service,,,,,https://www.keralartc.com/about-us/fare,Tramvay hattı bulunmamaktadır.
+G306,Kozhikode,Hindistan,INR,ferry,no_service,,,,,https://www.keralartc.com/about-us/fare,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G307,Kochi,Hindistan,INR,bus,available,,0,unknown,,https://corporate.kochimetro.org/fare-chart,Şehir içi otobüs hatları ayrı operatör/tarife ile çalışmaktadır.
+G307,Kochi,Hindistan,INR,metro,available,KMRL (Kochi Metro Rail Limited),1,unknown,10.0,https://corporate.kochimetro.org/fare-chart,Mesafe/istasyon bazlı metro tarifesi.
+G307,Kochi,Hindistan,INR,tram,no_service,,,,,https://corporate.kochimetro.org/fare-chart,Tramvay hattı bulunmamaktadır.
+G307,Kochi,Hindistan,INR,ferry,available,,0,unknown,,https://corporate.kochimetro.org/fare-chart,Şehir içi vapur hatları ayrı tarifeye tabidir.
+G308,Lucknow,Hindistan,INR,bus,available,,0,unknown,,https://www.hindustantimes.com/lucknow/lucknow-metro-fares-to-vary-between-10-to-60/story-9jDRrsmfaeMkEbNfTNqyBI.html,Şehir içi otobüs hatları ayrı operatör/tarife ile çalışmaktadır.
+G308,Lucknow,Hindistan,INR,metro,available,UPMRC (Uttar Pradesh Metro Rail Corporation),1,unknown,10.0,https://www.hindustantimes.com/lucknow/lucknow-metro-fares-to-vary-between-10-to-60/story-9jDRrsmfaeMkEbNfTNqyBI.html,Mesafe/istasyon bazlı metro tarifesi.
+G308,Lucknow,Hindistan,INR,tram,no_service,,,,,https://www.hindustantimes.com/lucknow/lucknow-metro-fares-to-vary-between-10-to-60/story-9jDRrsmfaeMkEbNfTNqyBI.html,Tramvay hattı bulunmamaktadır.
+G308,Lucknow,Hindistan,INR,ferry,no_service,,,,,https://www.hindustantimes.com/lucknow/lucknow-metro-fares-to-vary-between-10-to-60/story-9jDRrsmfaeMkEbNfTNqyBI.html,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G309,Kanpur,Hindistan,INR,bus,available,,0,unknown,,https://metrokanpur.in/fare,Şehir içi otobüs hatları ayrı operatör/tarife ile çalışmaktadır.
+G309,Kanpur,Hindistan,INR,metro,available,UPMRC (Uttar Pradesh Metro Rail Corporation),1,unknown,10.0,https://metrokanpur.in/fare,Mesafe/istasyon bazlı metro tarifesi.
+G309,Kanpur,Hindistan,INR,tram,no_service,,,,,https://metrokanpur.in/fare,Tramvay hattı bulunmamaktadır.
+G309,Kanpur,Hindistan,INR,ferry,no_service,,,,,https://metrokanpur.in/fare,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G310,Jaipur,Hindistan,INR,bus,available,,0,unknown,,https://jaipur.metroroute.co.in/,Şehir içi otobüs hatları ayrı operatör/tarife ile çalışmaktadır.
+G310,Jaipur,Hindistan,INR,metro,available,JMRC (Jaipur Metro Rail Corporation),1,unknown,10.0,https://jaipur.metroroute.co.in/,Mesafe/istasyon bazlı metro tarifesi.
+G310,Jaipur,Hindistan,INR,tram,no_service,,,,,https://jaipur.metroroute.co.in/,Tramvay hattı bulunmamaktadır.
+G310,Jaipur,Hindistan,INR,ferry,no_service,,,,,https://jaipur.metroroute.co.in/,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G311,Indore,Hindistan,INR,bus,available,AiCTSL (Atal Indore City Transport Services Ltd),1,unknown,5.0,https://timesofindia.indiatimes.com/city/indore/ibus-fares-fixed-minimum-is-5-maximum-15/articleshow/20321115.cms,Şehir içi otobüs/BRTS taban ücreti.
+G311,Indore,Hindistan,INR,metro,no_service,,,,,https://timesofindia.indiatimes.com/city/indore/ibus-fares-fixed-minimum-is-5-maximum-15/articleshow/20321115.cms,Metro hattı bulunmamaktadır.
+G311,Indore,Hindistan,INR,tram,no_service,,,,,https://timesofindia.indiatimes.com/city/indore/ibus-fares-fixed-minimum-is-5-maximum-15/articleshow/20321115.cms,Tramvay hattı bulunmamaktadır.
+G311,Indore,Hindistan,INR,ferry,no_service,,,,,https://timesofindia.indiatimes.com/city/indore/ibus-fares-fixed-minimum-is-5-maximum-15/articleshow/20321115.cms,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G312,Nagpur,Hindistan,INR,bus,available,,0,unknown,,https://www.metrorailnagpur.com/assets/fare-chart-CEJhjoeN.pdf,Şehir içi otobüs hatları ayrı operatör/tarife ile çalışmaktadır.
+G312,Nagpur,Hindistan,INR,metro,available,MahaMetro (Maharashtra Metro Rail Corporation),1,unknown,10.0,https://www.metrorailnagpur.com/assets/fare-chart-CEJhjoeN.pdf,Mesafe/istasyon bazlı metro tarifesi.
+G312,Nagpur,Hindistan,INR,tram,no_service,,,,,https://www.metrorailnagpur.com/assets/fare-chart-CEJhjoeN.pdf,Tramvay hattı bulunmamaktadır.
+G312,Nagpur,Hindistan,INR,ferry,no_service,,,,,https://www.metrorailnagpur.com/assets/fare-chart-CEJhjoeN.pdf,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G313,Thiruvananthapuram,Hindistan,INR,bus,available,KSRTC (Kerala State Road Transport Corporation),1,unknown,10.0,https://www.keralartc.com/about-us/fare,Şehir içi otobüs/BRTS taban ücreti.
+G313,Thiruvananthapuram,Hindistan,INR,metro,no_service,,,,,https://www.keralartc.com/about-us/fare,Metro hattı bulunmamaktadır.
+G313,Thiruvananthapuram,Hindistan,INR,tram,no_service,,,,,https://www.keralartc.com/about-us/fare,Tramvay hattı bulunmamaktadır.
+G313,Thiruvananthapuram,Hindistan,INR,ferry,no_service,,,,,https://www.keralartc.com/about-us/fare,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G314,Agra,Hindistan,INR,bus,available,,0,unknown,,https://agrametro.org/agra-metro-fare.php,Şehir içi otobüs hatları ayrı operatör/tarife ile çalışmaktadır.
+G314,Agra,Hindistan,INR,metro,available,UPMRC (Uttar Pradesh Metro Rail Corporation),1,unknown,10.0,https://agrametro.org/agra-metro-fare.php,Mesafe/istasyon bazlı metro tarifesi.
+G314,Agra,Hindistan,INR,tram,no_service,,,,,https://agrametro.org/agra-metro-fare.php,Tramvay hattı bulunmamaktadır.
+G314,Agra,Hindistan,INR,ferry,no_service,,,,,https://agrametro.org/agra-metro-fare.php,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G315,Bhopal,Hindistan,INR,bus,available,,0,unknown,,https://www.mybhopalmetro.com/fares,Şehir içi otobüs hatları ayrı operatör/tarife ile çalışmaktadır.
+G315,Bhopal,Hindistan,INR,metro,available,MPMRCL (Madhya Pradesh Metro Rail Corporation),1,unknown,20.0,https://www.mybhopalmetro.com/fares,Mesafe/istasyon bazlı metro tarifesi.
+G315,Bhopal,Hindistan,INR,tram,no_service,,,,,https://www.mybhopalmetro.com/fares,Tramvay hattı bulunmamaktadır.
+G315,Bhopal,Hindistan,INR,ferry,no_service,,,,,https://www.mybhopalmetro.com/fares,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G316,Chandigarh,Hindistan,INR,bus,available,CTU (Chandigarh Transport Undertaking),1,unknown,10.0,https://sampark.chd.nic.in/Epayment/NonStaticPages/notification/CTU%20Notification.pdf,Şehir içi otobüs/BRTS taban ücreti.
+G316,Chandigarh,Hindistan,INR,metro,no_service,,,,,https://sampark.chd.nic.in/Epayment/NonStaticPages/notification/CTU%20Notification.pdf,Metro hattı bulunmamaktadır.
+G316,Chandigarh,Hindistan,INR,tram,no_service,,,,,https://sampark.chd.nic.in/Epayment/NonStaticPages/notification/CTU%20Notification.pdf,Tramvay hattı bulunmamaktadır.
+G316,Chandigarh,Hindistan,INR,ferry,no_service,,,,,https://sampark.chd.nic.in/Epayment/NonStaticPages/notification/CTU%20Notification.pdf,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G317,Coimbatore,Hindistan,INR,bus,available,TNSTC (Tamil Nadu State Transport Corporation - Coimbatore),1,unknown,5.0,https://www.thehindu.com/news/cities/Coimbatore/tnstc-staff-face-passengers-ire-over-bus-fare-hike/article22484725.ece,Şehir içi otobüs/BRTS taban ücreti.
+G317,Coimbatore,Hindistan,INR,metro,no_service,,,,,https://www.thehindu.com/news/cities/Coimbatore/tnstc-staff-face-passengers-ire-over-bus-fare-hike/article22484725.ece,Metro hattı bulunmamaktadır.
+G317,Coimbatore,Hindistan,INR,tram,no_service,,,,,https://www.thehindu.com/news/cities/Coimbatore/tnstc-staff-face-passengers-ire-over-bus-fare-hike/article22484725.ece,Tramvay hattı bulunmamaktadır.
+G317,Coimbatore,Hindistan,INR,ferry,no_service,,,,,https://www.thehindu.com/news/cities/Coimbatore/tnstc-staff-face-passengers-ire-over-bus-fare-hike/article22484725.ece,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G318,Vadodara,Hindistan,INR,bus,available,Vitcos / VMC (Vadodara Municipal Corporation),1,unknown,5.0,https://timesofindia.indiatimes.com/city/vadodara/city-bus-service-new-fares-rolled-back/articleshow/109049673.cms,Şehir içi otobüs/BRTS taban ücreti.
+G318,Vadodara,Hindistan,INR,metro,no_service,,,,,https://timesofindia.indiatimes.com/city/vadodara/city-bus-service-new-fares-rolled-back/articleshow/109049673.cms,Metro hattı bulunmamaktadır.
+G318,Vadodara,Hindistan,INR,tram,no_service,,,,,https://timesofindia.indiatimes.com/city/vadodara/city-bus-service-new-fares-rolled-back/articleshow/109049673.cms,Tramvay hattı bulunmamaktadır.
+G318,Vadodara,Hindistan,INR,ferry,no_service,,,,,https://timesofindia.indiatimes.com/city/vadodara/city-bus-service-new-fares-rolled-back/articleshow/109049673.cms,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G319,Madurai,Hindistan,INR,bus,available,TNSTC (Tamil Nadu State Transport Corporation - Madurai),1,unknown,5.0,https://www.newindianexpress.com/states/tamil-nadu/2018/Jan/19/tamil-nadu-ticket-prices-hiked-after-six-years-minimum-fares-in-mtc-and-town-buses-to-be-rs-5-1759027.html,Şehir içi otobüs/BRTS taban ücreti.
+G319,Madurai,Hindistan,INR,metro,no_service,,,,,https://www.newindianexpress.com/states/tamil-nadu/2018/Jan/19/tamil-nadu-ticket-prices-hiked-after-six-years-minimum-fares-in-mtc-and-town-buses-to-be-rs-5-1759027.html,Metro hattı bulunmamaktadır.
+G319,Madurai,Hindistan,INR,tram,no_service,,,,,https://www.newindianexpress.com/states/tamil-nadu/2018/Jan/19/tamil-nadu-ticket-prices-hiked-after-six-years-minimum-fares-in-mtc-and-town-buses-to-be-rs-5-1759027.html,Tramvay hattı bulunmamaktadır.
+G319,Madurai,Hindistan,INR,ferry,no_service,,,,,https://www.newindianexpress.com/states/tamil-nadu/2018/Jan/19/tamil-nadu-ticket-prices-hiked-after-six-years-minimum-fares-in-mtc-and-town-buses-to-be-rs-5-1759027.html,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G320,Nashik,Hindistan,INR,bus,available,NMPML (Nashik Mahanagar Parivahan Mahamandal Ltd),1,unknown,10.0,https://timesofindia.indiatimes.com/city/nashik/marginal-increase-in-city-bus-fares-maximum-capped-at-50/articleshow/97965813.cms,Şehir içi otobüs/BRTS taban ücreti.
+G320,Nashik,Hindistan,INR,metro,no_service,,,,,https://timesofindia.indiatimes.com/city/nashik/marginal-increase-in-city-bus-fares-maximum-capped-at-50/articleshow/97965813.cms,Metro hattı bulunmamaktadır.
+G320,Nashik,Hindistan,INR,tram,no_service,,,,,https://timesofindia.indiatimes.com/city/nashik/marginal-increase-in-city-bus-fares-maximum-capped-at-50/articleshow/97965813.cms,Tramvay hattı bulunmamaktadır.
+G320,Nashik,Hindistan,INR,ferry,no_service,,,,,https://timesofindia.indiatimes.com/city/nashik/marginal-increase-in-city-bus-fares-maximum-capped-at-50/articleshow/97965813.cms,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G321,Visakhapatnam,Hindistan,INR,bus,available,APSRTC (Andhra Pradesh State Road Transport Corporation),1,unknown,10.0,https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-imposes-diesel-cess-on-all-services/article65318032.ece,Şehir içi otobüs/BRTS taban ücreti.
+G321,Visakhapatnam,Hindistan,INR,metro,no_service,,,,,https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-imposes-diesel-cess-on-all-services/article65318032.ece,Metro hattı bulunmamaktadır.
+G321,Visakhapatnam,Hindistan,INR,tram,no_service,,,,,https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-imposes-diesel-cess-on-all-services/article65318032.ece,Tramvay hattı bulunmamaktadır.
+G321,Visakhapatnam,Hindistan,INR,ferry,no_service,,,,,https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-imposes-diesel-cess-on-all-services/article65318032.ece,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G322,Guwahati,Hindistan,INR,bus,available,ASTC (Assam State Transport Corporation),1,unknown,10.0,https://timesofindia.indiatimes.com/city/guwahati/commuters-allege-hike-in-bus-fares-guwahati-introduces-200-electric-buses/articleshow/108447603.cms,Şehir içi otobüs/BRTS taban ücreti.
+G322,Guwahati,Hindistan,INR,metro,no_service,,,,,https://timesofindia.indiatimes.com/city/guwahati/commuters-allege-hike-in-bus-fares-guwahati-introduces-200-electric-buses/articleshow/108447603.cms,Metro hattı bulunmamaktadır.
+G322,Guwahati,Hindistan,INR,tram,no_service,,,,,https://timesofindia.indiatimes.com/city/guwahati/commuters-allege-hike-in-bus-fares-guwahati-introduces-200-electric-buses/articleshow/108447603.cms,Tramvay hattı bulunmamaktadır.
+G322,Guwahati,Hindistan,INR,ferry,no_service,,,,,https://timesofindia.indiatimes.com/city/guwahati/commuters-allege-hike-in-bus-fares-guwahati-introduces-200-electric-buses/articleshow/108447603.cms,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G323,Lanzhou,Çin,CNY,bus,no_service,,,,,https://www.lzgdjt.com/lzgd/detail.jsp?contentId=51457,Otobüs tarifesi bu sürümde derlenmedi.
+G323,Lanzhou,Çin,CNY,metro,available,Lanzhou Rail Transit,0,unknown,2.0,https://www.lzgdjt.com/lzgd/detail.jsp?contentId=51457,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY (0–4 km).
+G323,Lanzhou,Çin,CNY,tram,no_service,,,,,https://www.lzgdjt.com/lzgd/detail.jsp?contentId=51457,Tramvay tarifesi bu sürümde derlenmedi.
+G323,Lanzhou,Çin,CNY,ferry,no_service,,,,,https://www.lzgdjt.com/lzgd/detail.jsp?contentId=51457,Vapur tarifesi bu sürümde derlenmedi.
+G324,Hohhot,Çin,CNY,bus,no_service,,,,,https://inews.nmgnews.com.cn/system/2019/12/30/012825475.shtml,Otobüs tarifesi bu sürümde derlenmedi.
+G324,Hohhot,Çin,CNY,metro,available,Hohhot Metro,0,unknown,2.0,https://inews.nmgnews.com.cn/system/2019/12/30/012825475.shtml,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY (0–5 km).
+G324,Hohhot,Çin,CNY,tram,no_service,,,,,https://inews.nmgnews.com.cn/system/2019/12/30/012825475.shtml,Tramvay tarifesi bu sürümde derlenmedi.
+G324,Hohhot,Çin,CNY,ferry,no_service,,,,,https://inews.nmgnews.com.cn/system/2019/12/30/012825475.shtml,Vapur tarifesi bu sürümde derlenmedi.
+G325,Xiamen,Çin,CNY,bus,no_service,,,,,https://zh.wikipedia.org/zh-tw/%E5%8E%A6%E9%97%A8%E5%9C%B0%E9%93%81,Otobüs tarifesi bu sürümde derlenmedi.
+G325,Xiamen,Çin,CNY,metro,available,Xiamen Metro,0,unknown,2.0,https://zh.wikipedia.org/zh-tw/%E5%8E%A6%E9%97%A8%E5%9C%B0%E9%93%81,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY (0–4 km).
+G325,Xiamen,Çin,CNY,tram,no_service,,,,,https://zh.wikipedia.org/zh-tw/%E5%8E%A6%E9%97%A8%E5%9C%B0%E9%93%81,Tramvay tarifesi bu sürümde derlenmedi.
+G325,Xiamen,Çin,CNY,ferry,no_service,,,,,https://zh.wikipedia.org/zh-tw/%E5%8E%A6%E9%97%A8%E5%9C%B0%E9%93%81,Vapur tarifesi bu sürümde derlenmedi.
+G326,Luoyang,Çin,CNY,bus,no_service,,,,,https://www.lysubway.com.cn/company_notice/detail/2604.html,Otobüs tarifesi bu sürümde derlenmedi.
+G326,Luoyang,Çin,CNY,metro,available,Luoyang Rail Transit,0,unknown,2.0,https://www.lysubway.com.cn/company_notice/detail/2604.html,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY (0–6 km).
+G326,Luoyang,Çin,CNY,tram,no_service,,,,,https://www.lysubway.com.cn/company_notice/detail/2604.html,Tramvay tarifesi bu sürümde derlenmedi.
+G326,Luoyang,Çin,CNY,ferry,no_service,,,,,https://www.lysubway.com.cn/company_notice/detail/2604.html,Vapur tarifesi bu sürümde derlenmedi.
+G327,Nantong,Çin,CNY,bus,no_service,,,,,https://www.ntrailway.com/html/ntrt/default/xinwenzhongxin/gongsidongtai/1590890822604169218.html,Otobüs tarifesi bu sürümde derlenmedi.
+G327,Nantong,Çin,CNY,metro,available,Nantong Rail Transit,0,unknown,2.0,https://www.ntrailway.com/html/ntrt/default/xinwenzhongxin/gongsidongtai/1590890822604169218.html,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY (0–6 km).
+G327,Nantong,Çin,CNY,tram,no_service,,,,,https://www.ntrailway.com/html/ntrt/default/xinwenzhongxin/gongsidongtai/1590890822604169218.html,Tramvay tarifesi bu sürümde derlenmedi.
+G327,Nantong,Çin,CNY,ferry,no_service,,,,,https://www.ntrailway.com/html/ntrt/default/xinwenzhongxin/gongsidongtai/1590890822604169218.html,Vapur tarifesi bu sürümde derlenmedi.
+G328,Wuhu,Çin,CNY,bus,no_service,,,,,https://www.wuhurailtransit.com/cczn/info.aspx?itemid=293,Otobüs tarifesi bu sürümde derlenmedi.
+G328,Wuhu,Çin,CNY,metro,available,Wuhu Rail Transit,0,unknown,2.0,https://www.wuhurailtransit.com/cczn/info.aspx?itemid=293,Mesafeye göre kademeli raylı sistem tarifesi; taban ücret 2 CNY (0–8 km).
+G328,Wuhu,Çin,CNY,tram,no_service,,,,,https://www.wuhurailtransit.com/cczn/info.aspx?itemid=293,Tramvay tarifesi bu sürümde derlenmedi.
+G328,Wuhu,Çin,CNY,ferry,no_service,,,,,https://www.wuhurailtransit.com/cczn/info.aspx?itemid=293,Vapur tarifesi bu sürümde derlenmedi.
+G329,Taizhou,Çin,CNY,bus,no_service,,,,,https://www.tz-mtr.com/operation-service/search/,Otobüs tarifesi bu sürümde derlenmedi.
+G329,Taizhou,Çin,CNY,metro,available,Taizhou Rail Transit,0,unknown,2.0,https://www.tz-mtr.com/operation-service/search/,Mesafeye göre kademeli raylı sistem tarifesi; taban ücret 2 CNY (0–8 km).
+G329,Taizhou,Çin,CNY,tram,no_service,,,,,https://www.tz-mtr.com/operation-service/search/,Tramvay tarifesi bu sürümde derlenmedi.
+G329,Taizhou,Çin,CNY,ferry,no_service,,,,,https://www.tz-mtr.com/operation-service/search/,Vapur tarifesi bu sürümde derlenmedi.
+G330,Xuzhou,Çin,CNY,bus,no_service,,,,,https://www.xzdtjt.com/article/42/pwgz/3861.html,Otobüs tarifesi bu sürümde derlenmedi.
+G330,Xuzhou,Çin,CNY,metro,available,Xuzhou Metro,0,unknown,2.0,https://www.xzdtjt.com/article/42/pwgz/3861.html,Mesafeye göre kademeli metro tarifesi; taban ücret 2 CNY (0–6 km).
+G330,Xuzhou,Çin,CNY,tram,no_service,,,,,https://www.xzdtjt.com/article/42/pwgz/3861.html,Tramvay tarifesi bu sürümde derlenmedi.
+G330,Xuzhou,Çin,CNY,ferry,no_service,,,,,https://www.xzdtjt.com/article/42/pwgz/3861.html,Vapur tarifesi bu sürümde derlenmedi.
+G331,Huai'an,Çin,CNY,bus,no_service,,,,,https://jtj.huaian.gov.cn/col/6186_827528/art/16277472/1628231499896GEwLRi4w.html,Otobüs tarifesi bu sürümde derlenmedi.
+G331,Huai'an,Çin,CNY,metro,no_service,,,,,https://jtj.huaian.gov.cn/col/6186_827528/art/16277472/1628231499896GEwLRi4w.html,Metro tarifesi bu sürümde derlenmedi.
+G331,Huai'an,Çin,CNY,tram,available,Huai'an Modern Tram,0,unknown,2.0,https://jtj.huaian.gov.cn/col/6186_827528/art/16277472/1628231499896GEwLRi4w.html,Modern tramvay hattında sabit tek biniş ücreti 2 CNY.
+G331,Huai'an,Çin,CNY,ferry,no_service,,,,,https://jtj.huaian.gov.cn/col/6186_827528/art/16277472/1628231499896GEwLRi4w.html,Vapur tarifesi bu sürümde derlenmedi.
+G332,Quanzhou,Çin,CNY,bus,available,Quanzhou Public Transport,0,unknown,1.0,https://fgw.quanzhou.gov.cn/zwgk/zfxxgkzl/xxgkml/yzdgkdqtzfxx/202311/t20231123_2969745.htm,Merkez ilçe içi düzenli belediye otobüslerinde sabit 1 CNY tarife.
+G332,Quanzhou,Çin,CNY,metro,no_service,,,,,https://fgw.quanzhou.gov.cn/zwgk/zfxxgkzl/xxgkml/yzdgkdqtzfxx/202311/t20231123_2969745.htm,Metro tarifesi bu sürümde derlenmedi.
+G332,Quanzhou,Çin,CNY,tram,no_service,,,,,https://fgw.quanzhou.gov.cn/zwgk/zfxxgkzl/xxgkml/yzdgkdqtzfxx/202311/t20231123_2969745.htm,Tramvay tarifesi bu sürümde derlenmedi.
+G332,Quanzhou,Çin,CNY,ferry,no_service,,,,,https://fgw.quanzhou.gov.cn/zwgk/zfxxgkzl/xxgkml/yzdgkdqtzfxx/202311/t20231123_2969745.htm,Vapur tarifesi bu sürümde derlenmedi.
+G333,Putian,Çin,CNY,bus,available,Putian Public Transport,0,unknown,1.0,https://fjnews.fjsen.com/wap/2025-09/29/content_32050585.htm,Merkez bölge şehir içi hatlarda sabit 1 CNY tarife.
+G333,Putian,Çin,CNY,metro,no_service,,,,,https://fjnews.fjsen.com/wap/2025-09/29/content_32050585.htm,Metro tarifesi bu sürümde derlenmedi.
+G333,Putian,Çin,CNY,tram,no_service,,,,,https://fjnews.fjsen.com/wap/2025-09/29/content_32050585.htm,Tramvay tarifesi bu sürümde derlenmedi.
+G333,Putian,Çin,CNY,ferry,no_service,,,,,https://fjnews.fjsen.com/wap/2025-09/29/content_32050585.htm,Vapur tarifesi bu sürümde derlenmedi.
+G334,Yinchuan,Çin,CNY,bus,available,Yinchuan Public Transport,0,unknown,1.0,https://zh.wikipedia.org/zh-cn/%E9%93%B6%E5%B7%9D%E5%BF%AB%E9%80%9F%E5%85%AC%E4%BA%A4%E7%B3%BB%E7%BB%9F,BRT ve düzenli şehir içi otobüs hatlarında sabit 1 CNY tarife.
+G334,Yinchuan,Çin,CNY,metro,no_service,,,,,https://zh.wikipedia.org/zh-cn/%E9%93%B6%E5%B7%9D%E5%BF%AB%E9%80%9F%E5%85%AC%E4%BA%A4%E7%B3%BB%E7%BB%9F,Metro tarifesi bu sürümde derlenmedi.
+G334,Yinchuan,Çin,CNY,tram,no_service,,,,,https://zh.wikipedia.org/zh-cn/%E9%93%B6%E5%B7%9D%E5%BF%AB%E9%80%9F%E5%85%AC%E4%BA%A4%E7%B3%BB%E7%BB%9F,Tramvay tarifesi bu sürümde derlenmedi.
+G334,Yinchuan,Çin,CNY,ferry,no_service,,,,,https://zh.wikipedia.org/zh-cn/%E9%93%B6%E5%B7%9D%E5%BF%AB%E9%80%9F%E5%85%AC%E4%BA%A4%E7%B3%BB%E7%BB%9F,Vapur tarifesi bu sürümde derlenmedi.
+G335,Datong,Çin,CNY,bus,available,Datong Public Transport,0,unknown,2.0,http://epaper.dtnews.cn/dtwb/html/2018-09/17/content_154_46242.htm,"Klima döneminde (1 Kas–31 Mar, 16 Haz–15 Eyl) 2 CNY; diğer aylarda 1 CNY."
+G335,Datong,Çin,CNY,metro,no_service,,,,,http://epaper.dtnews.cn/dtwb/html/2018-09/17/content_154_46242.htm,Metro tarifesi bu sürümde derlenmedi.
+G335,Datong,Çin,CNY,tram,no_service,,,,,http://epaper.dtnews.cn/dtwb/html/2018-09/17/content_154_46242.htm,Tramvay tarifesi bu sürümde derlenmedi.
+G335,Datong,Çin,CNY,ferry,no_service,,,,,http://epaper.dtnews.cn/dtwb/html/2018-09/17/content_154_46242.htm,Vapur tarifesi bu sürümde derlenmedi.
+G336,Haikou,Çin,CNY,bus,available,Haikou Public Transport,0,unknown,1.0,https://www.hi.chinanews.com.cn/hnnew/2021-08-31/599108.html,Düzenli şehir içi otobüs hatlarında sabit 1 CNY tarife.
+G336,Haikou,Çin,CNY,metro,no_service,,,,,https://www.hi.chinanews.com.cn/hnnew/2021-08-31/599108.html,Metro tarifesi bu sürümde derlenmedi.
+G336,Haikou,Çin,CNY,tram,no_service,,,,,https://www.hi.chinanews.com.cn/hnnew/2021-08-31/599108.html,Tramvay tarifesi bu sürümde derlenmedi.
+G336,Haikou,Çin,CNY,ferry,no_service,,,,,https://www.hi.chinanews.com.cn/hnnew/2021-08-31/599108.html,Vapur tarifesi bu sürümde derlenmedi.
+G337,Jilin City,Çin,CNY,bus,available,Jilin Public Transport,0,unknown,1.0,https://jtyst.jl.gov.cn/ygj/jtyw_5912/202604/t20260422_9538364.html,Düzenli şehir içi otobüs hatlarında taban/tek biniş ücreti 1 CNY.
+G337,Jilin City,Çin,CNY,metro,no_service,,,,,https://jtyst.jl.gov.cn/ygj/jtyw_5912/202604/t20260422_9538364.html,Metro tarifesi bu sürümde derlenmedi.
+G337,Jilin City,Çin,CNY,tram,no_service,,,,,https://jtyst.jl.gov.cn/ygj/jtyw_5912/202604/t20260422_9538364.html,Tramvay tarifesi bu sürümde derlenmedi.
+G337,Jilin City,Çin,CNY,ferry,no_service,,,,,https://jtyst.jl.gov.cn/ygj/jtyw_5912/202604/t20260422_9538364.html,Vapur tarifesi bu sürümde derlenmedi.
+G338,Xining,Çin,CNY,bus,available,Xining Public Transport,0,unknown,1.0,http://www.qinghai.gov.cn/msfw/system/2026/02/01/030092126.shtml,Düzenli şehir içi otobüs hatlarında sabit 1 CNY tarife.
+G338,Xining,Çin,CNY,metro,no_service,,,,,http://www.qinghai.gov.cn/msfw/system/2026/02/01/030092126.shtml,Metro tarifesi bu sürümde derlenmedi.
+G338,Xining,Çin,CNY,tram,no_service,,,,,http://www.qinghai.gov.cn/msfw/system/2026/02/01/030092126.shtml,Tramvay tarifesi bu sürümde derlenmedi.
+G338,Xining,Çin,CNY,ferry,no_service,,,,,http://www.qinghai.gov.cn/msfw/system/2026/02/01/030092126.shtml,Vapur tarifesi bu sürümde derlenmedi.
+G339,Zhongshan,Çin,CNY,bus,available,Zhongshan Public Transport,0,unknown,2.0,https://kb.southcn.com/kb/ddcf8a69d3.shtml,Şehir içi düzenli otobüs hatlarında taban ücret 2 CNY (IC kart ile indirimli).
+G339,Zhongshan,Çin,CNY,metro,no_service,,,,,https://kb.southcn.com/kb/ddcf8a69d3.shtml,Metro tarifesi bu sürümde derlenmedi.
+G339,Zhongshan,Çin,CNY,tram,no_service,,,,,https://kb.southcn.com/kb/ddcf8a69d3.shtml,Tramvay tarifesi bu sürümde derlenmedi.
+G339,Zhongshan,Çin,CNY,ferry,no_service,,,,,https://kb.southcn.com/kb/ddcf8a69d3.shtml,Vapur tarifesi bu sürümde derlenmedi.
+G340,Yichang,Çin,CNY,bus,available,Yichang Public Transport,0,unknown,2.0,https://m.yichangly.com/news/show-5165.html,Şehir içi otobüs ve BRT hatlarında sabit 2 CNY tarife.
+G340,Yichang,Çin,CNY,metro,no_service,,,,,https://m.yichangly.com/news/show-5165.html,Metro tarifesi bu sürümde derlenmedi.
+G340,Yichang,Çin,CNY,tram,no_service,,,,,https://m.yichangly.com/news/show-5165.html,Tramvay tarifesi bu sürümde derlenmedi.
+G340,Yichang,Çin,CNY,ferry,no_service,,,,,https://m.yichangly.com/news/show-5165.html,Vapur tarifesi bu sürümde derlenmedi.
+G341,Zhangzhou,Çin,CNY,bus,available,Zhangzhou Public Transport,0,unknown,2.0,https://tyjrswt.fujian.gov.cn/jdhy/hygq/202405/t20240516_6449566.htm,Şehir içi otobüs hatlarında standart tek biniş ücreti 2 CNY.
+G341,Zhangzhou,Çin,CNY,metro,no_service,,,,,https://tyjrswt.fujian.gov.cn/jdhy/hygq/202405/t20240516_6449566.htm,Metro tarifesi bu sürümde derlenmedi.
+G341,Zhangzhou,Çin,CNY,tram,no_service,,,,,https://tyjrswt.fujian.gov.cn/jdhy/hygq/202405/t20240516_6449566.htm,Tramvay tarifesi bu sürümde derlenmedi.
+G341,Zhangzhou,Çin,CNY,ferry,no_service,,,,,https://tyjrswt.fujian.gov.cn/jdhy/hygq/202405/t20240516_6449566.htm,Vapur tarifesi bu sürümde derlenmedi.
+G342,Ganzhou,Çin,CNY,bus,available,Ganzhou Public Transport,0,unknown,1.0,https://www.ganzhou.gov.cn/zfxxgk/c144080/202312/fbea3e1744644b5794b78d7a07b45dca.shtml,Merkez bölge düzenli şehir içi otobüslerde sabit 1 CNY tarife.
+G342,Ganzhou,Çin,CNY,metro,no_service,,,,,https://www.ganzhou.gov.cn/zfxxgk/c144080/202312/fbea3e1744644b5794b78d7a07b45dca.shtml,Metro tarifesi bu sürümde derlenmedi.
+G342,Ganzhou,Çin,CNY,tram,no_service,,,,,https://www.ganzhou.gov.cn/zfxxgk/c144080/202312/fbea3e1744644b5794b78d7a07b45dca.shtml,Tramvay tarifesi bu sürümde derlenmedi.
+G342,Ganzhou,Çin,CNY,ferry,no_service,,,,,https://www.ganzhou.gov.cn/zfxxgk/c144080/202312/fbea3e1744644b5794b78d7a07b45dca.shtml,Vapur tarifesi bu sürümde derlenmedi.
+G343,Huainan,Çin,CNY,bus,available,Huainan Public Transport,0,unknown,2.0,https://zh.wikipedia.org/zh-cn/%E6%B7%AE%E5%8D%97%E5%85%AC%E4%BA%A4,20 km altı hatlarda kış/yaz klima döneminde 2 CNY; klimalısız dönemde 1 CNY.
+G343,Huainan,Çin,CNY,metro,no_service,,,,,https://zh.wikipedia.org/zh-cn/%E6%B7%AE%E5%8D%97%E5%85%AC%E4%BA%A4,Metro tarifesi bu sürümde derlenmedi.
+G343,Huainan,Çin,CNY,tram,no_service,,,,,https://zh.wikipedia.org/zh-cn/%E6%B7%AE%E5%8D%97%E5%85%AC%E4%BA%A4,Tramvay tarifesi bu sürümde derlenmedi.
+G343,Huainan,Çin,CNY,ferry,no_service,,,,,https://zh.wikipedia.org/zh-cn/%E6%B7%AE%E5%8D%97%E5%85%AC%E4%BA%A4,Vapur tarifesi bu sürümde derlenmedi.
+G344,Yancheng,Çin,CNY,bus,available,Yancheng Public Transport,0,unknown,1.0,https://www.jswx.gov.cn/difang/yc/202104/t20210416_122463.shtml,"BRT, SRT ve şehir içi otobüs hatlarında sabit 1 CNY tarife."
+G344,Yancheng,Çin,CNY,metro,no_service,,,,,https://www.jswx.gov.cn/difang/yc/202104/t20210416_122463.shtml,Metro tarifesi bu sürümde derlenmedi.
+G344,Yancheng,Çin,CNY,tram,no_service,,,,,https://www.jswx.gov.cn/difang/yc/202104/t20210416_122463.shtml,Tramvay tarifesi bu sürümde derlenmedi.
+G344,Yancheng,Çin,CNY,ferry,no_service,,,,,https://www.jswx.gov.cn/difang/yc/202104/t20210416_122463.shtml,Vapur tarifesi bu sürümde derlenmedi.
+G345,Kaifeng,Çin,CNY,bus,available,Kaifeng Public Transport,0,unknown,1.0,https://zh.wikipedia.org/zh-cn/%E5%BC%80%E5%B0%81%E5%85%AC%E4%BA%A4,Şehir içi düzenli otobüs hatlarında sabit 1 CNY tarife.
+G345,Kaifeng,Çin,CNY,metro,no_service,,,,,https://zh.wikipedia.org/zh-cn/%E5%BC%80%E5%B0%81%E5%85%AC%E4%BA%A4,Metro tarifesi bu sürümde derlenmedi.
+G345,Kaifeng,Çin,CNY,tram,no_service,,,,,https://zh.wikipedia.org/zh-cn/%E5%BC%80%E5%B0%81%E5%85%AC%E4%BA%A4,Tramvay tarifesi bu sürümde derlenmedi.
+G345,Kaifeng,Çin,CNY,ferry,no_service,,,,,https://zh.wikipedia.org/zh-cn/%E5%BC%80%E5%B0%81%E5%85%AC%E4%BA%A4,Vapur tarifesi bu sürümde derlenmedi.
+G346,Zunyi,Çin,CNY,bus,available,Zunyi Public Transport,0,unknown,1.0,http://www.zunyibus.com/gjxw/2182.html,Şehir içi düzenli otobüs hatlarında sabit 1 CNY tarife (ekspres hatlar 2 CNY).
+G346,Zunyi,Çin,CNY,metro,no_service,,,,,http://www.zunyibus.com/gjxw/2182.html,Metro tarifesi bu sürümde derlenmedi.
+G346,Zunyi,Çin,CNY,tram,no_service,,,,,http://www.zunyibus.com/gjxw/2182.html,Tramvay tarifesi bu sürümde derlenmedi.
+G346,Zunyi,Çin,CNY,ferry,no_service,,,,,http://www.zunyibus.com/gjxw/2182.html,Vapur tarifesi bu sürümde derlenmedi.
+G347,Chaozhou,Çin,CNY,bus,available,Chaozhou Public Transport,0,unknown,2.0,http://www.chelaile.net.cn/routes/chaozhou/110,Şehir içi düzenli otobüs hatlarında taban ücret 2 CNY.
+G347,Chaozhou,Çin,CNY,metro,no_service,,,,,http://www.chelaile.net.cn/routes/chaozhou/110,Metro tarifesi bu sürümde derlenmedi.
+G347,Chaozhou,Çin,CNY,tram,no_service,,,,,http://www.chelaile.net.cn/routes/chaozhou/110,Tramvay tarifesi bu sürümde derlenmedi.
+G347,Chaozhou,Çin,CNY,ferry,no_service,,,,,http://www.chelaile.net.cn/routes/chaozhou/110,Vapur tarifesi bu sürümde derlenmedi.
+G348,Kollam,Hindistan,INR,bus,available,KSRTC (Kerala State Road Transport Corporation),1,unknown,10.0,https://www.keralartc.com/about-us/fare,Kerala eyalet genelinde geçerli City/Ordinary asgari ücreti.
+G348,Kollam,Hindistan,INR,metro,no_service,,,,,https://www.keralartc.com/about-us/fare,Metro hattı bulunmamaktadır.
+G348,Kollam,Hindistan,INR,tram,no_service,,,,,https://www.keralartc.com/about-us/fare,Tramvay hattı bulunmamaktadır.
+G348,Kollam,Hindistan,INR,ferry,no_service,,,,,https://www.keralartc.com/about-us/fare,Şehir içi vapur hattı bulunmamaktadır.
+G349,Ponnani,Hindistan,INR,bus,available,KSRTC (Kerala State Road Transport Corporation),1,unknown,10.0,https://www.keralartc.com/about-us/fare,Kerala eyalet genelinde geçerli City/Ordinary asgari ücreti.
+G349,Ponnani,Hindistan,INR,metro,no_service,,,,,https://www.keralartc.com/about-us/fare,Metro hattı bulunmamaktadır.
+G349,Ponnani,Hindistan,INR,tram,no_service,,,,,https://www.keralartc.com/about-us/fare,Tramvay hattı bulunmamaktadır.
+G349,Ponnani,Hindistan,INR,ferry,no_service,,,,,https://www.keralartc.com/about-us/fare,Şehir içi vapur hattı bulunmamaktadır.
+G350,Thalassery,Hindistan,INR,bus,available,KSRTC (Kerala State Road Transport Corporation),1,unknown,10.0,https://www.keralartc.com/about-us/fare,Kerala eyalet genelinde geçerli City/Ordinary asgari ücreti.
+G350,Thalassery,Hindistan,INR,metro,no_service,,,,,https://www.keralartc.com/about-us/fare,Metro hattı bulunmamaktadır.
+G350,Thalassery,Hindistan,INR,tram,no_service,,,,,https://www.keralartc.com/about-us/fare,Tramvay hattı bulunmamaktadır.
+G350,Thalassery,Hindistan,INR,ferry,no_service,,,,,https://www.keralartc.com/about-us/fare,Şehir içi vapur hattı bulunmamaktadır.
+G351,Bhubaneswar,Hindistan,INR,bus,available,CRUT (Capital Region Urban Transport),1,unknown,5.0,https://capitalregiontransport.in/ama-bus/,Mesafe bazlı Ama Bus (eski Mo Bus) şehir içi otobüs tarifesi.
+G351,Bhubaneswar,Hindistan,INR,metro,no_service,,,,,https://capitalregiontransport.in/ama-bus/,Metro hattı bulunmamaktadır.
+G351,Bhubaneswar,Hindistan,INR,tram,no_service,,,,,https://capitalregiontransport.in/ama-bus/,Tramvay hattı bulunmamaktadır.
+G351,Bhubaneswar,Hindistan,INR,ferry,no_service,,,,,https://capitalregiontransport.in/ama-bus/,Şehir içi vapur hattı bulunmamaktadır.
+G352,Jabalpur,Hindistan,INR,bus,available,JCTSL (Jabalpur City Transport Services Limited),1,unknown,6.0,https://jctsl.org/Front/fare,0–3 km ilk mesafe kademesi için JCTSL şehir içi otobüs ücreti.
+G352,Jabalpur,Hindistan,INR,metro,no_service,,,,,https://jctsl.org/Front/fare,Metro hattı bulunmamaktadır.
+G352,Jabalpur,Hindistan,INR,tram,no_service,,,,,https://jctsl.org/Front/fare,Tramvay hattı bulunmamaktadır.
+G352,Jabalpur,Hindistan,INR,ferry,no_service,,,,,https://jctsl.org/Front/fare,Şehir içi vapur hattı bulunmamaktadır.
+G353,Raipur,Hindistan,INR,bus,available,NRANVP (Tatpar BRT),1,unknown,5.0,https://tatparbus.in/fare_chart.php,Raipur–Nava Raipur Tatpar BRT hattında mesafe bazlı tarife.
+G353,Raipur,Hindistan,INR,metro,no_service,,,,,https://tatparbus.in/fare_chart.php,Metro hattı bulunmamaktadır.
+G353,Raipur,Hindistan,INR,tram,no_service,,,,,https://tatparbus.in/fare_chart.php,Tramvay hattı bulunmamaktadır.
+G353,Raipur,Hindistan,INR,ferry,no_service,,,,,https://tatparbus.in/fare_chart.php,Şehir içi vapur hattı bulunmamaktadır.
+G354,Chhatrapati Sambhajinagar,Hindistan,INR,bus,available,Aurangabad Smart City Development Corporation (ASCDCL),1,unknown,5.0,https://aurangabadsmartcity.in/sb112522820?tabs=menu_x_focus,Smart City şehir içi otobüs hattında asgari başlangıç ücreti.
+G354,Chhatrapati Sambhajinagar,Hindistan,INR,metro,no_service,,,,,https://aurangabadsmartcity.in/sb112522820?tabs=menu_x_focus,Metro hattı bulunmamaktadır.
+G354,Chhatrapati Sambhajinagar,Hindistan,INR,tram,no_service,,,,,https://aurangabadsmartcity.in/sb112522820?tabs=menu_x_focus,Tramvay hattı bulunmamaktadır.
+G354,Chhatrapati Sambhajinagar,Hindistan,INR,ferry,no_service,,,,,https://aurangabadsmartcity.in/sb112522820?tabs=menu_x_focus,Şehir içi vapur hattı bulunmamaktadır.
+G355,Ranchi,Hindistan,INR,bus,available,Ranchi Municipal Corporation (RMC),1,unknown,5.0,https://timesofindia.indiatimes.com/city/ranchi/city-bus-strike-to-end-today/articleshow/11693585.cms,0–4 km ilk mesafe kademesi için RMC şehir içi otobüs ücreti.
+G355,Ranchi,Hindistan,INR,metro,no_service,,,,,https://timesofindia.indiatimes.com/city/ranchi/city-bus-strike-to-end-today/articleshow/11693585.cms,Metro hattı bulunmamaktadır.
+G355,Ranchi,Hindistan,INR,tram,no_service,,,,,https://timesofindia.indiatimes.com/city/ranchi/city-bus-strike-to-end-today/articleshow/11693585.cms,Tramvay hattı bulunmamaktadır.
+G355,Ranchi,Hindistan,INR,ferry,no_service,,,,,https://timesofindia.indiatimes.com/city/ranchi/city-bus-strike-to-end-today/articleshow/11693585.cms,Şehir içi vapur hattı bulunmamaktadır.
+G356,Salem,Hindistan,INR,bus,available,TNSTC (Salem Division),1,unknown,5.0,https://www.tnstc.in/inner_pages_2024/pdf/History-of-TNSTC-Salem.pdf,Ordinary şehir otobüslerinde 1. kademe (0–2 km) asgari ücret.
+G356,Salem,Hindistan,INR,metro,no_service,,,,,https://www.tnstc.in/inner_pages_2024/pdf/History-of-TNSTC-Salem.pdf,Metro hattı bulunmamaktadır.
+G356,Salem,Hindistan,INR,tram,no_service,,,,,https://www.tnstc.in/inner_pages_2024/pdf/History-of-TNSTC-Salem.pdf,Tramvay hattı bulunmamaktadır.
+G356,Salem,Hindistan,INR,ferry,no_service,,,,,https://www.tnstc.in/inner_pages_2024/pdf/History-of-TNSTC-Salem.pdf,Şehir içi vapur hattı bulunmamaktadır.
+G357,Tiruchirappalli,Hindistan,INR,bus,available,TNSTC (Kumbakonam / Trichy Division),1,unknown,5.0,https://www.dtnext.in/news/tamilnadu/marginal-cut-in-bus-fares-by-tamil-nadu-government,Tamil Nadu eyaleti genelinde TNSTC ordinary şehir otobüsü tarifesi.
+G357,Tiruchirappalli,Hindistan,INR,metro,no_service,,,,,https://www.dtnext.in/news/tamilnadu/marginal-cut-in-bus-fares-by-tamil-nadu-government,Metro hattı bulunmamaktadır.
+G357,Tiruchirappalli,Hindistan,INR,tram,no_service,,,,,https://www.dtnext.in/news/tamilnadu/marginal-cut-in-bus-fares-by-tamil-nadu-government,Tramvay hattı bulunmamaktadır.
+G357,Tiruchirappalli,Hindistan,INR,ferry,no_service,,,,,https://www.dtnext.in/news/tamilnadu/marginal-cut-in-bus-fares-by-tamil-nadu-government,Şehir içi vapur hattı bulunmamaktadır.
+G358,Vijayawada,Hindistan,INR,bus,available,APSRTC (Andhra Pradesh State Road Transport Corporation),1,unknown,10.0,https://timesofindia.indiatimes.com/city/vijayawada/transport-corp-hikes-ticket-prices-pay-min-10-bus-fare/articleshow/90831505.cms,APSRTC şehir içi ordinary otobüslerde asgari biniş ücreti.
+G358,Vijayawada,Hindistan,INR,metro,no_service,,,,,https://timesofindia.indiatimes.com/city/vijayawada/transport-corp-hikes-ticket-prices-pay-min-10-bus-fare/articleshow/90831505.cms,Metro hattı bulunmamaktadır.
+G358,Vijayawada,Hindistan,INR,tram,no_service,,,,,https://timesofindia.indiatimes.com/city/vijayawada/transport-corp-hikes-ticket-prices-pay-min-10-bus-fare/articleshow/90831505.cms,Tramvay hattı bulunmamaktadır.
+G358,Vijayawada,Hindistan,INR,ferry,no_service,,,,,https://timesofindia.indiatimes.com/city/vijayawada/transport-corp-hikes-ticket-prices-pay-min-10-bus-fare/articleshow/90831505.cms,Şehir içi vapur hattı bulunmamaktadır.
+G359,Mysuru,Hindistan,INR,bus,available,KSRTC (Mysuru City Transport Division),1,unknown,8.0,https://www.thehindu.com/news/cities/bangalore/state-government-increases-fares-for-stage-carriage-by-15/article32270986.ece,İlk 2 km kademesi için Mysuru şehir içi otobüs ücreti.
+G359,Mysuru,Hindistan,INR,metro,no_service,,,,,https://www.thehindu.com/news/cities/bangalore/state-government-increases-fares-for-stage-carriage-by-15/article32270986.ece,Metro hattı bulunmamaktadır.
+G359,Mysuru,Hindistan,INR,tram,no_service,,,,,https://www.thehindu.com/news/cities/bangalore/state-government-increases-fares-for-stage-carriage-by-15/article32270986.ece,Tramvay hattı bulunmamaktadır.
+G359,Mysuru,Hindistan,INR,ferry,no_service,,,,,https://www.thehindu.com/news/cities/bangalore/state-government-increases-fares-for-stage-carriage-by-15/article32270986.ece,Şehir içi vapur hattı bulunmamaktadır.
+G360,Patna,Hindistan,INR,bus,available,BSRTC (Bihar State Road Transport Corporation),1,unknown,6.0,https://patnapress.com/bihar-bus-fare-hike-15-percent-city-long-distance/,BSRTC CNG ve klimasız şehir içi otobüslerde asgari ücret.
+G360,Patna,Hindistan,INR,metro,no_service,,,,,https://patnapress.com/bihar-bus-fare-hike-15-percent-city-long-distance/,Metro hattı bulunmamaktadır.
+G360,Patna,Hindistan,INR,tram,no_service,,,,,https://patnapress.com/bihar-bus-fare-hike-15-percent-city-long-distance/,Tramvay hattı bulunmamaktadır.
+G360,Patna,Hindistan,INR,ferry,no_service,,,,,https://patnapress.com/bihar-bus-fare-hike-15-percent-city-long-distance/,Şehir içi vapur hattı bulunmamaktadır.
+G361,Dehradun,Hindistan,INR,bus,available,Dehradun Smart City Limited (DSCL),1,unknown,10.0,https://timesofindia.indiatimes.com/city/dehradun/electric-buses-to-ply-on-4-more-routes-from-april/articleshow/81656996.cms,0–4 km ilk mesafe kademesi için elektrikli şehir otobüsü ücreti.
+G361,Dehradun,Hindistan,INR,metro,no_service,,,,,https://timesofindia.indiatimes.com/city/dehradun/electric-buses-to-ply-on-4-more-routes-from-april/articleshow/81656996.cms,Metro hattı bulunmamaktadır.
+G361,Dehradun,Hindistan,INR,tram,no_service,,,,,https://timesofindia.indiatimes.com/city/dehradun/electric-buses-to-ply-on-4-more-routes-from-april/articleshow/81656996.cms,Tramvay hattı bulunmamaktadır.
+G361,Dehradun,Hindistan,INR,ferry,no_service,,,,,https://timesofindia.indiatimes.com/city/dehradun/electric-buses-to-ply-on-4-more-routes-from-april/articleshow/81656996.cms,Şehir içi vapur hattı bulunmamaktadır.
+G362,Jammu,Hindistan,INR,bus,available,Jammu Smart City Limited (JSCL),1,unknown,10.0,https://kashmirdespatch.com/smart-citys-e-bus-travel/,0–3 km ilk mesafe kademesi için Smart City e-bus ücreti.
+G362,Jammu,Hindistan,INR,metro,no_service,,,,,https://kashmirdespatch.com/smart-citys-e-bus-travel/,Metro hattı bulunmamaktadır.
+G362,Jammu,Hindistan,INR,tram,no_service,,,,,https://kashmirdespatch.com/smart-citys-e-bus-travel/,Tramvay hattı bulunmamaktadır.
+G362,Jammu,Hindistan,INR,ferry,no_service,,,,,https://kashmirdespatch.com/smart-citys-e-bus-travel/,Şehir içi vapur hattı bulunmamaktadır.
+G363,Srinagar,Hindistan,INR,bus,available,Srinagar Smart City Limited (SSCL),1,unknown,10.0,https://www.greaterkashmir.com/city/hi-tech-e-buses-bring-cheers-to-passengers-in-srinagar/,0–3 km ilk mesafe kademesi için Smart City e-bus ücreti.
+G363,Srinagar,Hindistan,INR,metro,no_service,,,,,https://www.greaterkashmir.com/city/hi-tech-e-buses-bring-cheers-to-passengers-in-srinagar/,Metro hattı bulunmamaktadır.
+G363,Srinagar,Hindistan,INR,tram,no_service,,,,,https://www.greaterkashmir.com/city/hi-tech-e-buses-bring-cheers-to-passengers-in-srinagar/,Tramvay hattı bulunmamaktadır.
+G363,Srinagar,Hindistan,INR,ferry,no_service,,,,,https://www.greaterkashmir.com/city/hi-tech-e-buses-bring-cheers-to-passengers-in-srinagar/,Şehir içi vapur hattı bulunmamaktadır.
+G364,Amritsar,Hindistan,INR,bus,available,Amritsar City Transport Services / BRTS,1,unknown,5.0,https://www.tribuneindia.com/news/amritsar/brts-fare-finally-slashed-in-city-290420/,Amritsar BRTS hattında kısa mesafe başlangıç tarifesi.
+G364,Amritsar,Hindistan,INR,metro,no_service,,,,,https://www.tribuneindia.com/news/amritsar/brts-fare-finally-slashed-in-city-290420/,Metro hattı bulunmamaktadır.
+G364,Amritsar,Hindistan,INR,tram,no_service,,,,,https://www.tribuneindia.com/news/amritsar/brts-fare-finally-slashed-in-city-290420/,Tramvay hattı bulunmamaktadır.
+G364,Amritsar,Hindistan,INR,ferry,no_service,,,,,https://www.tribuneindia.com/news/amritsar/brts-fare-finally-slashed-in-city-290420/,Şehir içi vapur hattı bulunmamaktadır.
+G365,Ludhiana,Hindistan,INR,bus,available,Ludhiana City Bus Services Limited (LCBSL),1,unknown,10.0,https://www.hindustantimes.com/cities/chandigarh-news/ludhiana-mayor-gives-green-light-to-5-hike-in-bus-fare-101637958108511.html,Ludhiana şehir içi otobüslerde güncellenmiş asgari biniş ücreti.
+G365,Ludhiana,Hindistan,INR,metro,no_service,,,,,https://www.hindustantimes.com/cities/chandigarh-news/ludhiana-mayor-gives-green-light-to-5-hike-in-bus-fare-101637958108511.html,Metro hattı bulunmamaktadır.
+G365,Ludhiana,Hindistan,INR,tram,no_service,,,,,https://www.hindustantimes.com/cities/chandigarh-news/ludhiana-mayor-gives-green-light-to-5-hike-in-bus-fare-101637958108511.html,Tramvay hattı bulunmamaktadır.
+G365,Ludhiana,Hindistan,INR,ferry,no_service,,,,,https://www.hindustantimes.com/cities/chandigarh-news/ludhiana-mayor-gives-green-light-to-5-hike-in-bus-fare-101637958108511.html,Şehir içi vapur hattı bulunmamaktadır.
+G366,Rajkot,Hindistan,INR,bus,available,Rajkot Rajpath Ltd. (RMC),1,unknown,5.0,https://indianexpress.com/article/cities/ahmedabad/to-beat-autos-rmc-cuts-bus-fares/,RMTS ve BRTS hatlarında kısa mesafe başlangıç ücreti.
+G366,Rajkot,Hindistan,INR,metro,no_service,,,,,https://indianexpress.com/article/cities/ahmedabad/to-beat-autos-rmc-cuts-bus-fares/,Metro hattı bulunmamaktadır.
+G366,Rajkot,Hindistan,INR,tram,no_service,,,,,https://indianexpress.com/article/cities/ahmedabad/to-beat-autos-rmc-cuts-bus-fares/,Tramvay hattı bulunmamaktadır.
+G366,Rajkot,Hindistan,INR,ferry,no_service,,,,,https://indianexpress.com/article/cities/ahmedabad/to-beat-autos-rmc-cuts-bus-fares/,Şehir içi vapur hattı bulunmamaktadır.
+G367,Gorakhpur,Hindistan,INR,bus,available,Gorakhpur City Transport Services (GCTSL),1,unknown,10.0,https://www.prabhatkhabar.com/top-stories/electric-city-bus-fare-increased-in-gorakhpur-instead-of-rs-5-you-will-have-to-pay-rs-10-for-a-three-km-journey-aks,0–3 km ilk mesafe kademesi için Gorakhpur e-bus ücreti.
+G367,Gorakhpur,Hindistan,INR,metro,no_service,,,,,https://www.prabhatkhabar.com/top-stories/electric-city-bus-fare-increased-in-gorakhpur-instead-of-rs-5-you-will-have-to-pay-rs-10-for-a-three-km-journey-aks,Metro hattı bulunmamaktadır.
+G367,Gorakhpur,Hindistan,INR,tram,no_service,,,,,https://www.prabhatkhabar.com/top-stories/electric-city-bus-fare-increased-in-gorakhpur-instead-of-rs-5-you-will-have-to-pay-rs-10-for-a-three-km-journey-aks,Tramvay hattı bulunmamaktadır.
+G367,Gorakhpur,Hindistan,INR,ferry,no_service,,,,,https://www.prabhatkhabar.com/top-stories/electric-city-bus-fare-increased-in-gorakhpur-instead-of-rs-5-you-will-have-to-pay-rs-10-for-a-three-km-journey-aks,Şehir içi vapur hattı bulunmamaktadır.
+G368,Varanasi,Hindistan,INR,bus,available,Varanasi City Transport Services Limited (VCTSL),1,unknown,10.0,https://timesofindia.indiatimes.com/city/varanasi/e-bus-service-for-cantt-rly-stn-starts-on-bhu-campus/articleshow/131754270.cms,VCTSL elektrikli şehir otobüslerinde kısa mesafe başlangıç ücreti.
+G368,Varanasi,Hindistan,INR,metro,no_service,,,,,https://timesofindia.indiatimes.com/city/varanasi/e-bus-service-for-cantt-rly-stn-starts-on-bhu-campus/articleshow/131754270.cms,Metro hattı bulunmamaktadır.
+G368,Varanasi,Hindistan,INR,tram,no_service,,,,,https://timesofindia.indiatimes.com/city/varanasi/e-bus-service-for-cantt-rly-stn-starts-on-bhu-campus/articleshow/131754270.cms,Tramvay hattı bulunmamaktadır.
+G368,Varanasi,Hindistan,INR,ferry,no_service,,,,,https://timesofindia.indiatimes.com/city/varanasi/e-bus-service-for-cantt-rly-stn-starts-on-bhu-campus/articleshow/131754270.cms,Şehir içi vapur hattı bulunmamaktadır.
+G369,Prayagraj,Hindistan,INR,bus,available,Prayagraj City Transport Services Limited (PCTSL),1,unknown,10.0,https://www.jagran.com/uttar-pradesh/allahabad-city-highest-fare-for-electric-bus-in-up-at-prayagraj-transportation-is-cheaper-in-other-cities-22670743.html,Prayagraj elektrikli şehir otobüslerinde asgari başlangıç ücreti.
+G369,Prayagraj,Hindistan,INR,metro,no_service,,,,,https://www.jagran.com/uttar-pradesh/allahabad-city-highest-fare-for-electric-bus-in-up-at-prayagraj-transportation-is-cheaper-in-other-cities-22670743.html,Metro hattı bulunmamaktadır.
+G369,Prayagraj,Hindistan,INR,tram,no_service,,,,,https://www.jagran.com/uttar-pradesh/allahabad-city-highest-fare-for-electric-bus-in-up-at-prayagraj-transportation-is-cheaper-in-other-cities-22670743.html,Tramvay hattı bulunmamaktadır.
+G369,Prayagraj,Hindistan,INR,ferry,no_service,,,,,https://www.jagran.com/uttar-pradesh/allahabad-city-highest-fare-for-electric-bus-in-up-at-prayagraj-transportation-is-cheaper-in-other-cities-22670743.html,Şehir içi vapur hattı bulunmamaktadır.
+G370,Meerut,Hindistan,INR,bus,available,,0,unknown,,https://www.republicworld.com/india/delhi-meerut-namo-bharat-meerut-metro-route-fare-timings,Meerut Metro ile entegre olmayan şehir içi otobüsler ayrı tarifeye tabidir.
+G370,Meerut,Hindistan,INR,metro,available,NCRTC (Meerut Metro / Namo Bharat),1,unknown,20.0,https://www.republicworld.com/india/delhi-meerut-namo-bharat-meerut-metro-route-fare-timings,Mesafe bazlı metro tarifesi.
+G370,Meerut,Hindistan,INR,tram,no_service,,,,,https://www.republicworld.com/india/delhi-meerut-namo-bharat-meerut-metro-route-fare-timings,Tramvay hattı bulunmamaktadır.
+G370,Meerut,Hindistan,INR,ferry,no_service,,,,,https://www.republicworld.com/india/delhi-meerut-namo-bharat-meerut-metro-route-fare-timings,Şehir içi vapur hattı bulunmamaktadır.
+G371,Bareilly,Hindistan,INR,bus,available,Bareilly City Transport Services Limited (BCTSL),1,unknown,5.0,https://www.amarujala.com/uttar-pradesh/bareilly/minimum-fare-in-bareilly-city-buses-will-now-be-five-rupees-2026-01-01,0–3 km ilk mesafe kademesi için Bareilly AC e-bus ücreti.
+G371,Bareilly,Hindistan,INR,metro,no_service,,,,,https://www.amarujala.com/uttar-pradesh/bareilly/minimum-fare-in-bareilly-city-buses-will-now-be-five-rupees-2026-01-01,Metro hattı bulunmamaktadır.
+G371,Bareilly,Hindistan,INR,tram,no_service,,,,,https://www.amarujala.com/uttar-pradesh/bareilly/minimum-fare-in-bareilly-city-buses-will-now-be-five-rupees-2026-01-01,Tramvay hattı bulunmamaktadır.
+G371,Bareilly,Hindistan,INR,ferry,no_service,,,,,https://www.amarujala.com/uttar-pradesh/bareilly/minimum-fare-in-bareilly-city-buses-will-now-be-five-rupees-2026-01-01,Şehir içi vapur hattı bulunmamaktadır.
+G372,Solapur,Hindistan,INR,bus,available,Solapur Municipal Transport (SMT),1,unknown,10.0,https://www.esakal.com/maharashtra/travel-on-solapur-municipal-corporation-buses-now-costs-between-10-and-65-twenty-e-buses-will-ply-on-this-route-12-seats-are-reserved-and-each-bus-is-equipped-with-5-cctv-cameras-the-guardian-minister-stated,SMT elektrikli şehir otobüslerinde asgari başlangıç ücreti.
+G372,Solapur,Hindistan,INR,metro,no_service,,,,,https://www.esakal.com/maharashtra/travel-on-solapur-municipal-corporation-buses-now-costs-between-10-and-65-twenty-e-buses-will-ply-on-this-route-12-seats-are-reserved-and-each-bus-is-equipped-with-5-cctv-cameras-the-guardian-minister-stated,Metro hattı bulunmamaktadır.
+G372,Solapur,Hindistan,INR,tram,no_service,,,,,https://www.esakal.com/maharashtra/travel-on-solapur-municipal-corporation-buses-now-costs-between-10-and-65-twenty-e-buses-will-ply-on-this-route-12-seats-are-reserved-and-each-bus-is-equipped-with-5-cctv-cameras-the-guardian-minister-stated,Tramvay hattı bulunmamaktadır.
+G372,Solapur,Hindistan,INR,ferry,no_service,,,,,https://www.esakal.com/maharashtra/travel-on-solapur-municipal-corporation-buses-now-costs-between-10-and-65-twenty-e-buses-will-ply-on-this-route-12-seats-are-reserved-and-each-bus-is-equipped-with-5-cctv-cameras-the-guardian-minister-stated,Şehir içi vapur hattı bulunmamaktadır.
+G373,Mendoza,Arjantin,ARS,bus,available,Mendotran (STM / özel işletmeciler),1,unknown,1680.0,https://mariovadillo.com.ar/boleto-a-1-680-en-mendoza-20-de-aumento-mientras-cada-viaje-cuesta-4-495-y-el-negocio-queda-en-pocas-familias/,"SUBE ile 21-40. binişler 1.008 ARS, 41-80. binişler 840 ARS, 81+ binişler 1.344 ARS."
+G373,Mendoza,Arjantin,ARS,metro,no_service,,,,,https://mariovadillo.com.ar/boleto-a-1-680-en-mendoza-20-de-aumento-mientras-cada-viaje-cuesta-4-495-y-el-negocio-queda-en-pocas-familias/,Metro hattı bulunmamaktadır.
+G373,Mendoza,Arjantin,ARS,tram,available,STM (Metrotranvía),1,unknown,1680.0,https://mariovadillo.com.ar/boleto-a-1-680-en-mendoza-20-de-aumento-mientras-cada-viaje-cuesta-4-495-y-el-negocio-queda-en-pocas-familias/,Metrotranvía şehir içi otobüslerle aynı tarifeye tabidir.
+G373,Mendoza,Arjantin,ARS,ferry,no_service,,,,,https://mariovadillo.com.ar/boleto-a-1-680-en-mendoza-20-de-aumento-mientras-cada-viaje-cuesta-4-495-y-el-negocio-queda-en-pocas-familias/,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G374,Cartagena,Kolombiya,COP,bus,available,Transcaribe,1,unknown,3900.0,https://transcaribe.gov.co/index.php/noticia/alcaldia-de-cartagena-expide-decreto-que-fija-nueva-tarifa-de-transcaribe/,Ana hat ve besleyici hatlar dahil tek biniş.
+G374,Cartagena,Kolombiya,COP,metro,no_service,,,,,https://transcaribe.gov.co/index.php/noticia/alcaldia-de-cartagena-expide-decreto-que-fija-nueva-tarifa-de-transcaribe/,Metro hattı bulunmamaktadır.
+G374,Cartagena,Kolombiya,COP,tram,no_service,,,,,https://transcaribe.gov.co/index.php/noticia/alcaldia-de-cartagena-expide-decreto-que-fija-nueva-tarifa-de-transcaribe/,Tramvay hattı bulunmamaktadır.
+G374,Cartagena,Kolombiya,COP,ferry,no_service,,,,,https://transcaribe.gov.co/index.php/noticia/alcaldia-de-cartagena-expide-decreto-que-fija-nueva-tarifa-de-transcaribe/,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G375,Chattogram,Bangladeş,BDT,bus,available,Özel işletmeciler ve BRTC,0,unknown,10.0,https://www.tbsnews.net/bangladesh/transport/city-bus-fares-rise-tk270km-long-route-fares-tk240-after-fuel-price-hike,Minibüslerde taban 8 BDT.
+G375,Chattogram,Bangladeş,BDT,metro,no_service,,,,,https://www.tbsnews.net/bangladesh/transport/city-bus-fares-rise-tk270km-long-route-fares-tk240-after-fuel-price-hike,Metro hattı bulunmamaktadır.
+G375,Chattogram,Bangladeş,BDT,tram,no_service,,,,,https://www.tbsnews.net/bangladesh/transport/city-bus-fares-rise-tk270km-long-route-fares-tk240-after-fuel-price-hike,Tramvay hattı bulunmamaktadır.
+G375,Chattogram,Bangladeş,BDT,ferry,no_service,,,,,https://www.tbsnews.net/bangladesh/transport/city-bus-fares-rise-tk270km-long-route-fares-tk240-after-fuel-price-hike,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G376,Angeles,Filipinler,PHP,bus,available,LTFRB Bölge 3 (PUJ işletmecileri),0,unknown,14.0,https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28,"İlk 4 km için 14 PHP, sonraki her km 2,00 PHP; modern jeepney ilk 4 km 17 PHP."
+G376,Angeles,Filipinler,PHP,metro,no_service,,,,,https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28,Metro hattı bulunmamaktadır.
+G376,Angeles,Filipinler,PHP,tram,no_service,,,,,https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28,Tramvay hattı bulunmamaktadır.
+G376,Angeles,Filipinler,PHP,ferry,no_service,,,,,https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G377,Hải Phòng,Vietnam,VND,bus,available,Hải Phòng sübvansiyonlu otobüs işletmecileri,0,unknown,7000.0,https://daibieunhandan.vn/hai-phong-lan-dau-tro-gia-ve-cho-tat-ca-cac-tuyen-xe-buyt-10198499.html,"25 km altı 7.000 VND, 25-35 km 8.000 VND (bazı özel hatlar 15.000 VND), 35 km üzeri 10.000 VND."
+G377,Hải Phòng,Vietnam,VND,metro,no_service,,,,,https://daibieunhandan.vn/hai-phong-lan-dau-tro-gia-ve-cho-tat-ca-cac-tuyen-xe-buyt-10198499.html,Metro hattı bulunmamaktadır.
+G377,Hải Phòng,Vietnam,VND,tram,no_service,,,,,https://daibieunhandan.vn/hai-phong-lan-dau-tro-gia-ve-cho-tat-ca-cac-tuyen-xe-buyt-10198499.html,Tramvay hattı bulunmamaktadır.
+G377,Hải Phòng,Vietnam,VND,ferry,no_service,,,,,https://daibieunhandan.vn/hai-phong-lan-dau-tro-gia-ve-cho-tat-ca-cac-tuyen-xe-buyt-10198499.html,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G378,Cần Thơ,Vietnam,VND,bus,available,Phương Trang (FUTA Bus Lines),0,unknown,15000.0,https://futabus.vn/tin-tuc/phuong-trang-futa-bus-lines-chinh-thuc-van-hanh-2-tuyen-xe-buyt-moi-tren-dia-ban-tp-can-tho,"20 km altı 15.000 VND, mesafeye göre kademeli artar; öğrenciler tüm hatlarda 10.000 VND."
+G378,Cần Thơ,Vietnam,VND,metro,no_service,,,,,https://futabus.vn/tin-tuc/phuong-trang-futa-bus-lines-chinh-thuc-van-hanh-2-tuyen-xe-buyt-moi-tren-dia-ban-tp-can-tho,Metro hattı bulunmamaktadır.
+G378,Cần Thơ,Vietnam,VND,tram,no_service,,,,,https://futabus.vn/tin-tuc/phuong-trang-futa-bus-lines-chinh-thuc-van-hanh-2-tuyen-xe-buyt-moi-tren-dia-ban-tp-can-tho,Tramvay hattı bulunmamaktadır.
+G378,Cần Thơ,Vietnam,VND,ferry,no_service,,,,,https://futabus.vn/tin-tuc/phuong-trang-futa-bus-lines-chinh-thuc-van-hanh-2-tuyen-xe-buyt-moi-tren-dia-ban-tp-can-tho,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G379,Denpasar,Endonezya,IDR,bus,available,Trans Metro Dewata,1,unknown,4400.0,https://www.idntimes.com/travel/tips/rute-dan-tarif-trans-metro-dewata-00-p3rq2-5mlpkh,Sadece nakitsiz ödeme (e-kart veya QRIS).
+G379,Denpasar,Endonezya,IDR,metro,no_service,,,,,https://www.idntimes.com/travel/tips/rute-dan-tarif-trans-metro-dewata-00-p3rq2-5mlpkh,Metro hattı bulunmamaktadır.
+G379,Denpasar,Endonezya,IDR,tram,no_service,,,,,https://www.idntimes.com/travel/tips/rute-dan-tarif-trans-metro-dewata-00-p3rq2-5mlpkh,Tramvay hattı bulunmamaktadır.
+G379,Denpasar,Endonezya,IDR,ferry,no_service,,,,,https://www.idntimes.com/travel/tips/rute-dan-tarif-trans-metro-dewata-00-p3rq2-5mlpkh,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G380,Batam,Endonezya,IDR,bus,available,Dishub Kota Batam (Trans Batam),1,unknown,5000.0,https://mediacenter.batam.go.id/2022/12/15/bus-trans-batam-akan-menerapkan-pembayaran-non-tunai-tahun-2023/,"Genel 5.000 IDR, öğrenci 2.500 IDR; QRIS ve Brizzi ile nakitsiz ödeme."
+G380,Batam,Endonezya,IDR,metro,no_service,,,,,https://mediacenter.batam.go.id/2022/12/15/bus-trans-batam-akan-menerapkan-pembayaran-non-tunai-tahun-2023/,Metro hattı bulunmamaktadır.
+G380,Batam,Endonezya,IDR,tram,no_service,,,,,https://mediacenter.batam.go.id/2022/12/15/bus-trans-batam-akan-menerapkan-pembayaran-non-tunai-tahun-2023/,Tramvay hattı bulunmamaktadır.
+G380,Batam,Endonezya,IDR,ferry,no_service,,,,,https://mediacenter.batam.go.id/2022/12/15/bus-trans-batam-akan-menerapkan-pembayaran-non-tunai-tahun-2023/,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G381,Malang,Endonezya,IDR,bus,available,Dishub Jawa Timur (Trans Jatim),1,unknown,5000.0,https://dishub.jatimprov.go.id/kadishub-jatim-beber-4-manfaat-bus-trans-jatim-untuk-warga-malang-raya,"Genel 5.000 IDR, öğrenci ve medrese öğrencisi 2.500 IDR."
+G381,Malang,Endonezya,IDR,metro,no_service,,,,,https://dishub.jatimprov.go.id/kadishub-jatim-beber-4-manfaat-bus-trans-jatim-untuk-warga-malang-raya,Metro hattı bulunmamaktadır.
+G381,Malang,Endonezya,IDR,tram,no_service,,,,,https://dishub.jatimprov.go.id/kadishub-jatim-beber-4-manfaat-bus-trans-jatim-untuk-warga-malang-raya,Tramvay hattı bulunmamaktadır.
+G381,Malang,Endonezya,IDR,ferry,no_service,,,,,https://dishub.jatimprov.go.id/kadishub-jatim-beber-4-manfaat-bus-trans-jatim-untuk-warga-malang-raya,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G382,Tasikmalaya,Endonezya,IDR,bus,available,Angkot Kota Tasikmalaya,0,unknown,5000.0,https://daerah.republika.co.id/berita/rhsa2p430/tarif-angkot-di-kota-tasikmalaya-resmi-naik,"Perwalkot 37/2022 uyarınca genel/üniversite 5.000 IDR, lise/ortaokul 3.000 IDR, ilkokul 2.000 IDR."
+G382,Tasikmalaya,Endonezya,IDR,metro,no_service,,,,,https://daerah.republika.co.id/berita/rhsa2p430/tarif-angkot-di-kota-tasikmalaya-resmi-naik,Metro hattı bulunmamaktadır.
+G382,Tasikmalaya,Endonezya,IDR,tram,no_service,,,,,https://daerah.republika.co.id/berita/rhsa2p430/tarif-angkot-di-kota-tasikmalaya-resmi-naik,Tramvay hattı bulunmamaktadır.
+G382,Tasikmalaya,Endonezya,IDR,ferry,no_service,,,,,https://daerah.republika.co.id/berita/rhsa2p430/tarif-angkot-di-kota-tasikmalaya-resmi-naik,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G383,Purwokerto,Endonezya,IDR,bus,available,Trans Banyumas,1,unknown,3900.0,https://www.detik.com/jateng/bisnis/d-8785529/hore-naik-bus-trans-banyumas-gratis-hingga-akhir-desember,"Normal genel tarife 3.900 IDR, özel tarife 2.000 IDR (6-31 Aralık 2026 arasında 5. yıl promosyonu nedeniyle geçici ücretsiz)."
+G383,Purwokerto,Endonezya,IDR,metro,no_service,,,,,https://www.detik.com/jateng/bisnis/d-8785529/hore-naik-bus-trans-banyumas-gratis-hingga-akhir-desember,Metro hattı bulunmamaktadır.
+G383,Purwokerto,Endonezya,IDR,tram,no_service,,,,,https://www.detik.com/jateng/bisnis/d-8785529/hore-naik-bus-trans-banyumas-gratis-hingga-akhir-desember,Tramvay hattı bulunmamaktadır.
+G383,Purwokerto,Endonezya,IDR,ferry,no_service,,,,,https://www.detik.com/jateng/bisnis/d-8785529/hore-naik-bus-trans-banyumas-gratis-hingga-akhir-desember,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G384,Pekanbaru,Endonezya,IDR,bus,available,Trans Metro Pekanbaru (Dishub Pekanbaru),1,unknown,4000.0,https://www.traveloka.com/id-id/explore/destination/harga-tiket-jadwal-rute-bus-trans-metro-pekanbaru-gt/622920,"Genel 4.000 IDR, üniversite öğrencisi 3.000 IDR, ilk/orta/lise öğrencisi 11 Mart 2025'ten beri ücretsiz."
+G384,Pekanbaru,Endonezya,IDR,metro,no_service,,,,,https://www.traveloka.com/id-id/explore/destination/harga-tiket-jadwal-rute-bus-trans-metro-pekanbaru-gt/622920,Metro hattı bulunmamaktadır.
+G384,Pekanbaru,Endonezya,IDR,tram,no_service,,,,,https://www.traveloka.com/id-id/explore/destination/harga-tiket-jadwal-rute-bus-trans-metro-pekanbaru-gt/622920,Tramvay hattı bulunmamaktadır.
+G384,Pekanbaru,Endonezya,IDR,ferry,no_service,,,,,https://www.traveloka.com/id-id/explore/destination/harga-tiket-jadwal-rute-bus-trans-metro-pekanbaru-gt/622920,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G385,Padang,Endonezya,IDR,bus,available,Perumda Padang Sejahtera Mandiri (Trans Padang),1,unknown,3500.0,https://posmetropadang.co.id/trans-padang-semakin-diandalkan-murah-dan-nyaman-303009,"Genel 3.500 IDR, öğrenci 1.500 IDR."
+G385,Padang,Endonezya,IDR,metro,no_service,,,,,https://posmetropadang.co.id/trans-padang-semakin-diandalkan-murah-dan-nyaman-303009,Metro hattı bulunmamaktadır.
+G385,Padang,Endonezya,IDR,tram,no_service,,,,,https://posmetropadang.co.id/trans-padang-semakin-diandalkan-murah-dan-nyaman-303009,Tramvay hattı bulunmamaktadır.
+G385,Padang,Endonezya,IDR,ferry,no_service,,,,,https://posmetropadang.co.id/trans-padang-semakin-diandalkan-murah-dan-nyaman-303009,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G386,Lubango,Angola,AOA,bus,available,ANTT / Şehir içi otobüs operatörleri,0,0,200.0,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,ANTT ulusal şehir içi otobüs tarifesi tek yolculuk 200 Kz.
+G386,Lubango,Angola,AOA,metro,no_service,,,,,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,Metro hattı bulunmamaktadır.
+G386,Lubango,Angola,AOA,tram,no_service,,,,,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,Tramvay hattı bulunmamaktadır.
+G386,Lubango,Angola,AOA,ferry,no_service,,,,,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,Şehir içi vapur hattı bulunmamaktadır.
+G387,Cabinda,Angola,AOA,bus,available,ANTT / Şehir içi otobüs operatörleri,0,0,200.0,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,ANTT ulusal şehir içi otobüs tarifesi tek yolculuk 200 Kz.
+G387,Cabinda,Angola,AOA,metro,no_service,,,,,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,Metro hattı bulunmamaktadır.
+G387,Cabinda,Angola,AOA,tram,no_service,,,,,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,Tramvay hattı bulunmamaktadır.
+G387,Cabinda,Angola,AOA,ferry,no_service,,,,,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,Şehir içi vapur hattı bulunmamaktadır.
+G388,Fes,Fas,MAD,bus,available,City Bus Fès,0,0,4.0,https://inwander.io/travel-from-fez-to-airport-fes-saiss/,Şehir içi otobüs tek biniş bileti 4 MAD.
+G388,Fes,Fas,MAD,metro,no_service,,,,,https://inwander.io/travel-from-fez-to-airport-fes-saiss/,Metro hattı bulunmamaktadır.
+G388,Fes,Fas,MAD,tram,no_service,,,,,https://inwander.io/travel-from-fez-to-airport-fes-saiss/,Tramvay hattı bulunmamaktadır.
+G388,Fes,Fas,MAD,ferry,no_service,,,,,https://inwander.io/travel-from-fez-to-airport-fes-saiss/,Şehir içi vapur hattı bulunmamaktadır.
+G389,El Mansura,Mısır,EGP,bus,available,Dekahliye Valiliği / Şehir içi Servis,0,0,5.5,https://www.cairo24.com/2544518,"El Mansura şehir içi servis ücreti 5,50 EGP."
+G389,El Mansura,Mısır,EGP,metro,no_service,,,,,https://www.cairo24.com/2544518,Metro hattı bulunmamaktadır.
+G389,El Mansura,Mısır,EGP,tram,no_service,,,,,https://www.cairo24.com/2544518,Tramvay hattı bulunmamaktadır.
+G389,El Mansura,Mısır,EGP,ferry,no_service,,,,,https://www.cairo24.com/2544518,Şehir içi vapur hattı bulunmamaktadır.
+G390,Asyut,Mısır,EGP,bus,available,Asyut Valiliği / Şehir içi Servis,0,0,8.0,https://www.almasryalyoum.com/news/details/4434083,Asyut şehir içi servis ücreti 8 EGP.
+G390,Asyut,Mısır,EGP,metro,no_service,,,,,https://www.almasryalyoum.com/news/details/4434083,Metro hattı bulunmamaktadır.
+G390,Asyut,Mısır,EGP,tram,no_service,,,,,https://www.almasryalyoum.com/news/details/4434083,Tramvay hattı bulunmamaktadır.
+G390,Asyut,Mısır,EGP,ferry,no_service,,,,,https://www.almasryalyoum.com/news/details/4434083,Şehir içi vapur hattı bulunmamaktadır.
+G391,Kinşasa,Kongo DC,CDF,bus,available,TRANSCO,0,0,500.0,https://www.transco-rdc.cd/urbain,TRANSCO resmi şehir içi hatlarında (L01–L32) tek biniş 500 CDF.
+G391,Kinşasa,Kongo DC,CDF,metro,no_service,,,,,,
+G391,Kinşasa,Kongo DC,CDF,tram,no_service,,,,,,
+G391,Kinşasa,Kongo DC,CDF,ferry,no_service,,,,,,
+G392,Yaoundé,Kamerun,XAF,bus,available,Taxis urbains (MINCOMMERCE),0,0,350.0,https://www.mincommerce.gov.cm/sites/default/files/documents/Arre%CC%82te%CC%81%20portant%20sur%20les%20tarifs%20harmonise%CC%81s%20du%20transport%20.pdf,"STECY otobüs hizmeti feshedilmiştir; MINCOMMERCE kararnamesine göre gündüz ramassage 350 XAF, gece 400 XAF."
+G392,Yaoundé,Kamerun,XAF,metro,no_service,,,,,,
+G392,Yaoundé,Kamerun,XAF,tram,no_service,,,,,,
+G392,Yaoundé,Kamerun,XAF,ferry,no_service,,,,,,
+G393,Douala,Kamerun,XAF,bus,available,SOCATUR,0,0,200.0,https://www.camerounlink.com/news/2025/7/9/cameroun-la-socatur-renouvelle-sa-flotte-152308-grpe-1-seite-137/,Klasik hatlar 200 XAF (09.01.2023'ten beri); prestij hatları 250 XAF.
+G393,Douala,Kamerun,XAF,metro,no_service,,,,,,
+G393,Douala,Kamerun,XAF,tram,no_service,,,,,,
+G393,Douala,Kamerun,XAF,ferry,no_service,,,,,,
+G394,Maputo,Mozambik,MZN,bus,available,TPM / Chapas (AMT düzenlemesi),0,0,20.0,https://www.oeconomico.com/transportadores-exigiam-mais-20-meticais-mas-governo-aceita-aumento-de-cinco-nas-tarifas-do-grande-maputo/,7 Kasım 2026 itibarıyla AMT-FEMATRO anlaşmasıyla asgari tarife 15 MZN'den 20 MZN'ye yükseltildi.
+G394,Maputo,Mozambik,MZN,metro,no_service,,,,,,
+G394,Maputo,Mozambik,MZN,tram,no_service,,,,,,
+G394,Maputo,Mozambik,MZN,ferry,no_service,,,,,,
+G395,Antananarivo,Madagaskar,MGA,bus,available,Kooperatifler / UCTU (taxi-be),0,0,600.0,https://newsmada.com/2026/11/12/se-serrer-la-ceinture-encore-plus/,Resmi şehir içi taxi-be referans ücreti 600 MGA olarak korunmaktadır.
+G395,Antananarivo,Madagaskar,MGA,metro,no_service,,,,,,
+G395,Antananarivo,Madagaskar,MGA,tram,no_service,,,,,,
+G395,Antananarivo,Madagaskar,MGA,ferry,no_service,,,,,,
+G396,Ouagadougou,Burkina Faso,XOF,bus,available,SOTRACO,0,0,200.0,https://sotraco.bf/sabonner/,Öğrenciler için aylık abonman 3.000 XOF; diğer kullanıcılar için aylık abonman 10.000 XOF.
+G396,Ouagadougou,Burkina Faso,XOF,metro,no_service,,,,,,
+G396,Ouagadougou,Burkina Faso,XOF,tram,no_service,,,,,,
+G396,Ouagadougou,Burkina Faso,XOF,ferry,no_service,,,,,,
+G397,Lomé,Togo,XOF,bus,available,SOTRAL,0,0,100.0,https://ledefenseurinfo.tg/revision-des-tarifs-sotral-annonce-des-baisses-de-prix-pour-les-transports-urbains-a-lome/,"23 Aralık 2024 itibarıyla tüm hatlarda 50 XOF indirim uygulanarak kademeli biletler 100, 150, 200, 250 ve 300 XOF olarak güncellendi."
+G397,Lomé,Togo,XOF,metro,no_service,,,,,,
+G397,Lomé,Togo,XOF,tram,no_service,,,,,,
+G397,Lomé,Togo,XOF,ferry,no_service,,,,,,
+G398,Harare,Zimbabve,USD,bus,available,ZUPCO,0,0,0.5,https://zimpricecheck.com/price-updates/bus-fare-and-transport-costs/,"1–20 km 0,50 USD (13,17 ZiG); 21–30 km 0,75 USD; 31–40 km 1,00 USD."
+G398,Harare,Zimbabve,USD,metro,no_service,,,,,,
+G398,Harare,Zimbabve,USD,tram,no_service,,,,,,
+G398,Harare,Zimbabve,USD,ferry,no_service,,,,,,
+G399,Abidjan,Fildişi Sahili,XOF,bus,available,SOTRA,0,0,200.0,https://www.koaci.com/index.php/article/2024/07/28/cote-divoire/societe/cote-divoire-dementi-de-la-sotra-sur-la-hausse-des-prix-du-ticket-des-lignes-monbus-le-tarif-reste-inchange-a-200frs_179780.html,Monbus hatları tek biniş 200 XOF; Express ve Navette hatları 500 XOF; öğrenci aylık abonman 3.000 XOF.
+G399,Abidjan,Fildişi Sahili,XOF,metro,no_service,,,,,,
+G399,Abidjan,Fildişi Sahili,XOF,tram,no_service,,,,,,
+G399,Abidjan,Fildişi Sahili,XOF,ferry,no_service,,,,,,
+G400,Karaçi,Pakistan,PKR,bus,available,SMTA / NRTC (Peoples Bus Service),0,0,80.0,https://www.incpak.com/national/peoples-bus-service-karachi-routes-fare/,"15 km'ye kadar 80 PKR, 15 km üzeri 120 PKR; kadınlara özel Pink Bus 50 PKR; Green Line BRT 15–55 PKR."
+G400,Karaçi,Pakistan,PKR,metro,no_service,,,,,,Metro hattı bulunmamaktadır.
+G400,Karaçi,Pakistan,PKR,tram,no_service,,,,,,Tramvay hattı bulunmamaktadır.
+G400,Karaçi,Pakistan,PKR,ferry,no_service,,,,,,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G401,Lahor,Pakistan,PKR,bus,available,Punjab Masstransit Authority (PMA),0,0,40.0,https://dunyanews.tv/en/Pakistan/940430-metro-bus-travel-to-cost-more-in-lahore-rawalpindi-and-multan-after-3,26 Mart 2026 itibarıyla Metrobus tek biniş 40 PKR (akıllı kart 25 PKR); Speedo besleme hatları 20 PKR.
+G401,Lahor,Pakistan,PKR,metro,available,Punjab Masstransit Authority (Orange Line),0,0,25.0,https://pma.punjab.gov.pk/fare-policy,Orange Line Metro Train mesafeye göre kademeli 25–45 PKR tarifesine tabidir.
+G401,Lahor,Pakistan,PKR,tram,no_service,,,,,,Tramvay hattı bulunmamaktadır.
+G401,Lahor,Pakistan,PKR,ferry,no_service,,,,,,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G402,İslamabad,Pakistan,PKR,bus,available,Capital Development Authority (CDA),0,0,50.0,https://www.thenews.com.pk/print/1318573-cda-withdraws-fare-increase-for-metro-ev-services,CDA İslamabad elektrikli otobüs ve Turuncu/Mavi/Yeşil Metrobus hatlarında standart tek biniş ücreti 50 PKR (Haziran 2025'te 100 PKR artışı geri çekildi; Kırmızı Hat 30 PKR).
+G402,İslamabad,Pakistan,PKR,metro,no_service,,,,,,Metro hattı bulunmamaktadır.
+G402,İslamabad,Pakistan,PKR,tram,no_service,,,,,,Tramvay hattı bulunmamaktadır.
+G402,İslamabad,Pakistan,PKR,ferry,no_service,,,,,,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G403,Yangon,Myanmar,MMK,bus,available,Yangon Bus Service (YBS / YRTC),0,0,200.0,https://www.gnlm.com.mm/yrtc-cancels-planned-ybs-fare-hike-to-avoid-burdening-commuters/,"Standart hatlar 200 MMK, uzak/uzun hatlar 400 MMK; Eylül 2026 zam planı YRTC tarafından iptal edildi."
+G403,Yangon,Myanmar,MMK,metro,no_service,,,,,,Metro hattı bulunmamaktadır.
+G403,Yangon,Myanmar,MMK,tram,no_service,,,,,,Tramvay hattı bulunmamaktadır.
+G403,Yangon,Myanmar,MMK,ferry,no_service,,,,,,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G404,Ulan Batur,Moğolistan,MNT,bus,available,Ulaanbaatar Public Transport,0,0,1000.0,https://tourism.ub.gov.mn/?p=15581,"1 Şubat 2025 itibarıyla standart otobüs ücreti 1.000 MNT; çocuklar 200 MNT, yaşlılar ücretsiz."
+G404,Ulan Batur,Moğolistan,MNT,metro,no_service,,,,,,Metro hattı bulunmamaktadır.
+G404,Ulan Batur,Moğolistan,MNT,tram,no_service,,,,,,Tramvay hattı bulunmamaktadır.
+G404,Ulan Batur,Moğolistan,MNT,ferry,no_service,,,,,,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G405,Tegucigalpa,Honduras,HNL,bus,available,IHTT denetimli şehir içi hatlar (Bus Urbano / Rapidito),0,0,13.0,https://www.elheraldo.hn/tegucigalpa/cuanto-debe-pagar-adulto-mayor-pasaje-bus-taxi-descuento-tercera-edad-tegucigalpa-comayaguela-capital-NP29733817,"Tegucigalpa ve Comayagüela şehir içi otobüs ve rapidito resmi tarifesi 13,00 HNL; 60–79 yaş ve engelliler %25 indirimle 9,75 HNL."
+G405,Tegucigalpa,Honduras,HNL,metro,no_service,,,,,,Metro hattı bulunmamaktadır.
+G405,Tegucigalpa,Honduras,HNL,tram,no_service,,,,,,Tramvay hattı bulunmamaktadır.
+G405,Tegucigalpa,Honduras,HNL,ferry,no_service,,,,,,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G406,San Salvador,El Salvador,USD,bus,available,VMT denetimli şehir içi otobüs hatları,0,0,0.2,https://www.elsalvador.com/noticias/nacional/propuesta-aumento-pasaje-transporte/1308144/2026/,"Sıradan şehir içi otobüs 0,20 USD, mikrobüs 0,25 USD; tarife istikrar yasası 31 Aralık 2027'ye kadar uzatıldı."
+G406,San Salvador,El Salvador,USD,metro,no_service,,,,,,Metro hattı bulunmamaktadır.
+G406,San Salvador,El Salvador,USD,tram,no_service,,,,,,Tramvay hattı bulunmamaktadır.
+G406,San Salvador,El Salvador,USD,ferry,no_service,,,,,,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G407,Port-au-Prince,Haiti,HTG,bus,available,MAST / MTPTC denetimli tap-tap ve otobüs hatları,0,0,40.0,https://www.lenational.org/article/politique/8144/baisse-des-prix-des-produits-petroliers-les-nouveaux-tarifs-du-transport-en-commun-fixes,"13 Temmuz 2026 itibarıyla kısa/ara şehir içi hatlar 40 HTG, Pétion-Ville/Carrefour/Bon Repos ana hatları 65 HTG."
+G407,Port-au-Prince,Haiti,HTG,metro,no_service,,,,,,Metro hattı bulunmamaktadır.
+G407,Port-au-Prince,Haiti,HTG,tram,no_service,,,,,,Tramvay hattı bulunmamaktadır.
+G407,Port-au-Prince,Haiti,HTG,ferry,no_service,,,,,,Okunan tarifede şehir içi vapur hattı yer almıyor.
+G408,Duşanbe,Tacikistan,TJS,bus,available,Dushanbenaqliyothadamatreson,0,0,2.5,https://khovar.tj/2021/10/15/на-основании-заключения-отдела-антимонопольной-службы-плата-за-проезд-на-маршрутной-сети-душанбе-будет-изменена/,"Belediye otobüslerinde Dushanbe City Card ile 2,50 TJS, nakit 4,00 TJS; troleybüs kartla 2,00 TJS."
+G408,Duşanbe,Tacikistan,TJS,metro,no_service,,,,,,
+G408,Duşanbe,Tacikistan,TJS,tram,no_service,,,,,,
+G408,Duşanbe,Tacikistan,TJS,ferry,no_service,,,,,,
+G409,Managua,Nikaragua,NIO,bus,available,IRTRAMMA / Cooperativas TUC,0,0,2.5,https://www.managua.gob.ni/nueva-flota-de-buses-para-el-transporte-urbano-colectivo-del-pais/,"Devlet sübvansiyonu ile dondurulmuş resmi şehir içi otobüs (TUC) tarifesi 2,50 NIO."
+G409,Managua,Nikaragua,NIO,metro,no_service,,,,,,
+G409,Managua,Nikaragua,NIO,tram,no_service,,,,,,
+G409,Managua,Nikaragua,NIO,ferry,no_service,,,,,,
+G410,Brazzavil,Kongo Cumhuriyeti,XAF,bus,available,STPU / Düzenlemeli Şehir İçi Otobüs,0,0,150.0,https://www.aci.cg/2026/02/25/congo-societe-le-transport-en-commun-maintenu-a-150-fcfa-et-le-taxi-a-1000-fcfa/,Hükümet tarafından belirlenen resmi şehir içi otobüs bilet ücreti 150 FCFA (XAF).
+G410,Brazzavil,Kongo Cumhuriyeti,XAF,metro,no_service,,,,,,
+G410,Brazzavil,Kongo Cumhuriyeti,XAF,tram,no_service,,,,,,
+G410,Brazzavil,Kongo Cumhuriyeti,XAF,ferry,no_service,,,,,,
+G411,Nuakşot,Moritanya,MRU,bus,available,Société de Transport Public (STP),0,0,5.0,https://stp.mr/nos-services/,STP klasik şehir içi otobüslerde tek biniş 5 MRU; minibüs hatları 10 MRU; BHNS hatları 15 MRU.
+G411,Nuakşot,Moritanya,MRU,metro,no_service,,,,,,
+G411,Nuakşot,Moritanya,MRU,tram,no_service,,,,,,
+G411,Nuakşot,Moritanya,MRU,ferry,no_service,,,,,,
+G412,Vientiane,Laos,LAK,bus,available,Vientiane Capital State Bus Enterprise (VCSBE),0,0,10000.0,https://kpl.gov.la/En/Detail.aspx?id=38872,12 Ekim 2026 itibarıyla Vientiane BRT hattında sabit tek biniş 10.000 LAK (akıllı kart depozitosu 30.000 LAK).
+G412,Vientiane,Laos,LAK,metro,no_service,,,,,,
+G412,Vientiane,Laos,LAK,tram,no_service,,,,,,
+G412,Vientiane,Laos,LAK,ferry,no_service,,,,,,
+G413,Bujumbura,Burundi,BIF,bus,available,OTRACO / Ministère des Transports,0,0,650.0,https://abpinfo.bi/en/2023/09/15/bus-ticket-prices-revised-upwards-from-september-13-2023/,Bujumbura belediye sınırları içinde temel şehir içi otobüs bilet ücreti 650 BIF (uzak hatlar 700–1.200 BIF).
+G413,Bujumbura,Burundi,BIF,metro,no_service,,,,,,
+G413,Bujumbura,Burundi,BIF,tram,no_service,,,,,,
+G413,Bujumbura,Burundi,BIF,ferry,no_service,,,,,,

@@ -1,13 +1,13 @@
 ﻿year,ref_date,cities_observed,cities_carried_forward,cities_missing,economies_observed,tr_observed,global_observed,observed_share_pct,mean_pop_observed,mean_pop_missing,survivorship_pop_ratio,note
-2015,2015-07-01,35,7,258,28,1,34,11.7,9600089.0,2721267.0,2.662,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
-2016,2016-07-01,37,10,253,25,4,33,12.3,9767589.0,2629199.0,2.708,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
-2017,2017-07-01,42,12,246,30,4,38,14.0,9428286.0,2515165.0,2.614,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
-2018,2018-07-01,44,11,245,30,4,40,14.7,9247054.0,2519649.0,2.564,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
-2019,2019-07-01,53,10,237,37,3,50,17.7,8411754.0,2442660.0,2.332,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
-2020,2020-07-01,57,13,230,39,5,52,19.0,7968497.0,2387488.0,2.209,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
-2021,2021-07-01,57,18,225,40,3,54,19.0,8291208.0,2378987.0,2.299,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
-2022,2022-07-01,65,16,219,44,6,59,21.7,7512326.0,2417384.0,2.083,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
-2023,2023-07-01,70,21,209,48,6,64,23.3,7397767.0,2380640.0,2.051,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
-2024,2024-07-01,79,25,196,49,10,69,26.3,7045659.0,2288793.0,1.953,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
-2025,2025-07-01,99,26,175,55,14,85,33.0,6339682.0,2115016.0,1.758,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
-2026,2026-12-12,263,37,0,87,81,182,87.7,3619853.0,,1.004,Tam 2026 kesiti
+2015,2015-07-01,35,7,440,28,1,34,7.3,9600089.0,2749199.0,2.911,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
+2016,2016-07-01,37,11,434,25,4,33,7.7,9767589.0,2693867.0,2.962,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
+2017,2017-07-01,42,13,427,30,4,38,8.7,9428286.0,2629230.0,2.859,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
+2018,2018-07-01,44,12,426,30,4,40,9.1,9247054.0,2632077.0,2.804,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
+2019,2019-07-01,55,12,415,37,3,52,11.4,8292370.0,2580901.0,2.514,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
+2020,2020-07-01,57,17,408,39,5,52,11.8,7968497.0,2552171.0,2.416,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
+2021,2021-07-01,57,22,403,40,3,54,11.8,8291208.0,2549468.0,2.514,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
+2022,2022-07-01,71,20,391,45,6,65,14.7,7116701.0,2569274.0,2.158,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
+2023,2023-07-01,71,32,379,49,6,65,14.7,7352760.0,2548029.0,2.229,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
+2024,2024-07-01,82,37,363,50,10,72,17.0,6848620.0,2511771.0,2.077,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
+2025,2025-07-01,108,40,334,58,14,94,22.4,5974584.0,2445549.0,1.812,Geçmiş yıllara gidildikçe büyük metropol ağırlığı (survivorship bias > 1.0) artar.
+2026,2026-12-12,419,63,0,108,81,338,86.9,3313504.0,,1.005,Tam 2026 kesiti

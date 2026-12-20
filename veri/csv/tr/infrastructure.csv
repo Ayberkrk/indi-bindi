@@ -299,3 +299,185 @@ G228,Kolombo,Sri Lanka,LKA,LKR,0,no_service,0,0,,,,,not_published,,,,,,,mixed,,,
 G229,Dakka,Bangladeş,BGD,BDT,20,route_km,20,0,,,,,not_published,,,,,,,mixed,,,,,,partial_official,en.prothomalo.com,"MRT Line 6 Uttara-Motijheel arası 20 km (Prothom Alo, Eylül 2026). Yolcu sayısı derlenmedi."
 G230,Phnom Penh,Kamboçya,KHM,KHR,0,no_service,0,0,,,,,not_published,,,,,,,municipal,,,,,,partial_official,alluranest.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
 G231,Luanda,Angola,AGO,AOA,0,no_service,0,0,,,,,not_published,,,,,,,mixed,,,,,,partial_official,antt.gov.ao,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G232,Las Vegas,ABD,USA,USD,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,rtcsnv.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G233,San Antonio,ABD,USA,USD,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,viainfo.net,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G234,Sacramento,ABD,USA,USD,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,sacrt.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G235,Napoli,İtalya,ITA,EUR,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,unicocampania.it,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G236,Sendai,Japonya,JPN,JPY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,kotsu.city.sendai.jp,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G237,Hiroşima,Japonya,JPN,JPY,,not_published,,,,,,,not_published,,,,,,,private,,,,,,partial_official,hiroden.co.jp,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G238,Naha,Japonya,JPN,JPY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,yui-rail.co.jp,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G239,Daegu,Güney Kore,KOR,KRW,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,daegu.go.kr,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G240,Daejeon,Güney Kore,KOR,KRW,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,djtc.kr,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G241,Gwangju,Güney Kore,KOR,KRW,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,grtc.co.kr,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G242,Dammam,Suudi Arabistan,SAU,SAR,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,saptco.com.sa,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G243,Mekke,Suudi Arabistan,SAU,SAR,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,makkahtransit.sa,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G244,Medine,Suudi Arabistan,SAU,SAR,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,saptco.com.sa,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G245,Harkiv,Ukrayna,UKR,UAH,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,kharkivmetro.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G246,Çimkent,Kazakistan,KAZ,KZT,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,otyrar.kz,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G247,Novosibirsk,Rusya,RUS,RUB,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,novo-sibirsk.ru,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G248,Nijniy Novgorod,Rusya,RUS,RUB,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,niann.ru,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G249,Yekaterinburg,Rusya,RUS,RUB,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,66.ru,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G250,Kazan,Rusya,RUS,RUB,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,kzn.ru,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G251,Rostov-na-Donu,Rusya,RUS,RUB,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,donnews.ru,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G252,Goiânia,Brezilya,BRA,BRL,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,rmtcgoiania.com.br,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G253,Belém,Brezilya,BRA,BRL,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,legisweb.com.br,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G254,Campinas,Brezilya,BRA,BRL,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,emdec.com.br,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G255,São Luís,Brezilya,BRA,BRL,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,diariodotransporte.com.br,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G256,Vitória,Brezilya,BRA,BRL,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,ceturb.es.gov.br,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G257,Natal,Brezilya,BRA,BRL,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,natal.rn.gov.br,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G258,João Pessoa,Brezilya,BRA,BRL,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,jornaldaparaiba.com.br,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G259,Maceió,Brezilya,BRA,BRL,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,vamumobilidade.com.br,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G260,Tijuana,Meksika,MEX,MXN,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,sitt.tijuana.gob.mx,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G261,León,Meksika,MEX,MXN,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,pagobus.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G262,Torreón,Meksika,MEX,MXN,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,telediario.mx,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G263,Ciudad Juárez,Meksika,MEX,MXN,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,noro.mx,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G264,Santa Cruz de la Sierra,Bolivya,BOL,BOB,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,eldeber.com.bo,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G265,Cochabamba,Bolivya,BOL,BOB,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,eju.tv,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G266,Bandung,Endonezya,IDN,IDR,0,no_service,0,0,,,,,not_published,,,,,,,regional,,,,,,partial_official,jabarprov.go.id,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G267,Surabaya,Endonezya,IDN,IDR,0,no_service,0,0,,,,,not_published,,,,,,,municipal,,,,,,partial_official,news.detik.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G268,Medan,Endonezya,IDN,IDR,0,no_service,0,0,,,,,not_published,,,,,,,municipal,,,,,,partial_official,news.detik.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G269,Yogyakarta,Endonezya,IDN,IDR,0,no_service,0,0,,,,,not_published,,,,,,,regional,,,,,,partial_official,travel.detik.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G270,Semarang,Endonezya,IDN,IDR,0,no_service,0,0,,,,,not_published,,,,,,,municipal,,,,,,partial_official,jdih.semarangkota.go.id,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G271,Makassar,Endonezya,IDN,IDR,0,no_service,0,0,,,,,not_published,,,,,,,regional,,,,,,partial_official,makassar.antaranews.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G272,Palembang,Endonezya,IDN,IDR,23.4,reported_metro,23.4,0,,,,,not_published,,,,,,,state_enterprise,,,,,,partial_official,detik.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G273,İskenderiye,Mısır,EGY,EGP,,not_published,0,,,,,,not_published,,,,,,,municipal,,,,,,partial_official,elwatannews.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G274,Cebu City,Filipinler,PHL,PHP,0,no_service,0,0,,,,,not_published,,,,,,,private_regulated,,,,,,partial_official,sunstar.com.ph,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G275,Davao City,Filipinler,PHL,PHP,0,no_service,0,0,,,,,not_published,,,,,,,private_regulated,,,,,,partial_official,sunstar.com.ph,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G276,Da Nang,Vietnam,VNM,VND,0,no_service,0,0,,,,,not_published,,,,,,,municipal,,,,,,partial_official,danangbus.vn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G277,Marakeş,Fas,MAR,MAD,0,no_service,0,0,,,,,not_published,,,,,,,private_concession,,,,,,partial_official,alsa.ma,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G278,Suzhou,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,suzhou.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G279,Tianjin,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,en.wikipedia.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G280,Chongqing,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,relaxinchina.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G281,Nanjing,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,zh.wikipedia.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G282,Shenyang,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,fgw.shenyang.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G283,Xi'an,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,xaztgdjt.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G284,Zhengzhou,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,en.wikipedia.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G285,Hefei,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,travelchinaguide.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G286,Harbin,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,en.wikipedia.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G287,Wenzhou,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G288,Taiyuan,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,goshanxi.com.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G289,Ürümqi,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,urumqimtr.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G290,Qingdao,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,ndrc.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G291,Jinan,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,jinan.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G292,Changsha,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,enghunan.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G293,Changchun,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,wglj.changchun.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G294,Nanchang,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,ncmtr.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G295,Nanning,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,urbanrail.net,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G296,Kunming,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,peking.bjd.com.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G297,Ningbo,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,travelchinaguide.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G298,Shijiazhuang,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,sjzmetro.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G299,Fuzhou,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,fuzhou.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G300,Dalian,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,dltransgrp.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G301,Guiyang,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,en.wikipedia.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G302,Changzhou,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,changzhou.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G303,Kalküta,Hindistan,IND,INR,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,thestatesman.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G304,Ahmedabad,Hindistan,IND,INR,,not_published,,0,,,,,not_published,,,,,,,public,,,,,,partial_official,gujaratmetrorail.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G305,Surat,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,suratsitilink.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G306,Kozhikode,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,keralartc.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G307,Kochi,Hindistan,IND,INR,,not_published,,0,,,,,not_published,,,,,,,public,,,,,,partial_official,corporate.kochimetro.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G308,Lucknow,Hindistan,IND,INR,,not_published,,0,,,,,not_published,,,,,,,public,,,,,,partial_official,hindustantimes.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G309,Kanpur,Hindistan,IND,INR,,not_published,,0,,,,,not_published,,,,,,,public,,,,,,partial_official,metrokanpur.in,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G310,Jaipur,Hindistan,IND,INR,,not_published,,0,,,,,not_published,,,,,,,public,,,,,,partial_official,jaipur.metroroute.co.in,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G311,Indore,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,timesofindia.indiatimes.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G312,Nagpur,Hindistan,IND,INR,,not_published,,0,,,,,not_published,,,,,,,public,,,,,,partial_official,metrorailnagpur.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G313,Thiruvananthapuram,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,keralartc.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G314,Agra,Hindistan,IND,INR,,not_published,,0,,,,,not_published,,,,,,,public,,,,,,partial_official,agrametro.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G315,Bhopal,Hindistan,IND,INR,,not_published,,0,,,,,not_published,,,,,,,public,,,,,,partial_official,mybhopalmetro.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G316,Chandigarh,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,sampark.chd.nic.in,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G317,Coimbatore,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,thehindu.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G318,Vadodara,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,timesofindia.indiatimes.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G319,Madurai,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,newindianexpress.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G320,Nashik,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,timesofindia.indiatimes.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G321,Visakhapatnam,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,thehindu.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G322,Guwahati,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,timesofindia.indiatimes.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G323,Lanzhou,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,lzgdjt.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G324,Hohhot,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,inews.nmgnews.com.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G325,Xiamen,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,zh.wikipedia.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G326,Luoyang,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,img9.qianzhan.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G327,Nantong,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,ntrailway.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G328,Wuhu,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,wuhurailtransit.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G329,Taizhou,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,tz-mtr.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G330,Xuzhou,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,xzdtjt.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G331,Huai'an,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,jtj.huaian.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G332,Quanzhou,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,fgw.quanzhou.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G333,Putian,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,fjnews.fjsen.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G334,Yinchuan,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,zh.wikipedia.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G335,Datong,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,epaper.dtnews.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G336,Haikou,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,hi.chinanews.com.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G337,Jilin City,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,zh.wikipedia.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G338,Xining,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,qinghai.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G339,Zhongshan,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,kb.southcn.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G340,Yichang,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,m.yichangly.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G341,Zhangzhou,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,tyjrswt.fujian.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G342,Ganzhou,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,ganzhou.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G343,Huainan,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,zh.wikipedia.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G344,Yancheng,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,jswx.gov.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G345,Kaifeng,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,zh.wikipedia.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G346,Zunyi,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,zunyibus.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G347,Chaozhou,Çin,CHN,CNY,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,chelaile.net.cn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G348,Kollam,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,keralartc.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G349,Ponnani,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,keralartc.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G350,Thalassery,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,keralartc.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G351,Bhubaneswar,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,capitalregiontransport.in,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G352,Jabalpur,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,jctsl.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G353,Raipur,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,tatparbus.in,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G354,Chhatrapati Sambhajinagar,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,aurangabadsmartcity.in,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G355,Ranchi,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,timesofindia.indiatimes.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G356,Salem,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,tnstc.in,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G357,Tiruchirappalli,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,dtnext.in,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G358,Vijayawada,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,timesofindia.indiatimes.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G359,Mysuru,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,thehindu.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G360,Patna,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,patnapress.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G361,Dehradun,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,timesofindia.indiatimes.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G362,Jammu,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,kashmirdespatch.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G363,Srinagar,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,greaterkashmir.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G364,Amritsar,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,tribuneindia.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G365,Ludhiana,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,hindustantimes.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G366,Rajkot,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,indianexpress.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G367,Gorakhpur,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,prabhatkhabar.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G368,Varanasi,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,timesofindia.indiatimes.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G369,Prayagraj,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,jagran.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G370,Meerut,Hindistan,IND,INR,,not_published,,0,,,,,not_published,,,,,,,public,,,,,,partial_official,republicworld.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G371,Bareilly,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,amarujala.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G372,Solapur,Hindistan,IND,INR,,not_published,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,esakal.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G373,Mendoza,Arjantin,ARG,ARS,,not_published,0,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,mariovadillo.com.ar,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G374,Cartagena,Kolombiya,COL,COP,0,no_service,0,0,,,,,not_published,,,,,,,mixed,,,,,,partial_official,transcaribe.gov.co,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G375,Chattogram,Bangladeş,BGD,BDT,0,no_service,0,0,,,,,not_published,,,,,,,mixed,,,,,,partial_official,tbsnews.net,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G376,Angeles,Filipinler,PHL,PHP,0,no_service,0,0,,,,,not_published,,,,,,,private,,,,,,partial_official,sunstar.com.ph,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G377,Hải Phòng,Vietnam,VNM,VND,0,no_service,0,0,,,,,not_published,,,,,,,mixed,,,,,,partial_official,daibieunhandan.vn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G378,Cần Thơ,Vietnam,VNM,VND,0,no_service,0,0,,,,,not_published,,,,,,,private,,,,,,partial_official,baocantho.com.vn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G379,Denpasar,Endonezya,IDN,IDR,0,no_service,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,idntimes.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G380,Batam,Endonezya,IDN,IDR,0,no_service,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,mediacenter.batam.go.id,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G381,Malang,Endonezya,IDN,IDR,0,no_service,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,dishub.jatimprov.go.id,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G382,Tasikmalaya,Endonezya,IDN,IDR,0,no_service,0,0,,,,,not_published,,,,,,,private,,,,,,partial_official,daerah.republika.co.id,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G383,Purwokerto,Endonezya,IDN,IDR,0,no_service,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,detik.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G384,Pekanbaru,Endonezya,IDN,IDR,0,no_service,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,traveloka.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G385,Padang,Endonezya,IDN,IDR,0,no_service,0,0,,,,,not_published,,,,,,,public,,,,,,partial_official,posmetropadang.co.id,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G386,Lubango,Angola,AGO,AOA,,not_published,0,0,,,,,not_published,,,,,,,mixed,,,,,,partial_official,antt.gov.ao,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G387,Cabinda,Angola,AGO,AOA,,not_published,0,0,,,,,not_published,,,,,,,mixed,,,,,,partial_official,antt.gov.ao,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G388,Fes,Fas,MAR,MAD,,not_published,0,0,,,,,not_published,,,,,,,private,,,,,,partial_official,inwander.io,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G389,El Mansura,Mısır,EGY,EGP,,not_published,0,0,,,,,not_published,,,,,,,mixed,,,,,,partial_official,cairo24.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G390,Asyut,Mısır,EGY,EGP,,not_published,0,0,,,,,not_published,,,,,,,mixed,,,,,,partial_official,almasryalyoum.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G391,Kinşasa,Kongo DC,COD,CDF,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,transco-rdc.cd,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G392,Yaoundé,Kamerun,CMR,XAF,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,mincommerce.gov.cm,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G393,Douala,Kamerun,CMR,XAF,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,ecomatin.net,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G394,Maputo,Mozambik,MOZ,MZN,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,oeconomico.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G395,Antananarivo,Madagaskar,MDG,MGA,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,lexpress.mg,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G396,Ouagadougou,Burkina Faso,BFA,XOF,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,sotraco.bf,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G397,Lomé,Togo,TGO,XOF,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,ledefenseurinfo.tg,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G398,Harare,Zimbabve,ZWE,USD,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,zimpricecheck.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G399,Abidjan,Fildişi Sahili,CIV,XOF,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,koaci.com,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G400,Karaçi,Pakistan,PAK,PKR,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,smta.sindh.gov.pk,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G401,Lahor,Pakistan,PAK,PKR,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,pma.punjab.gov.pk,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G402,İslamabad,Pakistan,PAK,PKR,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,pma.punjab.gov.pk,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G403,Yangon,Myanmar,MMR,MMK,,not_published,,,,,,,not_published,,,,,,,mixed,,,,,,partial_official,gnlm.com.mm,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G404,Ulan Batur,Moğolistan,MNG,MNT,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,ubpost.mn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G405,Tegucigalpa,Honduras,HND,HNL,,not_published,,,,,,,not_published,,,,,,,private_regulated,,,,,,partial_official,laprensa.hn,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G406,San Salvador,El Salvador,SLV,USD,,not_published,,,,,,,not_published,,,,,,,private_regulated,,,,,,partial_official,asamblea.gob.sv,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G407,Port-au-Prince,Haiti,HTI,HTG,,not_published,,,,,,,not_published,,,,,,,private_regulated,,,,,,partial_official,lenational.org,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G408,Duşanbe,Tacikistan,TJK,TJS,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,khovar.tj,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G409,Managua,Nikaragua,NIC,NIO,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,managua.gob.ni,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G410,Brazzavil,Kongo Cumhuriyeti,COG,XAF,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,aci.cg,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G411,Nuakşot,Moritanya,MRT,MRU,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,stp.mr,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G412,Vientiane,Laos,LAO,LAK,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,kpl.gov.la,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.
+G413,Bujumbura,Burundi,BDI,BIF,,not_published,,,,,,,not_published,,,,,,,public,,,,,,partial_official,abpinfo.bi,Ağ uzunluğu ve yolcu sayısı bu sürümde derlenmedi.

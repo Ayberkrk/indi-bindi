@@ -26,7 +26,7 @@ OUT = ROOT / "data"
 
 WORK_HOURS_PER_MONTH = 173.33333333333334
 PANEL_YEARS = range(2015, 2027)
-VERSION = "3.1"
+VERSION = "3.2"
 RIDER_CLASS = re.compile("İndirimli|Öğrenci|Genç|Çocuk|Yaşlı|Emekli|Engelli")
 NO_SECOND_CLASS = {"other_group": "", "other_fare_local": None, "other_fare_url": ""}
 PANEL_DATE_2026 = "2026-12-12"
@@ -40,6 +40,12 @@ NEW_CITIES = "v3_1_new_cities.json"
 NEW_ECONOMIES = "v3_1_macro_new.json"
 NEW_URBAN_AREAS = "v3_1_urban_area.json"
 NEW_TRANSLATIONS = "v3_1_translations_en.json"
+V3_2_NEW_CITIES = "v3_2_new_cities.json"
+V3_2_NEW_ECONOMIES = "v3_2_macro_new.json"
+V3_2_SOURCE_UPGRADES = "v3_2_source_upgrades.json"
+V3_2_URBAN_AREAS = "v3_2_urban_area.json"
+V3_2_TRANSLATIONS = "v3_2_translations_en.json"
+V3_2_REGIONAL_WAGES = "v3_2_regional_wages.json"
 WAGE_MEASURE = {"national_statutory": "min_wage_national", "city_or_subnational": "min_wage_subnational", "sector_or_size_class": "min_wage_sectoral"}
 NO_SECOND_FARE = {"fare_free", "no_single_ride_discount", "not_on_fare_page", "fare_page_not_readable"}
 REDIRECT = re.compile(r"https?://vertexaisearch\S+")
@@ -534,24 +540,28 @@ def apply_fare_changes(T, cities, macro, series, past_ppp, events, panel, source
 
 def add_regional_wages(T, cities, series, past_ppp, sources, log):
     """Minimum wages set below the national level, for cities whose economy has no single statutory rate."""
-    given = read_json(INPUT / REGIONAL_WAGES)
     afford = {r["city_id"]: r for r in T["affordability"]}
-    for c in cities:
-        w = given["cities"].get(c["city_id"])
-        if not w:
-            continue
-        a = afford[c["city_id"]]
-        if num(a["effective_min_wage_local"]) or w["scope"] not in WAGE_MEASURE:
-            raise ValueError(f"{c['city_id']}: minimum wage already recorded or unknown scope {w['scope']}")
-        amount = w["monthly"] if "monthly" in w else round(w["hourly"] * WORK_HOURS_PER_MONTH, 2)
-        sources.id(w["url"], given["checked_on"])
-        wage = (amount, w["scope"], w["basis"], w["url"], WORK_HOURS_PER_MONTH)
-        a.update(derive_affordability(c, series[c["iso3"]], wage, past_ppp.get(c["iso3"])))
-        log.append({
-            "city_id": c["city_id"], "field": "effective_min_wage_local", "old_value": "", "new_value": f"{amount} {c['currency']}",
-            "issue": "v3.1_bölgesel_asgari_ücret", "evidence_url": w["url"], "decision": w["basis"], "status": "verified",
-            "checked_on": given["checked_on"], "worker": "v3.1-kaynak-kontrolü", "note": w["note"],
-        })
+    files = [REGIONAL_WAGES] + ([V3_2_REGIONAL_WAGES] if (INPUT / V3_2_REGIONAL_WAGES).exists() else [])
+    for fname in files:
+        given = read_json(INPUT / fname)
+        for c in cities:
+            w = given["cities"].get(c["city_id"])
+            if not w:
+                continue
+            a = afford[c["city_id"]]
+            if num(a["effective_min_wage_local"]) or w["scope"] not in WAGE_MEASURE:
+                raise ValueError(f"{c['city_id']}: minimum wage already recorded or unknown scope {w['scope']}")
+            amount = w["monthly"] if "monthly" in w else round(w["hourly"] * WORK_HOURS_PER_MONTH, 2)
+            sources.id(w["url"], given["checked_on"])
+            wage = (amount, w["scope"], w["basis"], w["url"], WORK_HOURS_PER_MONTH)
+            a.update(derive_affordability(c, series[c["iso3"]], wage, past_ppp.get(c["iso3"])))
+            log.append({
+                "city_id": c["city_id"], "field": "effective_min_wage_local", "old_value": "", "new_value": f"{amount} {c['currency']}",
+                "issue": "v3.1_bölgesel_asgari_ücret" if fname == REGIONAL_WAGES else "v3.2_bölgesel_asgari_ücret",
+                "evidence_url": w["url"], "decision": w["basis"], "status": "verified",
+                "checked_on": given["checked_on"], "worker": "v3.1-kaynak-kontrolü" if fname == REGIONAL_WAGES else "v3.2-kaynak-kontrolü",
+                "note": w["note"],
+            })
 
 
 def add_second_fares(T, cities, sources, log):
@@ -595,39 +605,47 @@ def add_second_fares(T, cities, sources, log):
 
 def add_amount_checks(T, cities, panel, sources, log):
     """Result of looking for an official document or a second independent source of each open amount. No amount changes here."""
-    given = read_json(INPUT / AMOUNT_CHECKS)
-    day, city = given["checked_on"], {c["city_id"]: c for c in cities}
-    for cid, check in given["cities"].items():
-        c, decision = city[cid], AMOUNT_DECISION[check["result"]]
-        if check["result"] == "verified" and len(check["sources"]) < 2 or (check["result"] == "official") != ("source_tier" in check):
-            raise ValueError(f"{cid}: a confirmed amount needs two sources or an official document with its tier")
-        for url in check["sources"]:
-            sources.id(url, day)
-        if "fare_url" in check:  # a page that shows the same amounts and their start better than the recorded one
-            old, new, tier = c["fare_url"], check["fare_url"], check.get("source_tier", c["source_tier"])
-            moved = {"source_url": new, "source_id": sources.id(new, day), "source_tier": tier}
-            for row in (*T["fares"], *T["transit_modes"], *panel):
-                if row["city_id"] == cid and row["source_url"] == old:
-                    row.update({k: v for k, v in moved.items() if k in row})
-            if tier != c["source_tier"]:
-                log.append({
-                    "city_id": cid, "field": "source_tier, fare_url", "old_value": c["source_tier"], "new_value": tier, "issue": "v3.1_kaynak_yükseltme",
-                    "evidence_url": new, "decision": decision, "status": "verified", "checked_on": day, "worker": "v3.1-kaynak-kontrolü",
-                    "note": check["note"],
-                })
-            c.update({k: new for k in ("fare_url", "other_fare_url") if c[k] == old}, source_id=moved["source_id"], source_tier=tier)
-            if c["valid_from"]:
-                c["date_url"] = new
-            c["review_state"] = review_state(c)
-        for columns, decided in ((check.get("verified_fields"), AMOUNT_DECISION["verified"]), (check["fields"], decision)):
-            if columns:
-                value = " / ".join(text(c[k]) for k in columns)
-                log.append({
-                    "city_id": cid, "field": ", ".join(columns), "old_value": value, "new_value": f"{value} {c['currency']}", "issue": "v3.1_tutar_teyidi",
-                    "evidence_url": check["sources"][0], "decision": decided,
-                    "status": "checked_unresolved" if decided == AMOUNT_DECISION["unresolved"] else "verified", "checked_on": day, "worker": "v3.1-kaynak-kontrolü",
-                    "note": check["note"],
-                })
+    city = {c["city_id"]: c for c in cities}
+    for fname, upg_issue, check_issue, worker in (
+        (AMOUNT_CHECKS, "v3.1_kaynak_yükseltme", "v3.1_tutar_teyidi", "v3.1-kaynak-kontrolü"),
+        (V3_2_SOURCE_UPGRADES, "v3.2_kaynak_yükseltme", "v3.2_kaynak_yükseltme", "v3.2-kaynak-yükseltme"),
+    ):
+        path = INPUT / fname
+        if not path.exists():
+            continue
+        given = read_json(path)
+        day = given["checked_on"]
+        for cid, check in given["cities"].items():
+            c, decision = city[cid], AMOUNT_DECISION[check["result"]]
+            if check["result"] == "verified" and len(check["sources"]) < 2 or (check["result"] == "official") != ("source_tier" in check):
+                raise ValueError(f"{cid}: a confirmed amount needs two sources or an official document with its tier")
+            for url in check["sources"]:
+                sources.id(url, day)
+            if "fare_url" in check:  # a page that shows the same amounts and their start better than the recorded one
+                old, new, tier = c["fare_url"], check["fare_url"], check.get("source_tier", c["source_tier"])
+                moved = {"source_url": new, "source_id": sources.id(new, day), "source_tier": tier}
+                for row in (*T["fares"], *T["transit_modes"], *T["history_events"], *panel):
+                    if row["city_id"] == cid and row["source_url"] == old:
+                        row.update({k: v for k, v in moved.items() if k in row})
+                if tier != c["source_tier"]:
+                    log.append({
+                        "city_id": cid, "field": "source_tier, fare_url", "old_value": c["source_tier"], "new_value": tier, "issue": upg_issue,
+                        "evidence_url": new, "decision": decision, "status": "verified", "checked_on": day, "worker": worker,
+                        "note": check["note"],
+                    })
+                c.update({k: new for k in ("fare_url", "other_fare_url") if c[k] == old}, source_id=moved["source_id"], source_tier=tier)
+                if c["valid_from"]:
+                    c["date_url"] = new
+                c["review_state"] = review_state(c)
+            for columns, decided in ((check.get("verified_fields"), AMOUNT_DECISION["verified"]), (check["fields"], decision)):
+                if columns:
+                    value = " / ".join(text(c[k]) for k in columns)
+                    log.append({
+                        "city_id": cid, "field": ", ".join(columns), "old_value": value, "new_value": f"{value} {c['currency']}", "issue": check_issue,
+                        "evidence_url": check["sources"][0], "decision": decided,
+                        "status": "checked_unresolved" if decided == AMOUNT_DECISION["unresolved"] else "verified", "checked_on": day, "worker": worker,
+                        "note": check["note"],
+                    })
 
 
 # ---------------------------------------------------------------- new city records
@@ -685,11 +703,15 @@ def load_new_cities():
     for cid, e in extra.items():
         apply_side_table_check(records[cid], e)
         final[cid]["yan_tablo"] = True
-    for e in read_json(INPUT / NEW_CITIES):  # checked row by row while they were entered, so no layer is applied on top
-        cid = e["kayit"]["city_id"]
-        if cid in records or e["dogrulama"]["kanit_turu"] not in ("resmi_sayfa", "iki_kaynak"):
-            raise ValueError(f"{cid}: city number already in use or fare not confirmed")
-        records[cid], final[cid] = e["kayit"], {**e["dogrulama"], "release": "3.1"}
+    for fname, release in ((NEW_CITIES, "3.1"), (V3_2_NEW_CITIES, "3.2")):
+        path = INPUT / fname
+        if not path.exists():
+            continue
+        for e in read_json(path):  # checked row by row while they were entered, so no layer is applied on top
+            cid = e["kayit"]["city_id"]
+            if cid in records or e["dogrulama"]["kanit_turu"] not in ("resmi_sayfa", "iki_kaynak", "resmi_haber"):
+                raise ValueError(f"{cid}: city number already in use or fare not confirmed")
+            records[cid], final[cid] = e["kayit"], {**e["dogrulama"], "release": release}
     return [records[k] for k in sorted(records, key=lambda k: int(k[1:]))], final
 
 
@@ -757,7 +779,7 @@ def use_urban_area(r, urban):
 
 
 def new_city_row(r, checked_on):
-    density = int(r["population"]) / float(r["area_km2"])
+    density = int(r["population"]) / float(r["area_km2"]) if r.get("area_km2") else None
     if r["fare_local"] is None:
         raise ValueError(f"{r['city_id']}: no fare")
     return {
@@ -769,7 +791,7 @@ def new_city_row(r, checked_on):
         "date_evidence": r["date_evidence"] if r["valid_from"] else "", "checked_on": checked_on, "fare_url": r["fare_url"],
         "date_url": (r["date_url"] or r["fare_url"]) if r["valid_from"] else "",
         "other_fare_url": (r["other_fare_url"] or r["fare_url"]) if r["other_fare_local"] is not None else "", "amount_type": "listed",
-        "population": r["population"], "area_km2": r["area_km2"], "density_km2": round(density) if density >= 100 else round(density, 1),
+        "population": r["population"], "area_km2": r["area_km2"], "density_km2": (round(density) if density >= 100 else round(density, 1)) if density is not None else None,
         "population_year": r["population_year"], "geography": r["geography"],
         "population_url": r["population_url"],
     }
@@ -783,7 +805,8 @@ def geography_row(c, r):
     status = "metro_region_broader" if service and service > 1.2 * people else "aligned_urban_area" if urban else "administrative_boundary"
     return {
         "city_id": c["city_id"], "city": c["city"], "country": c["country"], "iso3": c["iso3"], "primary_geography_type": c["geography"],
-        "primary_population": c["population"], "primary_area_km2": float(c["area_km2"]), "primary_density_km2": float(c["density_km2"]),
+        "primary_population": c["population"], "primary_area_km2": float(c["area_km2"]) if c.get("area_km2") not in (None, "") else None,
+        "primary_density_km2": float(c["density_km2"]) if c.get("density_km2") not in (None, "") else None,
         "primary_year": c["population_year"], "aligned_boundary_type": "un_urban_area" if urban else "municipality",
         "aligned_boundary_name": g["aligned_boundary_name"], "aligned_population": int(people) if people else None, "aligned_area_km2": area,
         "aligned_density_km2": round(people / area, 1) if people and area else None, "aligned_year": g.get("aligned_year") or c["population_year"],
@@ -910,7 +933,7 @@ def build():
     series = {r["iso3"]: r for r in T["macro_economic_series"]}
     sources = Sources(T["source_index"])
 
-    new_economies = read_json(INPUT / NEW_ECONOMIES)
+    new_economies = {**read_json(INPUT / NEW_ECONOMIES), **read_json(INPUT / V3_2_NEW_ECONOMIES)}
     for iso, m in {**read_json(INPUT / "v3_0_macro_new.json"), **new_economies}.items():
         row = {"iso3": iso, **m, "gdp_ppp_2026": m["ppp_2026"], "hist_ppp_years_count": 0, "hist_ppp_source_url": ""}
         macro[iso] = {k: text(row.get(k)) for k in fields["macro"]}
@@ -992,6 +1015,8 @@ def build():
     audit = T["second_reviewer_audit"]
     names = read_json(INPUT / "v3_0_city_names.json")
     urban_areas = {**read_json(INPUT / "v3_0_urban_area.json"), **read_json(INPUT / NEW_URBAN_AREAS)}
+    if (INPUT / V3_2_URBAN_AREAS).exists():
+        urban_areas.update(read_json(INPUT / V3_2_URBAN_AREAS))
     metadata = [{"city_id": c["city_id"], "name_tr": c["city"], "country_tr": c["country"], **names[c["city_id"]]} for c in cities]
     panel = [p for p in T["tariff_panel_2015_2026"] if p["city_id"] not in touched]
     for old in T["tariff_panel_2015_2026"]:
@@ -1003,6 +1028,13 @@ def build():
         checked = (final.get(cid) or {}).get("tarih") or "2026-12-13"
         use_urban_area(r, urban_areas.get(cid))
         c = derive_city(new_city_row(r, checked), macro[iso])
+        if (final.get(cid) or {}).get("release") == "3.2" and c["other_fare_local"] is None:
+            if num(c["fare_local"]) == 0:
+                c["missing_other_fare_reason"] = "fare_free"
+            elif c["source_tier"] == "C":
+                c["missing_other_fare_reason"] = "fare_page_not_readable"
+            else:
+                c["missing_other_fare_reason"] = "not_on_fare_page"
         c["source_id"] = sources.id(c["fare_url"], checked)
         for k in ("date_url", "other_fare_url", "population_url"):
             sources.id(c[k], checked)
@@ -1106,6 +1138,8 @@ def build():
                 for old, new in replacements:
                     row[k] = row[k].replace(old, new)
     english = {**read_json(INPUT / "v3_0_translations_en.json"), **read_json(INPUT / SECOND_FARES)["texts_en"], **read_json(INPUT / NEW_TRANSLATIONS)}
+    if (INPUT / V3_2_TRANSLATIONS).exists():
+        english.update(read_json(INPUT / V3_2_TRANSLATIONS))
     T["translations_en"] = [{"text": k, "text_en": v} for k, v in english.items()]
     fields["translations_en"] = ["text", "text_en"]
     return fields, T, {"notes": notes, "replacements": replacements, "added_notes": added, "schema": schema, "expired": expired, "touched": sorted(touched), "final": final, "records": records}
@@ -1183,7 +1217,7 @@ def main():
         return check()
     fields, tables, info = build()
     missing = [r["city_id"] for r in info["records"] if r["city_id"] not in info["final"]]
-    unproven = [k for k, e in info["final"].items() if e["kanit_turu"] == "teyit_yok" or not e.get("ikinci_ucret") or not e.get("yan_tablo")]
+    unproven = [k for k, e in info["final"].items() if e["kanit_turu"] == "teyit_yok" or not e.get("ikinci_ucret") or (e.get("release") != "3.2" and not e.get("yan_tablo"))]
     if (missing or unproven) and "--draft" not in sys.argv:
         sys.exit(f"Not built. Without final verification: {missing}; not confirmed: {unproven}")
     for old in OUT.glob("cities_161.csv"):

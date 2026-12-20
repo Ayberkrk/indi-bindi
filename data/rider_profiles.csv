@@ -507,3 +507,23 @@ G225,Lefkoşa,EUR,disabled,2.0,0.0,1.0,1,Tekerlekli sandalye kullananlar ve gör
 G230,Phnom Penh,KHR,student,1500.0,0.0,1.0,1,Öğrenciler ücretsiz.,,,https://www.cambodianess.com/article/more-opt-for-city-bus-over-own-transport
 G230,Phnom Penh,KHR,senior_65,1500.0,0.0,1.0,1,Yaşlılar ücretsiz.,,,https://www.cambodianess.com/article/more-opt-for-city-bus-over-own-transport
 G230,Phnom Penh,KHR,disabled,1500.0,0.0,1.0,1,Engelliler ücretsiz.,,,https://www.cambodianess.com/article/more-opt-for-city-bus-over-own-transport
+G246,Çimkent,KZT,student,70.0,0.0,1.0,1,Çimkent'te kayıtlı okul öğrencileri (11. sınıfa kadar) ücretsiz.,11. sınıfa kadar öğrenci,,https://otyrar.kz/2026/10/v-shymkente-hotyat-povysit-stoimost-proezda-v-avtobusah/
+G266,Bandung,IDR,student,4900.0,2000.0,0.591837,0,Kayıtlı elektronik kartla öğrenciler 2.000 IDR.,,,https://jabarprov.go.id/berita/metro-jabar-trans-resmi-diluncurkan-transportasi-massal-modern-bandung-raya-11005
+G266,Bandung,IDR,senior_65,4900.0,2000.0,0.591837,0,60 yaş üstü kayıtlı elektronik kartla 2.000 IDR.,60+,,https://jabarprov.go.id/berita/metro-jabar-trans-resmi-diluncurkan-transportasi-massal-modern-bandung-raya-11005
+G266,Bandung,IDR,disabled,4900.0,2000.0,0.591837,0,Engelliler kayıtlı elektronik kartla 2.000 IDR.,,,https://jabarprov.go.id/berita/metro-jabar-trans-resmi-diluncurkan-transportasi-massal-modern-bandung-raya-11005
+G267,Surabaya,IDR,student,5000.0,2500.0,0.5,0,Öğrenci kimliği ile yüzde 50 indirim (2.500 IDR).,,,https://news.detik.com/berita/d-6891961/tarif-dan-rute-suroboyo-bus-lengkap-cara-bayarnya
+G268,Medan,IDR,student,5000.0,3000.0,0.4,0,Kayıtlı öğrenciler 3.000 IDR.,,,https://news.detik.com/berita/d-7711466/tidak-lagi-gratis-segini-tarif-bus-listrik-di-medan-tahun-2025
+G268,Medan,IDR,senior_65,5000.0,3000.0,0.4,0,Kayıtlı yaşlılar 3.000 IDR.,,,https://news.detik.com/berita/d-7711466/tidak-lagi-gratis-segini-tarif-bus-listrik-di-medan-tahun-2025
+G268,Medan,IDR,disabled,5000.0,3000.0,0.4,0,Kayıtlı engelliler 3.000 IDR.,,,https://news.detik.com/berita/d-7711466/tidak-lagi-gratis-segini-tarif-bus-listrik-di-medan-tahun-2025
+G270,Semarang,IDR,student,3500.0,1000.0,0.714286,0,Öğrenci kimliği veya okul üniformasıyla 1.000 IDR.,,,https://jdih.semarangkota.go.id/dokumen/view/peraturan-wali-kota-semarang-nomor-50-tahun-2025-tentang-peninjauan-tarif-retribusi-daerah-pada-jasa-pelayanan-bus-rapid-transit-trans-semarang-2823
+G270,Semarang,IDR,senior_65,3500.0,1000.0,0.714286,0,60 yaş üstü kimlik kartıyla 1.000 IDR.,60+,,https://jdih.semarangkota.go.id/dokumen/view/peraturan-wali-kota-semarang-nomor-50-tahun-2025-tentang-peninjauan-tarif-retribusi-daerah-pada-jasa-pelayanan-bus-rapid-transit-trans-semarang-2823
+G270,Semarang,IDR,disabled,3500.0,1000.0,0.714286,0,Engelli ve gazi kimliğiyle 1.000 IDR.,,,https://jdih.semarangkota.go.id/dokumen/view/peraturan-wali-kota-semarang-nomor-50-tahun-2025-tentang-peninjauan-tarif-retribusi-daerah-pada-jasa-pelayanan-bus-rapid-transit-trans-semarang-2823
+G271,Makassar,IDR,student,4600.0,0.0,1.0,1,Öğrenciler ücretsiz (kayıtlı kartla).,,,https://makassar.antaranews.com/berita/319022/pemprov-sulsel-menetapkan-tarif-teman-bus-trans-mamminasata
+G271,Makassar,IDR,senior_65,4600.0,0.0,1.0,1,Yaşlılar ücretsiz.,,,https://makassar.antaranews.com/berita/319022/pemprov-sulsel-menetapkan-tarif-teman-bus-trans-mamminasata
+G271,Makassar,IDR,disabled,4600.0,0.0,1.0,1,Engelliler ücretsiz.,,,https://makassar.antaranews.com/berita/319022/pemprov-sulsel-menetapkan-tarif-teman-bus-trans-mamminasata
+G274,Cebu City,PHP,student,14.0,11.25,0.196429,0,"Öğrenci kimliği ile yüzde 20 indirim (11,25 PHP).",,,https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28
+G274,Cebu City,PHP,senior_65,14.0,11.25,0.196429,0,"Yaşlı kimliği ile yüzde 20 indirim (11,25 PHP).",60+,,https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28
+G274,Cebu City,PHP,disabled,14.0,11.25,0.196429,0,"PWD kimliği ile yüzde 20 indirim (11,25 PHP).",,,https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28
+G275,Davao City,PHP,student,14.0,11.25,0.196429,0,"Öğrenci kimliği ile yüzde 20 indirim (11,25 PHP).",,,https://www.sunstar.com.ph/davao/rising-fuel-costs-force-fare-hikes-across-davao-region
+G275,Davao City,PHP,senior_65,14.0,11.25,0.196429,0,"Yaşlı kimliği ile yüzde 20 indirim (11,25 PHP).",60+,,https://www.sunstar.com.ph/davao/rising-fuel-costs-force-fare-hikes-across-davao-region
+G275,Davao City,PHP,disabled,14.0,11.25,0.196429,0,"PWD kimliği ile yüzde 20 indirim (11,25 PHP).",,,https://www.sunstar.com.ph/davao/rising-fuel-costs-force-fare-hikes-across-davao-region

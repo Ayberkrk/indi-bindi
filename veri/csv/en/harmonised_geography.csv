@@ -299,3 +299,185 @@ G228,Colombo,Sri Lanka,LKA,UN urban area,5264063,1352,3894,2026,un_urban_area,Co
 G229,Dhaka,Bangladesh,BGD,UN urban area,37429156,6989,5355,2026,un_urban_area,Dhaka,37429156,6989,5355.4,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Dhaka).
 G230,Phnom Penh,Cambodia,KHM,UN urban area,2264539,359,6308,2026,un_urban_area,Phnom Penh,2264539,359,6307.9,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Phnum Pénh (Phnom Penh)).
 G231,Luanda,Angola,AGO,UN urban area,11723099,1051,11154,2026,un_urban_area,Luanda,11723099,1051,11154.2,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Luanda).
+G232,Las Vegas,United States,USA,UN urban area,2193398,704,3116,2026,un_urban_area,Las Vegas,2193398,704,3115.6,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Las Vegas).
+G233,San Antonio,United States,USA,UN urban area,1719635,706,2436,2026,un_urban_area,San Antonio,1719635,706,2435.7,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (San Antonio).
+G234,Sacramento,United States,USA,UN urban area,1529890,610,2508,2026,un_urban_area,Sacramento,1529890,610,2508,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Sacramento).
+G235,Naples,Italy,ITA,UN urban area,2754762,539,5111,2026,un_urban_area,Naples,2754762,539,5110.9,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Naples).
+G236,Sendai,Japan,JPN,UN urban area,1249258,299,4178,2026,un_urban_area,Sendai,1249258,299,4178.1,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Sendai).
+G237,Hiroshima,Japan,JPN,UN urban area,1177860,336,3506,2026,un_urban_area,Hiroshima,1177860,336,3505.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Hiroshima).
+G238,Naha,Japan,JPN,UN urban area,1059406,312,3396,2026,un_urban_area,Naha,1059406,312,3395.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Naha).
+G239,Daegu,South Korea,KOR,UN urban area,2323365,288,8067,2026,un_urban_area,Daegu,2323365,288,8067.2,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Daegu).
+G240,Daejeon,South Korea,KOR,UN urban area,1513768,204,7420,2026,un_urban_area,Daejeon,1513768,204,7420.4,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Daejeon).
+G241,Gwangju,South Korea,KOR,UN urban area,1438457,190,7571,2026,un_urban_area,Gwangju,1438457,190,7570.8,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Gwangju).
+G242,Dammam,Saudi Arabia,SAU,UN urban area,2371023,520,4560,2026,un_urban_area,Dammam,2371023,520,4559.7,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Dammam).
+G243,Mecca,Saudi Arabia,SAU,UN urban area,1720261,236,7289,2026,un_urban_area,Mecca,1720261,236,7289.2,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Mecca).
+G244,Medina,Saudi Arabia,SAU,UN urban area,1459414,269,5425,2026,un_urban_area,Medina,1459414,269,5425.3,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Medina).
+G245,Kharkiv,Ukraine,UKR,UN urban area,1313460,230,5711,2026,un_urban_area,Kharkiv,1313460,230,5710.7,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Kharkiv).
+G246,Shymkent,Kazakhstan,KAZ,UN urban area,1200845,247,4862,2026,un_urban_area,Shymkent,1200845,247,4861.7,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Shymkent).
+G247,Novosibirsk,Russia,RUS,UN urban area,1637266,,,2026,un_urban_area,Novosibirsk,1637266,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Novosibirsk).
+G248,Nizhny Novgorod,Russia,RUS,UN urban area,1198245,,,2026,un_urban_area,Nizhny Novgorod,1198245,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Nizhny Novgorod).
+G249,Yekaterinburg,Russia,RUS,UN urban area,1548187,,,2026,un_urban_area,Yekaterinburg,1548187,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Yekaterinburg).
+G250,Kazan,Russia,RUS,UN urban area,1329825,,,2026,un_urban_area,Kazan,1329825,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Kazan).
+G251,Rostov-on-Don,Russia,RUS,UN urban area,1143123,,,2026,un_urban_area,Rostov-on-Don,1143123,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Rostov-on-Don).
+G252,Goiânia,Brazil,BRA,UN urban area,1500980,,,2026,un_urban_area,Goiânia,1500980,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Goiânia).
+G253,Belém,Brazil,BRA,UN urban area,1390060,,,2026,un_urban_area,Belém,1390060,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Belém).
+G254,Campinas,Brazil,BRA,UN urban area,1181600,,,2026,un_urban_area,Campinas,1181600,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Campinas).
+G255,São Luís,Brazil,BRA,UN urban area,1080990,,,2026,un_urban_area,São Luís,1080990,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (São Luís).
+G256,Vitória,Brazil,BRA,UN urban area,1226500,,,2026,un_urban_area,Vitória,1226500,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Vitória).
+G257,Natal,Brazil,BRA,UN urban area,784250,,,2026,un_urban_area,Natal,784250,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Natal).
+G258,João Pessoa,Brazil,BRA,UN urban area,897050,,,2026,un_urban_area,João Pessoa,897050,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (João Pessoa).
+G259,Maceió,Brazil,BRA,UN urban area,994620,,,2026,un_urban_area,Maceió,994620,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Maceió).
+G260,Tijuana,Mexico,MEX,UN urban area,1810645,,,2026,un_urban_area,Tijuana,1810645,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Tijuana).
+G261,León,Mexico,MEX,UN urban area,1579803,,,2026,un_urban_area,León,1579803,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (León).
+G262,Torreón,Mexico,MEX,UN urban area,690193,,,2026,un_urban_area,Torreón,690193,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Torreón).
+G263,Ciudad Juárez,Mexico,MEX,UN urban area,1501551,,,2026,un_urban_area,Ciudad Juárez,1501551,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Ciudad Juárez).
+G264,Santa Cruz de la Sierra,Bolivia,BOL,UN urban area,1600000,,,2026,un_urban_area,Santa Cruz de la Sierra,1600000,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Santa Cruz de la Sierra).
+G265,Cochabamba,Bolivia,BOL,UN urban area,665000,,,2026,un_urban_area,Cochabamba,665000,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Cochabamba).
+G266,Bandung,Indonesia,IDN,UN urban area,8909104,1016,8769,2026,un_urban_area,Bandung,8909104,1016,8768.8,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Bandung).
+G267,Surabaya,Indonesia,IDN,UN urban area,6843503,1303,5252,2026,un_urban_area,Surabaya,6843503,1303,5252.1,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Surabaya).
+G268,Medan,Indonesia,IDN,UN urban area,4245895,603,7041,2026,un_urban_area,Medan,4245895,603,7041.3,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Medan).
+G269,Yogyakarta,Indonesia,IDN,UN urban area,2793747,653,4278,2026,un_urban_area,Yogyakarta,2793747,653,4278.3,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Yogyakarta).
+G270,Semarang,Indonesia,IDN,UN urban area,2679349,416,6441,2026,un_urban_area,Semarang,2679349,416,6440.7,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Semarang).
+G271,Makassar,Indonesia,IDN,UN urban area,2255088,360,6264,2026,un_urban_area,Makassar,2255088,360,6264.1,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Makassar).
+G272,Palembang,Indonesia,IDN,UN urban area,2132576,248,8599,2026,un_urban_area,Palembang,2132576,248,8599.1,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Palembang).
+G273,Alexandria,Egypt,EGY,UN urban area,7266957,,,2026,un_urban_area,Alexandria,7266957,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Alexandria).
+G274,Cebu City,Philippines,PHL,UN urban area,3044564,,,2026,un_urban_area,Cebu City,3044564,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Cebu City).
+G275,Davao City,Philippines,PHL,UN urban area,1546026,,,2026,un_urban_area,Davao City,1546026,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Davao City).
+G276,Da Nang,Vietnam,VNM,UN urban area,1142621,,,2026,un_urban_area,Da Nang,1142621,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Da Nang).
+G277,Marrakesh,Morocco,MAR,UN urban area,1021530,,,2026,un_urban_area,Marrakesh,1021530,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Marrakesh).
+G278,Suzhou,China,CHN,UN urban area,7741751,1169,6623,2026,un_urban_area,Suzhou,7741751,1169,6622.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Suzhou).
+G279,Tianjin,China,CHN,UN urban area,7318511,543,13478,2026,un_urban_area,Tianjin,7318511,543,13477.9,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Tianjin).
+G280,Chongqing,China,CHN,UN urban area,7029204,548,12827,2026,un_urban_area,Chongqing,7029204,548,12827,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Chongqing).
+G281,Nanjing,China,CHN,UN urban area,6793988,723,9397,2026,un_urban_area,Nanjing,6793988,723,9396.9,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Nanjing).
+G282,Shenyang,China,CHN,UN urban area,5679026,480,11831,2026,un_urban_area,Shenyang,5679026,480,11831.3,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Shenyang).
+G283,Xi'an,China,CHN,UN urban area,5216357,622,8386,2026,un_urban_area,Xi'an,5216357,622,8386.4,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Xi'an).
+G284,Zhengzhou,China,CHN,UN urban area,4867461,582,8363,2026,un_urban_area,Zhengzhou,4867461,582,8363.3,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Zhengzhou).
+G285,Hefei,China,CHN,UN urban area,4864171,501,9709,2026,un_urban_area,Hefei,4864171,501,9708.9,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Hefei).
+G286,Harbin,China,CHN,UN urban area,4370578,417,10481,2026,un_urban_area,Harbin,4370578,417,10481,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Harbin).
+G287,Wenzhou,China,CHN,UN urban area,4168028,536,7776,2026,un_urban_area,Wenzhou,4168028,536,7776.2,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Wenzhou).
+G288,Taiyuan,China,CHN,UN urban area,4012695,345,11631,2026,un_urban_area,Taiyuan,4012695,345,11631,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Taiyuan).
+G289,Urumqi,China,CHN,UN urban area,3775368,306,12338,2026,un_urban_area,Urumqi,3775368,306,12337.8,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Ürümqi).
+G290,Qingdao,China,CHN,UN urban area,3609963,518,6969,2026,un_urban_area,Qingdao,3609963,518,6969,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Qingdao).
+G291,Jinan,China,CHN,UN urban area,3463399,444,7800,2026,un_urban_area,Jinan,3463399,444,7800.4,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Jinan).
+G292,Changsha,China,CHN,UN urban area,3459346,403,8584,2026,un_urban_area,Changsha,3459346,403,8584,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Changsha).
+G293,Changchun,China,CHN,UN urban area,3336074,263,12685,2026,un_urban_area,Changchun,3336074,263,12684.7,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Changchun).
+G294,Nanchang,China,CHN,UN urban area,3293851,398,8276,2026,un_urban_area,Nanchang,3293851,398,8276,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Nanchang).
+G295,Nanning,China,CHN,UN urban area,3285445,238,13804,2026,un_urban_area,Nanning,3285445,238,13804.4,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Nanning).
+G296,Kunming,China,CHN,UN urban area,3223956,354,9107,2026,un_urban_area,Kunming,3223956,354,9107.2,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Kunming).
+G297,Ningbo,China,CHN,UN urban area,3133522,530,5912,2026,un_urban_area,Ningbo,3133522,530,5912.3,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Ningbo).
+G298,Shijiazhuang,China,CHN,UN urban area,2982794,394,7571,2026,un_urban_area,Shijiazhuang,2982794,394,7570.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Shijiazhuang).
+G299,Fuzhou,China,CHN,UN urban area,2905610,255,11395,2026,un_urban_area,Fuzhou,2905610,255,11394.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Fuzhou).
+G300,Dalian,China,CHN,UN urban area,2796584,258,10839,2026,un_urban_area,Dalian,2796584,258,10839.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Dalian).
+G301,Guiyang,China,CHN,UN urban area,2675567,297,9009,2026,un_urban_area,Guiyang,2675567,297,9008.6,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Guiyang).
+G302,Changzhou,China,CHN,UN urban area,2647135,521,5081,2026,un_urban_area,Changzhou,2647135,521,5080.9,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Changzhou).
+G303,Kolkata,India,IND,UN urban area,22646412,2348,9645,2026,un_urban_area,Kolkata,22646412,2348,9645,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Kolkata).
+G304,Ahmedabad,India,IND,UN urban area,7667167,367,20891,2026,un_urban_area,Ahmedabad,7667167,367,20891.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Ahmedabad).
+G305,Surat,India,IND,UN urban area,6970910,287,24289,2026,un_urban_area,Surat,6970910,287,24288.9,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Surat).
+G306,Kozhikode,India,IND,UN urban area,6185294,1090,5675,2026,un_urban_area,Kozhikode,6185294,1090,5674.6,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Kozhikode).
+G307,Kochi,India,IND,UN urban area,5152610,1288,4000,2026,un_urban_area,Kochi,5152610,1288,4000.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Kochi).
+G308,Lucknow,India,IND,UN urban area,5087496,510,9975,2026,un_urban_area,Lucknow,5087496,510,9975.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Lucknow).
+G309,Kanpur,India,IND,UN urban area,4348917,309,14074,2026,un_urban_area,Kanpur,4348917,309,14074.2,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Kanpur).
+G310,Jaipur,India,IND,UN urban area,4096212,453,9042,2026,un_urban_area,Jaipur,4096212,453,9042.4,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Jaipur).
+G311,Indore,India,IND,UN urban area,3500688,279,12547,2026,un_urban_area,Indore,3500688,279,12547.3,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Indore).
+G312,Nagpur,India,IND,UN urban area,3268831,282,11592,2026,un_urban_area,Nagpur,3268831,282,11591.6,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Nagpur).
+G313,Thiruvananthapuram,India,IND,UN urban area,2963014,374,7922,2026,un_urban_area,Thiruvananthapuram,2963014,374,7922.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Thiruvananthapuram).
+G314,Agra,India,IND,UN urban area,2803663,210,13351,2026,un_urban_area,Agra,2803663,210,13350.8,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Agra).
+G315,Bhopal,India,IND,UN urban area,2507664,238,10536,2026,un_urban_area,Bhopal,2507664,238,10536.4,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Bhopal).
+G316,Chandigarh,India,IND,UN urban area,2451669,364,6735,2026,un_urban_area,Chandigarh,2451669,364,6735.4,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Chandigarh).
+G317,Coimbatore,India,IND,UN urban area,2406204,411,5855,2026,un_urban_area,Coimbatore,2406204,411,5854.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Coimbatore).
+G318,Vadodara,India,IND,UN urban area,2293031,215,10665,2026,un_urban_area,Vadodara,2293031,215,10665.3,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Vadodara).
+G319,Madurai,India,IND,UN urban area,2149990,213,10094,2026,un_urban_area,Madurai,2149990,213,10093.8,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Madurai).
+G320,Nashik,India,IND,UN urban area,2012119,203,9912,2026,un_urban_area,Nashik,2012119,203,9911.9,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Nashik).
+G321,Visakhapatnam,India,IND,UN urban area,1645247,208,7910,2026,un_urban_area,Visakhapatnam,1645247,208,7909.8,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Visakhapatnam).
+G322,Guwahati,India,IND,UN urban area,1320381,191,6913,2026,un_urban_area,Guwahati,1320381,191,6913,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Guwahati).
+G323,Lanzhou,China,CHN,UN urban area,2264853,181,12513,2026,un_urban_area,Lanzhou,2264853,181,12513,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Lanzhou).
+G324,Hohhot,China,CHN,UN urban area,1991213,226,8811,2026,un_urban_area,Hohhot,1991213,226,8810.7,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Hohhot).
+G325,Xiamen,China,CHN,UN urban area,1785179,157,11371,2026,un_urban_area,Xiamen,1785179,157,11370.6,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Xiamen City).
+G326,Luoyang,China,CHN,UN urban area,1721738,336,5124,2026,un_urban_area,Luoyang,1721738,336,5124.2,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Luoyang).
+G327,Nantong,China,CHN,UN urban area,1682775,368,4573,2026,un_urban_area,Nantong,1682775,368,4572.8,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Nantong).
+G328,Wuhu,China,CHN,UN urban area,1629927,121,13470,2026,un_urban_area,Wuhu,1629927,121,13470.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Wuhu).
+G329,Taizhou,China,CHN,UN urban area,1486397,328,4532,2026,un_urban_area,Taizhou,1486397,328,4531.7,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Taizhou).
+G330,Xuzhou,China,CHN,UN urban area,1394380,230,6063,2026,un_urban_area,Xuzhou,1394380,230,6062.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Xuzhou).
+G331,Huai'an,China,CHN,UN urban area,1348426,137,9843,2026,un_urban_area,Huai'an,1348426,137,9842.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Huaiyin District).
+G332,Quanzhou,China,CHN,UN urban area,3279664,677,4844,2026,un_urban_area,Quanzhou,3279664,677,4844.4,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Quanzhou).
+G333,Putian,China,CHN,UN urban area,1868571,332,5628,2026,un_urban_area,Putian,1868571,332,5628.2,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Putian).
+G334,Yinchuan,China,CHN,UN urban area,1802579,258,6987,2026,un_urban_area,Yinchuan,1802579,258,6986.7,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Yinchuan).
+G335,Datong,China,CHN,UN urban area,1572222,218,7212,2026,un_urban_area,Datong,1572222,218,7212,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Datong).
+G336,Haikou,China,CHN,UN urban area,1460299,204,7158,2026,un_urban_area,Haikou,1460299,204,7158.3,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Xiuying District).
+G337,Jilin City,China,CHN,UN urban area,1443414,96,15036,2026,un_urban_area,Jilin City,1443414,96,15035.6,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Jilin City).
+G338,Xining,China,CHN,UN urban area,1357407,136,9981,2026,un_urban_area,Xining,1357407,136,9980.9,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Xining).
+G339,Zhongshan,China,CHN,UN urban area,1333539,260,5129,2026,un_urban_area,Zhongshan,1333539,260,5129,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Zhongshan).
+G340,Yichang,China,CHN,UN urban area,1306771,133,9825,2026,un_urban_area,Yichang,1306771,133,9825.3,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Yichang).
+G341,Zhangzhou,China,CHN,UN urban area,1230497,279,4410,2026,un_urban_area,Zhangzhou,1230497,279,4410.4,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Zhangzhou).
+G342,Ganzhou,China,CHN,UN urban area,1216853,128,9507,2026,un_urban_area,Ganzhou,1216853,128,9506.7,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Ganzhou).
+G343,Huainan,China,CHN,UN urban area,1099057,143,7686,2026,un_urban_area,Huainan,1099057,143,7685.7,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Tianjia‘an).
+G344,Yancheng,China,CHN,UN urban area,1092075,207,5276,2026,un_urban_area,Yancheng,1092075,207,5275.7,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Yancheng).
+G345,Kaifeng,China,CHN,UN urban area,1083379,143,7576,2026,un_urban_area,Kaifeng,1083379,143,7576.1,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Kaifeng).
+G346,Zunyi,China,CHN,UN urban area,1059026,111,9541,2026,un_urban_area,Zunyi,1059026,111,9540.8,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Honghuagang).
+G347,Chaozhou,China,CHN,UN urban area,6446205,1228,5249,2026,un_urban_area,Chaozhou,6446205,1228,5249.4,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Chaozhou).
+G348,Kollam,India,IND,UN urban area,3074562,,,2026,un_urban_area,Kollam,3074562,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Kollam).
+G349,Ponnani,India,IND,UN urban area,2409567,,,2026,un_urban_area,Ponnani,2409567,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Ponnani).
+G350,Thalassery,India,IND,UN urban area,1038647,,,2026,un_urban_area,Thalassery,1038647,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Thalassery).
+G351,Bhubaneshwar,India,IND,UN urban area,1146434,,,2026,un_urban_area,Bhubaneshwar,1146434,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Bhubaneshwar).
+G352,Jabalpur,India,IND,UN urban area,1582131,,,2026,un_urban_area,Jabalpur,1582131,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Jabalpur).
+G353,Raipur,India,IND,UN urban area,1478688,,,2026,un_urban_area,Raipur,1478688,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Raipur).
+G354,Chhatrapati Sambhajinagar,India,IND,UN urban area,1567020,,,2026,un_urban_area,Chhatrapati Sambhajinagar,1567020,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Chhatrapati Sambhajinagar).
+G355,Ranchi,India,IND,UN urban area,1819944,,,2026,un_urban_area,Ranchi,1819944,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Ranchi).
+G356,Salem,India,IND,UN urban area,1337000,,,2026,un_urban_area,Salem,1337000,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Salem).
+G357,Tiruchirappalli,India,IND,UN urban area,1349040,,,2026,un_urban_area,Tiruchirappalli,1349040,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Tiruchirappalli).
+G358,Vijayawada,India,IND,UN urban area,1351098,,,2026,un_urban_area,Vijayawada,1351098,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Vijayawada).
+G359,Mysuru,India,IND,UN urban area,1342126,,,2026,un_urban_area,Mysuru,1342126,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Mysuru).
+G360,Patna,India,IND,UN urban area,3309383,,,2026,un_urban_area,Patna,3309383,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Patna).
+G361,Dehradun,India,IND,UN urban area,1219198,,,2026,un_urban_area,Dehradun,1219198,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Dehradun).
+G362,Jammu,India,IND,UN urban area,1154466,,,2026,un_urban_area,Jammu,1154466,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Jammu).
+G363,Srinagar,India,IND,UN urban area,1126638,,,2026,un_urban_area,Srinagar,1126638,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Srinagar).
+G364,Amritsar,India,IND,UN urban area,1303330,,,2026,un_urban_area,Amritsar,1303330,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Amritsar).
+G365,Ludhiana,India,IND,UN urban area,2245106,,,2026,un_urban_area,Ludhiana,2245106,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Ludhiana).
+G366,Rajkot,India,IND,UN urban area,1581235,,,2026,un_urban_area,Rajkot,1581235,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Rajkot).
+G367,Gorakhpur,India,IND,UN urban area,1519206,,,2026,un_urban_area,Gorakhpur,1519206,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Gorakhpur).
+G368,Varanasi,India,IND,UN urban area,3858863,,,2026,un_urban_area,Varanasi,3858863,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Varanasi).
+G369,Prayagraj,India,IND,UN urban area,2347869,,,2026,un_urban_area,Prayagraj,2347869,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Prayagraj).
+G370,Meerut,India,IND,UN urban area,2209886,,,2026,un_urban_area,Meerut,2209886,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Meerut).
+G371,Bareilly,India,IND,UN urban area,1635214,,,2026,un_urban_area,Bareilly,1635214,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Bareilly).
+G372,Solapur,India,IND,UN urban area,1102702,,,2026,un_urban_area,Solapur,1102702,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Solapur).
+G373,Mendoza,Argentina,ARG,UN urban area,1056893,,,2026,un_urban_area,Mendoza,1056893,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Mendoza).
+G374,Cartagena,Colombia,COL,UN urban area,931500,,,2026,un_urban_area,Cartagena,931500,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Cartagena).
+G375,Chattogram,Bangladesh,BGD,UN urban area,3504932,,,2026,un_urban_area,Chattogram,3504932,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Chattogram).
+G376,Angeles,Philippines,PHL,UN urban area,1679075,,,2026,un_urban_area,Angeles,1679075,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Angeles).
+G377,Haiphong,Vietnam,VNM,UN urban area,895713,,,2026,un_urban_area,Haiphong,895713,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Haiphong).
+G378,Can Tho,Vietnam,VNM,UN urban area,873688,,,2026,un_urban_area,Can Tho,873688,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Can Tho).
+G379,Denpasar,Indonesia,IDN,UN urban area,2352734,,,2026,un_urban_area,Denpasar,2352734,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Denpasar).
+G380,Batam City,Indonesia,IDN,UN urban area,1500354,,,2026,un_urban_area,Batam City,1500354,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Batam).
+G381,Malang,Indonesia,IDN,UN urban area,1899616,,,2026,un_urban_area,Malang,1899616,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Malang).
+G382,Tasikmalaya,Indonesia,IDN,UN urban area,2827255,,,2026,un_urban_area,Tasikmalaya,2827255,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Tasikmalaya).
+G383,Purwokerto,Indonesia,IDN,UN urban area,1331010,,,2026,un_urban_area,Purwokerto,1331010,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Purwokerto).
+G384,Pekanbaru,Indonesia,IDN,UN urban area,1208872,,,2026,un_urban_area,Pekanbaru,1208872,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Pekanbaru).
+G385,Padang,Indonesia,IDN,UN urban area,1184342,,,2026,un_urban_area,Padang,1184342,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Padang).
+G386,Lubango,Angola,AGO,UN urban area,805272,,,2026,un_urban_area,Lubango,805272,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Lubango).
+G387,Cabinda,Angola,AGO,UN urban area,722993,,,2026,un_urban_area,Cabinda,722993,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Cabinda (Tchiowa)).
+G388,Fez,Morocco,MAR,UN urban area,1182963,,,2026,un_urban_area,Fez,1182963,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Fes).
+G389,El Mansura,Egypt,EGY,UN urban area,632330,,,2026,un_urban_area,El Mansura,632330,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (El Mansoura).
+G390,Asyut,Egypt,EGY,UN urban area,562061,,,2026,un_urban_area,Asyut,562061,,,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Asyut).
+G391,Kinshasa,Democratic Republic of the Congo,COD,UN urban area,11078527,515,21512,2026,un_urban_area,Kinshasa,11078527,515,21511.7,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Kinshasa).
+G392,Yaoundé,Cameroon,CMR,UN urban area,5244714,338,15517,2026,un_urban_area,Yaoundé,5244714,338,15516.9,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Yaoundé).
+G393,Douala,Cameroon,CMR,UN urban area,4202309,289,14541,2026,un_urban_area,Douala,4202309,289,14540.9,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Douala).
+G394,Maputo,Mozambique,MOZ,UN urban area,3233347,493,6559,2026,un_urban_area,Maputo,3233347,493,6558.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Maputo).
+G395,Antananarivo,Madagascar,MDG,UN urban area,3992888,465,8587,2026,un_urban_area,Antananarivo,3992888,465,8586.9,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Antananarivo).
+G396,Ouagadougou,Burkina Faso,BFA,UN urban area,2415266,,,2026,un_urban_area,Ouagadougou,2415266,,,2026,,,aligned_urban_area,worldometers.info,"BM kentsel alanı (Ouagadougou). İdari sınır: Ouagadougou: 3206222 kişi, None km² (2025, UN WUP 2025)."
+G397,Lome,Togo,TGO,UN urban area,2188376,,,2026,un_urban_area,Lome,2188376,,,2026,,,aligned_urban_area,worldometers.info,"BM kentsel alanı (Lomé). İdari sınır: Lomé: 2415011 kişi, None km² (2025, UN WUP 2025)."
+G398,Harare,Zimbabwe,ZWE,UN urban area,2163148,610,3546,2026,un_urban_area,Harare,2163148,610,3546.1,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Harare).
+G399,Abidjan,Côte d'Ivoire,CIV,UN urban area,4395243,,,2026,un_urban_area,Abidjan,4395243,,,2026,,,aligned_urban_area,worldometers.info,"BM kentsel alanı (Abidjan). İdari sınır: Abidjan: 6621711 kişi, None km² (2025, UN WUP 2025)."
+G400,Karachi,Pakistan,PAK,UN urban area,21857801,874,25009,2026,un_urban_area,Karachi,21857801,874,25008.9,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Karachi).
+G401,Lahore,Pakistan,PAK,UN urban area,15382388,977,15745,2026,un_urban_area,Lahore,15382388,977,15744.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Lahore).
+G402,Islamabad,Pakistan,PAK,UN urban area,4945537,566,8738,2026,un_urban_area,Islamabad,4945537,566,8737.7,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Islāmābād).
+G403,Yangon,Myanmar,MMR,UN urban area,5651389,514,10995,2026,un_urban_area,Yangon,5651389,514,10994.9,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Yangon).
+G404,Ulaanbaatar,Mongolia,MNG,UN urban area,1618573,244,6633,2026,un_urban_area,Ulaanbaatar,1618573,244,6633.5,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Ulaanbaatar).
+G405,Tegucigalpa,Honduras,HND,UN urban area,1621765,170,9540,2026,un_urban_area,Tegucigalpa,1621765,170,9539.8,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Tegucigalpa).
+G406,San Salvador,El Salvador,SLV,UN urban area,1618561,266,6085,2026,un_urban_area,San Salvador,1618561,266,6084.8,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (San Salvador).
+G407,Port-au-Prince,Haiti,HTI,UN urban area,1871875,275,6807,2026,un_urban_area,Port-au-Prince,1871875,275,6806.8,2026,,,aligned_urban_area,worldometers.info,BM kentsel alanı (Port-au-Prince).
+G408,Dushanbe,Tajikistan,TJK,UN urban area,1556000,97,16041,2026,un_urban_area,Dushanbe,1556000,97,16041.2,2026,,,aligned_urban_area,demographia.com,BM kentsel alanı (Dushanbe).
+G409,Managua,Nicaragua,NIC,UN urban area,1479000,87,17000,2026,un_urban_area,Managua,1479000,87,17000,2026,,,aligned_urban_area,demographia.com,BM kentsel alanı (Managua).
+G410,Brazzaville,Republic of the Congo,COG,UN urban area,3118000,93,33527,2026,un_urban_area,Brazzaville,3118000,93,33526.9,2026,,,aligned_urban_area,demographia.com,BM kentsel alanı (Brazzaville).
+G411,Nouakchott,Mauritania,MRT,UN urban area,1584000,67,23642,2026,un_urban_area,Nouakchott,1584000,67,23641.8,2026,,,aligned_urban_area,demographia.com,BM kentsel alanı (Nouakchott).
+G412,Vientiane,Laos,LAO,UN urban area,1135000,50,22700,2026,un_urban_area,Vientiane,1135000,50,22700,2026,,,aligned_urban_area,demographia.com,BM kentsel alanı (Vientiane).
+G413,Bujumbura,Burundi,BDI,UN urban area,1196000,30,39867,2026,un_urban_area,Bujumbura,1196000,30,39866.7,2026,,,aligned_urban_area,demographia.com,BM kentsel alanı (Bujumbura).

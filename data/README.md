@@ -1,8 +1,8 @@
 # GTFA ana tabloları / GTFA source tables
 
-Bu klasörde GTFA 3.1'in 38 ana tablosu vardır. `veri/` klasöründeki Excel dosyaları ve sitenin verisi bu tablolardan üretilir. Dosyalar UTF-8 (BOM) kodludur, ondalık ayırıcı noktadır, boş hücre "bilinmiyor" veya "uygulanmaz" demektir, sıfır demek değildir.
+Bu klasörde GTFA 3.2'nin (GTFA 2027 baskısı, yayımlanmadı) 39 ana tablosu vardır. `veri/` klasöründeki Excel dosyaları ve sitenin verisi bu tablolardan üretilir. Dosyalar UTF-8 (BOM) kodludur, ondalık ayırıcı noktadır, boş hücre "bilinmiyor" veya "uygulanmaz" demektir, sıfır demek değildir.
 
-*These are the 38 source tables of GTFA 3.1. The workbooks in `veri/` and the website data are built from them. Files are UTF-8 with BOM and use a decimal point. An empty cell means unknown or not applicable, never zero.*
+*These are the 39 source tables of GTFA 3.2 (GTFA 2027 edition, not yet released). The workbooks in `veri/` and the website data are built from them. Files are UTF-8 with BOM and use a decimal point. An empty cell means unknown or not applicable, never zero.*
 
 **Anahtarlar / Keys:** `city_id` (şehir / city), `iso3` (ekonomi / economy), `source_id` (`source_index.csv`).
 

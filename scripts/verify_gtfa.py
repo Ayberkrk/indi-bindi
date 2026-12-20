@@ -20,7 +20,7 @@ import write_release_files
 import write_workbook
 
 SITE = gtfa.REPO / "site"
-CITIES, TURKIYE = 300, 81
+CITIES, TURKIYE = 482, 81
 PER_CITY = {  # table: rows per city
     "affordability": 1, "demographics": 1, "geography_harmonized": 1, "scenarios": 1, "scenario_audit": 1,
     "transit_infrastructure": 1, "city_coverage": 1, "transit_modes": 4, "tariff_panel_2015_2026": 12, "city_metadata": 1,

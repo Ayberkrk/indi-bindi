@@ -56,7 +56,7 @@ breakeven_rides,Sınırsız abonman eşitlik noktası: CEIL(abonman / tam ücret
 first_savings_ride,İlk kesin tasarruf binişi: FLOOR(abonman / tam ücret) + 1.
 card_acquisition_local,Fiziksel ulaşım kartı edinme / iade edilmeyen ilk gün ek maliyeti.
 first_month_44_local,44 binişlik tutar + kart edinme bedeli (ilk ay toplamı).
-rule_availability,"300 şehir için kural kapsam sınıflandırması (modeled_44_rule, has_pass_or_cap_in_rules, transfer_rule_only, no_documented_rule)."
+rule_availability,"482 şehir için kural kapsam sınıflandırması (modeled_44_rule, has_pass_or_cap_in_rules, transfer_rule_only, no_documented_rule)."
 transit_modes_status,"bus, metro, tram ve ferry için available veya no_service durumu (transit_modes.csv)."
 rider_class,"student, teacher, senior_65, disabled veya companion yolcu hakkı sınıfı (rider_profiles.csv)."
 first_day_extra_local,İlk gün biniş dışı kart bedeli / depozito dışı ek maliyet (payment_channels.csv).
@@ -70,7 +70,7 @@ burden_44_household_pct,100 × 44 biniş / kullanılabilir aylık hanehalkı gel
 change_ratio,İki nominal tarife arasındaki değişim. Ara dönemler atlanabilir.
 observation_type,"Yıllık panelde observed_valid_on_ref_date (doğrulanmış), carried_forward_derived (türetilmiş ileri taşıma) veya missing_no_archive ayrımı (tariff_panel_2015_2026.csv)."
 is_consecutive_verified,1: önceki revizyonla arada başka zam olmadığı doğrulandı; 0: ara zam ihtimali açık.
-survivorship_pop_ratio,Belirli yılda gözlenen şehirlerin ortalama nüfusunun 300 şehir ortalamasına oranı (>1 büyük şehir ağırlığı).
+survivorship_pop_ratio,Belirli yılda gözlenen şehirlerin ortalama nüfusunun 482 şehir ortalamasına oranı (>1 büyük şehir ağırlığı).
 aligned_population,Aynı coğrafi poligon üzerinde uyumlulaştırılmış kent merkezi/kentsel alan nüfusu (geography_harmonized.csv).
 rail_network_km,Toplam raylı sistem ağı km; rail_length_basis (route_km/line_km/track_km/no_service) belirtilir.
 trips_per_capita_year,Aynı hizmet alanı nüfusuna bölünmüş yıllık yolcu/biniş sayısı (transit_infrastructure.csv).
@@ -104,3 +104,21 @@ unresolved_records,Doğrulama günlüğünde bu konuda sonuçsuz kalan kayıt sa
 last_checked_on,Bu konudaki son kontrolün tarihi.
 last_evidence_url,Son kontrolde bakılan belge.
 last_note,Son kontrolün notu.
+original_gtfa_basis,GTFA tabanındaki özgün asgari ücret temeli (gross veya net).
+min_wage_gross_local,Yerel para biriminde aylık brüt asgari ücret (2026).
+min_wage_net_local,Yerel para biriminde gelir vergisi ve SGK sonrası aylık net asgari ücret (2026).
+pit_monthly_local,Asgari ücretten kesilen aylık gelir vergisi ve yerel vergi (yerel para).
+ssc_monthly_local,Asgari ücretten kesilen aylık çalışan sosyal güvenlik primi (yerel para).
+effective_deduction_pct,Brüt asgari ücretten yapılan toplam vergi ve prim kesintisi oranı (%).
+conversion_method,Brüt-net veya net-brüt asgari ücret dönüştürme yöntemi.
+burden_44_min_wage_gross_pct,44 binişin brüt asgari ücrete oranı (%).
+burden_44_min_wage_net_pct,44 binişin net asgari ücrete oranı (%).
+work_min_per_trip_gross,Brüt asgari ücretle tek biniş için gereken çalışma süresi (dakika).
+work_min_per_trip_net,Net asgari ücretle tek biniş için gereken çalışma süresi (dakika).
+source_url_tax_ssc,Asgari ücret vergi ve sosyal güvenlik kesintisi kaynağı URL'si.
+min_wage_net_conversion_method,Net/brüt asgari ücret uyumlaştırma yöntemi.
+tax_note,Asgari ücret vergi ve prim kesintisi formül notu.
+wage_gross_local,"Ekonomi düzeyinde aylık brüt asgari ücret (yerel para, 2026)."
+wage_net_local,"Ekonomi düzeyinde aylık net asgari ücret (yerel para, 2026)."
+wage_deduction_pct,Ekonomi düzeyinde asgari ücret toplam kesinti oranı (%).
+wage_tax_url,Ekonomi düzeyinde asgari ücret vergi/SGK kesinti kaynağı URL'si.

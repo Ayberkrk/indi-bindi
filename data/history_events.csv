@@ -143,7 +143,7 @@ T59,Tekirdağ,TUR,TRY,bus,Tam,2026-08-01,39.0,33.0,0.181818,1,B,https://www.teki
 T61,Trabzon,TUR,TRY,bus,Tam,2026-10-19,35.0,,,0,A,https://www.trabzon.bel.tr/Web/Icerik/trabzon-da-toplu-tasima-ucret-tarifesi-degisti,19 Ekim 2026 zammı: Ortahisar içi belediye otobüsü tam 27 TL → 35 TL
 T63,Şanlıurfa,TUR,TRY,bus,Tam,2026-03-25,25.0,,,0,C,https://www.urfahaberler.com/sanliurfada-ulasima-zam-geldi-iste-yeni,"25 Mart 2026 UKOME yürürlük: Urfa Kart tam bilet 25,00 TL"
 T63,Şanlıurfa,TUR,TRY,bus,Tam,2026-08-10,30.0,25.0,0.2,1,A,https://www.urfakart.com/biletfiyat.html,"10 Ağustos 2026 UKOME yürürlük: Urfa Kart tam bilet 25,00 TL'den 30,00 TL'ye çıktı"
-T65,Van,TUR,TRY,bus,Tam,2026-10-20,35.0,,,0,C,https://www.bolgegazetesivan.com/vanda-taksi-ve-toplu-tasima-ucretlerine-zam-iste-yeni-tarifeler,"13 Ekim 2026 karar, 19 Ekim 2026 yürürlük: Belvan Kart tam bilet 29,00 TL'den 35,00 TL'ye çıktı (Nisan 2026 29 TL tam günlenemedi)"
+T65,Van,TUR,TRY,bus,Tam,2026-10-20,35.0,,,0,A,https://van.bel.tr/uploads/ukome_kararlari/13102026.pdf,"13 Ekim 2026 karar, 19 Ekim 2026 yürürlük: Belvan Kart tam bilet 29,00 TL'den 35,00 TL'ye çıktı (Nisan 2026 29 TL tam günlenemedi)"
 T67,Zonguldak,TUR,TRY,bus,Tam,2026-07-07,35.0,,,0,B,https://www.zonguldak.bel.tr/uploads/dokumanlar/documents/GEL-R-TAR-FES----1795759478396-xd55p7.pdf#page=34,"7 Temmuz 2026 Zonguldak Belediye Meclisi kararı: halk otobüsü sivil tam bilet 35,00 TL (Kırat hariç)"
 T73,Şırnak,TUR,TRY,bus,Tam,2026-02-02,25.0,,,0,A,https://www.sirnak.bel.tr/2026-yili-ocak-ayi-meclis-kararlari/,"2 Şubat 2026 Şırnak Belediye Meclisi kararı: Şehri Nuh Kart sivil tam 17,50 TL'den 25,00 TL'ye yükseldi"
 G01,Londra,GBR,GBP,multi,Tam,2014-01-02,1.45,,,0,B,https://content.tfl.gov.uk/adult-fares.pdf#page=1,TfL bus & tram PAYG adult single fare £1.45 (pre-2015 baseline)
@@ -435,12 +435,12 @@ G84,Liverpool,GBR,GBP,bus,Tam,2022-09-18,2.0,,,0,C,https://www.liverpoolcityregi
 G85,Bristol,GBR,GBP,bus,Tam,2026-01-01,2.6,,,0,A,https://www.firstbus.co.uk/bristol-bath-and-west/tickets/tap-tap,Yürürlükteki tarife
 G87,Lyon,FRA,EUR,multi,Tam,2025-01-01,2.1,,,0,A,https://www.lyonmag.com/article/139575/les-tarifs-tcl-augmenteront-en-2025-et-en-2026-plus-de-95-des-usagers-sont-gagnants-jure-bruno-bernard,Yürürlükteki tarife
 G88,Marsilya,FRA,EUR,multi,Tam,2026-11-01,1.6,,,0,A,https://www.rtm.fr/nouveaux-tarifs,Yürürlükteki tarife
-G89,Toulouse,FRA,EUR,multi,Tam,2026-07-01,1.9,1.8,0.055556,1,C,https://www.lejournaltoulousain.fr/occitanie/haute-garonne/toulouse/tisseo-ticket-a-190-e-abonnement-a-59-e-nouveaux-tarifs-1er-juillet-toulouse-389189/,Yürürlükteki tarife
+G89,Toulouse,FRA,EUR,multi,Tam,2026-07-01,1.9,1.8,0.055556,1,A,https://eboutique.tisseo.fr/fr/produits/1-deplacement-pour-tous-occ,Yürürlükteki tarife
 G90,Lille,FRA,EUR,multi,Tam,2026-08-01,1.9,1.8,0.055556,1,C,https://mobilille.fr/2026/07/02/hausse-du-titre-unitaire-et-des-abonnements-ilevia-va-appliquer-une-nouvelle-grille-tarifaire-des-le-1er-aout-2026/,Yürürlükteki tarife
 G91,Bordeaux,FRA,EUR,multi,Tam,2024-07-01,1.9,,,0,C,https://www.bordeaux-metropole.fr/sites/MET-BXMETRO-DRUPAL/files/bm_actes/organismes/bordeaux-metropole/conseils/2024-06-07/d18504235827690720_3449.pdf,Yürürlükteki tarife
 G93,Köln,DEU,EUR,multi,Tam,2026-06-01,4.0,,,0,A,https://www.vrs.de/tickets/ticketsortiment/einzelticket,Yürürlükteki tarife
 G94,Stuttgart,DEU,EUR,multi,Tam,2026-09-01,3.7,,,0,A,https://www.ssb-ag.de/tickets/einzelne-fahrten/einzelticket/,Yürürlükteki tarife
-G96,Leipzig,DEU,EUR,multi,Tam,2026-08-01,3.8,3.6,0.055556,1,C,https://www.l-iz.de/der-tag/2026/07/hallo-leipzig-so-startet-freitag-der-31-juli-2026-ins-wochenende-665791,Yürürlükteki tarife
+G96,Leipzig,DEU,EUR,multi,Tam,2026-08-01,3.8,3.6,0.055556,1,A,https://www.l.de/verkehrsbetriebe/abos-tickets/einzelfahrkarte/,Yürürlükteki tarife
 G98,Lahey,NLD,EUR,multi,Tam,2026-01-01,4.85,,,0,A,https://www.htm.nl/en/tickets-and-subscriptions/products-rates,Yürürlükteki tarife
 G99,Anvers,BEL,EUR,multi,Tam,2025-04-01,3.0,,,0,A,https://newmobility.news/en/2025/03/03/de-lijns-standard-ticket-price-increases-to-3-euros/,Yürürlükteki tarife
 G100,Cenevre,CHE,CHF,multi,Tam,2014-12-14,3.0,,,0,A,https://www.unireso.com/wp-content/uploads/2018/05/rapport-gestion-2014.pdf,Yürürlükteki tarife
@@ -450,17 +450,17 @@ G103,Lüksemburg,LUX,EUR,multi,Tam,2020-03-01,0.0,,,0,A,https://transports.publi
 G104,Reykjavik,ISL,ISK,bus,Tam,2026-01-06,690.0,,,0,A,https://www.straeto.is/en/news/changes-in-price-list-at-straeto-5,Yürürlükteki tarife
 G105,Valensiya,ESP,EUR,bus,Tam,2025-01-01,2.0,,,1,C,https://www.elperiodic.com/valencia/billete-sencillo-valencia-pasa-costar-euros-oposicion-municipal-califica-como-castigo_995402,Yürürlükteki tarife
 G107,Bilbao,ESP,EUR,bus,Tam,2026-02-01,1.7,1.5,0.133333,1,A,https://orain.eus/es/actualidad/economia/2026/01/29/bilbobus-actualizara-sus-tarifas-partir-del-1-febrero-cada-viaje-barik-costara-073-euros/,Yürürlükteki tarife
-G111,Floransa,ITA,EUR,multi,Tam,2026-08-01,2.0,1.7,0.176471,1,C,https://www.lanazione.it/firenze/cronaca/scattano-i-rincari-per-bus-8548c85e,Yürürlükteki tarife
+G111,Floransa,ITA,EUR,multi,Tam,2026-08-01,2.0,1.7,0.176471,1,A,https://www.gestramvia.it/biglietti/,Yürürlükteki tarife
 G115,Kraków,POL,PLN,multi,Tam,2021-02-01,6.0,,,0,B,https://ztp.krakow.pl/kmk/przewodnik-po-biletach-kmk,Prior 2021 KMK tariff featured 20-min ticket at 4.00 PLN and 60-min/single at 6.00 PLN.
 G115,Kraków,POL,PLN,multi,Tam,2026-03-02,6.0,6.0,0.0,0,A,https://www.radiokrakow.pl/aktualnosci/krakow/od-poniedzialku-nowe-ceny-biletow-komunikacji-w-krakowie-sprawdz,Yürürlükteki tarife
 G116,Gdańsk,POL,PLN,multi,Tam,2023-04-03,6.0,,,0,A,"https://ztm.gda.pl/bilety/bilety-jednorazowe,a,3019",Yürürlükteki tarife
 G118,Göteborg,SWE,SEK,multi,Tam,2026-06-09,38.0,,,0,A,https://via.tt.se/pressmeddelande/4326082/vasttrafiks-biljettpriser-forandras-9-juni?lang=sv,Yürürlükteki tarife
 G119,Bergen,NOR,NOK,multi,Tam,2026-11-01,51.0,,,0,A,https://www.skyss.no/billett-og-pris/prisar/buss-bybanen-og-nokre-batruter/,Yürürlükteki tarife
-G121,Sofya,BGR,EUR,multi,Tam,2026-01-01,0.8,,,0,C,https://www.novinite.com/articles/236189/Public+Transport+in+Sofia%3A+Tickets+Now+%E2%82%AC0.80%2C+Annual+Pass+%E2%82%AC185,Yürürlükteki tarife
+G121,Sofya,BGR,EUR,multi,Tam,2026-01-01,0.8,,,0,A,https://www.sofia.bg/bg/web/guest/w/6987797,Yürürlükteki tarife
 G122,Belgrad,SRB,RSD,multi,Tam,2025-01-01,0.0,,,0,A,https://www.beograd.rs/lat/beoinfo-vesti/a89200/Beograd-najveci-evropski-grad-sa-besplatnim-javnim-prevozom-za-sve-gradjane.html,Yürürlükteki tarife
 G124,Bratislava,SVK,EUR,multi,Tam,2025-06-01,1.09,,,0,A,https://www.idsbk.sk/listky-ceny/jedna-cesta/,Yürürlükteki tarife
 G125,Ljubljana,SVN,EUR,bus,Tam,2025-10-01,1.5,1.3,0.153846,1,A,https://n1info.si/novice/slovenija/za-voznjo-z-ljubljanskim-mestnim-avtobusom-boste-odslej-placali-vec/,Yürürlükteki tarife
-G129,Philadelphia,USA,USD,multi,Tam,2025-09-14,2.9,,,0,C,https://6abc.com/post/septa-riders-prepare-fare-increase-sunday/17811934/,Yürürlükteki tarife
+G129,Philadelphia,USA,USD,multi,Tam,2025-09-14,2.9,,,0,A,https://wwww.septa.org/fares/ways-to-pay/contactless/,Yürürlükteki tarife
 G132,Dallas,USA,USD,multi,Tam,2025-03-01,3.0,,,0,A,https://www.dart.org/about/news-and-events/newsreleases/newsrelease-detail/dart-announces-streamlined-fare-structure-effective-march-1--2025,Yürürlükteki tarife
 G133,Houston,USA,USD,multi,Tam,2008-11-02,1.25,,,1,C,https://www.ridemetro.org/fares,Yerel taban tarife $1.00'dan $1.25'a yükseldi ve 2026 itibarıyla değişmeden kaldı.
 G135,Minneapolis,USA,USD,multi,Tam,2025-01-01,2.0,,,0,A,https://patch.com/minnesota/minneapolis/lower-fares-metro-transit-just-went-effect,Yürürlükteki tarife
@@ -487,7 +487,7 @@ G162,Barranquilla,COL,COP,bus,Tam,2026-01-19,3700.0,3300.0,0.121212,1,A,https://
 G163,Arequipa,PER,PEN,bus,Tam,2026-03-25,1.3,,,1,C,https://elbuho.pe/2026/03/atencion-pasajeros-de-arequipa-aprueban-nuevo-pasaje-de-transporte-aqui-detalles/,"Trato directo kapanış tutanağı ile SIT yetişkin tek bilet 1,30 (25 Mart 2026). Önceki tarife 1,00 (belediye başkanı Mart 2026'da 1 Sol'de kalmasını istedi)."
 G163,Arequipa,PER,PEN,bus,Tam,2026-08-03,1.0,1.3,-0.230769,1,C,https://diariocorreo.pe/edicion/arequipa/conozca-las-seis-empresas-del-sit-obligadas-a-cobrar-pasaje-a-s100-en-arequipa-noticia/,Yürürlükteki tarife
 G164,Montevideo,URY,UYU,bus,Tam,2025-07-12,50.0,,,0,C,https://www.montevideo.com.uy/Noticias/Intendencia-de-Montevideo-resolvio-una-nueva-suba-de-boletos-la-segunda-en-el-ano-uc929641,"Montevideo Portal: 12 Temmuz 2025 ile STM 1 saatlik bilet 50 (nakit 61), önceki 49 haberde doğrudan okunmadı, +1 artıştan çıkarıldı."
-G164,Montevideo,URY,UYU,bus,Tam,2026-01-05,52.0,50.0,0.04,1,C,https://www.montevideo.com.uy/Noticias/Rigen-desde-este-lunes-los-nuevos-precios-del-boleto-en-Montevideo-los-detalles-uc948550,Yürürlükteki tarife
+G164,Montevideo,URY,UYU,bus,Tam,2026-01-05,52.0,50.0,0.04,1,A,https://montevideo.gub.uy/tipo/area-tematica/sistema-de-transporte-metropolitano/tarifas-del-transporte-colectivo-urbano,Yürürlükteki tarife
 G165,Quito,ECU,USD,metro,Tam,2023-05-02,0.45,,,0,A,https://www.quitoinforma.gob.ec/2023/05/01/guia-de-uso-para-el-inicio-de-la-prestacion-del-servicio-con-cobro-del-metro-de-quito/,Yürürlükteki tarife
 G166,Guayaquil,ECU,USD,bus,Tam,2025-01-02,0.45,,,0,C,https://www.expreso.ec/guayaquil/metrovia-guayaquil-pasaje-alza-pasaje-troncal-servicio-usuarios-queja-226762.html,Yürürlükteki tarife
 G167,San José,CRI,CRC,bus,Tam,2026-10-28,330.0,,,0,C,https://delfino.cr/2026/10/pasajes-de-autobus-subiran-687-este-miercoles-y-taxis-aumentaran-desde-el-martes,Yürürlükteki tarife
@@ -498,7 +498,7 @@ G177,Fukuoka,JPN,JPY,metro,Tam,2019-10-01,210.0,,,0,A,https://subway.city.fukuok
 G179,Busan,KOR,KRW,metro,Tam,2024-05-03,1600.0,,,0,C,https://www.khan.co.kr/article/202405020956001,Yürürlükteki tarife
 G180,Incheon,KOR,KRW,metro,Tam,2025-06-28,1550.0,,,0,C,https://www.hankyung.com/article/202506196359Y,Yürürlükteki tarife
 G190,Haydarabad,IND,INR,metro,Tam,2025-05-24,11.0,,,0,C,https://www.bizzbuzz.news/national/hyderabad-metro-updates-fares-new-rates-between-11-and-69-start-may-24-1362902,Yürürlükteki tarife
-G191,Pune,IND,INR,multi,Tam,2025-06-01,10.0,,,0,C,https://english.lokshahi.com/latest-news/pune-pmpml-bus-fare-hiked-after-ten-years-new-rates-effective-from-june-1,Yürürlükteki tarife
+G191,Pune,IND,INR,multi,Tam,2025-06-01,10.0,,,0,A,https://www.punemetrorail.org/download/fare-chart/fare-chart.pdf,Yürürlükteki tarife
 G192,Hanoi,VNM,VND,metro,Tam,2025-08-01,8595,,,0,C,https://vietnamnews.vn/society/1721022/ha-noi-metro-to-raise-fares-on-two-urban-rail-lines.html,Yürürlükteki tarife
 G193,Ho Chi Minh City,VNM,VND,metro,Tam,2025-01-21,6000.0,,,0,C,https://dtinews.dantri.com.vn/print/20250121092122355.htm,Yürürlükteki tarife
 G196,Adelaide,AUS,AUD,multi,Tam,2026-10-01,4.75,4.55,0.043956,1,A,https://www.adelaidemetro.com.au/about-us/news/news-items/2026/public-transport-fares-are-changing-this-october,Yürürlükteki tarife
@@ -515,10 +515,59 @@ G218,Kigali,RWA,RWF,bus,Tam,2026-04-06,237.0,,,0,A,https://www.newtimes.co.rw/ar
 G220,Saraybosna,BIH,BAM,multi,Tam,2025-07-01,2.2,1.8,0.222222,1,A,https://www.euronews.ba/bosna-i-hercegovina/drustvo/28091/nove-cijene-javnog-prevoza-u-sarajevu-sta-je-poskupilo-sta-pojeftinilo-i-ko-se-vozi-besplatno,Yürürlükteki tarife
 G221,Minsk,BLR,BYN,multi,Tam,2026-11-25,1.2,,,0,A,https://metropoliten.by/information/fare/tarif/,Yürürlükteki tarife
 G222,Kişinev,MDA,MDL,bus,Tam,2022-07-01,6.0,,,1,C,https://newsmaker.md/ro/calatoria-cu-troleibuzul-si-autobuzul-va-costa-7-lei-in-chisinau-din-1-mai-de-ce-se-scumpeste,1 Temmuz 2022'de 2 lei'den 6 lei'ye çıktı.
-G222,Kişinev,MDA,MDL,bus,Tam,2026-05-01,7.0,6.0,0.166667,0,C,https://radiomoldova.md/p/75475/o-calatorie-cu-transportul-public-in-capitala-va-costa-7-lei-incepand-cu-1-mai-se-scumpesc-si-abonamentele,Yürürlükteki tarife
+G222,Kişinev,MDA,MDL,bus,Tam,2026-05-01,7.0,6.0,0.166667,0,A,https://rtec.md/tarife/,Yürürlükteki tarife
 G225,Lefkoşa,CYP,EUR,bus,Tam,2026-08-03,2.0,,,0,A,https://www.publictransport.com.cy/cms/page/cash-tickets,Yürürlükteki tarife
 G226,Valletta,MLT,EUR,bus,Tam,2026-10-18,2.0,,,0,A,https://www.publictransport.com.mt/fares-and-tickets/,Yürürlükteki tarife
-G227,Katmandu,NPL,NPR,bus,Tam,2023-08-24,19.0,,,1,C,https://kathmandupost.com/province-no-3/2026/04/12/bagmati-revises-public-transport-fares-after-fuel-price-hike,Nisan 2026'ya kadar geçerli taban ücret.
-G227,Katmandu,NPL,NPR,bus,Tam,2026-04-11,24.0,19.0,0.263158,0,C,https://kathmandupost.com/province-no-3/2026/04/12/bagmati-revises-public-transport-fares-after-fuel-price-hike,Yürürlükteki tarife
-G228,Kolombo,LKA,LKR,bus,Tam,2026-07-06,34.0,30.0,0.133333,1,C,https://adaderana.lk/news/cmr4mu97r0007356qgy6rbawn,Yürürlükteki tarife
+G227,Katmandu,NPL,NPR,bus,Tam,2023-08-24,19.0,,,1,A,https://giwmscdnone.gov.np/media/pdf_upload/final-12.27-%E0%A4%AD%E0%A4%BE%E0%A4%A1%E0%A4%BE-%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8_dpbccid.pdf,Nisan 2026'ya kadar geçerli taban ücret.
+G227,Katmandu,NPL,NPR,bus,Tam,2026-04-11,24.0,19.0,0.263158,0,A,https://giwmscdnone.gov.np/media/pdf_upload/final-12.27-%E0%A4%AD%E0%A4%BE%E0%A4%A1%E0%A4%BE-%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8_dpbccid.pdf,Yürürlükteki tarife
+G228,Kolombo,LKA,LKR,bus,Tam,2026-07-06,34.0,30.0,0.133333,1,A,https://www.ntc.gov.lk/bus_fare/2026/July/Normal%20Fares%20(Effect%20from%202026-07-06).pdf,Yürürlükteki tarife
 G231,Luanda,AGO,AOA,bus,Tam,2025-07-07,200.0,,,0,A,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,Yürürlükteki tarife
+G234,Sacramento,USA,USD,multi,Tam,2018-10-01,2.5,,,0,A,https://www.sacrt.com/fares/,Yürürlükteki tarife
+G235,Napoli,ITA,EUR,multi,Tam,2026-10-01,1.9,1.8,0.055556,1,A,https://www.unicocampania.it/news/Adeguamento+tariffario+dal+1%C2%B0+ottobre/181,Yürürlükteki tarife
+G237,Hiroşima,JPN,JPY,tram,Tam,2025-02-01,240.0,220.0,0.090909,1,A,https://www.hiroden.co.jp/topics/2024/1205-faretop.html,Yürürlükteki tarife
+G238,Naha,JPN,JPY,rail,Tam,2025-02-01,250.0,230.0,0.086957,1,A,https://www.yui-rail.co.jp/ticketinfo-ticket/ticketinfo/ticket/,Yürürlükteki tarife
+G239,Daegu,KOR,KRW,metro,Tam,2024-01-13,1500.0,,,0,A,https://www.daegu.go.kr/,Yürürlükteki tarife
+G240,Daejeon,KOR,KRW,metro,Tam,2024-01-01,1550.0,,,0,A,https://www.djtc.kr/,Yürürlükteki tarife
+G245,Harkiv,UKR,UAH,multi,Tam,2022-05-24,0.0,,,0,A,https://www.city.kharkiv.ua/,Yürürlükteki tarife
+G247,Novosibirsk,RUS,RUB,multi,Tam,2025-12-24,45.0,,,0,A,https://www.novo-sibirsk.ru/news/335805/,Yürürlükteki tarife
+G248,Nijniy Novgorod,RUS,RUB,multi,Tam,2026-12-01,50.0,,,0,A,https://siticard.ru/news/izmenilis-tarify-na-proezd-v-nizhnem-novgorode/,Yürürlükteki tarife
+G249,Yekaterinburg,RUS,RUB,multi,Tam,2025-11-01,42.0,33.0,0.272727,1,A,https://66.ru/news/society/279183/,Yürürlükteki tarife
+G250,Kazan,RUS,RUB,multi,Tam,2026-01-01,46.0,43.0,0.069767,1,A,https://kzn.ru/meriya/press-tsentr/poleznaya-informatsiya/kakova-stoimost-proezda-v-obshchestvennom-transporte-kazani/,Yürürlükteki tarife
+G251,Rostov-na-Donu,RUS,RUB,multi,Tam,2025-12-11,41.0,,,0,C,https://donday.ru/obshhestvo/141540-v-rostove-za-pjat-let-ceny-na-proezd-vyrosli-pochti-v-dva-raza.html,Yürürlükteki tarife
+G253,Belém,BRA,BRL,bus,Tam,2025-04-14,4.6,,,0,A,https://www.legisweb.com.br/legislacao/?id=474704,Yürürlükteki tarife
+G256,Vitória,BRA,BRL,multi,Tam,2026-01-12,5.1,4.9,0.040816,1,A,https://ceturb.es.gov.br/GrupodeArquivos/quadro-de-tarifas-2,Yürürlükteki tarife
+G257,Natal,BRA,BRL,bus,Tam,2026-03-29,5.2,4.9,0.061224,1,A,https://natal.rn.gov.br/sttu,Yürürlükteki tarife
+G258,João Pessoa,BRA,BRL,bus,Tam,2026-01-25,5.45,5.2,0.048077,1,C,https://jornaldaparaiba.com.br/parai/preco-da-passagem-de-onibus-de-joao-pessoa-sobe-para-r-545-e-comeca-a-valer-neste-domingo-25,Yürürlükteki tarife
+G261,León,MEX,MXN,bus,Tam,2025-01-01,13.0,,,0,A,https://www.pagobus.com/,Yürürlükteki tarife
+G268,Medan,IDN,IDR,bus,Tam,2025-01-01,5000.0,,,0,C,https://news.detik.com/berita/d-7711466/tidak-lagi-gratis-segini-tarif-bus-listrik-di-medan-tahun-2025,Yürürlükteki tarife
+G270,Semarang,IDN,IDR,bus,Tam,2025-10-06,3500.0,,,0,A,https://jdih.semarangkota.go.id/dokumen/view/peraturan-wali-kota-semarang-nomor-50-tahun-2025-tentang-peninjauan-tarif-retribusi-daerah-pada-jasa-pelayanan-bus-rapid-transit-trans-semarang-2823,Yürürlükteki tarife
+G274,Cebu City,PHL,PHP,bus,Tam,2026-09-28,14.0,,,0,C,https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28,Yürürlükteki tarife
+G275,Davao City,PHL,PHP,bus,Tam,2026-09-28,14.0,,,0,C,https://www.inquirer.net/413444/jeepney-fares-up-to-p14-starting-sept-28-buses-taxis-tnvs-also-hike-rates/,Yürürlükteki tarife
+G276,Da Nang,VNM,VND,bus,Tam,2024-01-01,8000.0,6000.0,0.333333,1,C,https://laodong.vn/gt-vt/da-nang-tang-gia-ve-xe-buyt-tu-dau-nam-2024-1276067.ldo,Yürürlükteki tarife
+G280,Chongqing,CHN,CNY,metro,Tam,2025-07-30,2.0,,,0,C,https://relaxinchina.com/travel-guide/chongqing-subway/,Yürürlükteki tarife
+G281,Nanjing,CHN,CNY,metro,Tam,2019-03-31,2.0,,,0,C,https://zh.wikipedia.org/zh-cn/%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81,Yürürlükteki tarife
+G290,Qingdao,CHN,CNY,metro,Tam,2015-12-16,2.0,,,0,A,https://www.ndrc.gov.cn/fzggw/jgsj/jgs/sjdt/201601/t20160113_1109929_ext.html,Yürürlükteki tarife
+G291,Jinan,CHN,CNY,metro,Tam,2019-01-01,2.0,,,0,A,https://www.jinan.gov.cn/api-gateway/jpaas-jpolicy-web-server/front/info/detail?iid=111535_3900,Yürürlükteki tarife
+G296,Kunming,CHN,CNY,metro,Tam,2025-04-15,2.0,,,0,C,https://peking.bjd.com.cn/content/s67ff89dce4b068c68f127522.html,Yürürlükteki tarife
+G306,Kozhikode,IND,INR,bus,Tam,2022-05-01,10.0,,,0,A,https://www.keralartc.com/about-us/fare,Yürürlükteki tarife
+G313,Thiruvananthapuram,IND,INR,bus,Tam,2022-05-01,10.0,,,0,A,https://www.keralartc.com/about-us/fare,Yürürlükteki tarife
+G348,Kollam,IND,INR,bus,Tam,2022-05-01,10.0,,,0,A,https://www.keralartc.com/about-us/fare,Yürürlükteki tarife
+G349,Ponnani,IND,INR,bus,Tam,2022-05-01,10.0,,,0,A,https://www.keralartc.com/about-us/fare,Yürürlükteki tarife
+G350,Thalassery,IND,INR,bus,Tam,2022-05-01,10.0,,,0,A,https://www.keralartc.com/about-us/fare,Yürürlükteki tarife
+G371,Bareilly,IND,INR,bus,Tam,2026-01-01,5.0,,,0,C,https://www.amarujala.com/uttar-pradesh/bareilly/minimum-fare-in-bareilly-city-buses-will-now-be-five-rupees-2026-01-01,Yürürlükteki tarife
+G373,Mendoza,ARG,ARS,multi,Tam,2026-07-13,1680.0,1400.0,0.2,1,C,https://mariovadillo.com.ar/boleto-a-1-680-en-mendoza-20-de-aumento-mientras-cada-viaje-cuesta-4-495-y-el-negocio-queda-en-pocas-familias/,Yürürlükteki tarife
+G374,Cartagena,COL,COP,bus,Tam,2026-01-23,3900.0,3400.0,0.147059,1,A,https://transcaribe.gov.co/index.php/noticia/alcaldia-de-cartagena-expide-decreto-que-fija-nueva-tarifa-de-transcaribe/,Yürürlükteki tarife
+G376,Angeles,PHL,PHP,bus,Tam,2026-09-28,14.0,13.0,0.076923,1,C,https://www.sunstar.com.ph/cebu/higher-puv-fares-take-effect-monday-sept-28,Yürürlükteki tarife
+G381,Malang,IDN,IDR,bus,Tam,2025-11-20,5000.0,,,0,A,https://dishub.jatimprov.go.id/kadishub-jatim-beber-4-manfaat-bus-trans-jatim-untuk-warga-malang-raya,Yürürlükteki tarife
+G382,Tasikmalaya,IDN,IDR,bus,Tam,2022-09-05,5000.0,,,0,A,https://s3.tasikmalayakota.go.id/jdih/regulations/2022PW327826037_PERUBAHAN_KEEMPAT_ATAS_PERWALKOT_NO_65_TAHUN_2014_TENTANG_TARIF_ANGKUTAN_KOTA_DI_WILAYAH_KOTA_TASIKMALAYA_compres.pdf,Yürürlükteki tarife
+G386,Lubango,AGO,AOA,bus,Tam,2025-07-07,200.0,,,0,A,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,Yürürlükteki tarife
+G387,Cabinda,AGO,AOA,bus,Tam,2025-07-07,200.0,,,0,A,https://www.antt.gov.ao/docs/content/COMUNICADO-_AJUSTE_DAS_TARIFAS_-_060720251.pdf,Yürürlükteki tarife
+G389,El Mansura,EGY,EGP,bus,Tam,2026-12-10,5.5,5.0,0.1,1,C,https://www.cairo24.com/2544518,Yürürlükteki tarife
+G390,Asyut,EGY,EGP,bus,Tam,2026-12-10,8.0,7.0,0.142857,1,C,https://www.almasryalyoum.com/news/details/4434083,Yürürlükteki tarife
+G393,Douala,CMR,XAF,bus,Tam,2023-01-09,200.0,,,0,C,https://www.camerounlink.com/news/2025/7/9/cameroun-la-socatur-renouvelle-sa-flotte-152308-grpe-1-seite-137/,Yürürlükteki tarife
+G394,Maputo,MOZ,MZN,bus,Tam,2026-11-07,20.0,,,0,C,https://www.oeconomico.com/transportadores-exigiam-mais-20-meticais-mas-governo-aceita-aumento-de-cinco-nas-tarifas-do-grande-maputo/,Yürürlükteki tarife
+G397,Lomé,TGO,XOF,bus,Tam,2024-12-23,100.0,150.0,-0.333333,1,C,https://ledefenseurinfo.tg/revision-des-tarifs-sotral-annonce-des-baisses-de-prix-pour-les-transports-urbains-a-lome/,Yürürlükteki tarife
+G401,Lahor,PAK,PKR,bus,Tam,2026-03-26,40.0,,,0,C,https://dunyanews.tv/en/Pakistan/940430-metro-bus-travel-to-cost-more-in-lahore-rawalpindi-and-multan-after-3,Yürürlükteki tarife
+G402,İslamabad,PAK,PKR,bus,Tam,2026-03-26,50.0,,,0,C,https://www.thenews.com.pk/print/1318573-cda-withdraws-fare-increase-for-metro-ev-services,Yürürlükteki tarife
+G404,Ulan Batur,MNG,MNT,bus,Tam,2025-02-01,1000.0,,,0,B,https://tourism.ub.gov.mn/?p=15581,Yürürlükteki tarife
+G407,Port-au-Prince,HTI,HTG,bus,Tam,2026-07-13,40.0,,,0,C,https://www.lenational.org/article/politique/8144/baisse-des-prix-des-produits-petroliers-les-nouveaux-tarifs-du-transport-en-commun-fixes,Yürürlükteki tarife

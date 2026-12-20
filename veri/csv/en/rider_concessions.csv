@@ -507,3 +507,23 @@ G225,Nicosia,EUR,disabled,2,0,1,1,Tekerlekli sandalye kullananlar ve görme enge
 G230,Phnom Penh,KHR,student,1500,0,1,1,Öğrenciler ücretsiz.,,,cambodianess.com
 G230,Phnom Penh,KHR,senior_65,1500,0,1,1,Yaşlılar ücretsiz.,,,cambodianess.com
 G230,Phnom Penh,KHR,disabled,1500,0,1,1,Engelliler ücretsiz.,,,cambodianess.com
+G246,Shymkent,KZT,student,70,0,1,1,Çimkent'te kayıtlı okul öğrencileri (11. sınıfa kadar) ücretsiz.,11. sınıfa kadar öğrenci,,otyrar.kz
+G266,Bandung,IDR,student,4900,2000,0.591837,0,Kayıtlı elektronik kartla öğrenciler 2.000 IDR.,,,jabarprov.go.id
+G266,Bandung,IDR,senior_65,4900,2000,0.591837,0,60 yaş üstü kayıtlı elektronik kartla 2.000 IDR.,60+,,jabarprov.go.id
+G266,Bandung,IDR,disabled,4900,2000,0.591837,0,Engelliler kayıtlı elektronik kartla 2.000 IDR.,,,jabarprov.go.id
+G267,Surabaya,IDR,student,5000,2500,0.5,0,Öğrenci kimliği ile yüzde 50 indirim (2.500 IDR).,,,news.detik.com
+G268,Medan,IDR,student,5000,3000,0.4,0,Kayıtlı öğrenciler 3.000 IDR.,,,news.detik.com
+G268,Medan,IDR,senior_65,5000,3000,0.4,0,Kayıtlı yaşlılar 3.000 IDR.,,,news.detik.com
+G268,Medan,IDR,disabled,5000,3000,0.4,0,Kayıtlı engelliler 3.000 IDR.,,,news.detik.com
+G270,Semarang,IDR,student,3500,1000,0.714286,0,Öğrenci kimliği veya okul üniformasıyla 1.000 IDR.,,,jdih.semarangkota.go.id
+G270,Semarang,IDR,senior_65,3500,1000,0.714286,0,60 yaş üstü kimlik kartıyla 1.000 IDR.,60+,,jdih.semarangkota.go.id
+G270,Semarang,IDR,disabled,3500,1000,0.714286,0,Engelli ve gazi kimliğiyle 1.000 IDR.,,,jdih.semarangkota.go.id
+G271,Makassar,IDR,student,4600,0,1,1,Öğrenciler ücretsiz (kayıtlı kartla).,,,makassar.antaranews.com
+G271,Makassar,IDR,senior_65,4600,0,1,1,Yaşlılar ücretsiz.,,,makassar.antaranews.com
+G271,Makassar,IDR,disabled,4600,0,1,1,Engelliler ücretsiz.,,,makassar.antaranews.com
+G274,Cebu City,PHP,student,14,11.25,0.196429,0,"Öğrenci kimliği ile yüzde 20 indirim (11,25 PHP).",,,sunstar.com.ph
+G274,Cebu City,PHP,senior_65,14,11.25,0.196429,0,"Yaşlı kimliği ile yüzde 20 indirim (11,25 PHP).",60+,,sunstar.com.ph
+G274,Cebu City,PHP,disabled,14,11.25,0.196429,0,"PWD kimliği ile yüzde 20 indirim (11,25 PHP).",,,sunstar.com.ph
+G275,Davao City,PHP,student,14,11.25,0.196429,0,"Öğrenci kimliği ile yüzde 20 indirim (11,25 PHP).",,,sunstar.com.ph
+G275,Davao City,PHP,senior_65,14,11.25,0.196429,0,"Yaşlı kimliği ile yüzde 20 indirim (11,25 PHP).",60+,,sunstar.com.ph
+G275,Davao City,PHP,disabled,14,11.25,0.196429,0,"PWD kimliği ile yüzde 20 indirim (11,25 PHP).",,,sunstar.com.ph

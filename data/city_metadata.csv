@@ -299,3 +299,185 @@ G228,Kolombo,Sri Lanka,Colombo,Sri Lanka,Colombo කොළඹ,79.8612,6.9271
 G229,Dakka,Bangladeş,Dhaka,Bangladesh,Dhaka ঢাকা,90.4125,23.8103
 G230,Phnom Penh,Kamboçya,Phnom Penh,Cambodia,Phnom Penh ភ្នំពេញ,104.9282,11.5564
 G231,Luanda,Angola,Luanda,Angola,Luanda,13.2344,-8.8383
+G232,Las Vegas,ABD,Las Vegas,United States,Las Vegas RTC,-115.1398,36.1699
+G233,San Antonio,ABD,San Antonio,United States,San Antonio VIA,-98.4936,29.4241
+G234,Sacramento,ABD,Sacramento,United States,Sacramento SacRT,-121.4944,38.5816
+G235,Napoli,İtalya,Naples,Italy,Naples Napoli ANM UnicoCampania,14.2681,40.8518
+G236,Sendai,Japonya,Sendai,Japan,Sendai 仙台 Sendai City Subway,140.8694,38.2682
+G237,Hiroşima,Japonya,Hiroshima,Japan,Hiroshima 広島 Hiroden,132.4553,34.3853
+G238,Naha,Japonya,Naha,Japan,Naha 那覇 Yui Rail,127.6809,26.2124
+G239,Daegu,Güney Kore,Daegu,South Korea,Daegu 대구 DTRO,128.6014,35.8714
+G240,Daejeon,Güney Kore,Daejeon,South Korea,Daejeon 대전 DJET DJTC,127.3845,36.3504
+G241,Gwangju,Güney Kore,Gwangju,South Korea,Gwangju 광주 GRTC,126.8526,35.1595
+G242,Dammam,Suudi Arabistan,Dammam,Saudi Arabia,Dammam الدمام Eastern Region Bus SAPTCO,50.0888,26.4207
+G243,Mekke,Suudi Arabistan,Mecca,Saudi Arabia,Mecca Makkah مكة Makkah Bus,39.8262,21.4225
+G244,Medine,Suudi Arabistan,Medina,Saudi Arabia,Medina Madinah المدينة Madinah Bus SAPTCO,39.6111,24.4672
+G245,Harkiv,Ukrayna,Kharkiv,Ukraine,Kharkiv Харків Харьков,36.2304,49.9935
+G246,Çimkent,Kazakistan,Shymkent,Kazakhstan,Shymkent Шымкент Tolem,69.5901,42.3417
+G247,Novosibirsk,Rusya,Novosibirsk,Russia,Novosibirsk Новосибирск,82.9295,55.0171
+G248,Nijniy Novgorod,Rusya,Nizhny Novgorod,Russia,Nizhny Novgorod Нижний Новгород Siticard,43.9199,56.2986
+G249,Yekaterinburg,Rusya,Yekaterinburg,Russia,Yekaterinburg Екатеринбург Yekarta,60.596,56.8387
+G250,Kazan,Rusya,Kazan,Russia,Kazan Казань,49.1415,55.8023
+G251,Rostov-na-Donu,Rusya,Rostov-on-Don,Russia,Rostov-on-Don Rostov-na-Donu Ростов-на-Дону,39.7074,47.2436
+G252,Goiânia,Brezilya,Goiânia,Brazil,Goiânia Goiania RMTC,-49.2859,-16.7008
+G253,Belém,Brezilya,Belém,Brazil,Belém Belem Semob,-48.4423,-1.3909
+G254,Campinas,Brezilya,Campinas,Brazil,Campinas Emdec Transurc,-47.1204,-22.8956
+G255,São Luís,Brezilya,São Luís,Brazil,São Luís Sao Luis SMTT,-44.2382,-2.5471
+G256,Vitória,Brezilya,Vitória,Brazil,Vitória Vitoria Transcol Ceturb,-40.3421,-20.3289
+G257,Natal,Brezilya,Natal,Brazil,Natal STTU NuBus,-35.2363,-5.7995
+G258,João Pessoa,Brezilya,João Pessoa,Brazil,João Pessoa Joao Pessoa Semob-JP,-34.8785,-7.146
+G259,Maceió,Brezilya,Maceió,Brazil,Maceió Maceio Vamu DMTT,-35.7439,-9.609
+G260,Tijuana,Meksika,Tijuana,Mexico,Tijuana SITT IMOS,-116.9614,32.4979
+G261,León,Meksika,León,Mexico,León Leon Optibús Pagobús,-101.6672,21.1247
+G262,Torreón,Meksika,Torreón,Mexico,Torreón Torreon La Laguna,-103.4417,25.5484
+G263,Ciudad Juárez,Meksika,Ciudad Juárez,Mexico,Ciudad Juárez Ciudad Juarez JuárezBus ViveBús,-106.4237,31.6634
+G264,Santa Cruz de la Sierra,Bolivya,Santa Cruz de la Sierra,Bolivia,Santa Cruz de la Sierra Santa Cruz,-63.1635,-17.7955
+G265,Cochabamba,Bolivya,Cochabamba,Bolivia,Cochabamba,-66.1715,-17.3995
+G266,Bandung,Endonezya,Bandung,Indonesia,Bandung Metro Jabar Trans Trans Metro Bandung,107.6191,-6.9175
+G267,Surabaya,Endonezya,Surabaya,Indonesia,Surabaya Suroboyo Bus,112.7521,-7.2575
+G268,Medan,Endonezya,Medan,Indonesia,Medan Bus Listrik Medan Trans Metro Deli,98.6722,3.5952
+G269,Yogyakarta,Endonezya,Yogyakarta,Indonesia,Yogyakarta Jogja Trans Jogja,110.3695,-7.7956
+G270,Semarang,Endonezya,Semarang,Indonesia,Semarang Trans Semarang,110.4167,-6.9667
+G271,Makassar,Endonezya,Makassar,Indonesia,Makassar Trans Mamminasata Teman Bus Makassar,119.4327,-5.1477
+G272,Palembang,Endonezya,Palembang,Indonesia,Palembang LRT Sumsel LRT Palembang,104.7754,-2.9761
+G273,İskenderiye,Mısır,Alexandria,Egypt,Alexandria İskenderiye APTA الإسكندرية,29.9187,31.2001
+G274,Cebu City,Filipinler,Cebu City,Philippines,Cebu Cebu City PUJ Jeepney,123.8854,10.3157
+G275,Davao City,Filipinler,Davao City,Philippines,Davao Davao City PUJ Jeepney,125.6128,7.0731
+G276,Da Nang,Vietnam,Da Nang,Vietnam,Da Nang Đà Nẵng DanaBus,108.2022,16.0544
+G277,Marakeş,Fas,Marrakesh,Morocco,Marrakesh Marrakech Marakeş ALSA,-7.9811,31.6295
+G278,Suzhou,Çin,Suzhou,China,Suzhou Suzhou Metro 苏州,120.6235,31.3814
+G279,Tianjin,Çin,Tianjin,China,Tianjin Tianjin Metro 天津,117.1942,39.1327
+G280,Chongqing,Çin,Chongqing,China,Chongqing Chongqing Metro 重庆,106.516,29.5454
+G281,Nanjing,Çin,Nanjing,China,Nanjing Nanjing Metro 南京,118.7777,32.0355
+G282,Shenyang,Çin,Shenyang,China,Shenyang Shenyang Metro 沈阳,123.389,41.7968
+G283,Xi'an,Çin,Xi'an,China,Xi'an Xi'an Metro 西安,108.9468,34.2549
+G284,Zhengzhou,Çin,Zhengzhou,China,Zhengzhou Zhengzhou Metro 郑州,113.6531,34.767
+G285,Hefei,Çin,Hefei,China,Hefei Hefei Metro 合肥,117.2671,31.8472
+G286,Harbin,Çin,Harbin,China,Harbin Harbin Metro 哈尔滨,126.659,45.7443
+G287,Wenzhou,Çin,Wenzhou,China,Wenzhou Wenzhou Metro 温州,120.6304,28.0154
+G288,Taiyuan,Çin,Taiyuan,China,Taiyuan Taiyuan Metro 太原,112.548,37.8531
+G289,Ürümqi,Çin,Urumqi,China,Urumqi Urumqi Metro 乌鲁木齐,87.5924,43.8286
+G290,Qingdao,Çin,Qingdao,China,Qingdao Qingdao Metro 青岛,120.3921,36.1674
+G291,Jinan,Çin,Jinan,China,Jinan Jinan Metro 济南,117.0185,36.6614
+G292,Changsha,Çin,Changsha,China,Changsha Changsha Metro 长沙,112.989,28.1923
+G293,Changchun,Çin,Changchun,China,Changchun Changchun Metro 长春,125.3014,43.8757
+G294,Nanchang,Çin,Nanchang,China,Nanchang Nanchang Metro 南昌,115.8964,28.6796
+G295,Nanning,Çin,Nanning,China,Nanning Nanning Metro 南宁,108.3121,22.8254
+G296,Kunming,Çin,Kunming,China,Kunming Kunming Metro 昆明,102.7211,25.0419
+G297,Ningbo,Çin,Ningbo,China,Ningbo Ningbo Metro 宁波,121.5626,29.9133
+G298,Shijiazhuang,Çin,Shijiazhuang,China,Shijiazhuang Shijiazhuang Metro 石家庄,114.4868,38.0444
+G299,Fuzhou,Çin,Fuzhou,China,Fuzhou Fuzhou Metro 福州,119.2978,26.0737
+G300,Dalian,Çin,Dalian,China,Dalian Dalian Metro 大连,121.5594,38.9379
+G301,Guiyang,Çin,Guiyang,China,Guiyang Guiyang Metro 贵阳,106.7021,26.5878
+G302,Changzhou,Çin,Changzhou,China,Changzhou Changzhou Metro 常州,119.9606,31.7696
+G303,Kalküta,Hindistan,Kolkata,India,Kolkata Calcutta Kalküta Kolkata Metro,88.3537,22.586
+G304,Ahmedabad,Hindistan,Ahmedabad,India,Ahmedabad GMRC Ahmedabad Metro,72.5972,23.0208
+G305,Surat,Hindistan,Surat,India,Surat Sitilink Surat BRTS,72.7789,21.1776
+G306,Kozhikode,Hindistan,Kozhikode,India,Kozhikode Calicut KSRTC,75.8583,11.2059
+G307,Kochi,Hindistan,Kochi,India,Kochi Cochin KMRL Kochi Metro,76.3088,10.0613
+G308,Lucknow,Hindistan,Lucknow,India,Lucknow LMRC UPMRC Lucknow Metro,80.9654,26.8615
+G309,Kanpur,Hindistan,Kanpur,India,Kanpur UPMRC Kanpur Metro,80.3406,26.4609
+G310,Jaipur,Hindistan,Jaipur,India,Jaipur JMRC Jaipur Metro,75.7866,26.9129
+G311,Indore,Hindistan,Indore,India,Indore AiCTSL iBus,75.8557,22.6992
+G312,Nagpur,Hindistan,Nagpur,India,Nagpur MahaMetro Nagpur Metro,79.0798,21.1403
+G313,Thiruvananthapuram,Hindistan,Thiruvananthapuram,India,Thiruvananthapuram Trivandrum KSRTC,76.9676,8.5098
+G314,Agra,Hindistan,Agra,India,Agra UPMRC Agra Metro,78.0013,27.1882
+G315,Bhopal,Hindistan,Bhopal,India,Bhopal MPMRCL Bhoj Metro Bhopal Metro,77.4239,23.2399
+G316,Chandigarh,Hindistan,Chandigarh,India,Chandigarh CTU,76.7725,30.7053
+G317,Coimbatore,Hindistan,Coimbatore,India,Coimbatore TNSTC,76.9811,10.987
+G318,Vadodara,Hindistan,Vadodara,India,Vadodara Baroda VMC Vitcos,73.1844,22.3084
+G319,Madurai,Hindistan,Madurai,India,Madurai TNSTC,78.1173,9.9252
+G320,Nashik,Hindistan,Nashik,India,Nashik Nasik Citilinc NMPML,73.7844,19.9837
+G321,Visakhapatnam,Hindistan,Visakhapatnam,India,Visakhapatnam Vizag APSRTC,83.2333,17.6989
+G322,Guwahati,Hindistan,Guwahati,India,Guwahati Gauhati ASTC,91.7589,26.1506
+G323,Lanzhou,Çin,Lanzhou,China,Lanzhou Lanzhou Metro 兰州,103.8047,36.0656
+G324,Hohhot,Çin,Hohhot,China,Hohhot Hohhot Metro 呼和浩特,111.6625,40.8198
+G325,Xiamen,Çin,Xiamen,China,Xiamen Xiamen City Xiamen Metro 厦门,118.1096,24.4888
+G326,Luoyang,Çin,Luoyang,China,Luoyang Luoyang Metro 洛阳,112.4149,34.6655
+G327,Nantong,Çin,Nantong,China,Nantong Nantong Rail Transit 南通,120.8641,32.0241
+G328,Wuhu,Çin,Wuhu,China,Wuhu Wuhu Rail Transit 芜湖,118.3778,31.3349
+G329,Taizhou,Çin,Taizhou,China,Taizhou Taizhou Rail Transit 台州,121.3994,28.5993
+G330,Xuzhou,Çin,Xuzhou,China,Xuzhou Xuzhou Metro 徐州,117.1639,34.2603
+G331,Huai'an,Çin,Huai'an,China,Huai'an Huaiyin District 淮安,119.0192,33.6014
+G332,Quanzhou,Çin,Quanzhou,China,Quanzhou Quanzhou Bus 泉州,118.5449,24.8491
+G333,Putian,Çin,Putian,China,Putian Putian Bus 莆田,119.0652,25.4325
+G334,Yinchuan,Çin,Yinchuan,China,Yinchuan Yinchuan BRT 银川,106.2557,38.4858
+G335,Datong,Çin,Datong,China,Datong Datong Bus 大同,113.2489,40.0543
+G336,Haikou,Çin,Haikou,China,Haikou Xiuying District 海口,110.3208,20.0051
+G337,Jilin City,Çin,Jilin City,China,Jilin Jilin City 吉林,126.556,43.8543
+G338,Xining,Çin,Xining,China,Xining Xining Bus 西宁,101.7703,36.624
+G339,Zhongshan,Çin,Zhongshan,China,Zhongshan Zhongshan Bus 中山,113.3793,22.5344
+G340,Yichang,Çin,Yichang,China,Yichang Yichang BRT 宜昌,111.3118,30.7119
+G341,Zhangzhou,Çin,Zhangzhou,China,Zhangzhou Zhangzhou Bus 漳州,117.7015,24.4897
+G342,Ganzhou,Çin,Ganzhou,China,Ganzhou Ganzhou Bus 赣州,114.9463,25.8537
+G343,Huainan,Çin,Huainan,China,Huainan Tianjia'an 淮南,116.9866,32.641
+G344,Yancheng,Çin,Yancheng,China,Yancheng Yancheng BRT 盐城,120.1399,33.378
+G345,Kaifeng,Çin,Kaifeng,China,Kaifeng Kaifeng Bus 开封,114.3438,34.7983
+G346,Zunyi,Çin,Zunyi,China,Zunyi Honghuagang 遵义,106.9374,27.7
+G347,Chaozhou,Çin,Chaozhou,China,Chaozhou Chaozhou Bus 潮州,116.3201,23.653
+G348,Kollam,Hindistan,Kollam,India,Kollam Quilon KSRTC Kollam,76.4275,9.2982
+G349,Ponnani,Hindistan,Ponnani,India,Ponnani Malappuram KSRTC Ponnani,76.0613,10.6601
+G350,Thalassery,Hindistan,Thalassery,India,Thalassery Tellicherry Kannur KSRTC Thalassery,75.5418,11.6888
+G351,Bhubaneswar,Hindistan,Bhubaneshwar,India,Bhubaneswar Bhubaneshwar CRUT Mo Bus Ama Bus,85.8316,20.2839
+G352,Jabalpur,Hindistan,Jabalpur,India,Jabalpur JCTSL,79.9371,23.1738
+G353,Raipur,Hindistan,Raipur,India,Raipur Tatpar BRTS Nava Raipur,81.6311,21.2567
+G354,Chhatrapati Sambhajinagar,Hindistan,Chhatrapati Sambhajinagar,India,Chhatrapati Sambhajinagar Aurangabad Smart City Bus,75.3426,19.877
+G355,Ranchi,Hindistan,Ranchi,India,Ranchi RMC Ranchi City Bus,85.3237,23.3665
+G356,Salem,Hindistan,Salem,India,Salem TNSTC Salem,78.1435,11.6606
+G357,Tiruchirappalli,Hindistan,Tiruchirappalli,India,Tiruchirappalli Trichy TNSTC Trichy,78.7066,10.802
+G358,Vijayawada,Hindistan,Vijayawada,India,Vijayawada APSRTC,80.64,16.5156
+G359,Mysuru,Hindistan,Mysuru,India,Mysuru Mysore KSRTC Mysuru,76.6386,12.3162
+G360,Patna,Hindistan,Patna,India,Patna BSRTC,85.1397,25.597
+G361,Dehradun,Hindistan,Dehradun,India,Dehradun DSCL Dehradun Smart City,78.038,30.3136
+G362,Jammu,Hindistan,Jammu,India,Jammu Jammu Smart City JSCL,74.8667,32.7089
+G363,Srinagar,Hindistan,Srinagar,India,Srinagar Srinagar Smart City SSCL,74.8264,34.1399
+G364,Amritsar,Hindistan,Amritsar,India,Amritsar Amritsar BRTS MetroBus,74.8832,31.6215
+G365,Ludhiana,Hindistan,Ludhiana,India,Ludhiana LCBSL Ludhiana City Bus,75.8764,30.9007
+G366,Rajkot,Hindistan,Rajkot,India,Rajkot RMTS Rajkot BRTS Rajkot Rajpath,70.7935,22.2865
+G367,Gorakhpur,Hindistan,Gorakhpur,India,Gorakhpur GCTSL Gorakhpur E-Bus,83.3786,26.7642
+G368,Varanasi,Hindistan,Varanasi,India,Varanasi Benares VCTSL,83.005,25.3131
+G369,Prayagraj,Hindistan,Prayagraj,India,Prayagraj Allahabad PCTSL,81.8378,25.444
+G370,Meerut,Hindistan,Meerut,India,Meerut Meerut Metro Namo Bharat,77.7046,28.9846
+G371,Bareilly,Hindistan,Bareilly,India,Bareilly Bareilly City Bus BCTSL,79.4247,28.3672
+G372,Solapur,Hindistan,Solapur,India,Solapur SMT Solapur Municipal Transport,75.9163,17.659
+G373,Mendoza,Arjantin,Mendoza,Argentina,Mendoza Mendotran Metrotranvía,-68.8458,-32.8895
+G374,Cartagena,Kolombiya,Cartagena,Colombia,Cartagena Cartagena de Indias Transcaribe,-75.5144,10.391
+G375,Chattogram,Bangladeş,Chattogram,Bangladesh,Chattogram Chittagong চট্টগ্রাম,91.8123,22.3569
+G376,Angeles,Filipinler,Angeles,Philippines,Angeles Angeles City Pampanga LTFRB,120.5887,15.145
+G377,Hải Phòng,Vietnam,Haiphong,Vietnam,Haiphong Hải Phòng Hai Phong,106.6881,20.8449
+G378,Cần Thơ,Vietnam,Can Tho,Vietnam,Can Tho Cần Thơ FUTA Bus Lines Phương Trang,105.7851,10.0452
+G379,Denpasar,Endonezya,Denpasar,Indonesia,Denpasar Bali Trans Metro Dewata,115.2126,-8.6705
+G380,Batam,Endonezya,Batam City,Indonesia,Batam Batam City Trans Batam,104.0305,1.0456
+G381,Malang,Endonezya,Malang,Indonesia,Malang Malang Raya Trans Jatim,112.6326,-7.9666
+G382,Tasikmalaya,Endonezya,Tasikmalaya,Indonesia,Tasikmalaya Angkot Tasikmalaya,108.2207,-7.3274
+G383,Purwokerto,Endonezya,Purwokerto,Indonesia,Purwokerto Banyumas Trans Banyumas,109.2422,-7.4314
+G384,Pekanbaru,Endonezya,Pekanbaru,Indonesia,Pekanbaru Trans Metro Pekanbaru TMP,101.4478,0.5071
+G385,Padang,Endonezya,Padang,Indonesia,Padang Trans Padang,100.4172,-0.9471
+G386,Lubango,Angola,Lubango,Angola,Lubango ANTT,13.4925,-14.9172
+G387,Cabinda,Angola,Cabinda,Angola,Cabinda ANTT,12.1894,-5.55
+G388,Fes,Fas,Fez,Morocco,Fez Fès City Bus Fès,-5.0003,34.0331
+G389,El Mansura,Mısır,El Mansura,Egypt,El Mansura Mansoura المنصورة,31.3807,31.0409
+G390,Asyut,Mısır,Asyut,Egypt,Asyut Assiut أسيوط,31.1837,27.181
+G391,Kinşasa,Kongo DC,Kinshasa,Democratic Republic of the Congo,Kinshasa Kinşasa Transco TRANSCO,15.3261049737162,-4.38339103982329
+G392,Yaoundé,Kamerun,Yaoundé,Cameroon,Yaoundé Yaounde STECY MINCOMMERCE,11.5177122171369,3.84966629078637
+G393,Douala,Kamerun,Douala,Cameroon,Douala SOCATUR,9.73966468522168,4.05134876751942
+G394,Maputo,Mozambik,Maputo,Mozambique,Maputo AMT TPM chapas FEMATRO,32.5554921959491,-25.890514039018
+G395,Antananarivo,Madagaskar,Antananarivo,Madagascar,Antananarivo taxi-be UCTU,47.5377709219744,-18.8651082509313
+G396,Ouagadougou,Burkina Faso,Ouagadougou,Burkina Faso,Ouagadougou SOTRACO,-1.52722272561358,12.3616666818412
+G397,Lomé,Togo,Lome,Togo,Lomé Lome SOTRAL,1.23498786378147,6.18548850314907
+G398,Harare,Zimbabve,Harare,Zimbabwe,Harare ZUPCO kombi,31.0227687623129,-17.8654035238618
+G399,Abidjan,Fildişi Sahili,Abidjan,Côte d'Ivoire,Abidjan SOTRA Monbus,-4.01965468787951,5.35604816980528
+G400,Karaçi,Pakistan,Karachi,Pakistan,Karachi Karaçi کراچی Peoples Bus Service SMTA,67.0652157691708,24.8967266136188
+G401,Lahor,Pakistan,Lahore,Pakistan,Lahore Lahor لاہور PMA Lahore Metrobus Orange Line,74.289389355442,31.5419008797342
+G402,İslamabad,Pakistan,Islamabad,Pakistan,Islamabad İslamabad Islāmābād اسلام‌آباد Rawalpindi-Islamabad Metrobus PMA,73.0621288185069,33.6079057998337
+G403,Yangon,Myanmar,Yangon,Myanmar,Yangon Rangoon ရန်ကုန် YBS YRTC,96.145394871956,16.8617300599396
+G404,Ulan Batur,Moğolistan,Ulaanbaatar,Mongolia,Ulaanbaatar Ulan Batur Улаанбаатар U-Money UB Card,106.874719405258,47.9266288987323
+G405,Tegucigalpa,Honduras,Tegucigalpa,Honduras,Tegucigalpa Comayagüela IHTT Rapiditos,-87.2015005324404,14.0824290819973
+G406,San Salvador,El Salvador,San Salvador,El Salvador,San Salvador VMT AMSS,-89.178883756246,13.7147415565721
+G407,Port-au-Prince,Haiti,Port-au-Prince,Haiti,Port-au-Prince Pétion-Ville MAST MTPTC Tap-tap,-72.3235349993887,18.5476074060984
+G408,Duşanbe,Tacikistan,Dushanbe,Tajikistan,Dushanbe Duşanbe Dushanbe City Card Dushanbenaqliyothadamatreson,68.7727261801424,38.5562120330488
+G409,Managua,Nikaragua,Managua,Nicaragua,Managua IRTRAMMA TUC,-86.2548162517683,12.128782002335
+G410,Brazzavil,Kongo Cumhuriyeti,Brazzaville,Republic of the Congo,Brazzaville Brazzavil STPU,15.2626288363336,-4.24419486632791
+G411,Nuakşot,Moritanya,Nouakchott,Mauritania,Nouakchott Nuakşot STP,-15.9634417018582,18.0875514450045
+G412,Vientiane,Laos,Vientiane,Laos,Vientiane VCSBE Vientiane BRT,102.6,17.9667
+G413,Bujumbura,Burundi,Bujumbura,Burundi,Bujumbura OTRACO,29.3778831589381,-3.37424369128529

@@ -13,8 +13,8 @@ T03-01,T03,Afyonkarahisar,TRY,Öğrenci,20,Tam kart,2026-09-07,1,A,S003,afyon.be
 T03-02,T03,Afyonkarahisar,TRY,Tam,36,Kredi kartı,,0,B,S003,afyon.bel.tr,listed
 T04-01,T04,Ağrı,TRY,Tam,23,Şehir içi,,1,C,S004,ajans04.net,listed
 T04-01,T04,Ağrı,TRY,Öğrenci,16,Şehir içi,,1,C,S004,ajans04.net,listed
-T05-01,T05,Amasya,TRY,Tam,39,Tam biniş,,1,A,S1265,amasya.bel.tr,listed
-T05-01,T05,Amasya,TRY,Öğrenci,28,Tam biniş,,1,A,S1265,amasya.bel.tr,listed
+T05-01,T05,Amasya,TRY,Tam,39,Tam biniş,,1,A,S1573,amasya.bel.tr,listed
+T05-01,T05,Amasya,TRY,Öğrenci,28,Tam biniş,,1,A,S1573,amasya.bel.tr,listed
 T06-01,T06,Ankara,TRY,Tam,40,Başkent Kart • merkez,2026-08-23,1,A,S006,ego.gov.tr,listed
 T06-01,T06,Ankara,TRY,İndirimli,20,Başkent Kart • merkez,2026-08-23,1,A,S006,ego.gov.tr,listed
 T06-02,T06,Ankara,TRY,Tam,46,Kredi kartı,2026-08-23,0,A,S006,ego.gov.tr,listed
@@ -22,18 +22,18 @@ T06-03,T06,Ankara,TRY,Tam,45,NFC • cep telefonu,2026-08-23,0,B,S006,ego.gov.tr
 T07-01,T07,Antalya,TRY,Tam,42,AntalyaKart,2026-03-23,1,A,S007,antalyakart.com.tr,listed
 T07-01,T07,Antalya,TRY,Öğrenci,20,AntalyaKart,2026-03-23,1,A,S007,antalyakart.com.tr,listed
 T07-02,T07,Antalya,TRY,Tam,46,Kullan at bilet • tek biniş,,0,B,S007,antalyakart.com.tr,listed
-T08-01,T08,Artvin,TRY,Tam,40,Dolmuş • tam yol,,1,C,S008,gundemartvin.com,listed
-T08-01,T08,Artvin,TRY,Öğrenci,30,Dolmuş • tam yol,,1,C,S008,gundemartvin.com,listed
+T08-01,T08,Artvin,TRY,Tam,40,Dolmuş • tam yol,,1,A,S1620,artvin.bel.tr,listed
+T08-01,T08,Artvin,TRY,Öğrenci,30,Dolmuş • tam yol,,1,A,S1620,artvin.bel.tr,listed
 T09-01,T09,Aydın,TRY,Tam,40,Şehir içi,2026-05-19,1,C,S009,aydinpost.com,listed
 T09-01,T09,Aydın,TRY,Öğrenci,25,Şehir içi,2026-05-19,1,C,S009,aydinpost.com,listed
 T10-01,T10,Balıkesir,TRY,Tam,40,"BTT • merkez K3, K4, K5, K6 ve K8 örnekleri",2026-10-27,1,B,S010,balikesir.bel.tr,listed
 T10-01,T10,Balıkesir,TRY,Öğrenci,23,"BTT • merkez K3, K4, K5, K6 ve K8 örnekleri",2026-10-27,1,B,S010,balikesir.bel.tr,listed
-T11-01,T11,Bilecik,TRY,Tam,40,Özel halk otobüsü • akıllı kart,2026-06-03,1,B,S802,bilecik.bel.tr,listed
-T11-01,T11,Bilecik,TRY,Öğrenci,27,Özel halk otobüsü • akıllı kart,2026-06-03,1,B,S802,bilecik.bel.tr,listed
+T11-01,T11,Bilecik,TRY,Tam,40,Özel halk otobüsü • akıllı kart,2026-06-03,1,B,S798,bilecik.bel.tr,listed
+T11-01,T11,Bilecik,TRY,Öğrenci,27,Özel halk otobüsü • akıllı kart,2026-06-03,1,B,S798,bilecik.bel.tr,listed
 T12-01,T12,Bingöl,TRY,Tam,35,Şehir içi,2026-10-14,1,C,S012,bingolkenthaber.com,listed
 T12-01,T12,Bingöl,TRY,Öğrenci,24,Şehir içi,2026-10-14,1,C,S012,bingolkenthaber.com,listed
-T13-01,T13,Bitlis,TRY,Tam,32,Halk otobüsü,2026-11-20,1,C,S1271,bitlispostasi.com,listed
-T13-01,T13,Bitlis,TRY,Öğrenci,19,Halk otobüsü,2026-11-20,1,C,S1271,bitlispostasi.com,listed
+T13-01,T13,Bitlis,TRY,Tam,32,Halk otobüsü,2026-11-20,1,C,S1579,bitlispostasi.com,listed
+T13-01,T13,Bitlis,TRY,Öğrenci,19,Halk otobüsü,2026-11-20,1,C,S1579,bitlispostasi.com,listed
 T14-01,T14,Bolu,TRY,Tam,44,Kart,2026-04-08,1,A,S014,bolukart.com.tr,listed
 T14-01,T14,Bolu,TRY,Öğrenci,29,Kart,2026-04-08,1,A,S014,bolukart.com.tr,listed
 T15-01,T15,Burdur,TRY,Tam,50,İndi bindi,,1,B,S015,burdur.bel.tr,listed
@@ -49,8 +49,8 @@ T16-03,T16,Bursa,TRY,Tam,47,Kısa hat,,0,A,S016,burulas.com.tr,listed
 T16-03,T16,Bursa,TRY,Öğrenci,12,Kısa hat,,0,A,S016,burulas.com.tr,listed
 T16-04,T16,Bursa,TRY,Tam,65.75,Uzun hat,,0,A,S016,burulas.com.tr,listed
 T16-04,T16,Bursa,TRY,Öğrenci,16.5,Uzun hat,,0,A,S016,burulas.com.tr,listed
-T17-01,T17,Çanakkale,TRY,Tam,42,Şehir içi • kart,2026-11-04,1,A,S803,canakkale.bel.tr,listed
-T17-01,T17,Çanakkale,TRY,Öğrenci,26,Şehir içi • kart,2026-11-04,1,A,S803,canakkale.bel.tr,listed
+T17-01,T17,Çanakkale,TRY,Tam,42,Şehir içi • kart,2026-11-04,1,A,S799,canakkale.bel.tr,listed
+T17-01,T17,Çanakkale,TRY,Öğrenci,26,Şehir içi • kart,2026-11-04,1,A,S799,canakkale.bel.tr,listed
 T18-01,T18,Çankırı,TRY,Tam,25,Merkez • belediye otobüsü,2026-09-05,1,C,S018,sozcu18.com,listed
 T18-01,T18,Çankırı,TRY,Öğrenci,20,Merkez • belediye otobüsü,2026-09-05,1,C,S018,sozcu18.com,listed
 T19-01,T19,Çorum,TRY,Tam,35.3,Akıllı kart • şehir içi,2026-07-06,1,B,S019,ulasim.corum.bel.tr,listed
@@ -66,23 +66,23 @@ T23-01,T23,Elazığ,TRY,Öğrenci,16,Belediye otobüsü,2026-01-01,1,A,S023,elaz
 T24-01,T24,Erzincan,TRY,Tam,37,Halk otobüsü • elektronik ödeme hariç,2026-09-18,1,A,S024,erzincankenticiulasim.com.tr,listed
 T24-01,T24,Erzincan,TRY,Öğrenci,30.5,Halk otobüsü • elektronik ödeme hariç,2026-09-18,1,A,S024,erzincankenticiulasim.com.tr,listed
 T25-01,T25,Erzurum,TRY,Tam,35,Erzurum Kart,2026-09-15,1,C,S025,erzurumlular.com.tr,listed
-T25-01,T25,Erzurum,TRY,Öğrenci,20,Erzurum Kart,2026-09-15,1,C,S804,zirve2000.com,listed
+T25-01,T25,Erzurum,TRY,Öğrenci,20,Erzurum Kart,2026-09-15,1,C,S800,zirve2000.com,listed
 T26-01,T26,Eskişehir,TRY,Tam,40,ESKART • otobüs ve tramvay,2026-03-02,1,B,S026,eskisehir.bel.tr,listed
 T26-01,T26,Eskişehir,TRY,İndirimli,20,ESKART • otobüs ve tramvay,2026-03-02,1,B,S026,eskisehir.bel.tr,listed
 T27-01,T27,Gaziantep,TRY,Tam,45,Gaziantep Kart • şehir içi özel halk otobüsü,2026-10-19,1,A,S027,gaziulas.com.tr,listed
 T27-01,T27,Gaziantep,TRY,Öğrenci,22.5,Gaziantep Kart • şehir içi özel halk otobüsü,2026-10-19,1,A,S027,gaziulas.com.tr,listed
 T28-01,T28,Giresun,TRY,Tam,35,Dolmuş,2026-04-04,1,B,S028,giresun.bel.tr,listed
 T28-01,T28,Giresun,TRY,Öğrenci,25,Dolmuş,2026-04-04,1,B,S028,giresun.bel.tr,listed
-T29-01,T29,Gümüşhane,TRY,Tam,30,Dolmuş • uzun mesafe,2026-03-19,1,B,S805,gumushane.bel.tr,listed
-T29-01,T29,Gümüşhane,TRY,Öğrenci,25,Dolmuş • uzun mesafe,2026-03-19,1,B,S805,gumushane.bel.tr,listed
+T29-01,T29,Gümüşhane,TRY,Tam,30,Dolmuş • uzun mesafe,2026-03-19,1,B,S801,gumushane.bel.tr,listed
+T29-01,T29,Gümüşhane,TRY,Öğrenci,25,Dolmuş • uzun mesafe,2026-03-19,1,B,S801,gumushane.bel.tr,listed
 T30-01,T30,Hakkâri,TRY,Tam,20,Belediye otobüsü,2026-12-04,1,C,S030,hakkariilsesigazetesi.com,listed
 T30-01,T30,Hakkâri,TRY,Öğrenci,15,Belediye otobüsü,2026-12-04,1,C,S030,hakkariilsesigazetesi.com,listed
-T31-01,T31,Hatay,TRY,Tam,37.5,Antakya • kısa mesafe,2026-09-16,1,C,S806,asigazetesi.com,listed
-T31-01,T31,Hatay,TRY,Öğrenci,17.5,Antakya • kısa mesafe,2026-09-16,1,C,S807,cemregazetesi.com,listed
+T31-01,T31,Hatay,TRY,Tam,37.5,Antakya • kısa mesafe,2026-09-16,1,C,S802,asigazetesi.com,listed
+T31-01,T31,Hatay,TRY,Öğrenci,17.5,Antakya • kısa mesafe,2026-09-16,1,C,S803,cemregazetesi.com,listed
 T32-01,T32,Isparta,TRY,Tam,40,Tam bilet,2026-08-19,1,A,S032,ispartahalkotobusleri.com,listed
 T32-01,T32,Isparta,TRY,Öğrenci,28,Tam bilet,2026-08-19,1,A,S032,ispartahalkotobusleri.com,listed
-T33-01,T33,Mersin,TRY,Tam,43,Belediye otobüsü,2026-10-26,1,A,S808,ulasim.mersin.bel.tr,listed
-T33-01,T33,Mersin,TRY,Öğrenci,30,Belediye otobüsü,2026-10-26,1,A,S808,ulasim.mersin.bel.tr,listed
+T33-01,T33,Mersin,TRY,Tam,43,Belediye otobüsü,2026-10-26,1,A,S804,ulasim.mersin.bel.tr,listed
+T33-01,T33,Mersin,TRY,Öğrenci,30,Belediye otobüsü,2026-10-26,1,A,S804,ulasim.mersin.bel.tr,listed
 T34-01,T34,İstanbul,TRY,Tam,46.2,İstanbulkart • standart İETT,2026-07-20,1,A,S034,tuhim.ibb.gov.tr,listed
 T34-01,T34,İstanbul,TRY,İndirimli,22.55,İstanbulkart • standart İETT,2026-07-20,1,A,S034,tuhim.ibb.gov.tr,listed
 T35-01,T35,İzmir,TRY,Tam,35,"İzmirim Kart • merkez A, normal saat",2026-04-01,1,A,S035,izmirimkart.com.tr,listed
@@ -109,8 +109,8 @@ T41-02,T41,Kocaeli,TRY,Tam,42,"Başiskele • 621–629, indi bindi",,0,B,S165,k
 T41-02,T41,Kocaeli,TRY,İndirimli,27.25,"Başiskele • 621–629, indi bindi",,0,B,S165,kocaeli.bel.tr,listed
 T42-01,T42,Konya,TRY,Tam,35,Konyakart • şehir içi,2026-11-01,1,A,S043,konyakart.konya.bel.tr,listed
 T42-01,T42,Konya,TRY,İndirimli,15,Konyakart • şehir içi,2026-11-01,1,A,S043,konyakart.konya.bel.tr,listed
-T43-01,T43,Kütahya,TRY,Tam,38,Kart 43 • şehir içi özel halk otobüsü,2026-09-11,1,B,S809,kutahya.bel.tr,listed
-T43-01,T43,Kütahya,TRY,Üniversite,31,Kart 43 • şehir içi özel halk otobüsü,2026-09-11,1,B,S809,kutahya.bel.tr,listed
+T43-01,T43,Kütahya,TRY,Tam,38,Kart 43 • şehir içi özel halk otobüsü,2026-09-11,1,B,S805,kutahya.bel.tr,listed
+T43-01,T43,Kütahya,TRY,Üniversite,31,Kart 43 • şehir içi özel halk otobüsü,2026-09-11,1,B,S805,kutahya.bel.tr,listed
 T44-01,T44,Malatya,TRY,Tam,35,Şehir içi,2026-08-01,1,A,S045,motas.com.tr,listed
 T44-01,T44,Malatya,TRY,Öğrenci,20,Şehir içi,2026-08-01,1,A,S045,motas.com.tr,listed
 T45-01,T45,Manisa,TRY,Tam,30,Manisa Kart • şehir içi tüm hatlar; mahalle hatlarında ilk 10 km,,1,B,S046,manisa.bel.tr,listed
@@ -139,7 +139,7 @@ T55-02,T55,Samsun,TRY,Tam,30,Raylı sistem • 1–24 istasyon,,0,A,S056,samulas
 T55-02,T55,Samsun,TRY,Eğitim,21,Raylı sistem • 1–24 istasyon,,0,A,S056,samulas.com.tr,listed
 T55-03,T55,Samsun,TRY,Tam,25,Ring otobüsü,,0,A,S056,samulas.com.tr,listed
 T55-03,T55,Samsun,TRY,Eğitim,18.5,Ring otobüsü,,0,A,S056,samulas.com.tr,listed
-T56-01,T56,Siirt,TRY,Tam,25,Halk otobüsü,2026-09-15,1,C,S810,medyasiirt.com,listed
+T56-01,T56,Siirt,TRY,Tam,25,Halk otobüsü,2026-09-15,1,C,S806,medyasiirt.com,listed
 T56-01,T56,Siirt,TRY,Öğrenci,17,Halk otobüsü,2026-09-15,1,C,S058,siirt.bel.tr,listed
 T57-01,T57,Sinop,TRY,Tam,35,Dolmuş,2026-04-08,1,C,S059,ajanssinop.com,listed
 T57-01,T57,Sinop,TRY,Öğrenci,25,Dolmuş,2026-04-08,1,C,S059,ajanssinop.com,listed
@@ -155,26 +155,26 @@ T61-01,T61,Trabzon,TRY,Tam,35,Belediye otobüsü • Ortahisar içi,2026-10-19,1
 T61-01,T61,Trabzon,TRY,Öğrenci,15,Belediye otobüsü • Ortahisar içi,2026-10-19,1,A,S063,trabzon.bel.tr,listed
 T62-01,T62,Tunceli,TRY,Tam,20,Belediye otobüsü,2026-01-30,1,A,S064,tunceli.bel.tr,listed
 T62-01,T62,Tunceli,TRY,Öğrenci,12.5,Belediye otobüsü,2026-01-30,1,A,S064,tunceli.bel.tr,listed
-T63-01,T63,Şanlıurfa,TRY,Tam,30,Şehir içi • UrfaKart,2026-08-10,1,A,S811,urfakart.com,listed
-T63-01,T63,Şanlıurfa,TRY,Öğrenci,18,Şehir içi • UrfaKart,2026-08-10,1,A,S811,urfakart.com,listed
+T63-01,T63,Şanlıurfa,TRY,Tam,30,Şehir içi • UrfaKart,2026-08-10,1,A,S807,urfakart.com,listed
+T63-01,T63,Şanlıurfa,TRY,Öğrenci,18,Şehir içi • UrfaKart,2026-08-10,1,A,S807,urfakart.com,listed
 T64-01,T64,Uşak,TRY,Tam,35,Uşak Kart • şehir içi,2026-05-15,1,C,S066,usakhabergazetesi.com.tr,listed
 T64-01,T64,Uşak,TRY,Öğrenci,27,Uşak Kart • şehir içi,2026-05-15,1,C,S167,usak.bel.tr,listed
 T64-02,T64,Uşak,TRY,Tam,9,Latife Hanım KYK–kampüs • kısa mesafe,,0,B,S167,usak.bel.tr,listed
 T64-02,T64,Uşak,TRY,Öğrenci,6,Latife Hanım KYK–kampüs • kısa mesafe,,0,B,S167,usak.bel.tr,listed
-T65-01,T65,Van,TRY,Tam,35,Belediye otobüsü,2026-10-20,1,C,S812,bolgegazetesivan.com,listed
-T65-01,T65,Van,TRY,Öğrenci,20,Belediye otobüsü,2026-10-20,1,C,S812,bolgegazetesivan.com,listed
+T65-01,T65,Van,TRY,Tam,35,Belediye otobüsü,2026-10-20,1,A,S1622,van.bel.tr,listed
+T65-01,T65,Van,TRY,Öğrenci,20,Belediye otobüsü,2026-10-20,1,A,S1622,van.bel.tr,listed
 T66-01,T66,Yozgat,TRY,Tam,41,Şehir içi,2026-10-03,1,C,S069,ankahaber.net,listed
 T66-01,T66,Yozgat,TRY,Öğrenci,33,Şehir içi,2026-10-03,1,C,S069,ankahaber.net,listed
-T67-01,T67,Zonguldak,TRY,Tam,35,Halk otobüsü • Kırat hariç,2026-07-07,1,B,S813,zonguldak.bel.tr,listed
-T67-01,T67,Zonguldak,TRY,Öğrenci,30,Halk otobüsü • Kırat hariç,2026-07-07,1,B,S813,zonguldak.bel.tr,listed
+T67-01,T67,Zonguldak,TRY,Tam,35,Halk otobüsü • Kırat hariç,2026-07-07,1,B,S809,zonguldak.bel.tr,listed
+T67-01,T67,Zonguldak,TRY,Öğrenci,30,Halk otobüsü • Kırat hariç,2026-07-07,1,B,S809,zonguldak.bel.tr,listed
 T68-01,T68,Aksaray,TRY,Tam,30,Kart68,2026-10-10,1,A,S071,aksaray.bel.tr,listed
 T68-01,T68,Aksaray,TRY,Öğrenci,20,Kart68,2026-10-10,1,A,S071,aksaray.bel.tr,listed
 T69-01,T69,Bayburt,TRY,Tam,18,Dolmuş • Ocak 2025 haberi,,1,C,S072,bayburtpostasi.com.tr,listed
 T69-01,T69,Bayburt,TRY,Öğrenci,15,Dolmuş • Ocak 2025 haberi,,1,C,S072,bayburtpostasi.com.tr,listed
-T70-01,T70,Karaman,TRY,Tam,5,Belediye otobüsü • Akıllı Kart,2026-01-01,1,A,S814,karaman.bel.tr,listed
-T70-01,T70,Karaman,TRY,Öğrenci,2.5,Belediye otobüsü • Akıllı Kart,2026-01-01,1,A,S814,karaman.bel.tr,listed
-T71-01,T71,Kırıkkale,TRY,Tam,27,Belediye otobüsü • tek biniş kart,,1,B,S815,kirikkale.bel.tr,listed
-T71-01,T71,Kırıkkale,TRY,Öğrenci,21,Belediye otobüsü • tek biniş kart,,1,B,S815,kirikkale.bel.tr,listed
+T70-01,T70,Karaman,TRY,Tam,5,Belediye otobüsü • Akıllı Kart,2026-01-01,1,A,S810,karaman.bel.tr,listed
+T70-01,T70,Karaman,TRY,Öğrenci,2.5,Belediye otobüsü • Akıllı Kart,2026-01-01,1,A,S810,karaman.bel.tr,listed
+T71-01,T71,Kırıkkale,TRY,Tam,27,Belediye otobüsü • tek biniş kart,,1,B,S811,kirikkale.bel.tr,listed
+T71-01,T71,Kırıkkale,TRY,Öğrenci,21,Belediye otobüsü • tek biniş kart,,1,B,S811,kirikkale.bel.tr,listed
 T72-01,T72,Batman,TRY,Tam,26,Belediye otobüsü,2026-10-01,1,C,S075,batmanrehbergazetesi.com,listed
 T72-01,T72,Batman,TRY,Öğrenci,17,Belediye otobüsü,2026-10-01,1,C,S075,batmanrehbergazetesi.com,listed
 T73-01,T73,Şırnak,TRY,Tam,25,Şehri Nuh Kart • meclis gündem 4,2026-02-02,1,A,S076,sirnak.bel.tr,listed
@@ -205,7 +205,7 @@ G01-01,G01,Londra,GBP,Çocuk,0.9,"TfL • otobüs ve tramvay, PAYG",2026-11-01,1
 G02-01,G02,Manchester,GBP,Tam,1.4,Metrolink • tek bölge,2019-01-13,1,B,S086,tfgm.com,listed
 G03-01,G03,Paris,EUR,Tam,2.55,Metro–Train–RER • standart,2026-01-01,1,B,S087,iledefrance-mobilites.fr,listed
 G04-01,G04,Berlin,EUR,Tam,4,BVG • AB,2026-01-01,1,A,S088,vbb.de,listed
-G04-01,G04,Berlin,EUR,Çocuk (6-14 yaş),2.5,BVG • AB,2026-01-01,1,A,S1254,vbb.de,listed
+G04-01,G04,Berlin,EUR,Çocuk (6-14 yaş),2.5,BVG • AB,2026-01-01,1,A,S1562,vbb.de,listed
 G04-02,G04,Berlin,EUR,Tam,5,BVG • ABC,,0,B,S088,vbb.de,listed
 G05-01,G05,Hamburg,EUR,Tam,4.1,HVV • Hamburg AB,2026-01-01,1,B,S089,hvv.de,listed
 G05-01,G05,Hamburg,EUR,Çocuk,1.5,HVV • Hamburg AB,2026-01-01,1,B,S359,hvv.de,listed
@@ -218,39 +218,39 @@ G09-01,G09,Roma,EUR,Tam,1.5,BIT • 100 dk,2012-05-25,1,B,S093,atac.roma.it,list
 G10-01,G10,Milano,EUR,Tam,2.2,STIBM • Mi1–Mi3,2023-01-09,1,A,S094,trenord.it,listed
 G11-01,G11,Amsterdam,EUR,Tam,3.4,"GVB • 60 dk, 2026",2023-01-01,1,B,S095,gvb.nl,listed
 G12-01,G12,Brüksel,EUR,Tam,2.4,STIB • banka kartı,2026-02-01,1,B,S096,stib-mivb.be,listed
-G13-01,G13,Viyana,EUR,Tam,3.2,"Wiener Linien • tek yolculuk, basılı",2026-01-01,1,B,S794,wienerlinien.at,listed
-G13-01,G13,Viyana,EUR,İndirimli,1.6,"Wiener Linien • tek yolculuk, basılı",2026-01-01,1,B,S1255,behindertenrat.at,listed
+G13-01,G13,Viyana,EUR,Tam,3.2,"Wiener Linien • tek yolculuk, basılı",2026-01-01,1,B,S790,wienerlinien.at,listed
+G13-01,G13,Viyana,EUR,İndirimli,1.6,"Wiener Linien • tek yolculuk, basılı",2026-01-01,1,B,S1563,behindertenrat.at,listed
 G14-01,G14,Zürih,CHF,Tam,4.8,"ZVV • 1–2 bölge, 2. sınıf",2026-12-13,1,B,S098,zvv.ch,listed
 G14-01,G14,Zürih,CHF,İndirimli,3.4,"ZVV • 1–2 bölge, 2. sınıf",2026-12-13,1,B,S098,zvv.ch,listed
 G14-02,G14,Zürih,CHF,Tam,7.4,"ZVV • 3 bölge, ikinci sınıf",,0,B,S098,zvv.ch,listed
-G15-01,G15,Kopenhag,DKK,Tam,24,En düşük yetişkin tek bilet,2026-01-18,1,B,S795,dinoffentligetransport.dk,listed
+G15-01,G15,Kopenhag,DKK,Tam,24,En düşük yetişkin tek bilet,2026-01-18,1,B,S791,dinoffentligetransport.dk,listed
 G16-01,G16,Stockholm,SEK,Tam,43,SL • 75 dk,2025-01-08,1,B,S100,sl.se,listed
 G17-01,G17,Oslo,NOK,Tam,46,Ruter • tek bölge,2026-01-25,1,A,S101,ruter.no,listed
-G17-01,G17,Oslo,NOK,Çocuk (6-17 yaş),19,Ruter • tek bölge,2026-01-25,1,A,S1256,cdn.sanity.io,listed
+G17-01,G17,Oslo,NOK,Çocuk (6-17 yaş),19,Ruter • tek bölge,2026-01-25,1,A,S1564,cdn.sanity.io,listed
 G18-01,G18,Helsinki,EUR,Tam,3.3,"HSL • AB, uygulama",2026-01-01,1,B,S102,hsl.fi,listed
-G18-01,G18,Helsinki,EUR,Çocuk (7-17 yaş),1.65,"HSL • AB, uygulama",2026-01-01,1,B,S1257,sttinfo.fi,listed
+G18-01,G18,Helsinki,EUR,Çocuk (7-17 yaş),1.65,"HSL • AB, uygulama",2026-01-01,1,B,S1565,sttinfo.fi,listed
 G19-01,G19,Varşova,PLN,Tam,3.4,20 dk • bölge 1+2,2013-01-01,1,B,S103,warszawa19115.pl,listed
-G19-01,G19,Varşova,PLN,İndirimli,1.7,20 dk • bölge 1+2,2013-01-01,1,B,S1258,warszawa19115.pl,listed
+G19-01,G19,Varşova,PLN,İndirimli,1.7,20 dk • bölge 1+2,2013-01-01,1,B,S1566,warszawa19115.pl,listed
 G20-01,G20,Prag,CZK,Tam,36,PID Lítačka • 30 dk,2026-01-01,1,B,S104,pid.cz,listed
 G20-01,G20,Prag,CZK,Yaşlı (60-64 yaş),18,PID Lítačka • 30 dk,2026-01-01,1,B,S104,pid.cz,listed
 G20-02,G20,Prag,CZK,Tam,39,30 dk • kâğıt bilet,,0,B,S104,pid.cz,listed
 G21-01,G21,Lizbon,EUR,Tam,1.9,Carris/Metro,2026-01-01,1,B,S105,metrolisboa.pt,listed
-G22-01,G22,Atina,EUR,Tam,1.2,OASA • 90 dk,2020-06-01,1,B,S796,oasa.gr,listed
-G22-01,G22,Atina,EUR,İndirimli,0.5,OASA • 90 dk,2020-06-01,1,B,S1259,thisisathens.org,listed
+G22-01,G22,Atina,EUR,Tam,1.2,OASA • 90 dk,2020-06-01,1,B,S792,oasa.gr,listed
+G22-01,G22,Atina,EUR,İndirimli,0.5,OASA • 90 dk,2020-06-01,1,B,S1567,thisisathens.org,listed
 G23-01,G23,Budapeşte,HUF,Tam,500,BKK • önceden alınan tek bilet,2025-06-01,1,B,S107,bkk.hu,listed
 G24-01,G24,Dublin,EUR,Tam,2,TFI • 90 dk,2022-05-09,1,B,S108,transportforireland.ie,listed
 G25-01,G25,New York,USD,Tam,3,OMNY • metro ve yerel otobüs,2026-01-04,1,A,S109,omny.info,listed
-G25-01,G25,New York,USD,Yaşlı/Engelli,1.5,OMNY • metro ve yerel otobüs,2026-01-04,1,A,S1260,access.nyc.gov,listed
+G25-01,G25,New York,USD,Yaşlı/Engelli,1.5,OMNY • metro ve yerel otobüs,2026-01-04,1,A,S1568,access.nyc.gov,listed
 G26-01,G26,Boston,USD,Tam,1.7,MBTA • yerel otobüs,2016-07-01,1,A,S110,mbta.com,listed
 G26-01,G26,Boston,USD,Reduced,0.85,MBTA • yerel otobüs,2016-07-01,1,A,S110,mbta.com,listed
 G27-01,G27,Washington DC,USD,Tam,2.25,Metrobus • normal hat,2024-06-30,1,B,S111,wmata.com,listed
 G27-01,G27,Washington DC,USD,İndirimli,1.1,Metrobus • normal hat,2024-06-30,1,B,S111,wmata.com,listed
-G28-01,G28,Chicago,USD,Tam,2.5,"CTA • otobüs, nakit",2018-01-07,1,B,S797,transitchicago.com,listed
-G28-01,G28,Chicago,USD,İndirimli,1.25,"CTA • otobüs, nakit",2018-01-07,1,B,S797,transitchicago.com,listed
+G28-01,G28,Chicago,USD,Tam,2.5,"CTA • otobüs, nakit",2018-01-07,1,B,S793,transitchicago.com,listed
+G28-01,G28,Chicago,USD,İndirimli,1.25,"CTA • otobüs, nakit",2018-01-07,1,B,S793,transitchicago.com,listed
 G29-01,G29,San Francisco,USD,Tam,2.85,Muni • Clipper,2025-07-01,1,B,S113,sfmta.com,listed
 G29-01,G29,San Francisco,USD,Yaşlı/Engelli,1.4,Muni • Clipper,2025-07-01,1,B,S113,sfmta.com,listed
 G30-01,G30,Los Angeles,USD,Tam,1.75,LA Metro • normal TAP,2014-09-15,1,A,S114,metro.net,listed
-G30-01,G30,Los Angeles,USD,Yaşlı/Engelli,0.75,LA Metro • normal TAP,2014-09-15,1,A,S1261,metro.net,listed
+G30-01,G30,Los Angeles,USD,Yaşlı/Engelli,0.75,LA Metro • normal TAP,2014-09-15,1,A,S1569,metro.net,listed
 G31-01,G31,Seattle,USD,Tam,3,King County Metro • 19–64 yaş,2025-09-01,1,A,S115,kingcounty.gov,listed
 G31-01,G31,Seattle,USD,Yaşlı/Engelli,1,King County Metro • 19–64 yaş,2025-09-01,1,A,S115,kingcounty.gov,listed
 G32-01,G32,Toronto,CAD,Tam,3.3,TTC • banka kartı,2023-04-03,1,B,S116,ttc.ca,listed
@@ -293,7 +293,7 @@ G50-01,G50,Delhi,INR,Çocuk (5-12 yaş),3,Standart otobüs • ilk 4 km,2009-11-
 G51-01,G51,Mumbai,INR,Tam,10,"BEST • klimasız, ilk 5 km",2025-05-09,1,B,S135,mcgm.gov.in,listed
 G52-01,G52,Bengaluru,INR,Tam,10,BMTC • asgari ücret,2026-11-05,1,B,S136,mybmtc.karnataka.gov.in,listed
 G53-01,G53,Bangkok,THB,Tam,17,MRT Blue Line • asgari,2026-07-03,1,B,S137,metro.bemplc.co.th,listed
-G54-01,G54,Kuala Lumpur,MYR,Tam,1,LRT/MRT besleme otobüsü • başlangıç,2017-01-17,1,B,S798,myrapid.com.my,listed
+G54-01,G54,Kuala Lumpur,MYR,Tam,1,LRT/MRT besleme otobüsü • başlangıç,2017-01-17,1,B,S794,myrapid.com.my,listed
 G54-02,G54,Kuala Lumpur,MYR,Tam,1,"Rapid Bus • 2023 deneme hizmeti, T545/T569",,0,B,S169,myrapid.com.my,listed
 G55-01,G55,Cakarta,IDR,Tam,3500,Transjakarta • 07.01–04.59,2005-10-05,1,B,S139,jakarta.go.id,listed
 G56-01,G56,Manila,PHP,Tam,20,LRT-1 • Dr. Santos–Ninoy Aquino Avenue,2025-04-02,1,B,S140,ppp.gov.ph,listed
@@ -304,7 +304,7 @@ G57-04,G57,Dubai,AED,Tam,8,Nol Red Gold • 1 bölge,,0,B,S141,rta.ae,listed
 G58-01,G58,Doha,QAR,Tam,2,Doha Metro • tek yön,2019-05-08,1,B,S142,visitqatar.com,listed
 G59-01,G59,Riyad,SAR,Tam,4,Standart • 2 saat,2023-03-19,1,B,S143,rcrc.gov.sa,listed
 G60-01,G60,Tel Aviv,ILS,Tam,8,Rav-Kav • şehir içi,2025-04-25,1,B,S144,ravkavonline.co.il,listed
-G61-01,G61,Tiflis,GEL,Tam,1,Metro ve otobüs • 90 dk,2022-02-01,1,B,S799,ttc.com.ge,listed
+G61-01,G61,Tiflis,GEL,Tam,1,Metro ve otobüs • 90 dk,2022-02-01,1,B,S795,ttc.com.ge,listed
 G62-01,G62,Bakü,AZN,Tam,0.6,Metro • 60 qəpik,2025-10-01,1,B,S146,mincom.gov.az,listed
 G63-01,G63,Cape Town,ZAR,Tam,19.5,"MyCiTi • Mover, zirve, 0–5 km",2026-07-01,1,B,S147,myciti.org.za,listed
 G63-02,G63,Cape Town,ZAR,Tam,15,Mover Saver • 0–5 km,2026-07-01,0,B,S147,myciti.org.za,listed
@@ -334,218 +334,441 @@ G76-01,G76,Addis Ababa,ETB,Tam,10,"Kent otobüsü • ilk 7,5 km",2026-03-16,1,C
 G77-01,G77,Dakar,XOF,Tam,400,BRT • 1 bölge,2024-05-15,1,B,S161,sunubrt.sn,listed
 G77-02,G77,Dakar,XOF,Tam,500,BRT • ikinci tarife,,0,B,S161,sunubrt.sn,listed
 G78-01,G78,Accra,GHS,Tam,7.1,Trotro • Circle–Madina,2026-09-26,1,C,S162,accra.cool,listed
-G79-01,G79,Panama City,PAB,Tam,0.35,Metro • Hat 1,2014-06-15,1,A,S800,elmetrodepanama.com,listed
-G79-01,G79,Panama City,PAB,Öğrenci,0.17,Metro • Hat 1,2014-06-15,1,A,S800,elmetrodepanama.com,listed
+G79-01,G79,Panama City,PAB,Tam,0.35,Metro • Hat 1,2014-06-15,1,A,S796,elmetrodepanama.com,listed
+G79-01,G79,Panama City,PAB,Öğrenci,0.17,Metro • Hat 1,2014-06-15,1,A,S796,elmetrodepanama.com,listed
 G79-02,G79,Panama City,PAB,Tam,0.5,Metro • Hat 2,,0,A,S163,elmetrodepanama.com,listed
-G80-01,G80,Medellín,COP,Tam,3820,Cívica Frecuente • entegrasyon 1–4,2026-01-10,1,B,S801,metrodemedellin.gov.co,listed
-G80-01,G80,Medellín,COP,Öğrenci,1600,Cívica Frecuente • entegrasyon 1–4,2026-01-10,1,B,S801,metrodemedellin.gov.co,listed
+G80-01,G80,Medellín,COP,Tam,3820,Cívica Frecuente • entegrasyon 1–4,2026-01-10,1,B,S797,metrodemedellin.gov.co,listed
+G80-01,G80,Medellín,COP,Öğrenci,1600,Cívica Frecuente • entegrasyon 1–4,2026-01-10,1,B,S797,metrodemedellin.gov.co,listed
 G80-02,G80,Medellín,COP,Tam,4400,Entegrasyon 1–4 • isimsiz / geçici kart,,0,B,S164,metrodemedellin.gov.co,listed
-G81-01,G81,Birmingham,GBP,Tam,3,NXWM / TfWM • otobüs tek biniş (tavan),2026-06-28,1,A,S816,westmidlandsbus.co.uk,listed
-G81-01,G81,Birmingham,GBP,İndirimli,1.5,NXWM / TfWM • otobüs tek biniş (tavan),2026-06-28,1,A,S818,nxbus.co.uk,listed
-G82-01,G82,Edinburgh,GBP,Tam,2.4,Lothian Buses & Edinburgh Trams • City Zone tek biniş,2026-02-22,1,A,S820,lothianbuses.com,listed
-G82-01,G82,Edinburgh,GBP,İndirimli,1.2,Lothian Buses & Edinburgh Trams • City Zone tek biniş,2026-02-22,1,A,S822,edinburghtrams.com,listed
-G83-01,G83,Glasgow,GBP,Tam,1.8,SPT Glasgow Subway • Smartcard / temassız tek biniş,2026-01-05,1,A,S824,spt.co.uk,listed
-G83-01,G83,Glasgow,GBP,İndirimli,0.9,SPT Glasgow Subway • Smartcard / temassız tek biniş,2026-01-05,1,A,S825,spt.co.uk,listed
-G84-01,G84,Liverpool,GBP,Tam,2,Merseytravel / LCR • otobüs tek biniş tavanı,2022-09-18,1,C,S828,eyeonsouthport.co.uk,listed
-G84-01,G84,Liverpool,GBP,İndirimli,1.4,Merseytravel / LCR • otobüs tek biniş tavanı,2022-09-18,1,C,S830,merseytravel.gov.uk,listed
-G85-01,G85,Bristol,GBP,Tam,2.6,First Bus • Bristol Zone tek biniş,2026-01-01,1,A,S833,firstbus.co.uk,listed
-G86-01,G86,Leeds,GBP,Tam,2.5,WY Metro • Mayor's Fares tek biniş tavanı,,1,A,S835,firstbus.co.uk,listed
-G87-01,G87,Lyon,EUR,Tam,2.1,TCL / SYTRAL • Zone 1–2 tek bilet (1 saat),2025-01-01,1,A,S837,tcl.fr,listed
-G88-01,G88,Marsilya,EUR,Tam,1.6,RTM • 1 voyage (Lacarte kartı),2026-11-01,1,A,S840,rtm.fr,listed
-G89-01,G89,Toulouse,EUR,Tam,1.9,"Tisséo • 1 déplacement (metro, tram, otobüs, Téléo)",2026-07-01,1,C,S844,lejournaltoulousain.fr,listed
-G90-01,G90,Lille,EUR,Tam,1.9,ilévia • tek binişlik bilet (Pass Pass),2026-08-01,1,C,S847,mobilille.fr,listed
-G91-01,G91,Bordeaux,EUR,Tam,1.9,"TBM • 1 voyage (ön yüklemeli/uygulama, 1 saat)",2024-07-01,1,C,S849,bordeaux-tourism.co.uk,listed
-G92-01,G92,Frankfurt,EUR,Tam,3.8,RMV • Tarifgebiet 5000 (Preisstufe 3) tek bilet,,1,A,S852,rmv.de,listed
-G92-01,G92,Frankfurt,EUR,İndirimli,1.55,RMV • Tarifgebiet 5000 (Preisstufe 3) tek bilet,,1,A,S853,rmv.de,listed
-G93-01,G93,Köln,EUR,Tam,4,VRS / KVB • Preisstufe 1b (Rheinlandtarif),2026-06-01,1,A,S856,vrs.de,listed
-G93-01,G93,Köln,EUR,İndirimli,1.8,VRS / KVB • Preisstufe 1b (Rheinlandtarif),2026-06-01,1,A,S856,vrs.de,listed
-G94-01,G94,Stuttgart,EUR,Tam,3.7,VVS / SSB • Zone 1 EinzelTicket (otomat/nakit),2026-09-01,1,A,S857,ssb-ag.de,listed
-G94-01,G94,Stuttgart,EUR,İndirimli,1.8,VVS / SSB • Zone 1 EinzelTicket (otomat/nakit),2026-09-01,1,A,S857,ssb-ag.de,listed
-G95-01,G95,Düsseldorf,EUR,Tam,3.8,VRR / Rheinbahn • Preisstufe A tek bilet,,1,A,S858,vrr.de,listed
-G95-01,G95,Düsseldorf,EUR,İndirimli,2.1,VRR / Rheinbahn • Preisstufe A tek bilet,,1,A,S859,rheinbahn.de,listed
-G96-01,G96,Leipzig,EUR,Tam,3.8,MDV / LVB • Tarifzone 110 tek bilet,2026-08-01,1,C,S861,l-iz.de,listed
-G96-01,G96,Leipzig,EUR,İndirimli,1.7,MDV / LVB • Tarifzone 110 tek bilet,2026-08-01,1,C,S862,l.de,listed
-G97-01,G97,Rotterdam,EUR,Tam,5.5,"RET • 2 uur (süreli çoklu biniş; OVpay mesafeli €1,16 + €0,178/km)",,1,C,S864,rotterdam.info,listed
-G98-01,G98,Lahey,EUR,Tam,4.85,"HTM • 2-uurskaart (OVpay mesafeli €1,16 + €0,201/km)",2026-01-01,1,A,S867,htm.nl,listed
-G99-01,G99,Anvers,EUR,Tam,3,De Lijn • Enkel ticket (60 dk),2025-04-01,1,A,S869,delijn.be,listed
-G100-01,G100,Cenevre,CHF,Tam,3,"TPG / unireso • Tout Genève (Zone 10, 60 dk)",2014-12-14,1,A,S872,unireso.com,listed
-G100-01,G100,Cenevre,CHF,İndirimli,2,"TPG / unireso • Tout Genève (Zone 10, 60 dk)",2014-12-14,1,A,S874,tpg.ch,listed
-G101-01,G101,Basel,CHF,Tam,4.5,"TNW / BVB • Zone 10 (1 Zone, 60 dk, 2. sınıf)",2026-12-13,1,A,S877,tnw.ch,listed
-G101-01,G101,Basel,CHF,İndirimli,3.1,"TNW / BVB • Zone 10 (1 Zone, 60 dk, 2. sınıf)",2026-12-13,1,A,S878,tnw.ch,listed
-G102-01,G102,Graz,EUR,Tam,3.3,Verbund Linie / Holding Graz • Zone 101 Stundenkarte,2026-07-01,1,A,S880,holding-graz.at,listed
-G102-01,G102,Graz,EUR,İndirimli,2.1,Verbund Linie / Holding Graz • Zone 101 Stundenkarte,2026-07-01,1,A,S881,verbundlinie.at,listed
-G103-01,G103,Lüksemburg,EUR,Tam,0,Mobilitéit / AVL & Luxtram • ülke geneli 2. sınıf ücretsiz,2020-03-01,1,A,S883,mobiliteit.lu,listed
-G104-01,G104,Reykjavik,ISK,Tam,690,Strætó • Klapp başkent bölgesi tek biniş (75 dk),2026-01-06,1,A,S887,straeto.is,listed
-G104-01,G104,Reykjavik,ISK,İndirimli,345,Strætó • Klapp başkent bölgesi tek biniş (75 dk),2026-01-06,1,A,S887,straeto.is,listed
-G105-01,G105,Valensiya,EUR,Tam,2,EMT • tek bilet,2025-01-01,1,C,S890,elperiodic.com,listed
-G106-01,G106,Sevilla,EUR,Tam,1.4,TUSSAM • tek bilet,,1,C,S892,sevillasecreta.co,listed
-G107-01,G107,Bilbao,EUR,Tam,1.7,Bilbobus • tek bilet,2026-02-01,1,A,S897,ctb.eus,listed
-G110-01,G110,Torino,EUR,Tam,1.9,"GTT City 100 • dijital, 100 dk",,1,A,S901,gtt.to.it,listed
-G111-01,G111,Floransa,EUR,Tam,2,"AT • Urbano Capoluogo, 90 dk",2026-08-01,1,C,S903,lanazione.it,listed
-G112-01,G112,Bologna,EUR,Tam,2.3,TPER • 75 dk,,1,A,S908,tper.it,listed
-G113-01,G113,Porto,EUR,Tam,1.4,"Andante • Z2, 60 dk",,1,A,S910,andante.pt,listed
-G114-01,G114,Selanik,EUR,Tam,0.6,OASTH / Metro • tek bilet,,1,A,S912,oseth.com.gr,listed
-G114-01,G114,Selanik,EUR,İndirimli,0.3,OASTH / Metro • tek bilet,,1,A,S1262,odigostoupoliti.eu,listed
-G115-01,G115,Kraków,PLN,Tam,6,KMK • 30 dk / tek biniş,2026-03-02,1,A,S914,ztp.krakow.pl,listed
-G115-01,G115,Kraków,PLN,İndirimli,3,KMK • 30 dk / tek biniş,2026-03-02,1,A,S914,ztp.krakow.pl,listed
-G116-01,G116,Gdańsk,PLN,Tam,6,ZTM • 75 dk,2023-04-03,1,A,S917,ztm.gda.pl,listed
-G116-01,G116,Gdańsk,PLN,İndirimli,3,ZTM • 75 dk,2023-04-03,1,A,S917,ztm.gda.pl,listed
-G117-01,G117,Brno,CZK,Tam,25,"IDS JMK • 100+101, 60 dk",,1,A,S919,dpmb.cz,listed
-G117-01,G117,Brno,CZK,İndirimli,12,"IDS JMK • 100+101, 60 dk",,1,A,S919,dpmb.cz,listed
-G118-01,G118,Göteborg,SEK,Tam,38,"Västtrafik • A bölgesi, 90 dk",2026-06-09,1,A,S921,vasttrafik.se,listed
-G118-01,G118,Göteborg,SEK,Genç,29,"Västtrafik • A bölgesi, 90 dk",2026-06-09,1,A,S921,vasttrafik.se,listed
-G119-01,G119,Bergen,NOK,Tam,51,"Skyss • A bölgesi, 60 dk",2026-11-01,1,A,S924,skyss.no,listed
-G119-01,G119,Bergen,NOK,Öğrenci,30,"Skyss • A bölgesi, 60 dk",2026-11-01,1,A,S924,skyss.no,listed
-G120-01,G120,Bükreş,RON,Tam,3,"STB • yüzey (otobüs/tramvay), 90 dk",,1,A,S926,stb.ro,listed
-G121-01,G121,Sofya,EUR,Tam,0.8,"CGM • 30 Plus, 30 dk (EUR 2026)",2026-01-01,1,C,S928,novinite.com,listed
-G122-01,G122,Belgrad,RSD,Tam,0,GSP / BG Voz • ücretsiz toplu taşıma (2025–2026),2025-01-01,1,A,S933,beograd.rs,listed
-G123-01,G123,Zagreb,EUR,Tam,0.53,"ZET • 1. bölge, 30 dk",,1,A,S936,zet.hr,listed
-G124-01,G124,Bratislava,EUR,Tam,1.09,"IDS BK • 100+101, elektronik, 30 dk",2025-06-01,1,A,S939,idsbk.sk,listed
-G124-01,G124,Bratislava,EUR,İndirimli,0.55,"IDS BK • 100+101, elektronik, 30 dk",2025-06-01,1,A,S940,idsbk.sk,listed
-G125-01,G125,Ljubljana,EUR,Tam,1.5,"LPP • Urbana, 1. bölge, 90 dk",2025-10-01,1,A,S943,lpp.si,listed
-G126-01,G126,Tallinn,EUR,Tam,2,TLT • yerleşik olmayanlar için 1 saat (yerleşiklere ücretsiz),,1,A,S947,visittallinn.ee,listed
-G128-01,G128,Vilnius,EUR,Tam,1,JUDU • 30 dk,,1,A,S951,judu.lt,listed
-G128-01,G128,Vilnius,EUR,İndirimli,0.5,JUDU • 30 dk,,1,A,S951,judu.lt,listed
-G129-01,G129,Philadelphia,USD,Tam,2.9,"SEPTA • otobüs, metro, tramvay (2 saatte 2 aktarma dahil)",2025-09-14,1,C,S954,6abc.com,listed
-G130-01,G130,Atlanta,USD,Tam,2.5,MARTA • Better Breeze (3 saatte 4 aktarma),,1,A,S958,itsmarta.com,listed
-G130-01,G130,Atlanta,USD,İndirimli,1,MARTA • Better Breeze (3 saatte 4 aktarma),,1,A,S959,itsmarta.com,listed
-G131-01,G131,Miami,USD,Tam,2.25,MDT • Metrorail & Metrobus (Metromover ücretsiz),,1,A,S961,miamidade.gov,listed
-G131-01,G131,Miami,USD,İndirimli,1.1,MDT • Metrorail & Metrobus (Metromover ücretsiz),,1,A,S962,miamidade.gov,listed
-G132-01,G132,Dallas,USD,Tam,3,DART • 3 Saatlik Yerel Bilet (GoPass),2025-03-01,1,A,S964,dartdaily.dart.org,listed
-G132-01,G132,Dallas,USD,İndirimli,1.5,DART • 3 Saatlik Yerel Bilet (GoPass),2025-03-01,1,A,S966,dart.org,listed
-G133-01,G133,Houston,USD,Tam,1.25,Houston METRO • yerel otobüs ve METRORail,,1,A,S969,ridemetro.org,listed
-G133-01,G133,Houston,USD,İndirimli,0.6,Houston METRO • yerel otobüs ve METRORail,,1,A,S969,ridemetro.org,listed
-G134-01,G134,Denver,USD,Tam,2.75,RTD • 3 Saatlik Bilet (havalimanı hariç),,1,A,S971,rtd-denver.com,listed
-G134-01,G134,Denver,USD,İndirimli,1.35,RTD • 3 Saatlik Bilet (havalimanı hariç),,1,A,S972,rtd-denver.com,listed
-G135-01,G135,Minneapolis,USD,Tam,2,Metro Transit • tüm saatler yerel hat (2.5 saat aktarma),2025-01-01,1,A,S974,metrotransit.org,listed
-G135-01,G135,Minneapolis,USD,İndirimli,1,Metro Transit • tüm saatler yerel hat (2.5 saat aktarma),2025-01-01,1,A,S974,metrotransit.org,listed
-G136-01,G136,Portland,USD,Tam,2.8,TriMet • Hop 2.5 Saatlik Bilet (MAX & Otobüs),2024-01-01,1,A,S978,trimet.org,listed
-G136-01,G136,Portland,USD,İndirimli,1.4,TriMet • Hop 2.5 Saatlik Bilet (MAX & Otobüs),2024-01-01,1,A,S978,trimet.org,listed
-G137-01,G137,Phoenix,USD,Tam,2,Valley Metro • tek biniş yerel otobüs & hafif raylı,,1,A,S981,valleymetro.org,listed
-G137-01,G137,Phoenix,USD,İndirimli,1,Valley Metro • tek biniş yerel otobüs & hafif raylı,,1,A,S981,valleymetro.org,listed
-G138-01,G138,San Diego,USD,Tam,3,MTS • PRONTO (2 saat ücretsiz aktarma),2026-10-01,1,A,S984,sdmts.com,listed
-G138-01,G138,San Diego,USD,Genç,0,MTS • PRONTO (2 saat ücretsiz aktarma),2026-10-01,1,A,S984,sdmts.com,listed
-G139-01,G139,Austin,USD,Tam,1.25,CapMetro • Local Bus & Pickup (Umo),,1,A,S988,capmetro.org,listed
-G139-01,G139,Austin,USD,İndirimli,0.6,CapMetro • Local Bus & Pickup (Umo),,1,A,S989,capmetro.org,listed
-G140-01,G140,Baltimore,USD,Tam,2,MDOT MTA • Core Services (120 dk aktarma),2022-06-26,1,A,S991,mta.maryland.gov,listed
-G140-01,G140,Baltimore,USD,İndirimli,1,MDOT MTA • Core Services (120 dk aktarma),2022-06-26,1,A,S992,mta.maryland.gov,listed
-G141-01,G141,Pittsburgh,USD,Tam,2.75,PRT • 3 Saatlik Sabit Tarife (tüm modlar),,1,A,S994,rideprt.org,listed
-G141-01,G141,Pittsburgh,USD,İndirimli,1.35,PRT • 3 Saatlik Sabit Tarife (tüm modlar),,1,A,S994,rideprt.org,listed
-G142-01,G142,Salt Lake City,USD,Tam,2.5,UTA • FAREPAY Yerel Otobüs & TRAX,,1,A,S997,rideuta.com,listed
-G143-01,G143,Ottawa,CAD,Tam,4.1,OC Transpo • PRESTO / O-Payment (nakit 4.15),2026-01-01,1,A,S1001,octranspo.com,listed
-G143-01,G143,Ottawa,CAD,İndirimli,3.28,OC Transpo • PRESTO / O-Payment (nakit 4.15),2026-01-01,1,A,S1001,octranspo.com,listed
-G144-01,G144,Calgary,CAD,Tam,4,Calgary Transit • tek biniş (90 dk aktarma),2026-01-01,1,A,S1005,calgary.ca,listed
-G144-01,G144,Calgary,CAD,Genç,2.65,Calgary Transit • tek biniş (90 dk aktarma),2026-01-01,1,A,S1007,calgarytransit.com,listed
-G145-01,G145,Edmonton,CAD,Tam,3,ETS • Arc / Temassız (90 dk; nakit 3.75),2025-02-01,1,A,S1009,edmonton.ca,listed
-G146-01,G146,Winnipeg,CAD,Tam,3.1,Winnipeg Transit • Peggo e-Cash (nakit 3.45),2026-01-01,1,A,S1012,winnipeg.ca,listed
-G146-01,G146,Winnipeg,CAD,Genç,2.3,Winnipeg Transit • Peggo e-Cash (nakit 3.45),2026-01-01,1,A,S1012,winnipeg.ca,listed
-G147-01,G147,Québec,CAD,Tam,3.85,RTC • OPUS/Nomade tek bilet (nakit 4.00),2026-07-01,1,A,S1015,rtcquebec.ca,listed
-G147-01,G147,Québec,CAD,İndirimli,2.05,RTC • OPUS/Nomade tek bilet (nakit 4.00),2026-07-01,1,A,S1015,rtcquebec.ca,listed
-G148-01,G148,Guadalajara,MXN,Tam,11,"SITEUR • Mi Tren, Mi Macro & Mi Transporte",,1,A,S1018,siteur.gob.mx,listed
-G148-01,G148,Guadalajara,MXN,İndirimli,5.5,"SITEUR • Mi Tren, Mi Macro & Mi Transporte",,1,A,S1018,siteur.gob.mx,listed
-G149-01,G149,Monterrey,MXN,Tam,10.9,Metrorrey • Me Muevo / Urbani (Aralık 2026 aylık kademe),2026-12-01,1,C,S1020,unotv.com,listed
-G149-01,G149,Monterrey,MXN,İndirimli,9.5,Metrorrey • Me Muevo / Urbani (Aralık 2026 aylık kademe),2026-12-01,1,C,S1020,unotv.com,listed
-G150-01,G150,Puebla,MXN,Tam,8.5,Şehir içi otobüs ve minibüs • standart tarife,,1,C,S1024,intoleranciadiario.com,listed
-G151-01,G151,Querétaro,MXN,Tam,11,Qrobús • kartla ilk biniş,,1,C,S1025,queretaro.quadratin.com.mx,listed
-G151-01,G151,Querétaro,MXN,İndirimli,2,Qrobús • kartla ilk biniş,,1,C,S1025,queretaro.quadratin.com.mx,listed
-G152-01,G152,Belo Horizonte,BRL,Tam,6.25,SUMOB / PBH • Ana otobüs ve MOVE hatları,2026-01-01,1,A,S1027,prefeitura.pbh.gov.br,listed
-G153-01,G153,Curitiba,BRL,Tam,6,URBS • RIT otobüs ağı (kart/nakit),2023-03-01,1,A,S1030,curitiba.pr.gov.br,listed
-G154-01,G154,Porto Alegre,BRL,Tam,5.3,EPTC • belediye otobüsleri,2026-02-19,1,A,S1033,prefeitura.poa.br,listed
-G155-01,G155,Salvador,BRL,Tam,5.9,"SEMOB • otobüs, BRT, STEC ve 2 saatte 3 mod entegrasyonu",2026-01-05,1,A,S1038,salvador.ba.gov.br,listed
-G156-01,G156,Brasília,BRL,Tam,5.5,"SEMOB-DF • uzun/metropol M-2 otobüs, Metrô-DF ve 3 saatlik Bilhete Único tavanı",,1,A,S1041,agenciabrasilia.df.gov.br,listed
-G157-01,G157,Recife,BRL,Tam,4.5,Grande Recife CTM • Bilhete Único (eski Anel A/B),2026-02-01,1,C,S1043,diariodepernambuco.com.br,listed
-G158-01,G158,Córdoba,ARS,Tam,2150,Municipalidad de Córdoba • şehir içi otobüs ve troleybüs,2026-07-18,1,A,S1046,cordoba.gob.ar,listed
-G159-01,G159,Rosario,ARS,Tam,2150,EMR • Transporte Urbano de Pasajeros (otobüs ve troleybüs),2026-10-05,1,A,S1048,rosario.gob.ar,listed
-G159-01,G159,Rosario,ARS,Öğrenci,1075,EMR • Transporte Urbano de Pasajeros (otobüs ve troleybüs),2026-10-05,1,A,S1048,rosario.gob.ar,listed
-G160-01,G160,Valparaíso,CLP,Tam,610,"EFE Valparaíso • Tren Limache–Puerto (1 bölge, yoğun saat)",2026-01-03,1,A,S1050,efe.cl,listed
-G161-01,G161,Cali,COP,Tam,3500,"Metro Cali • MIO (ana hat, ön-ana hat, besleyici ve MIO Cable)",2026-01-10,1,A,S1054,metrocali.gov.co,listed
-G162-01,G162,Barranquilla,COP,Tam,3700,"AMB / Transmetro • Pazartesi–Cumartesi (Pazar COP 3,800)",2026-01-19,1,A,S1056,ambq.gov.co,listed
-G163-01,G163,Arequipa,PEN,Tam,1,SIT Arequipa • yetkili belediye taban otobüs tarifesi (2026 tarife tartışmalı),2026-08-03,1,C,S1057,elbuho.pe,listed
-G163-01,G163,Arequipa,PEN,Öğrenci,0.5,SIT Arequipa • yetkili belediye taban otobüs tarifesi (2026 tarife tartışmalı),2026-08-03,1,C,S1057,elbuho.pe,listed
-G164-01,G164,Montevideo,UYU,Tam,52,IM / STM • Boleto Común 1 saat (Tarjeta STM),2026-01-05,1,C,S1061,montevideo.com.uy,listed
-G164-01,G164,Montevideo,UYU,Öğrenci,28.5,IM / STM • Boleto Común 1 saat (Tarjeta STM),2026-01-05,1,C,S1061,montevideo.com.uy,listed
-G165-01,G165,Quito,USD,Tam,0.45,Metro de Quito • Hat 1 (Trolebús/Ecovía $0.35),2023-05-02,1,A,S1065,quitoinforma.gob.ec,listed
-G165-01,G165,Quito,USD,İndirimli,0.22,Metro de Quito • Hat 1 (Trolebús/Ecovía $0.35),2023-05-02,1,A,S1065,quitoinforma.gob.ec,listed
-G166-01,G166,Guayaquil,USD,Tam,0.45,ATM / Metrovía • genel tarife (La Guayaca sosyal kart $0.30),2025-01-02,1,C,S1068,guayaquil.gob.ec,listed
-G166-01,G166,Guayaquil,USD,İndirimli,0.15,ATM / Metrovía • genel tarife (La Guayaca sosyal kart $0.30),2025-01-02,1,C,S1068,guayaquil.gob.ec,listed
-G167-01,G167,San José,CRC,Tam,330,ARESEP • San José şehir içi kısa hat (Sabana–Estadio CRC 330; San Pedro CRC 490),2026-10-28,1,C,S1070,nacion.com,listed
-G168-01,G168,Santo Domingo,DOP,Tam,20,OPRET • Metro ve Teleférico tekil biniş (entegre DOP 35),,1,A,S1075,opret.gob.do,listed
-G169-01,G169,La Paz,BOB,Tam,2.5,Şehir içi otobüs ve mikrobüs • gündüz tarifesi,2025-12-24,1,C,S1078,vision360.bo,listed
-G169-01,G169,La Paz,BOB,İndirimli,1.8,Şehir içi otobüs ve mikrobüs • gündüz tarifesi,2025-12-24,1,C,S1078,vision360.bo,listed
-G170-01,G170,Asunción,PYG,Tam,2300,VMT / MOPC • Área Metropolitana de Asunción konvansiyonel otobüs,,1,C,S1082,ratioparaguay.com.py,listed
-G171-01,G171,Guatemala City,GTQ,Tam,1,Transmetro • her durakta duran hatlar,,1,C,S1085,ojoconmipisto.com,listed
-G172-01,G172,Fortaleza,BRL,Tam,5.4,ETUFOR • belediye otobüsü ve 2 saatlik Bilhete Único,2026-01-01,1,C,S1089,opovo.com.br,listed
-G172-01,G172,Fortaleza,BRL,Öğrenci,1.5,ETUFOR • belediye otobüsü ve 2 saatlik Bilhete Único,2026-01-01,1,C,S1089,opovo.com.br,listed
-G173-01,G173,Manaus,BRL,Tam,5,IMMU / Sinetram • şehir içi otobüs ağı (PassaFácil & nakit),2025-04-20,1,A,S1091,manaus.am.gov.br,listed
-G173-01,G173,Manaus,BRL,Öğrenci,2.5,IMMU / Sinetram • şehir içi otobüs ağı (PassaFácil & nakit),2025-04-20,1,A,S1091,manaus.am.gov.br,listed
-G174-01,G174,Mérida,MXN,Tam,12,ATY • Va y Ven şehir içi/çevre yolu ve standart Ie-Tram,,1,A,S1092,transporteyucatan.org.mx,listed
-G174-01,G174,Mérida,MXN,İndirimli,5,ATY • Va y Ven şehir içi/çevre yolu ve standart Ie-Tram,,1,A,S1092,transporteyucatan.org.mx,listed
-G175-01,G175,Nagoya,JPY,Tam,210,Nagoya Municipal Subway • 1. bölge (0–3 km) veya Şehir Otobüsü sabit tarife,,1,A,S1094,kotsu.city.nagoya.jp,listed
-G175-01,G175,Nagoya,JPY,Çocuk (6-11 yaş),100,Nagoya Municipal Subway • 1. bölge (0–3 km) veya Şehir Otobüsü sabit tarife,,1,A,S1094,kotsu.city.nagoya.jp,listed
-G176-01,G176,Sapporo,JPY,Tam,210,Sapporo Municipal Subway • 1. bölge (0–3 km),,1,A,S1098,city.sapporo.jp,listed
-G176-01,G176,Sapporo,JPY,Çocuk (6-11 yaş),110,Sapporo Municipal Subway • 1. bölge (0–3 km),,1,A,S1098,city.sapporo.jp,listed
-G177-01,G177,Fukuoka,JPY,Tam,210,Fukuoka City Subway • 1. bölge (0–3 km),2019-10-01,1,A,S1103,subway.city.fukuoka.lg.jp,listed
-G177-01,G177,Fukuoka,JPY,Çocuk (6-11 yaş),110,Fukuoka City Subway • 1. bölge (0–3 km),2019-10-01,1,A,S1103,subway.city.fukuoka.lg.jp,listed
-G178-01,G178,Kyoto,JPY,Tam,230,"Kyoto City Bus • merkez sabit tarife bölgesi (Metro taban ¥220, 2025-10-01)",,1,A,S1108,city.kyoto.lg.jp,listed
-G178-01,G178,Kyoto,JPY,Çocuk (6-11 yaş),120,"Kyoto City Bus • merkez sabit tarife bölgesi (Metro taban ¥220, 2025-10-01)",,1,A,S1108,city.kyoto.lg.jp,listed
-G179-01,G179,Busan,KRW,Tam,1600,"Busan Metro (1–4. hatlar) • 1. bölge (≤10 km), ulaşım kartı",2024-05-03,1,C,S1113,busan.newsinfo.kr,listed
-G179-01,G179,Busan,KRW,Genç (13-18 yaş),1050,"Busan Metro (1–4. hatlar) • 1. bölge (≤10 km), ulaşım kartı",2024-05-03,1,C,S1113,busan.newsinfo.kr,listed
-G180-01,G180,Incheon,KRW,Tam,1550,"Incheon Metro (1–2. hatlar / Seul Metropolitan Entegre) • 0–10 km, T-money",2025-06-28,1,C,S1116,hankyung.com,listed
-G180-01,G180,Incheon,KRW,Genç (13-18 yaş),900,"Incheon Metro (1–2. hatlar / Seul Metropolitan Entegre) • 0–10 km, T-money",2025-06-28,1,C,S1116,hankyung.com,listed
-G181-01,G181,Kaohsiung,TWD,Tam,20,Kaohsiung Metro (MRT Kırmızı/Turuncu) • taban mesafe (NT$20–NT$60),,1,C,S1118,todolist-taiwan.com,listed
-G182-01,G182,Taichung,TWD,Tam,20,Taichung MRT (Yeşil Hat) • 0–5 km taban tarife (NT$20–NT$50),,1,A,S1120,tmrt.com.tw,listed
-G183-01,G183,Guangzhou,CNY,Tam,2,Guangzhou Metro • 0–4 km taban mesafe (¥2–¥20),,1,A,S1122,cs.gzmtr.com,listed
-G183-01,G183,Guangzhou,CNY,Öğrenci,1,Guangzhou Metro • 0–4 km taban mesafe (¥2–¥20),,1,A,S1123,gz.gov.cn,derived
-G184-01,G184,Shenzhen,CNY,Tam,2,Shenzhen Metro (standart vagon) • 0–4 km taban mesafe (¥2–¥15),,1,A,S1125,sz.gov.cn,listed
-G184-01,G184,Shenzhen,CNY,"Çocuk (6-14 yaş / 1,2-1,5 m)",1,Shenzhen Metro (standart vagon) • 0–4 km taban mesafe (¥2–¥15),,1,A,S1125,sz.gov.cn,listed
-G185-01,G185,Chengdu,CNY,Tam,2,Chengdu Metro • 0–4 km taban mesafe (¥2–¥10),,1,C,S1126,news.qq.com,listed
-G185-01,G185,Chengdu,CNY,Öğrenci,1,Chengdu Metro • 0–4 km taban mesafe (¥2–¥10),,1,C,S1126,news.qq.com,listed
-G186-01,G186,Hangzhou,CNY,Tam,2,Hangzhou Metro • 0–4 km taban mesafe (¥2+),,1,C,S1127,hznews.hangzhou.com.cn,listed
-G187-01,G187,Wuhan,CNY,Tam,2,Wuhan Metro • 0–4 km taban mesafe (¥2+),,1,A,S1129,wuhan.gov.cn,listed
-G187-01,G187,Wuhan,CNY,"Öğrenci (ilk ve orta okul, öğrenci kartı)",1.4,Wuhan Metro • 0–4 km taban mesafe (¥2+),,1,A,S1130,fgw.wuhan.gov.cn,listed
-G189-01,G189,Chennai,INR,Tam,10,Chennai Metro (CMRL) • 0–2 km taban mesafe (₹10–₹50),,1,A,S1132,chennaimetrorail.org,listed
-G190-01,G190,Haydarabad,INR,Tam,11,"Hyderabad Metro • 0–2 km taban mesafe (₹11–₹69, %10 indirimli)",2025-05-24,1,C,S1134,news24online.com,listed
-G191-01,G191,Pune,INR,Tam,10,PMPML Otobüs (0–5 km 1. aşama) & Pune Metro taban tarife (₹10),2025-06-01,1,C,S1136,english.lokshahi.com,listed
-G192-01,G192,Hanoi,VND,Tam,8595,"Hanoi Metro Hat 2A (Cat Linh-Ha Dong) • nakitsiz tek biniş, ilk durak (nakit ₫9,000, hat boyu ₫18,625 nakitsiz / ₫19,000 nakit)",2025-08-01,1,C,S1139,tapchicongthuong.vn,listed
-G193-01,G193,Ho Chi Minh City,VND,Tam,6000,"HCMC Metro Hat 1 • nakitsiz/kart taban (₫6,000–₫19,000; nakit ₫7,000–₫20,000)",2025-01-21,1,C,S1144,hochiminhcitymetro.com,listed
-G196-01,G196,Adelaide,AUD,Tam,4.75,"Adelaide Metro • yoğun saat tek biniş (2 saat sınırsız aktarma, sabit ağ)",2026-10-01,1,A,S1147,adelaidemetro.com.au,listed
-G196-01,G196,Adelaide,AUD,İndirimli (Concession kartı),2.35,"Adelaide Metro • yoğun saat tek biniş (2 saat sınırsız aktarma, sabit ağ)",2026-10-01,1,A,S1147,adelaidemetro.com.au,listed
-G197-01,G197,Christchurch,NZD,Tam,3,"Metro Christchurch • şehir otobüsü sabit tarife (Motu Move / temassız, günlük tavan $6)",2025-07-07,1,A,S1151,metroinfo.co.nz,listed
-G197-01,G197,Christchurch,NZD,Genç (19-24 yaş),2.5,"Metro Christchurch • şehir otobüsü sabit tarife (Motu Move / temassız, günlük tavan $6)",2025-07-07,1,A,S1151,metroinfo.co.nz,listed
-G198-01,G198,Abu Dabi,AED,Tam,2,"Abu Dhabi Mobility (ITC) • Hafilat standart otobüs başlangıç (2 AED + 0.05 AED/km, tavan 5 AED)",,1,A,S1154,admobility.gov.ae,listed
-G198-01,G198,Abu Dabi,AED,Yaşlı/Engelli,0,"Abu Dhabi Mobility (ITC) • Hafilat standart otobüs başlangıç (2 AED + 0.05 AED/km, tavan 5 AED)",,1,A,S1154,admobility.gov.ae,listed
-G199-01,G199,Cidde,SAR,Tam,3.45,Jeddah Buses (SAPTCO) • şehir içi otobüs tek biniş (KDV dahil),,1,C,S1157,argaam.com,listed
-G200-01,G200,Kudüs,ILS,Tam,8,"Derech Shava • Kudüs Hafif Raylı & otobüs (≤15 km, 90 dk ücretsiz aktarma dahil)",,1,A,S1159,pti.org.il,listed
-G200-01,G200,Kudüs,ILS,"Yaşlı (kadın 62+, erkek 67+)",4,"Derech Shava • Kudüs Hafif Raylı & otobüs (≤15 km, 90 dk ücretsiz aktarma dahil)",,1,A,S1159,pti.org.il,listed
-G202-01,G202,Rabat,MAD,Tam,7,Tramway Rabat-Salé • tek biniş (1 saat aktarma dahil),2025-07-01,1,A,S1162,tram-way.ma,listed
-G205-01,G205,Kuveyt,KWD,Tam,0.25,KPTC • standart şehir içi otobüs taban tarifesi (250 fils),,1,A,S1167,kuwaitairport.gov.kw,listed
-G206-01,G206,Manama,BHD,Tam,0.275,Bahrain Bus (BPTC) • GO Card tek biniş (275 fils; nakit 300 fils),,1,A,S1170,mtt.gov.bh,listed
-G206-01,G206,Manama,BHD,"Yaşlı vatandaş (%50, yalnız GO Card)",0.138,Bahrain Bus (BPTC) • GO Card tek biniş (275 fils; nakit 300 fils),,1,A,S1170,mtt.gov.bh,listed
-G207-01,G207,Kiev,UAH,Tam,30,Kyivpastrans & Kyiv Metro • tek biniş (50'lik pakette 25 UAH),2026-07-15,1,A,S1172,kyivcity.gov.ua,listed
-G207-01,G207,Kiev,UAH,Emekli (imtiyazlı yolcu),0,Kyivpastrans & Kyiv Metro • tek biniş (50'lik pakette 25 UAH),2026-07-15,1,A,S1172,kyivcity.gov.ua,listed
-G208-01,G208,Moskova,RUB,Tam,75,Mosgortrans & Moscow Metro • Troika cüzdan tek biniş (2 Ocak 2026),2026-01-02,1,C,S1176,interfax.ru,listed
-G209-01,G209,Sankt-Peterburg,RUB,Tam,65,Podorozhnik / EKP • metro ve kara taşımacılığı tek biniş (1 Ocak 2026),2026-01-01,1,C,S1179,fontanka.ru,listed
-G210-01,G210,Almatı,KZT,Tam,120,"ONAY! • otobüs, troleybüs ve Almatı Metrosu tek biniş",,1,C,S1181,travelto.ru,listed
-G211-01,G211,Astana,KZT,Tam,110,CTS / Transcard • şehir içi otobüs nakitsiz tek biniş (Aralık 2026 ortası 150 KZT planlı zam uyarılı),,1,C,S1183,ru.sputnik.kz,listed
-G212-01,G212,Taşkent,UZS,Tam,2500,ATTO • Taşkent Metrosu ve otobüs elektronik tek biniş (1 Ekim 2026),2026-10-01,1,A,S1185,gov.uz,listed
-G215-01,G215,Durban,ZAR,Tam,7,eThekwini People Mover • şehir içi tek biniş (Muvo 10'lu pakette R6.50),,1,A,S1187,durban.gov.za,listed
-G215-01,G215,Durban,ZAR,"İndirimli (öğrenci, yaşlı, engelli)",6,eThekwini People Mover • şehir içi tek biniş (Muvo 10'lu pakette R6.50),,1,A,S1187,durban.gov.za,listed
-G216-01,G216,Pretoria,ZAR,Tam,14,A Re Yeng & Tshwane Bus • Bölge 1 (0–8 km) Connector kartı (1 Temmuz 2026),2026-07-01,1,A,S1188,areyeng.co.za,listed
-G216-01,G216,Pretoria,ZAR,Öğrenci,12.6,A Re Yeng & Tshwane Bus • Bölge 1 (0–8 km) Connector kartı (1 Temmuz 2026),2026-07-01,1,A,S1188,areyeng.co.za,derived
-G217-01,G217,Darüsselam,TZS,Tam,1000,DART (Mwendokasi BRT) • ana koridor (Trunk Route) tek biniş,2025-08-29,1,A,S1190,dart.go.tz,listed
-G217-01,G217,Darüsselam,TZS,Öğrenci,200,DART (Mwendokasi BRT) • ana koridor (Trunk Route) tek biniş,2025-08-29,1,A,S1190,dart.go.tz,listed
-G218-01,G218,Kigali,RWF,Tam,237,"RURA / Tap&Go • şehir içi otobüs (59.28 RWF/km, en kısa hat ~237 RWF)",2026-04-06,1,A,S1194,rura.rw,listed
-G220-01,G220,Saraybosna,BAM,Tam,2.2,"GRAS • tramvay, troleybüs, şehir içi otobüs ve minibüs tek biniş",2025-07-01,1,A,S1198,gras.ba,listed
-G220-01,G220,Saraybosna,BAM,Çocuk,1.1,"GRAS • tramvay, troleybüs, şehir içi otobüs ve minibüs tek biniş",2025-07-01,1,A,S1198,gras.ba,listed
-G221-01,G221,Minsk,BYN,Tam,1.2,"Minsktrans • otobüs, troleybüs ve tramvay tek biniş",2026-11-25,1,A,S1201,metropoliten.by,listed
-G222-01,G222,Kişinev,MDL,Tam,7,Otobüs ve troleybüs • tek biniş,2026-05-01,1,C,S1203,radiomoldova.md,listed
-G223-01,G223,Bişkek,KGS,Tam,17,Otobüs ve elektrikli otobüs • nakitsiz tek biniş,,1,C,S1206,kaktus.media,listed
-G224-01,G224,Tiran,ALL,Tam,40,Şehir içi otobüs • tek biniş,,1,C,S1208,howalbania.com,listed
-G225-01,G225,Lefkoşa,EUR,Tam,2,"Cyprus Public Transport • şehir içi hat, Motion kartla gündüz tek biniş",2026-08-03,1,A,S1210,publictransport.com.cy,listed
-G225-01,G225,Lefkoşa,EUR,İndirimli,1,"Cyprus Public Transport • şehir içi hat, Motion kartla gündüz tek biniş",2026-08-03,1,A,S1210,publictransport.com.cy,listed
-G226-01,G226,Valletta,EUR,Tam,2,"Malta Public Transport • gündüz hatları, kış tarifesi, 2 saat geçerli tek yolculuk",2026-10-18,1,A,S1212,publictransport.com.mt,listed
-G227-01,G227,Katmandu,NPR,Tam,24,Katmandu Vadisi toplu taşıma araçları • 0-5 km taban ücret,2026-04-11,1,C,S1214,kathmandupost.com,listed
-G228-01,G228,Kolombo,LKR,Tam,34,Normal otobüs • en kısa mesafe taban ücreti,2026-07-06,1,C,S1216,adaderana.lk,listed
-G229-01,G229,Dakka,BDT,Tam,10,"Şehir içi otobüs • taban ücret (2,70 BDT/km)",,1,C,S1218,tbsnews.net,listed
-G230-01,G230,Phnom Penh,KHR,Tam,1500,Phnom Penh City Bus • tek biniş,,1,C,S1221,alluranest.com,listed
-G231-01,G231,Luanda,AOA,Tam,200,Şehir içi otobüs • tek yolculuk,2025-07-07,1,A,S1224,antt.gov.ao,listed
+G81-01,G81,Birmingham,GBP,Tam,3,NXWM / TfWM • otobüs tek biniş (tavan),2026-06-28,1,A,S812,westmidlandsbus.co.uk,listed
+G81-01,G81,Birmingham,GBP,İndirimli,1.5,NXWM / TfWM • otobüs tek biniş (tavan),2026-06-28,1,A,S814,nxbus.co.uk,listed
+G82-01,G82,Edinburgh,GBP,Tam,2.4,Lothian Buses & Edinburgh Trams • City Zone tek biniş,2026-02-22,1,A,S816,lothianbuses.com,listed
+G82-01,G82,Edinburgh,GBP,İndirimli,1.2,Lothian Buses & Edinburgh Trams • City Zone tek biniş,2026-02-22,1,A,S818,edinburghtrams.com,listed
+G83-01,G83,Glasgow,GBP,Tam,1.8,SPT Glasgow Subway • Smartcard / temassız tek biniş,2026-01-05,1,A,S820,spt.co.uk,listed
+G83-01,G83,Glasgow,GBP,İndirimli,0.9,SPT Glasgow Subway • Smartcard / temassız tek biniş,2026-01-05,1,A,S821,spt.co.uk,listed
+G84-01,G84,Liverpool,GBP,Tam,2,Merseytravel / LCR • otobüs tek biniş tavanı,2022-09-18,1,A,S1594,merseytravel.gov.uk,listed
+G84-01,G84,Liverpool,GBP,İndirimli,1.4,Merseytravel / LCR • otobüs tek biniş tavanı,2022-09-18,1,C,S826,merseytravel.gov.uk,listed
+G85-01,G85,Bristol,GBP,Tam,2.6,First Bus • Bristol Zone tek biniş,2026-01-01,1,A,S829,firstbus.co.uk,listed
+G86-01,G86,Leeds,GBP,Tam,2.5,WY Metro • Mayor's Fares tek biniş tavanı,,1,A,S831,firstbus.co.uk,listed
+G87-01,G87,Lyon,EUR,Tam,2.1,TCL / SYTRAL • Zone 1–2 tek bilet (1 saat),2025-01-01,1,A,S833,tcl.fr,listed
+G88-01,G88,Marsilya,EUR,Tam,1.6,RTM • 1 voyage (Lacarte kartı),2026-11-01,1,A,S836,rtm.fr,listed
+G89-01,G89,Toulouse,EUR,Tam,1.9,"Tisséo • 1 déplacement (metro, tram, otobüs, Téléo)",2026-07-01,1,A,S1595,eboutique.tisseo.fr,listed
+G90-01,G90,Lille,EUR,Tam,1.9,ilévia • tek binişlik bilet (Pass Pass),2026-08-01,1,C,S843,mobilille.fr,listed
+G91-01,G91,Bordeaux,EUR,Tam,1.9,"TBM • 1 voyage (ön yüklemeli/uygulama, 1 saat)",2024-07-01,1,C,S845,bordeaux-tourism.co.uk,listed
+G92-01,G92,Frankfurt,EUR,Tam,3.8,RMV • Tarifgebiet 5000 (Preisstufe 3) tek bilet,,1,A,S848,rmv.de,listed
+G92-01,G92,Frankfurt,EUR,İndirimli,1.55,RMV • Tarifgebiet 5000 (Preisstufe 3) tek bilet,,1,A,S849,rmv.de,listed
+G93-01,G93,Köln,EUR,Tam,4,VRS / KVB • Preisstufe 1b (Rheinlandtarif),2026-06-01,1,A,S852,vrs.de,listed
+G93-01,G93,Köln,EUR,İndirimli,1.8,VRS / KVB • Preisstufe 1b (Rheinlandtarif),2026-06-01,1,A,S852,vrs.de,listed
+G94-01,G94,Stuttgart,EUR,Tam,3.7,VVS / SSB • Zone 1 EinzelTicket (otomat/nakit),2026-09-01,1,A,S853,ssb-ag.de,listed
+G94-01,G94,Stuttgart,EUR,İndirimli,1.8,VVS / SSB • Zone 1 EinzelTicket (otomat/nakit),2026-09-01,1,A,S853,ssb-ag.de,listed
+G95-01,G95,Düsseldorf,EUR,Tam,3.8,VRR / Rheinbahn • Preisstufe A tek bilet,,1,A,S854,vrr.de,listed
+G95-01,G95,Düsseldorf,EUR,İndirimli,2.1,VRR / Rheinbahn • Preisstufe A tek bilet,,1,A,S855,rheinbahn.de,listed
+G96-01,G96,Leipzig,EUR,Tam,3.8,MDV / LVB • Tarifzone 110 tek bilet,2026-08-01,1,A,S1596,l.de,listed
+G96-01,G96,Leipzig,EUR,İndirimli,1.7,MDV / LVB • Tarifzone 110 tek bilet,2026-08-01,1,C,S858,l.de,listed
+G97-01,G97,Rotterdam,EUR,Tam,5.5,"RET • 2 uur (süreli çoklu biniş; OVpay mesafeli €1,16 + €0,178/km)",,1,A,S1597,ret.nl,listed
+G98-01,G98,Lahey,EUR,Tam,4.85,"HTM • 2-uurskaart (OVpay mesafeli €1,16 + €0,201/km)",2026-01-01,1,A,S863,htm.nl,listed
+G99-01,G99,Anvers,EUR,Tam,3,De Lijn • Enkel ticket (60 dk),2025-04-01,1,A,S865,delijn.be,listed
+G100-01,G100,Cenevre,CHF,Tam,3,"TPG / unireso • Tout Genève (Zone 10, 60 dk)",2014-12-14,1,A,S868,unireso.com,listed
+G100-01,G100,Cenevre,CHF,İndirimli,2,"TPG / unireso • Tout Genève (Zone 10, 60 dk)",2014-12-14,1,A,S870,tpg.ch,listed
+G101-01,G101,Basel,CHF,Tam,4.5,"TNW / BVB • Zone 10 (1 Zone, 60 dk, 2. sınıf)",2026-12-13,1,A,S873,tnw.ch,listed
+G101-01,G101,Basel,CHF,İndirimli,3.1,"TNW / BVB • Zone 10 (1 Zone, 60 dk, 2. sınıf)",2026-12-13,1,A,S874,tnw.ch,listed
+G102-01,G102,Graz,EUR,Tam,3.3,Verbund Linie / Holding Graz • Zone 101 Stundenkarte,2026-07-01,1,A,S876,holding-graz.at,listed
+G102-01,G102,Graz,EUR,İndirimli,2.1,Verbund Linie / Holding Graz • Zone 101 Stundenkarte,2026-07-01,1,A,S877,verbundlinie.at,listed
+G103-01,G103,Lüksemburg,EUR,Tam,0,Mobilitéit / AVL & Luxtram • ülke geneli 2. sınıf ücretsiz,2020-03-01,1,A,S879,mobiliteit.lu,listed
+G104-01,G104,Reykjavik,ISK,Tam,690,Strætó • Klapp başkent bölgesi tek biniş (75 dk),2026-01-06,1,A,S883,straeto.is,listed
+G104-01,G104,Reykjavik,ISK,İndirimli,345,Strætó • Klapp başkent bölgesi tek biniş (75 dk),2026-01-06,1,A,S883,straeto.is,listed
+G105-01,G105,Valensiya,EUR,Tam,2,EMT • tek bilet,2025-01-01,1,C,S886,elperiodic.com,listed
+G106-01,G106,Sevilla,EUR,Tam,1.4,TUSSAM • tek bilet,,1,C,S888,sevillasecreta.co,listed
+G107-01,G107,Bilbao,EUR,Tam,1.7,Bilbobus • tek bilet,2026-02-01,1,A,S893,ctb.eus,listed
+G110-01,G110,Torino,EUR,Tam,1.9,"GTT City 100 • dijital, 100 dk",,1,A,S897,gtt.to.it,listed
+G111-01,G111,Floransa,EUR,Tam,2,"AT • Urbano Capoluogo, 90 dk",2026-08-01,1,A,S902,gestramvia.it,listed
+G112-01,G112,Bologna,EUR,Tam,2.3,TPER • 75 dk,,1,A,S904,tper.it,listed
+G113-01,G113,Porto,EUR,Tam,1.4,"Andante • Z2, 60 dk",,1,A,S906,andante.pt,listed
+G114-01,G114,Selanik,EUR,Tam,0.6,OASTH / Metro • tek bilet,,1,A,S908,oseth.com.gr,listed
+G114-01,G114,Selanik,EUR,İndirimli,0.3,OASTH / Metro • tek bilet,,1,A,S1570,odigostoupoliti.eu,listed
+G115-01,G115,Kraków,PLN,Tam,6,KMK • 30 dk / tek biniş,2026-03-02,1,A,S910,ztp.krakow.pl,listed
+G115-01,G115,Kraków,PLN,İndirimli,3,KMK • 30 dk / tek biniş,2026-03-02,1,A,S910,ztp.krakow.pl,listed
+G116-01,G116,Gdańsk,PLN,Tam,6,ZTM • 75 dk,2023-04-03,1,A,S913,ztm.gda.pl,listed
+G116-01,G116,Gdańsk,PLN,İndirimli,3,ZTM • 75 dk,2023-04-03,1,A,S913,ztm.gda.pl,listed
+G117-01,G117,Brno,CZK,Tam,25,"IDS JMK • 100+101, 60 dk",,1,A,S915,dpmb.cz,listed
+G117-01,G117,Brno,CZK,İndirimli,12,"IDS JMK • 100+101, 60 dk",,1,A,S915,dpmb.cz,listed
+G118-01,G118,Göteborg,SEK,Tam,38,"Västtrafik • A bölgesi, 90 dk",2026-06-09,1,A,S917,vasttrafik.se,listed
+G118-01,G118,Göteborg,SEK,Genç,29,"Västtrafik • A bölgesi, 90 dk",2026-06-09,1,A,S917,vasttrafik.se,listed
+G119-01,G119,Bergen,NOK,Tam,51,"Skyss • A bölgesi, 60 dk",2026-11-01,1,A,S920,skyss.no,listed
+G119-01,G119,Bergen,NOK,Öğrenci,30,"Skyss • A bölgesi, 60 dk",2026-11-01,1,A,S920,skyss.no,listed
+G120-01,G120,Bükreş,RON,Tam,3,"STB • yüzey (otobüs/tramvay), 90 dk",,1,A,S922,stb.ro,listed
+G121-01,G121,Sofya,EUR,Tam,0.8,"CGM • 30 Plus, 30 dk (EUR 2026)",2026-01-01,1,A,S1599,sofia.bg,listed
+G122-01,G122,Belgrad,RSD,Tam,0,GSP / BG Voz • ücretsiz toplu taşıma (2025–2026),2025-01-01,1,A,S929,beograd.rs,listed
+G123-01,G123,Zagreb,EUR,Tam,0.53,"ZET • 1. bölge, 30 dk",,1,A,S932,zet.hr,listed
+G124-01,G124,Bratislava,EUR,Tam,1.09,"IDS BK • 100+101, elektronik, 30 dk",2025-06-01,1,A,S935,idsbk.sk,listed
+G124-01,G124,Bratislava,EUR,İndirimli,0.55,"IDS BK • 100+101, elektronik, 30 dk",2025-06-01,1,A,S936,idsbk.sk,listed
+G125-01,G125,Ljubljana,EUR,Tam,1.5,"LPP • Urbana, 1. bölge, 90 dk",2025-10-01,1,A,S939,lpp.si,listed
+G126-01,G126,Tallinn,EUR,Tam,2,TLT • yerleşik olmayanlar için 1 saat (yerleşiklere ücretsiz),,1,A,S943,visittallinn.ee,listed
+G128-01,G128,Vilnius,EUR,Tam,1,JUDU • 30 dk,,1,A,S947,judu.lt,listed
+G128-01,G128,Vilnius,EUR,İndirimli,0.5,JUDU • 30 dk,,1,A,S947,judu.lt,listed
+G129-01,G129,Philadelphia,USD,Tam,2.9,"SEPTA • otobüs, metro, tramvay (2 saatte 2 aktarma dahil)",2025-09-14,1,A,S1600,wwww.septa.org,listed
+G130-01,G130,Atlanta,USD,Tam,2.5,MARTA • Better Breeze (3 saatte 4 aktarma),,1,A,S954,itsmarta.com,listed
+G130-01,G130,Atlanta,USD,İndirimli,1,MARTA • Better Breeze (3 saatte 4 aktarma),,1,A,S955,itsmarta.com,listed
+G131-01,G131,Miami,USD,Tam,2.25,MDT • Metrorail & Metrobus (Metromover ücretsiz),,1,A,S957,miamidade.gov,listed
+G131-01,G131,Miami,USD,İndirimli,1.1,MDT • Metrorail & Metrobus (Metromover ücretsiz),,1,A,S958,miamidade.gov,listed
+G132-01,G132,Dallas,USD,Tam,3,DART • 3 Saatlik Yerel Bilet (GoPass),2025-03-01,1,A,S960,dartdaily.dart.org,listed
+G132-01,G132,Dallas,USD,İndirimli,1.5,DART • 3 Saatlik Yerel Bilet (GoPass),2025-03-01,1,A,S962,dart.org,listed
+G133-01,G133,Houston,USD,Tam,1.25,Houston METRO • yerel otobüs ve METRORail,,1,A,S965,ridemetro.org,listed
+G133-01,G133,Houston,USD,İndirimli,0.6,Houston METRO • yerel otobüs ve METRORail,,1,A,S965,ridemetro.org,listed
+G134-01,G134,Denver,USD,Tam,2.75,RTD • 3 Saatlik Bilet (havalimanı hariç),,1,A,S967,rtd-denver.com,listed
+G134-01,G134,Denver,USD,İndirimli,1.35,RTD • 3 Saatlik Bilet (havalimanı hariç),,1,A,S968,rtd-denver.com,listed
+G135-01,G135,Minneapolis,USD,Tam,2,Metro Transit • tüm saatler yerel hat (2.5 saat aktarma),2025-01-01,1,A,S970,metrotransit.org,listed
+G135-01,G135,Minneapolis,USD,İndirimli,1,Metro Transit • tüm saatler yerel hat (2.5 saat aktarma),2025-01-01,1,A,S970,metrotransit.org,listed
+G136-01,G136,Portland,USD,Tam,2.8,TriMet • Hop 2.5 Saatlik Bilet (MAX & Otobüs),2024-01-01,1,A,S974,trimet.org,listed
+G136-01,G136,Portland,USD,İndirimli,1.4,TriMet • Hop 2.5 Saatlik Bilet (MAX & Otobüs),2024-01-01,1,A,S974,trimet.org,listed
+G137-01,G137,Phoenix,USD,Tam,2,Valley Metro • tek biniş yerel otobüs & hafif raylı,,1,A,S977,valleymetro.org,listed
+G137-01,G137,Phoenix,USD,İndirimli,1,Valley Metro • tek biniş yerel otobüs & hafif raylı,,1,A,S977,valleymetro.org,listed
+G138-01,G138,San Diego,USD,Tam,3,MTS • PRONTO (2 saat ücretsiz aktarma),2026-10-01,1,A,S980,sdmts.com,listed
+G138-01,G138,San Diego,USD,Genç,0,MTS • PRONTO (2 saat ücretsiz aktarma),2026-10-01,1,A,S980,sdmts.com,listed
+G139-01,G139,Austin,USD,Tam,1.25,CapMetro • Local Bus & Pickup (Umo),,1,A,S984,capmetro.org,listed
+G139-01,G139,Austin,USD,İndirimli,0.6,CapMetro • Local Bus & Pickup (Umo),,1,A,S985,capmetro.org,listed
+G140-01,G140,Baltimore,USD,Tam,2,MDOT MTA • Core Services (120 dk aktarma),2022-06-26,1,A,S987,mta.maryland.gov,listed
+G140-01,G140,Baltimore,USD,İndirimli,1,MDOT MTA • Core Services (120 dk aktarma),2022-06-26,1,A,S988,mta.maryland.gov,listed
+G141-01,G141,Pittsburgh,USD,Tam,2.75,PRT • 3 Saatlik Sabit Tarife (tüm modlar),,1,A,S990,rideprt.org,listed
+G141-01,G141,Pittsburgh,USD,İndirimli,1.35,PRT • 3 Saatlik Sabit Tarife (tüm modlar),,1,A,S990,rideprt.org,listed
+G142-01,G142,Salt Lake City,USD,Tam,2.5,UTA • FAREPAY Yerel Otobüs & TRAX,,1,A,S993,rideuta.com,listed
+G143-01,G143,Ottawa,CAD,Tam,4.1,OC Transpo • PRESTO / O-Payment (nakit 4.15),2026-01-01,1,A,S997,octranspo.com,listed
+G143-01,G143,Ottawa,CAD,İndirimli,3.28,OC Transpo • PRESTO / O-Payment (nakit 4.15),2026-01-01,1,A,S997,octranspo.com,listed
+G144-01,G144,Calgary,CAD,Tam,4,Calgary Transit • tek biniş (90 dk aktarma),2026-01-01,1,A,S1001,calgary.ca,listed
+G144-01,G144,Calgary,CAD,Genç,2.65,Calgary Transit • tek biniş (90 dk aktarma),2026-01-01,1,A,S1003,calgarytransit.com,listed
+G145-01,G145,Edmonton,CAD,Tam,3,ETS • Arc / Temassız (90 dk; nakit 3.75),2025-02-01,1,A,S1005,edmonton.ca,listed
+G146-01,G146,Winnipeg,CAD,Tam,3.1,Winnipeg Transit • Peggo e-Cash (nakit 3.45),2026-01-01,1,A,S1008,winnipeg.ca,listed
+G146-01,G146,Winnipeg,CAD,Genç,2.3,Winnipeg Transit • Peggo e-Cash (nakit 3.45),2026-01-01,1,A,S1008,winnipeg.ca,listed
+G147-01,G147,Québec,CAD,Tam,3.85,RTC • OPUS/Nomade tek bilet (nakit 4.00),2026-07-01,1,A,S1011,rtcquebec.ca,listed
+G147-01,G147,Québec,CAD,İndirimli,2.05,RTC • OPUS/Nomade tek bilet (nakit 4.00),2026-07-01,1,A,S1011,rtcquebec.ca,listed
+G148-01,G148,Guadalajara,MXN,Tam,11,"SITEUR • Mi Tren, Mi Macro & Mi Transporte",,1,A,S1014,siteur.gob.mx,listed
+G148-01,G148,Guadalajara,MXN,İndirimli,5.5,"SITEUR • Mi Tren, Mi Macro & Mi Transporte",,1,A,S1014,siteur.gob.mx,listed
+G149-01,G149,Monterrey,MXN,Tam,10.9,Metrorrey • Me Muevo / Urbani (Aralık 2026 aylık kademe),2026-12-01,1,C,S1016,unotv.com,listed
+G149-01,G149,Monterrey,MXN,İndirimli,9.5,Metrorrey • Me Muevo / Urbani (Aralık 2026 aylık kademe),2026-12-01,1,C,S1016,unotv.com,listed
+G150-01,G150,Puebla,MXN,Tam,8.5,Şehir içi otobüs ve minibüs • standart tarife,,1,C,S1020,intoleranciadiario.com,listed
+G151-01,G151,Querétaro,MXN,Tam,11,Qrobús • kartla ilk biniş,,1,A,S1607,qrobus.gob.mx,listed
+G151-01,G151,Querétaro,MXN,İndirimli,2,Qrobús • kartla ilk biniş,,1,A,S1607,qrobus.gob.mx,listed
+G152-01,G152,Belo Horizonte,BRL,Tam,6.25,SUMOB / PBH • Ana otobüs ve MOVE hatları,2026-01-01,1,A,S1023,prefeitura.pbh.gov.br,listed
+G153-01,G153,Curitiba,BRL,Tam,6,URBS • RIT otobüs ağı (kart/nakit),2023-03-01,1,A,S1026,curitiba.pr.gov.br,listed
+G154-01,G154,Porto Alegre,BRL,Tam,5.3,EPTC • belediye otobüsleri,2026-02-19,1,A,S1029,prefeitura.poa.br,listed
+G155-01,G155,Salvador,BRL,Tam,5.9,"SEMOB • otobüs, BRT, STEC ve 2 saatte 3 mod entegrasyonu",2026-01-05,1,A,S1034,salvador.ba.gov.br,listed
+G156-01,G156,Brasília,BRL,Tam,5.5,"SEMOB-DF • uzun/metropol M-2 otobüs, Metrô-DF ve 3 saatlik Bilhete Único tavanı",,1,A,S1037,agenciabrasilia.df.gov.br,listed
+G157-01,G157,Recife,BRL,Tam,4.5,Grande Recife CTM • Bilhete Único (eski Anel A/B),2026-02-01,1,C,S1039,diariodepernambuco.com.br,listed
+G158-01,G158,Córdoba,ARS,Tam,2150,Municipalidad de Córdoba • şehir içi otobüs ve troleybüs,2026-07-18,1,A,S1042,cordoba.gob.ar,listed
+G159-01,G159,Rosario,ARS,Tam,2150,EMR • Transporte Urbano de Pasajeros (otobüs ve troleybüs),2026-10-05,1,A,S1044,rosario.gob.ar,listed
+G159-01,G159,Rosario,ARS,Öğrenci,1075,EMR • Transporte Urbano de Pasajeros (otobüs ve troleybüs),2026-10-05,1,A,S1044,rosario.gob.ar,listed
+G160-01,G160,Valparaíso,CLP,Tam,610,"EFE Valparaíso • Tren Limache–Puerto (1 bölge, yoğun saat)",2026-01-03,1,A,S1046,efe.cl,listed
+G161-01,G161,Cali,COP,Tam,3500,"Metro Cali • MIO (ana hat, ön-ana hat, besleyici ve MIO Cable)",2026-01-10,1,A,S1050,metrocali.gov.co,listed
+G162-01,G162,Barranquilla,COP,Tam,3700,"AMB / Transmetro • Pazartesi–Cumartesi (Pazar COP 3,800)",2026-01-19,1,A,S1052,ambq.gov.co,listed
+G163-01,G163,Arequipa,PEN,Tam,1,SIT Arequipa • yetkili belediye taban otobüs tarifesi (2026 tarife tartışmalı),2026-08-03,1,C,S1053,elbuho.pe,listed
+G163-01,G163,Arequipa,PEN,Öğrenci,0.5,SIT Arequipa • yetkili belediye taban otobüs tarifesi (2026 tarife tartışmalı),2026-08-03,1,C,S1053,elbuho.pe,listed
+G164-01,G164,Montevideo,UYU,Tam,52,IM / STM • Boleto Común 1 saat (Tarjeta STM),2026-01-05,1,A,S1608,montevideo.gub.uy,listed
+G164-01,G164,Montevideo,UYU,Öğrenci,28.5,IM / STM • Boleto Común 1 saat (Tarjeta STM),2026-01-05,1,A,S1608,montevideo.gub.uy,listed
+G165-01,G165,Quito,USD,Tam,0.45,Metro de Quito • Hat 1 (Trolebús/Ecovía $0.35),2023-05-02,1,A,S1061,quitoinforma.gob.ec,listed
+G165-01,G165,Quito,USD,İndirimli,0.22,Metro de Quito • Hat 1 (Trolebús/Ecovía $0.35),2023-05-02,1,A,S1061,quitoinforma.gob.ec,listed
+G166-01,G166,Guayaquil,USD,Tam,0.45,ATM / Metrovía • genel tarife (La Guayaca sosyal kart $0.30),2025-01-02,1,C,S1064,guayaquil.gob.ec,listed
+G166-01,G166,Guayaquil,USD,İndirimli,0.15,ATM / Metrovía • genel tarife (La Guayaca sosyal kart $0.30),2025-01-02,1,C,S1064,guayaquil.gob.ec,listed
+G167-01,G167,San José,CRC,Tam,330,ARESEP • San José şehir içi kısa hat (Sabana–Estadio CRC 330; San Pedro CRC 490),2026-10-28,1,C,S1066,nacion.com,listed
+G168-01,G168,Santo Domingo,DOP,Tam,20,OPRET • Metro ve Teleférico tekil biniş (entegre DOP 35),,1,A,S1071,opret.gob.do,listed
+G169-01,G169,La Paz,BOB,Tam,2.5,Şehir içi otobüs ve mikrobüs • gündüz tarifesi,2025-12-24,1,C,S1074,vision360.bo,listed
+G169-01,G169,La Paz,BOB,İndirimli,1.8,Şehir içi otobüs ve mikrobüs • gündüz tarifesi,2025-12-24,1,C,S1074,vision360.bo,listed
+G170-01,G170,Asunción,PYG,Tam,2300,VMT / MOPC • Área Metropolitana de Asunción konvansiyonel otobüs,,1,A,S1609,mopc.gov.py,listed
+G171-01,G171,Guatemala City,GTQ,Tam,1,Transmetro • her durakta duran hatlar,,1,C,S1081,ojoconmipisto.com,listed
+G172-01,G172,Fortaleza,BRL,Tam,5.4,ETUFOR • belediye otobüsü ve 2 saatlik Bilhete Único,2026-01-01,1,C,S1085,opovo.com.br,listed
+G172-01,G172,Fortaleza,BRL,Öğrenci,1.5,ETUFOR • belediye otobüsü ve 2 saatlik Bilhete Único,2026-01-01,1,C,S1085,opovo.com.br,listed
+G173-01,G173,Manaus,BRL,Tam,5,IMMU / Sinetram • şehir içi otobüs ağı (PassaFácil & nakit),2025-04-20,1,A,S1087,manaus.am.gov.br,listed
+G173-01,G173,Manaus,BRL,Öğrenci,2.5,IMMU / Sinetram • şehir içi otobüs ağı (PassaFácil & nakit),2025-04-20,1,A,S1087,manaus.am.gov.br,listed
+G174-01,G174,Mérida,MXN,Tam,12,ATY • Va y Ven şehir içi/çevre yolu ve standart Ie-Tram,,1,A,S1088,transporteyucatan.org.mx,listed
+G174-01,G174,Mérida,MXN,İndirimli,5,ATY • Va y Ven şehir içi/çevre yolu ve standart Ie-Tram,,1,A,S1088,transporteyucatan.org.mx,listed
+G175-01,G175,Nagoya,JPY,Tam,210,Nagoya Municipal Subway • 1. bölge (0–3 km) veya Şehir Otobüsü sabit tarife,,1,A,S1090,kotsu.city.nagoya.jp,listed
+G175-01,G175,Nagoya,JPY,Çocuk (6-11 yaş),100,Nagoya Municipal Subway • 1. bölge (0–3 km) veya Şehir Otobüsü sabit tarife,,1,A,S1090,kotsu.city.nagoya.jp,listed
+G176-01,G176,Sapporo,JPY,Tam,210,Sapporo Municipal Subway • 1. bölge (0–3 km),,1,A,S1094,city.sapporo.jp,listed
+G176-01,G176,Sapporo,JPY,Çocuk (6-11 yaş),110,Sapporo Municipal Subway • 1. bölge (0–3 km),,1,A,S1094,city.sapporo.jp,listed
+G177-01,G177,Fukuoka,JPY,Tam,210,Fukuoka City Subway • 1. bölge (0–3 km),2019-10-01,1,A,S1099,subway.city.fukuoka.lg.jp,listed
+G177-01,G177,Fukuoka,JPY,Çocuk (6-11 yaş),110,Fukuoka City Subway • 1. bölge (0–3 km),2019-10-01,1,A,S1099,subway.city.fukuoka.lg.jp,listed
+G178-01,G178,Kyoto,JPY,Tam,230,"Kyoto City Bus • merkez sabit tarife bölgesi (Metro taban ¥220, 2025-10-01)",,1,A,S1104,city.kyoto.lg.jp,listed
+G178-01,G178,Kyoto,JPY,Çocuk (6-11 yaş),120,"Kyoto City Bus • merkez sabit tarife bölgesi (Metro taban ¥220, 2025-10-01)",,1,A,S1104,city.kyoto.lg.jp,listed
+G179-01,G179,Busan,KRW,Tam,1600,"Busan Metro (1–4. hatlar) • 1. bölge (≤10 km), ulaşım kartı",2024-05-03,1,C,S1109,busan.newsinfo.kr,listed
+G179-01,G179,Busan,KRW,Genç (13-18 yaş),1050,"Busan Metro (1–4. hatlar) • 1. bölge (≤10 km), ulaşım kartı",2024-05-03,1,C,S1109,busan.newsinfo.kr,listed
+G180-01,G180,Incheon,KRW,Tam,1550,"Incheon Metro (1–2. hatlar / Seul Metropolitan Entegre) • 0–10 km, T-money",2025-06-28,1,C,S1112,hankyung.com,listed
+G180-01,G180,Incheon,KRW,Genç (13-18 yaş),900,"Incheon Metro (1–2. hatlar / Seul Metropolitan Entegre) • 0–10 km, T-money",2025-06-28,1,C,S1112,hankyung.com,listed
+G181-01,G181,Kaohsiung,TWD,Tam,20,Kaohsiung Metro (MRT Kırmızı/Turuncu) • taban mesafe (NT$20–NT$60),,1,A,S1601,krtc.com.tw,listed
+G182-01,G182,Taichung,TWD,Tam,20,Taichung MRT (Yeşil Hat) • 0–5 km taban tarife (NT$20–NT$50),,1,A,S1116,tmrt.com.tw,listed
+G183-01,G183,Guangzhou,CNY,Tam,2,Guangzhou Metro • 0–4 km taban mesafe (¥2–¥20),,1,A,S1118,cs.gzmtr.com,listed
+G183-01,G183,Guangzhou,CNY,Öğrenci,1,Guangzhou Metro • 0–4 km taban mesafe (¥2–¥20),,1,A,S1119,gz.gov.cn,derived
+G184-01,G184,Shenzhen,CNY,Tam,2,Shenzhen Metro (standart vagon) • 0–4 km taban mesafe (¥2–¥15),,1,A,S1121,sz.gov.cn,listed
+G184-01,G184,Shenzhen,CNY,"Çocuk (6-14 yaş / 1,2-1,5 m)",1,Shenzhen Metro (standart vagon) • 0–4 km taban mesafe (¥2–¥15),,1,A,S1121,sz.gov.cn,listed
+G185-01,G185,Chengdu,CNY,Tam,2,Chengdu Metro • 0–4 km taban mesafe (¥2–¥10),,1,C,S1122,news.qq.com,listed
+G185-01,G185,Chengdu,CNY,Öğrenci,1,Chengdu Metro • 0–4 km taban mesafe (¥2–¥10),,1,C,S1122,news.qq.com,listed
+G186-01,G186,Hangzhou,CNY,Tam,2,Hangzhou Metro • 0–4 km taban mesafe (¥2+),,1,C,S1123,hznews.hangzhou.com.cn,listed
+G187-01,G187,Wuhan,CNY,Tam,2,Wuhan Metro • 0–4 km taban mesafe (¥2+),,1,A,S1125,wuhan.gov.cn,listed
+G187-01,G187,Wuhan,CNY,"Öğrenci (ilk ve orta okul, öğrenci kartı)",1.4,Wuhan Metro • 0–4 km taban mesafe (¥2+),,1,A,S1126,fgw.wuhan.gov.cn,listed
+G189-01,G189,Chennai,INR,Tam,10,Chennai Metro (CMRL) • 0–2 km taban mesafe (₹10–₹50),,1,A,S1128,chennaimetrorail.org,listed
+G190-01,G190,Haydarabad,INR,Tam,11,"Hyderabad Metro • 0–2 km taban mesafe (₹11–₹69, %10 indirimli)",2025-05-24,1,C,S1130,news24online.com,listed
+G191-01,G191,Pune,INR,Tam,10,PMPML Otobüs (0–5 km 1. aşama) & Pune Metro taban tarife (₹10),2025-06-01,1,A,S1602,punemetrorail.org,listed
+G192-01,G192,Hanoi,VND,Tam,8595,"Hanoi Metro Hat 2A (Cat Linh-Ha Dong) • nakitsiz tek biniş, ilk durak (nakit ₫9,000, hat boyu ₫18,625 nakitsiz / ₫19,000 nakit)",2025-08-01,1,C,S1135,tapchicongthuong.vn,listed
+G193-01,G193,Ho Chi Minh City,VND,Tam,6000,"HCMC Metro Hat 1 • nakitsiz/kart taban (₫6,000–₫19,000; nakit ₫7,000–₫20,000)",2025-01-21,1,A,S1610,hcmcpv.org.vn,listed
+G196-01,G196,Adelaide,AUD,Tam,4.75,"Adelaide Metro • yoğun saat tek biniş (2 saat sınırsız aktarma, sabit ağ)",2026-10-01,1,A,S1143,adelaidemetro.com.au,listed
+G196-01,G196,Adelaide,AUD,İndirimli (Concession kartı),2.35,"Adelaide Metro • yoğun saat tek biniş (2 saat sınırsız aktarma, sabit ağ)",2026-10-01,1,A,S1143,adelaidemetro.com.au,listed
+G197-01,G197,Christchurch,NZD,Tam,3,"Metro Christchurch • şehir otobüsü sabit tarife (Motu Move / temassız, günlük tavan $6)",2025-07-07,1,A,S1147,metroinfo.co.nz,listed
+G197-01,G197,Christchurch,NZD,Genç (19-24 yaş),2.5,"Metro Christchurch • şehir otobüsü sabit tarife (Motu Move / temassız, günlük tavan $6)",2025-07-07,1,A,S1147,metroinfo.co.nz,listed
+G198-01,G198,Abu Dabi,AED,Tam,2,"Abu Dhabi Mobility (ITC) • Hafilat standart otobüs başlangıç (2 AED + 0.05 AED/km, tavan 5 AED)",,1,A,S1150,admobility.gov.ae,listed
+G198-01,G198,Abu Dabi,AED,Yaşlı/Engelli,0,"Abu Dhabi Mobility (ITC) • Hafilat standart otobüs başlangıç (2 AED + 0.05 AED/km, tavan 5 AED)",,1,A,S1150,admobility.gov.ae,listed
+G199-01,G199,Cidde,SAR,Tam,3.45,Jeddah Buses (SAPTCO) • şehir içi otobüs tek biniş (KDV dahil),,1,C,S1153,argaam.com,listed
+G200-01,G200,Kudüs,ILS,Tam,8,"Derech Shava • Kudüs Hafif Raylı & otobüs (≤15 km, 90 dk ücretsiz aktarma dahil)",,1,A,S1155,pti.org.il,listed
+G200-01,G200,Kudüs,ILS,"Yaşlı (kadın 62+, erkek 67+)",4,"Derech Shava • Kudüs Hafif Raylı & otobüs (≤15 km, 90 dk ücretsiz aktarma dahil)",,1,A,S1155,pti.org.il,listed
+G202-01,G202,Rabat,MAD,Tam,7,Tramway Rabat-Salé • tek biniş (1 saat aktarma dahil),2025-07-01,1,A,S1158,tram-way.ma,listed
+G205-01,G205,Kuveyt,KWD,Tam,0.25,KPTC • standart şehir içi otobüs taban tarifesi (250 fils),,1,A,S1163,kuwaitairport.gov.kw,listed
+G206-01,G206,Manama,BHD,Tam,0.275,Bahrain Bus (BPTC) • GO Card tek biniş (275 fils; nakit 300 fils),,1,A,S1166,mtt.gov.bh,listed
+G206-01,G206,Manama,BHD,"Yaşlı vatandaş (%50, yalnız GO Card)",0.138,Bahrain Bus (BPTC) • GO Card tek biniş (275 fils; nakit 300 fils),,1,A,S1166,mtt.gov.bh,listed
+G207-01,G207,Kiev,UAH,Tam,30,Kyivpastrans & Kyiv Metro • tek biniş (50'lik pakette 25 UAH),2026-07-15,1,A,S1168,kyivcity.gov.ua,listed
+G207-01,G207,Kiev,UAH,Emekli (imtiyazlı yolcu),0,Kyivpastrans & Kyiv Metro • tek biniş (50'lik pakette 25 UAH),2026-07-15,1,A,S1168,kyivcity.gov.ua,listed
+G208-01,G208,Moskova,RUB,Tam,75,Mosgortrans & Moscow Metro • Troika cüzdan tek biniş (2 Ocak 2026),2026-01-02,1,C,S1172,interfax.ru,listed
+G209-01,G209,Sankt-Peterburg,RUB,Tam,65,Podorozhnik / EKP • metro ve kara taşımacılığı tek biniş (1 Ocak 2026),2026-01-01,1,A,S1603,orgp.spb.ru,listed
+G210-01,G210,Almatı,KZT,Tam,120,"ONAY! • otobüs, troleybüs ve Almatı Metrosu tek biniş",,1,A,S1604,metroalmaty.kz,listed
+G211-01,G211,Astana,KZT,Tam,110,CTS / Transcard • şehir içi otobüs nakitsiz tek biniş (Aralık 2026 ortası 150 KZT planlı zam uyarılı),,1,A,S1606,cts.gov.kz,listed
+G212-01,G212,Taşkent,UZS,Tam,2500,ATTO • Taşkent Metrosu ve otobüs elektronik tek biniş (1 Ekim 2026),2026-10-01,1,A,S1181,gov.uz,listed
+G215-01,G215,Durban,ZAR,Tam,7,eThekwini People Mover • şehir içi tek biniş (Muvo 10'lu pakette R6.50),,1,A,S1183,durban.gov.za,listed
+G215-01,G215,Durban,ZAR,"İndirimli (öğrenci, yaşlı, engelli)",6,eThekwini People Mover • şehir içi tek biniş (Muvo 10'lu pakette R6.50),,1,A,S1183,durban.gov.za,listed
+G216-01,G216,Pretoria,ZAR,Tam,14,A Re Yeng & Tshwane Bus • Bölge 1 (0–8 km) Connector kartı (1 Temmuz 2026),2026-07-01,1,A,S1184,areyeng.co.za,listed
+G216-01,G216,Pretoria,ZAR,Öğrenci,12.6,A Re Yeng & Tshwane Bus • Bölge 1 (0–8 km) Connector kartı (1 Temmuz 2026),2026-07-01,1,A,S1184,areyeng.co.za,derived
+G217-01,G217,Darüsselam,TZS,Tam,1000,DART (Mwendokasi BRT) • ana koridor (Trunk Route) tek biniş,2025-08-29,1,A,S1186,dart.go.tz,listed
+G217-01,G217,Darüsselam,TZS,Öğrenci,200,DART (Mwendokasi BRT) • ana koridor (Trunk Route) tek biniş,2025-08-29,1,A,S1186,dart.go.tz,listed
+G218-01,G218,Kigali,RWF,Tam,237,"RURA / Tap&Go • şehir içi otobüs (59.28 RWF/km, en kısa hat ~237 RWF)",2026-04-06,1,A,S1190,rura.rw,listed
+G220-01,G220,Saraybosna,BAM,Tam,2.2,"GRAS • tramvay, troleybüs, şehir içi otobüs ve minibüs tek biniş",2025-07-01,1,A,S1194,gras.ba,listed
+G220-01,G220,Saraybosna,BAM,Çocuk,1.1,"GRAS • tramvay, troleybüs, şehir içi otobüs ve minibüs tek biniş",2025-07-01,1,A,S1194,gras.ba,listed
+G221-01,G221,Minsk,BYN,Tam,1.2,"Minsktrans • otobüs, troleybüs ve tramvay tek biniş",2026-11-25,1,A,S1197,metropoliten.by,listed
+G222-01,G222,Kişinev,MDL,Tam,7,Otobüs ve troleybüs • tek biniş,2026-05-01,1,A,S1611,rtec.md,listed
+G223-01,G223,Bişkek,KGS,Tam,17,Otobüs ve elektrikli otobüs • nakitsiz tek biniş,,1,A,S1612,bishkek.gov.kg,listed
+G224-01,G224,Tiran,ALL,Tam,40,Şehir içi otobüs • tek biniş,,1,A,S1613,tirana.al,listed
+G225-01,G225,Lefkoşa,EUR,Tam,2,"Cyprus Public Transport • şehir içi hat, Motion kartla gündüz tek biniş",2026-08-03,1,A,S1206,publictransport.com.cy,listed
+G225-01,G225,Lefkoşa,EUR,İndirimli,1,"Cyprus Public Transport • şehir içi hat, Motion kartla gündüz tek biniş",2026-08-03,1,A,S1206,publictransport.com.cy,listed
+G226-01,G226,Valletta,EUR,Tam,2,"Malta Public Transport • gündüz hatları, kış tarifesi, 2 saat geçerli tek yolculuk",2026-10-18,1,A,S1208,publictransport.com.mt,listed
+G227-01,G227,Katmandu,NPR,Tam,24,Katmandu Vadisi toplu taşıma araçları • 0-5 km taban ücret,2026-04-11,1,A,S1614,giwmscdnone.gov.np,listed
+G228-01,G228,Kolombo,LKR,Tam,34,Normal otobüs • en kısa mesafe taban ücreti,2026-07-06,1,A,S1615,ntc.gov.lk,listed
+G229-01,G229,Dakka,BDT,Tam,10,"Şehir içi otobüs • taban ücret (2,70 BDT/km)",,1,A,S1617,objectstorage.ap-dcc-gazipur-1.oraclecloud15.com,listed
+G230-01,G230,Phnom Penh,KHR,Tam,1500,Phnom Penh City Bus • tek biniş,,1,A,S1619,citybus.phnompenh.gov.kh,listed
+G231-01,G231,Luanda,AOA,Tam,200,Şehir içi otobüs • tek yolculuk,2025-07-07,1,A,S1220,antt.gov.ao,listed
+G232-01,G232,Las Vegas,USD,Tam,2,RTC • yerleşim hatları tek biniş,,1,A,S1222,rtcsnv.com,listed
+G232-01,G232,Las Vegas,USD,İndirimli (Yaşlı/Genç/Engelli),1,RTC • yerleşim hatları tek biniş,,1,A,S1222,rtcsnv.com,listed
+G233-01,G233,San Antonio,USD,Tam,1.3,"VIA • düzenli otobüs ve VIA Link tek biniş (2,5 saat aktarma dahil)",,1,A,S1223,viainfo.net,listed
+G233-01,G233,San Antonio,USD,İndirimli (Yaşlı/Öğrenci/Engelli),0.65,"VIA • düzenli otobüs ve VIA Link tek biniş (2,5 saat aktarma dahil)",,1,A,S1223,viainfo.net,listed
+G234-01,G234,Sacramento,USD,Tam,2.5,SacRT • otobüs ve hafif raylı tek biniş,2018-10-01,1,A,S1224,sacrt.com,listed
+G234-01,G234,Sacramento,USD,İndirimli (Yaşlı/Öğrenci/Engelli),1.25,SacRT • otobüs ve hafif raylı tek biniş,2018-10-01,1,A,S1224,sacrt.com,listed
+G235-01,G235,Napoli,EUR,Tam,1.9,TIC Urbano Napoli • entegre 90 dk bilet,2026-10-01,1,A,S1225,unicocampania.it,listed
+G236-01,G236,Sendai,JPY,Tam,210,Sendai City Subway • 1. bölge (en kısa mesafe),,1,A,S1227,kotsu.city.sendai.jp,listed
+G236-01,G236,Sendai,JPY,Çocuk (6-11 yaş),110,Sendai City Subway • 1. bölge (en kısa mesafe),,1,A,S1228,kotsu.city.sendai.jp,listed
+G237-01,G237,Hiroşima,JPY,Tam,240,Hiroden • tüm tramvay hatları sabit tek biniş,2025-02-01,1,A,S1229,hiroden.co.jp,listed
+G237-01,G237,Hiroşima,JPY,Çocuk (6-11 yaş),120,Hiroden • tüm tramvay hatları sabit tek biniş,2025-02-01,1,A,S1229,hiroden.co.jp,listed
+G238-01,G238,Naha,JPY,Tam,250,Yui Rail • 1. bölge (en kısa mesafe),2025-02-01,1,A,S1232,yui-rail.co.jp,listed
+G238-01,G238,Naha,JPY,Çocuk (6-11 yaş),130,Yui Rail • 1. bölge (en kısa mesafe),2025-02-01,1,A,S1232,yui-rail.co.jp,listed
+G239-01,G239,Daegu,KRW,Tam,1500,"Daegu Metro • ulaşım kartı, tek biniş",2024-01-13,1,A,S1233,daegu.go.kr,listed
+G239-01,G239,Daegu,KRW,Genç (13-18 yaş),850,"Daegu Metro • ulaşım kartı, tek biniş",2024-01-13,1,A,S1233,daegu.go.kr,listed
+G240-01,G240,Daejeon,KRW,Tam,1550,"Daejeon Metro • 1. bölge (≤10 km), ulaşım kartı",2024-01-01,1,A,S1234,djtc.kr,listed
+G240-01,G240,Daejeon,KRW,Genç (13-18 yaş),880,"Daejeon Metro • 1. bölge (≤10 km), ulaşım kartı",2024-01-01,1,A,S1234,djtc.kr,listed
+G241-01,G241,Gwangju,KRW,Tam,1250,"Gwangju Metro • ulaşım kartı, tek biniş",,1,A,S1235,grtc.co.kr,listed
+G241-01,G241,Gwangju,KRW,Genç (13-18 yaş),900,"Gwangju Metro • ulaşım kartı, tek biniş",,1,A,S1235,grtc.co.kr,listed
+G242-01,G242,Dammam,SAR,Tam,3.45,Eastern Region Bus (SAPTCO) • şehir içi otobüs tek biniş (KDV dahil),,1,C,S1236,saudigazette.com.sa,listed
+G243-01,G243,Mekke,SAR,Tam,4,Makkah Bus • şehir içi otobüs tek biniş (KDV dahil),,1,A,S1238,makkahtransit.sa,listed
+G244-01,G244,Medine,SAR,Tam,3.45,Madinah Bus (SAPTCO) • şehir içi otobüs tek biniş (KDV dahil),,1,C,S1239,medina.city,listed
+G245-01,G245,Harkiv,UAH,Tam,0,"Belediye toplu taşıması (metro, tramvay, troleybüs, otobüs) • ücretsiz",2022-05-24,1,A,S1241,kharkivmetro.org,listed
+G246-01,G246,Çimkent,KZT,Tam,70,Tolem • şehir içi otobüs nakitsiz tek biniş (1 Ocak 2027 100 KZT planlı zam uyarılı),,1,A,S1243,gov.kz,listed
+G246-01,G246,Çimkent,KZT,Öğrenci (okul çağı),0,Tolem • şehir içi otobüs nakitsiz tek biniş (1 Ocak 2027 100 KZT planlı zam uyarılı),,1,A,S1244,otyrar.kz,listed
+G247-01,G247,Novosibirsk,RUB,Tam,45,"Belediye kara taşımacılığı (otobüs, tramvay, troleybüs) • tek biniş (metro 48 RUB)",2025-12-24,1,A,S1245,novo-sibirsk.ru,listed
+G248-01,G248,Nijniy Novgorod,RUB,Tam,50,"Siticard / belediye otobüsü, metro, tramvay, troleybüs ve elektrikli otobüs • tek biniş",2026-12-01,1,A,S1246,siticard.ru,listed
+G249-01,G249,Yekaterinburg,RUB,Tam,42,"Belediye ulaşımı • metro, otobüs, tramvay ve troleybüs tek biniş",2025-11-01,1,A,S1249,metro-ektb.ru,listed
+G250-01,G250,Kazan,RUB,Tam,46,"Kazan belediye ulaşımı • metro, otobüs, tramvay ve troleybüs tek biniş",2026-01-01,1,A,S1251,kzn.ru,listed
+G251-01,G251,Rostov-na-Donu,RUB,Tam,41,"Şehir içi otobüs, tramvay ve troleybüs • ulaşım kartıyla tek biniş (banka kartı 44, nakit 48 RUB)",2025-12-11,1,C,S1252,donday.ru,listed
+G252-01,G252,Goiânia,BRL,Tam,4.3,RMTC • metropoliten otobüs ağı standart kamu tarifesi,,1,A,S1254,rmtcgoiania.com.br,listed
+G253-01,G253,Belém,BRL,Tam,4.6,Semob • şehir içi otobüs ve BRT tek biniş,2025-04-14,1,A,S1255,legisweb.com.br,listed
+G254-01,G254,Campinas,BRL,Tam,6,"EMDEC / Transurc • Bilhete Único Comum şehir içi otobüs (QR Code 6,50 BRL)",,1,A,S1256,emdec.com.br,listed
+G254-01,G254,Campinas,BRL,Öğrenci,2.4,"EMDEC / Transurc • Bilhete Único Comum şehir içi otobüs (QR Code 6,50 BRL)",,1,A,S1256,emdec.com.br,listed
+G255-01,G255,São Luís,BRL,Tam,4.2,"SMTT • entegre şehir içi otobüs hatları (Faixas IV-V; entegre olmayan 3,70 BRL)",,1,A,S1257,diariooficial.saoluis.ma.gov.br,listed
+G256-01,G256,Vitória,BRL,Tam,5.1,CETURB-ES • Sistema Transcol otobüs ve Aquaviário (Pazartesi-Cumartesi),2026-01-12,1,A,S1259,ceturb.es.gov.br,listed
+G257-01,G257,Natal,BRL,Tam,5.2,STTU • geleneksel şehir içi otobüs hatları,2026-03-29,1,A,S1260,natal.rn.gov.br,listed
+G257-01,G257,Natal,BRL,Öğrenci,2.6,STTU • geleneksel şehir içi otobüs hatları,2026-03-29,1,A,S1260,natal.rn.gov.br,listed
+G258-01,G258,João Pessoa,BRL,Tam,5.45,Semob-JP • geleneksel şehir içi otobüs,2026-01-25,1,C,S1261,jornaldaparaiba.com.br,listed
+G259-01,G259,Maceió,BRL,Tam,3.49,"DMTT / Vamu • Cartão Vamu Cidadão şehir içi otobüs (nakit / temassız 4,00 BRL)",,1,A,S1262,vamumobilidade.com.br,listed
+G260-01,G260,Tijuana,MXN,Tam,14,SITT • ana ve besleme otobüs hatları tek biniş,,1,A,S1263,sitt.tijuana.gob.mx,listed
+G260-01,G260,Tijuana,MXN,İndirimli,7,SITT • ana ve besleme otobüs hatları tek biniş,,1,A,S1263,sitt.tijuana.gob.mx,listed
+G261-01,G261,León,MXN,Tam,13,SIT Optibús • Tarjeta Pagobús tek biniş (nakit 14 MXN),2025-01-01,1,A,S1264,pagobus.com,listed
+G261-01,G261,León,MXN,İndirimli,6.5,SIT Optibús • Tarjeta Pagobús tek biniş (nakit 14 MXN),2025-01-01,1,A,S1264,pagobus.com,listed
+G262-01,G262,Torreón,MXN,Tam,13,Şehir içi otobüs • standart nakit tarife (21 Aralık 2026'da yeni tarife),,1,C,S1265,meganoticias.mx,listed
+G263-01,G263,Ciudad Juárez,MXN,Tam,12,JuárezBus • BRT ana ve besleme hatları tek biniş,,1,C,S1267,noro.mx,listed
+G263-01,G263,Ciudad Juárez,MXN,İndirimli,6,JuárezBus • BRT ana ve besleme hatları tek biniş,,1,C,S1267,noro.mx,listed
+G264-01,G264,Santa Cruz de la Sierra,BOB,Tam,3.5,Şehir içi mikro ve otobüs • yetişkin tek biniş (Ley Municipal 1913),,1,C,S1268,eldeber.com.bo,listed
+G264-01,G264,Santa Cruz de la Sierra,BOB,İndirimli,1,Şehir içi mikro ve otobüs • yetişkin tek biniş (Ley Municipal 1913),,1,C,S1269,eldeber.com.bo,listed
+G265-01,G265,Cochabamba,BOB,Tam,3,"Şehir içi mikro, trufi ve otobüs • geçici yetişkin tarifesi",,1,C,S1270,eju.tv,listed
+G265-01,G265,Cochabamba,BOB,İndirimli,2,"Şehir içi mikro, trufi ve otobüs • geçici yetişkin tarifesi",,1,C,S1270,eju.tv,listed
+G266-01,G266,Bandung,IDR,Tam,4900,Metro Jabar Trans • nakitsiz tek biniş,,1,A,S1271,jabarprov.go.id,listed
+G266-01,G266,Bandung,IDR,Öğrenci / Yaşlı / Engelli,2000,Metro Jabar Trans • nakitsiz tek biniş,,1,A,S1271,jabarprov.go.id,listed
+G267-01,G267,Surabaya,IDR,Tam,5000,Suroboyo Bus • tek biniş (2 saat aktarma dahil),,1,A,S1273,surabaya.go.id,listed
+G267-01,G267,Surabaya,IDR,Öğrenci,2500,Suroboyo Bus • tek biniş (2 saat aktarma dahil),,1,A,S1273,surabaya.go.id,listed
+G268-01,G268,Medan,IDR,Tam,5000,Bus Listrik Medan • nakitsiz tek biniş,2025-01-01,1,C,S1275,medan.kompas.com,listed
+G268-01,G268,Medan,IDR,Öğrenci / Yaşlı / Engelli,3000,Bus Listrik Medan • nakitsiz tek biniş,2025-01-01,1,C,S1276,news.detik.com,listed
+G269-01,G269,Yogyakarta,IDR,Tam,3500,Trans Jogja • normal nakit tek biniş (nakitsiz 2.700 IDR),,1,A,S1277,dishub.jogjaprov.go.id,listed
+G270-01,G270,Semarang,IDR,Tam,3500,BRT Trans Semarang • nakitsiz tek biniş (nakit 4.000 IDR),2025-10-06,1,A,S1279,jdih.semarangkota.go.id,listed
+G270-01,G270,Semarang,IDR,Öğrenci / Yaşlı / Engelli,1000,BRT Trans Semarang • nakitsiz tek biniş (nakit 4.000 IDR),2025-10-06,1,A,S1279,jdih.semarangkota.go.id,listed
+G271-01,G271,Makassar,IDR,Tam,4600,Trans Mamminasata (Teman Bus) • tek biniş,,1,C,S1280,detik.com,listed
+G271-01,G271,Makassar,IDR,Öğrenci / Yaşlı / Engelli,0,Trans Mamminasata (Teman Bus) • tek biniş,,1,C,S1281,makassar.antaranews.com,listed
+G272-01,G272,Palembang,IDR,Tam,5000,LRT Sumsel • havalimanı dışı tek biniş (havalimanı 10.000 IDR),,1,A,S1282,jdih.dephub.go.id,listed
+G273-01,G273,İskenderiye,EGP,Tam,5.5,"APTA şehir içi otobüs • başlangıç ücreti (tramvay 4,50 EGP)",,1,C,S1284,youm7.com,listed
+G274-01,G274,Cebu City,PHP,Tam,14,Geleneksel Jeepney (PUJ) • ilk 4 km taban ücret (modern 17 PHP),2026-09-28,1,C,S1287,sunstar.com.ph,listed
+G274-01,G274,Cebu City,PHP,Öğrenci / Yaşlı / Engelli,11.25,Geleneksel Jeepney (PUJ) • ilk 4 km taban ücret (modern 17 PHP),2026-09-28,1,C,S1287,sunstar.com.ph,listed
+G275-01,G275,Davao City,PHP,Tam,14,Geleneksel Jeepney (PUJ) • ilk 4 km taban ücret (modern 17 PHP),2026-09-28,1,C,S1288,sunstar.com.ph,listed
+G275-01,G275,Davao City,PHP,Öğrenci / Yaşlı / Engelli,11.25,Geleneksel Jeepney (PUJ) • ilk 4 km taban ücret (modern 17 PHP),2026-09-28,1,C,S1288,sunstar.com.ph,listed
+G276-01,G276,Da Nang,VND,Tam,8000,DanaBus • şehir içi sübvansiyonlu otobüs tek biniş,2024-01-01,1,C,S1290,baodanang.vn,listed
+G277-01,G277,Marakeş,MAD,Tam,4,ALSA • şehir içi otobüs tek biniş,,1,A,S1293,alsa.ma,listed
+G278-01,G278,Suzhou,CNY,Tam,2,Suzhou Metro • 0–6 km taban mesafe (¥2+),,1,A,S1294,suzhou.gov.cn,listed
+G279-01,G279,Tianjin,CNY,Tam,2,Tianjin Metro • 1–5 istasyon taban mesafe (¥2+),,1,A,S1295,dongjiang.gov.cn,listed
+G280-01,G280,Chongqing,CNY,Tam,2,Chongqing Rail Transit • 0–4 km taban mesafe (¥2+),2025-07-30,1,C,S1297,relaxinchina.com,listed
+G281-01,G281,Nanjing,CNY,Tam,2,Nanjing Metro • 0–4 km taban mesafe (¥2+),2019-03-31,1,C,S1298,zh.wikipedia.org,listed
+G282-01,G282,Shenyang,CNY,Tam,2,Shenyang Metro • 0–6 km taban mesafe (¥2+),,1,A,S1299,fgw.shenyang.gov.cn,listed
+G283-01,G283,Xi'an,CNY,Tam,2,Xi'an Metro • 0–6 km taban mesafe (¥2+),,1,A,S1300,xaztgdjt.com,listed
+G284-01,G284,Zhengzhou,CNY,Tam,2,Zhengzhou Metro • 0–6 km taban mesafe (¥2+),,1,C,S1301,en.wikipedia.org,listed
+G285-01,G285,Hefei,CNY,Tam,2,Hefei Metro • 0–8 km taban mesafe (¥2+),,1,C,S1302,travelchinaguide.com,listed
+G286-01,G286,Harbin,CNY,Tam,2,Harbin Metro • 0–6 km taban mesafe (¥2+),,1,C,S1303,en.wikipedia.org,listed
+G287-01,G287,Wenzhou,CNY,Tam,2,Wenzhou Rail Transit • 0–4 km taban mesafe (¥2+),,1,A,S1304,zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn,listed
+G288-01,G288,Taiyuan,CNY,Tam,2,Taiyuan Metro • 0–5 km taban mesafe (¥2+),,1,C,S1305,goshanxi.com.cn,listed
+G289-01,G289,Ürümqi,CNY,Tam,2,Ürümqi Metro • 0–5 km taban mesafe (¥2+),,1,A,S1306,urumqimtr.com,listed
+G289-01,G289,Ürümqi,CNY,Öğrenci (%50 indirim),1,Ürümqi Metro • 0–5 km taban mesafe (¥2+),,1,A,S1306,urumqimtr.com,listed
+G290-01,G290,Qingdao,CNY,Tam,2,Qingdao Metro • 0–5 km taban mesafe (¥2+),2015-12-16,1,A,S1307,ndrc.gov.cn,listed
+G291-01,G291,Jinan,CNY,Tam,2,Jinan Metro • 0–5 km taban mesafe (¥2+),2019-01-01,1,A,S1308,jinan.gov.cn,listed
+G291-01,G291,Jinan,CNY,Yaşlı 60–64 (%50 indirim),1,Jinan Metro • 0–5 km taban mesafe (¥2+),2019-01-01,1,A,S1308,jinan.gov.cn,listed
+G292-01,G292,Changsha,CNY,Tam,2,Changsha Metro • 0–6 km taban mesafe (¥2+),,1,A,S1309,enghunan.gov.cn,listed
+G293-01,G293,Changchun,CNY,Tam,2,Changchun Rail Transit • 0–7 km taban mesafe (¥2+),,1,A,S1310,wglj.changchun.gov.cn,listed
+G294-01,G294,Nanchang,CNY,Tam,2,Nanchang Metro • 0–6 km taban mesafe (¥2+),,1,A,S1311,ncmtr.com,listed
+G295-01,G295,Nanning,CNY,Tam,2,Nanning Metro • 0–6 km taban mesafe (¥2+),,1,C,S1312,urbanrail.net,listed
+G296-01,G296,Kunming,CNY,Tam,2,Kunming Metro • 0–4 km taban mesafe (¥2+),2025-04-15,1,C,S1313,peking.bjd.com.cn,listed
+G297-01,G297,Ningbo,CNY,Tam,2,Ningbo Rail Transit • 0–4 km taban mesafe (¥2+),,1,C,S1314,travelchinaguide.com,listed
+G298-01,G298,Shijiazhuang,CNY,Tam,2,Shijiazhuang Metro • 0–6 km taban mesafe (¥2+),,1,A,S1315,sjzmetro.cn,listed
+G299-01,G299,Fuzhou,CNY,Tam,2,Fuzhou Metro • 0–5 km taban mesafe (¥2+),,1,A,S1316,fuzhou.gov.cn,listed
+G300-01,G300,Dalian,CNY,Tam,2,Dalian Metro • 0–6 km taban mesafe (¥2+),,1,A,S1317,dltransgrp.com,listed
+G300-01,G300,Dalian,CNY,Öğrenci / Yaşlı 60–69 (%50 indirim),1,Dalian Metro • 0–6 km taban mesafe (¥2+),,1,A,S1317,dltransgrp.com,listed
+G301-01,G301,Guiyang,CNY,Tam,2,Guiyang Metro • 0–4 km taban mesafe (¥2+),,1,C,S1318,en.wikipedia.org,listed
+G302-01,G302,Changzhou,CNY,Tam,2,Changzhou Metro • 0–5 km taban mesafe (¥2+),,1,A,S1319,changzhou.gov.cn,listed
+G303-01,G303,Kalküta,INR,Tam,5,Kolkata Metro • 0–2 km taban mesafe (₹5+),,1,C,S1320,thestatesman.com,listed
+G304-01,G304,Ahmedabad,INR,Tam,5,Ahmedabad Metro (GMRC) • asgari mesafe taban ücreti (₹5+),,1,A,S1321,gujaratmetrorail.com,listed
+G305-01,G305,Surat,INR,Tam,5,Surat Sitilink BRTS • asgari mesafe taban ücreti (₹5+),,1,A,S1322,suratsitilink.org,listed
+G306-01,G306,Kozhikode,INR,Tam,10,KSRTC Şehir / Ordinary Otobüs • asgari taban ücret (₹10),2022-05-01,1,A,S1323,keralartc.com,listed
+G307-01,G307,Kochi,INR,Tam,10,Kochi Metro (KMRL) • 0–2 km taban mesafe (₹10–₹60),,1,A,S1324,corporate.kochimetro.org,listed
+G307-01,G307,Kochi,INR,KOCHI1 Akıllı Kart,8,Kochi Metro (KMRL) • 0–2 km taban mesafe (₹10–₹60),,1,A,S1324,corporate.kochimetro.org,listed
+G308-01,G308,Lucknow,INR,Tam,10,Lucknow Metro (UPMRC) • 1 istasyon taban ücret (₹10–₹60),,1,C,S1325,hindustantimes.com,listed
+G309-01,G309,Kanpur,INR,Tam,10,Kanpur Metro (UPMRC) • 1 istasyon taban ücret (₹10+),,1,C,S1326,metrokanpur.in,listed
+G310-01,G310,Jaipur,INR,Tam,10,Jaipur Metro (JMRC) • 0–2 istasyon taban ücret (₹10–₹30),,1,C,S1327,jaipur.metroroute.co.in,listed
+G311-01,G311,Indore,INR,Tam,5,AiCTSL iBus BRTS • asgari mesafe taban ücreti (₹5–₹15),,1,C,S1328,timesofindia.indiatimes.com,listed
+G312-01,G312,Nagpur,INR,Tam,10,Nagpur Metro (MahaMetro) • 0–2 km taban mesafe (₹10+),,1,A,S1329,metrorailnagpur.com,listed
+G313-01,G313,Thiruvananthapuram,INR,Tam,10,KSRTC Şehir Ring / Ordinary Otobüs • asgari taban ücret (₹10),2022-05-01,1,A,S1323,keralartc.com,listed
+G314-01,G314,Agra,INR,Tam,10,Agra Metro (UPMRC) • 1 istasyon taban ücret (₹10+),,1,C,S1330,agrametro.org,listed
+G315-01,G315,Bhopal,INR,Tam,20,Bhopal Metro (MPMRCL) • 1–2 istasyon taban ücret (₹20–₹40),,1,C,S1331,mybhopalmetro.com,listed
+G316-01,G316,Chandigarh,INR,Tam,10,CTU Klimasız Şehir İçi Otobüs • 0–5 km taban mesafe (₹10–₹20),,1,A,S1332,sampark.chd.nic.in,listed
+G317-01,G317,Coimbatore,INR,Tam,5,TNSTC Ordinary Şehir Otobüsü • asgari taban ücret (₹5),,1,C,S1333,thehindu.com,listed
+G318-01,G318,Vadodara,INR,Tam,5,VMC / Vitcos Şehir Otobüsü • 0–4 km taban mesafe (₹5+),,1,C,S1334,timesofindia.indiatimes.com,listed
+G319-01,G319,Madurai,INR,Tam,5,TNSTC Ordinary Şehir Otobüsü • asgari taban ücret (₹5),,1,C,S1335,newindianexpress.com,listed
+G320-01,G320,Nashik,INR,Tam,10,Citilinc (NMPML) Şehir Otobüsü • 0–2 km taban mesafe (₹10–₹50),,1,C,S1336,timesofindia.indiatimes.com,listed
+G321-01,G321,Visakhapatnam,INR,Tam,10,APSRTC Şehir Ordinary Otobüsü • asgari taban ücret (₹10),,1,C,S1337,thehindu.com,listed
+G322-01,G322,Guwahati,INR,Tam,10,ASTC Şehir Otobüsü • 0–5 km taban mesafe (₹10+),,1,C,S1338,timesofindia.indiatimes.com,listed
+G323-01,G323,Lanzhou,CNY,Tam,2,Lanzhou Metro • 0–4 km taban mesafe (¥2+),,1,A,S1339,lzgdjt.com,listed
+G324-01,G324,Hohhot,CNY,Tam,2,Hohhot Metro • 0–5 km taban mesafe (¥2+),,1,C,S1340,inews.nmgnews.com.cn,listed
+G325-01,G325,Xiamen,CNY,Tam,2,Xiamen Metro • 0–4 km taban mesafe (¥2+),,1,C,S1341,zh.wikipedia.org,listed
+G326-01,G326,Luoyang,CNY,Tam,2,Luoyang Metro • 0–6 km taban mesafe (¥2+),,1,A,S1342,lysubway.com.cn,listed
+G327-01,G327,Nantong,CNY,Tam,2,Nantong Rail Transit • 0–6 km taban mesafe (¥2+),,1,A,S1344,ntrailway.com,listed
+G328-01,G328,Wuhu,CNY,Tam,2,Wuhu Rail Transit • 0–8 km taban mesafe (¥2+),,1,A,S1345,wuhurailtransit.com,listed
+G329-01,G329,Taizhou,CNY,Tam,2,Taizhou Rail Transit S1 • 0–8 km taban mesafe (¥2+),,1,A,S1346,tz-mtr.com,listed
+G330-01,G330,Xuzhou,CNY,Tam,2,Xuzhou Metro • 0–6 km taban mesafe (¥2+),,1,A,S1347,xzdtjt.com,listed
+G331-01,G331,Huai'an,CNY,Tam,2,Huai'an Modern Tram • tek biniş (¥2),,1,A,S1348,jtj.huaian.gov.cn,listed
+G332-01,G332,Quanzhou,CNY,Tam,1,Quanzhou Bus • merkez bölge tek biniş (¥1),,1,A,S1349,fgw.quanzhou.gov.cn,listed
+G333-01,G333,Putian,CNY,Tam,1,Putian Bus • merkez bölge tek biniş (¥1),,1,C,S1350,fjnews.fjsen.com,listed
+G334-01,G334,Yinchuan,CNY,Tam,1,Yinchuan BRT & Bus • tek biniş (¥1),,1,C,S1351,zh.wikipedia.org,listed
+G335-01,G335,Datong,CNY,Tam,2,Datong Bus • klimalı dönem şehir içi tek biniş (¥2; klimalısız ¥1),,1,C,S1352,epaper.dtnews.cn,listed
+G336-01,G336,Haikou,CNY,Tam,1,Haikou Bus • şehir içi tek biniş (¥1),,1,C,S1353,hi.chinanews.com.cn,listed
+G337-01,G337,Jilin City,CNY,Tam,1,Jilin Bus • şehir içi tek biniş (¥1),,1,A,S1354,jtyst.jl.gov.cn,listed
+G338-01,G338,Xining,CNY,Tam,1,Xining Bus • şehir içi tek biniş (¥1),,1,A,S1356,qinghai.gov.cn,listed
+G339-01,G339,Zhongshan,CNY,Tam,2,Zhongshan Bus • şehir içi taban ücret (¥2),,1,C,S1357,kb.southcn.com,listed
+G340-01,G340,Yichang,CNY,Tam,2,Yichang Bus & BRT • tek biniş (¥2),,1,C,S1358,m.yichangly.com,listed
+G341-01,G341,Zhangzhou,CNY,Tam,2,Zhangzhou Bus • şehir içi tek biniş (¥2),,1,A,S1359,tyjrswt.fujian.gov.cn,listed
+G342-01,G342,Ganzhou,CNY,Tam,1,Ganzhou Bus • merkez bölge tek biniş (¥1),,1,A,S1360,ganzhou.gov.cn,listed
+G343-01,G343,Huainan,CNY,Tam,2,Huainan Bus • klimalı dönem <20 km tek biniş (¥2; klimalısız ¥1),,1,C,S1361,zh.wikipedia.org,listed
+G344-01,G344,Yancheng,CNY,Tam,1,Yancheng Bus & BRT • tek biniş (¥1),,1,A,S1362,jswx.gov.cn,listed
+G345-01,G345,Kaifeng,CNY,Tam,1,Kaifeng Bus • şehir içi tek biniş (¥1),,1,C,S1363,zh.wikipedia.org,listed
+G346-01,G346,Zunyi,CNY,Tam,1,Zunyi Bus • şehir içi tek biniş (¥1),,1,A,S1364,zunyibus.com,listed
+G347-01,G347,Chaozhou,CNY,Tam,2,Chaozhou Bus • şehir içi taban ücret (¥2),,1,C,S1365,chelaile.net.cn,listed
+G348-01,G348,Kollam,INR,Tam,10,KSRTC Şehir / Ordinary Otobüs • asgari taban ücret (₹10),2022-05-01,1,A,S1323,keralartc.com,listed
+G349-01,G349,Ponnani,INR,Tam,10,KSRTC Şehir / Ordinary Otobüs • asgari taban ücret (₹10),2022-05-01,1,A,S1323,keralartc.com,listed
+G350-01,G350,Thalassery,INR,Tam,10,KSRTC Şehir / Ordinary Otobüs • asgari taban ücret (₹10),2022-05-01,1,A,S1323,keralartc.com,listed
+G351-01,G351,Bhubaneswar,INR,Tam,5,CRUT Ama Bus (Non-AC / AC) • taban ücret (₹5),,1,A,S1366,capitalregiontransport.in,listed
+G352-01,G352,Jabalpur,INR,Tam,6,JCTSL Şehir Otobüsü • 0–3 km taban ücret (₹6),,1,A,S1367,jctsl.org,listed
+G353-01,G353,Raipur,INR,Tam,5,Tatpar BRT Şehir Otobüsü • kısa mesafe taban ücret (₹5),,1,A,S1368,tatparbus.in,listed
+G354-01,G354,Chhatrapati Sambhajinagar,INR,Tam,5,Aurangabad Smart City Bus • asgari taban ücret (₹5),,1,A,S1369,aurangabadsmartcity.in,listed
+G355-01,G355,Ranchi,INR,Tam,5,RMC Şehir Otobüsü • 0–4 km taban ücret (₹5),,1,C,S1370,timesofindia.indiatimes.com,listed
+G356-01,G356,Salem,INR,Tam,5,TNSTC Salem Ordinary Şehir Otobüsü • 1. kademe taban ücret (₹5),,1,A,S1371,tnstc.in,listed
+G357-01,G357,Tiruchirappalli,INR,Tam,5,TNSTC Ordinary Şehir Otobüsü • asgari taban ücret (₹5),,1,C,S1372,dtnext.in,listed
+G358-01,G358,Vijayawada,INR,Tam,10,APSRTC Şehir Ordinary Otobüsü • asgari taban ücret (₹10),,1,C,S1373,timesofindia.indiatimes.com,listed
+G359-01,G359,Mysuru,INR,Tam,8,KSRTC Şehir Otobüsü • 1. kademe (0–2 km) taban ücret (₹8),,1,C,S1374,thehindu.com,listed
+G360-01,G360,Patna,INR,Tam,6,BSRTC CNG / Non-AC Şehir Otobüsü • asgari taban ücret (₹6),,1,C,S1375,patnapress.com,listed
+G361-01,G361,Dehradun,INR,Tam,10,DSCL Elektrikli Şehir Otobüsü • 0–4 km taban ücret (₹10),,1,C,S1376,timesofindia.indiatimes.com,listed
+G362-01,G362,Jammu,INR,Tam,10,Jammu Smart City E-Bus • 0–3 km taban ücret (₹10),,1,C,S1377,kashmirdespatch.com,listed
+G363-01,G363,Srinagar,INR,Tam,10,Srinagar Smart City E-Bus • 0–3 km taban ücret (₹10),,1,C,S1378,greaterkashmir.com,listed
+G364-01,G364,Amritsar,INR,Tam,5,Amritsar BRTS (MetroBus) • kısa mesafe taban ücret (₹5),,1,C,S1379,tribuneindia.com,listed
+G365-01,G365,Ludhiana,INR,Tam,10,Ludhiana Şehir Otobüsü (LCBSL) • asgari taban ücret (₹10),,1,C,S1380,hindustantimes.com,listed
+G366-01,G366,Rajkot,INR,Tam,5,RMTS / Rajkot BRTS • kısa mesafe taban ücret (₹5),,1,C,S1381,indianexpress.com,listed
+G367-01,G367,Gorakhpur,INR,Tam,10,Gorakhpur Elektrikli Şehir Otobüsü • 0–3 km taban ücret (₹10),,1,C,S1382,prabhatkhabar.com,listed
+G368-01,G368,Varanasi,INR,Tam,10,VCTSL Elektrikli Şehir Otobüsü • kısa mesafe taban ücret (₹10),,1,C,S1383,timesofindia.indiatimes.com,listed
+G369-01,G369,Prayagraj,INR,Tam,10,Prayagraj Elektrikli Şehir Otobüsü • asgari taban ücret (₹10),,1,C,S1384,jagran.com,listed
+G370-01,G370,Meerut,INR,Tam,20,Meerut Metro • kısa mesafe taban ücret (₹20),,1,C,S1385,republicworld.com,listed
+G371-01,G371,Bareilly,INR,Tam,5,Bareilly Elektrikli Şehir Otobüsü • 0–3 km taban ücret (₹5),2026-01-01,1,C,S1386,amarujala.com,listed
+G372-01,G372,Solapur,INR,Tam,10,SMT Elektrikli Şehir Otobüsü • asgari taban ücret (₹10),,1,C,S1387,esakal.com,listed
+G373-01,G373,Mendoza,ARS,Tam,1680,"Mendotran • şehir içi otobüs ve Metrotranvía, ilk 20 yolculuk",2026-07-13,1,C,S1388,mariovadillo.com.ar,listed
+G373-01,G373,Mendoza,ARS,Öğrenci / Emekli,840,"Mendotran • şehir içi otobüs ve Metrotranvía, ilk 20 yolculuk",2026-07-13,1,C,S1388,mariovadillo.com.ar,listed
+G374-01,G374,Cartagena,COP,Tam,3900,Transcaribe • tek biniş,2026-01-23,1,A,S1389,transcaribe.gov.co,listed
+G375-01,G375,Chattogram,BDT,Tam,10,"Şehir içi otobüs • taban ücret (2,70 BDT/km)",,1,C,S1214,tbsnews.net,listed
+G376-01,G376,Angeles,PHP,Tam,14,Geleneksel Jeepney (PUJ) • ilk 4 km taban ücret (modern 17 PHP),2026-09-28,1,C,S1287,sunstar.com.ph,listed
+G376-01,G376,Angeles,PHP,Öğrenci / Yaşlı / Engelli,11.25,Geleneksel Jeepney (PUJ) • ilk 4 km taban ücret (modern 17 PHP),2026-09-28,1,C,S1287,sunstar.com.ph,listed
+G377-01,G377,Hải Phòng,VND,Tam,7000,Şehir içi sübvansiyonlu otobüs • 25 km altı tek biniş,,1,A,S1391,haiphong.gov.vn,listed
+G378-01,G378,Cần Thơ,VND,Tam,15000,Phương Trang (FUTA) şehir içi otobüs • 20 km altı tek biniş,,1,A,S1393,futabus.vn,listed
+G378-01,G378,Cần Thơ,VND,Öğrenci,10000,Phương Trang (FUTA) şehir içi otobüs • 20 km altı tek biniş,,1,A,S1394,baocantho.com.vn,listed
+G379-01,G379,Denpasar,IDR,Tam,4400,Trans Metro Dewata • nakitsiz tek biniş,,1,C,S1396,idntimes.com,listed
+G379-01,G379,Denpasar,IDR,Öğrenci / Yaşlı / Engelli,2000,Trans Metro Dewata • nakitsiz tek biniş,,1,C,S1396,idntimes.com,listed
+G380-01,G380,Batam,IDR,Tam,5000,Trans Batam • nakitsiz tek biniş,,1,A,S1397,mediacenter.batam.go.id,listed
+G380-01,G380,Batam,IDR,Öğrenci,2500,Trans Batam • nakitsiz tek biniş,,1,A,S1397,mediacenter.batam.go.id,listed
+G381-01,G381,Malang,IDR,Tam,5000,Trans Jatim Malang Raya • nakitsiz tek biniş,2025-11-20,1,A,S1398,dishub.jatimprov.go.id,listed
+G381-01,G381,Malang,IDR,Öğrenci,2500,Trans Jatim Malang Raya • nakitsiz tek biniş,2025-11-20,1,A,S1398,dishub.jatimprov.go.id,listed
+G382-01,G382,Tasikmalaya,IDR,Tam,5000,Angkot Kota Tasikmalaya • tek biniş,2022-09-05,1,A,S1399,s3.tasikmalayakota.go.id,listed
+G382-01,G382,Tasikmalaya,IDR,Öğrenci,3000,Angkot Kota Tasikmalaya • tek biniş,2022-09-05,1,A,S1399,s3.tasikmalayakota.go.id,listed
+G383-01,G383,Purwokerto,IDR,Tam,3900,Trans Banyumas • nakitsiz tek biniş,,1,A,S1401,dindik.banyumaskab.go.id,listed
+G383-01,G383,Purwokerto,IDR,Öğrenci / Yaşlı / Engelli,2000,Trans Banyumas • nakitsiz tek biniş,,1,A,S1401,dindik.banyumaskab.go.id,listed
+G384-01,G384,Pekanbaru,IDR,Tam,4000,Trans Metro Pekanbaru • tek biniş,,1,C,S1403,traveloka.com,listed
+G384-01,G384,Pekanbaru,IDR,Öğrenci,0,Trans Metro Pekanbaru • tek biniş,,1,C,S1404,pekanbaru.go.id,listed
+G385-01,G385,Padang,IDR,Tam,3500,Trans Padang • nakitsiz tek biniş,,1,A,S1405,infopublik.id,listed
+G385-01,G385,Padang,IDR,Öğrenci,1500,Trans Padang • nakitsiz tek biniş,,1,A,S1405,infopublik.id,listed
+G386-01,G386,Lubango,AOA,Tam,200,Şehir içi otobüs • tek yolculuk,2025-07-07,1,A,S1220,antt.gov.ao,listed
+G387-01,G387,Cabinda,AOA,Tam,200,Şehir içi otobüs • tek yolculuk,2025-07-07,1,A,S1220,antt.gov.ao,listed
+G388-01,G388,Fes,MAD,Tam,4,City Bus Fès • şehir içi otobüs tek biniş,,1,C,S1407,inwander.io,listed
+G389-01,G389,El Mansura,EGP,Tam,5.5,Şehir içi servis (minibüs) • tek biniş,2026-12-10,1,C,S1408,cairo24.com,listed
+G390-01,G390,Asyut,EGP,Tam,8,Şehir içi servis (minibüs) • tek biniş,2026-12-10,1,C,S1409,almasryalyoum.com,listed
+G391-01,G391,Kinşasa,CDF,Tam,500,TRANSCO • şehir içi otobüs tek biniş,,1,A,S1410,transco-rdc.cd,listed
+G392-01,G392,Yaoundé,XAF,Tam,350,"MINCOMMERCE • şehir içi paylaşımlı taksi (ramassage, gündüz) tek biniş",,1,A,S1411,mincommerce.gov.cm,listed
+G393-01,G393,Douala,XAF,Tam,200,SOCATUR • klasik şehir içi otobüs hatları tek biniş,2023-01-09,1,C,S1412,camerounlink.com,listed
+G394-01,G394,Maputo,MZN,Tam,20,AMT / FEMATRO • Grande Maputo toplu taşıma (chapas/otobüs) asgari tek biniş,2026-11-07,1,C,S1414,oeconomico.com,listed
+G395-01,G395,Antananarivo,MGA,Tam,600,Şehir içi taxi-be • standart tek biniş,,1,C,S1415,newsmada.com,listed
+G396-01,G396,Ouagadougou,XOF,Tam,200,SOTRACO • şehir içi olağan otobüs hatları tek biniş,,1,A,S1417,sotraco.bf,listed
+G397-01,G397,Lomé,XOF,Tam,100,SOTRAL • şehir içi otobüs en düşük mesafe kademesi (100–300 XOF),2024-12-23,1,C,S1419,ledefenseurinfo.tg,listed
+G398-01,G398,Harare,USD,Tam,0.5,ZUPCO • şehir içi otobüs ve kombi (1–20 km) tek biniş,,1,C,S1421,zimpricecheck.com,listed
+G399-01,G399,Abidjan,XOF,Tam,200,SOTRA • Monbus şehir içi otobüs tek biniş,,1,C,S1423,koaci.com,listed
+G400-01,G400,Karaçi,PKR,Tam,80,Peoples Bus Service • 0–15 km şehir içi tek biniş (15 km üzeri 120 PKR),,1,C,S1425,incpak.com,listed
+G401-01,G401,Lahor,PKR,Tam,40,PMA Lahore Metrobus • nakit/jeton tek biniş (kartlı 25 PKR),2026-03-26,1,C,S1428,dunyanews.tv,listed
+G402-01,G402,İslamabad,PKR,Tam,50,CDA İslamabad • elektrikli otobüs ve Metrobus (Turuncu/Mavi/Yeşil Hat) tek biniş,2026-03-26,1,C,S1430,thenews.com.pk,listed
+G403-01,G403,Yangon,MMK,Tam,200,YBS (YRTC) • şehir içi standart otobüs tek biniş (uzun hat 400 MMK),,1,B,S1432,gnlm.com.mm,listed
+G404-01,G404,Ulan Batur,MNT,Tam,1000,Ulan Batur Toplu Taşıma • şehir içi otobüs nakitsiz tek biniş,2025-02-01,1,B,S1434,tourism.ub.gov.mn,listed
+G404-01,G404,Ulan Batur,MNT,Çocuk,200,Ulan Batur Toplu Taşıma • şehir içi otobüs nakitsiz tek biniş,2025-02-01,1,B,S1435,news.mn,listed
+G405-01,G405,Tegucigalpa,HNL,Tam,13,IHTT • şehir içi otobüs ve rapidito resmi tek biniş,,1,C,S1438,elheraldo.hn,listed
+G405-01,G405,Tegucigalpa,HNL,İndirimli (Yaşlı/Engelli),9.75,IHTT • şehir içi otobüs ve rapidito resmi tek biniş,,1,C,S1438,elheraldo.hn,listed
+G406-01,G406,San Salvador,USD,Tam,0.2,"VMT • şehir içi sıradan otobüs resmi tek biniş (mikrobüs 0,25 USD)",,1,B,S1441,elsalvador.com,listed
+G407-01,G407,Port-au-Prince,HTG,Tam,40,MAST • Port-au-Prince şehir içi tap-tap/otobüs kısa hatlar (ana koridorlar 65 HTG),2026-07-13,1,C,S1444,lenational.org,listed
+G408-01,G408,Duşanbe,TJS,Tam,2.5,"Dushanbe City Card • belediye otobüsü nakitsiz tek biniş (nakit 4,00 TJS)",,1,A,S1446,khovar.tj,listed
+G408-01,G408,Duşanbe,TJS,Troleybüs (nakitsiz),2,"Dushanbe City Card • belediye otobüsü nakitsiz tek biniş (nakit 4,00 TJS)",,1,A,S1446,khovar.tj,listed
+G409-01,G409,Managua,NIO,Tam,2.5,IRTRAMMA • Transporte Urbano Colectivo (TUC) şehir içi otobüs tek biniş,,1,A,S1448,managua.gob.ni,listed
+G410-01,G410,Brazzavil,XAF,Tam,150,Resmi düzenlemeli şehir içi otobüs • tek biniş,,1,A,S1449,aci.cg,listed
+G411-01,G411,Nuakşot,MRU,Tam,5,STP • klasik şehir içi otobüs tek biniş (minibüs 10 MRU; BHNS 15 MRU),,1,A,S1450,stp.mr,listed
+G412-01,G412,Vientiane,LAK,Tam,10000,Vientiane BRT / VCSBE • şehir içi sabit tek biniş,,1,A,S1451,kpl.gov.la,listed
+G413-01,G413,Bujumbura,BIF,Tam,650,OTRACO / Ulaştırma Bakanlığı • şehir içi otobüs taban ücreti,,1,A,S1452,abpinfo.bi,listed

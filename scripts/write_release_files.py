@@ -81,24 +81,27 @@ def later_checks(now):
     fields = {"other_fare_local": "verified", "effective_min_wage_local": "verified"}
     rows = []
 
-    def add(c, field, result, old, new, url, note, day):
+    def add(c, field, result, old, new, url, note, day, release="3.1"):
         rows.append({
-            "checked_on": day, "release": "3.1", "city_id": c["city_id"], "city": c["city"], "field": field, "result": result,
+            "checked_on": day, "release": release, "city_id": c["city_id"], "city": c["city"], "field": field, "result": result,
             "currency": c["currency"], "old_value": old, "new_value": new, "reference_year": "2026", "product_scope": c["product_scope"],
             "tier_before": c["source_tier"], "tier_after": c["source_tier"], "review_state": c["review_state"], "valid_from": c["valid_from"],
             "source_url": url, "evidence_or_lead": url, "original_url": c["fare_url"], "note_tr": plain(note),
         })
 
     for r in table("verification_log"):
-        if r["issue"].startswith("v3.1"):
+        if r["issue"].startswith(("v3.1", "v3.2")):
             c = now[r["city_id"]]
+            release = r["issue"][1:4]
             if r["issue"] == "v3.1_tutar_teyidi":
                 result = "amount_match" if r["status"] == "verified" else "unresolved"
             else:
-                result = {"v3.1_tarife_değişikliği": "tariff_change", "v3.1_kaynak_yükseltme": "source_upgraded", "v3.1_yeni_şehir": "new_city"}.get(
+                result = {"v3.1_tarife_değişikliği": "tariff_change", "v3.1_kaynak_yükseltme": "source_upgraded",
+                          "v3.2_kaynak_yükseltme": "source_upgraded",
+                          "v3.1_yeni_şehir": "new_city", "v3.2_yeni_şehir": "new_city"}.get(
                     r["issue"], fields.get(r["field"], "corrected"))
             add(c, r["field"], result, r["old_value"], r["new_value"].removesuffix(" " + c["currency"]),
-                r["evidence_url"], r["note"], r["checked_on"])
+                r["evidence_url"], r["note"], r["checked_on"], release=release)
     given = gtfa.read_json(INPUT / gtfa.SECOND_FARES)
     for cid, reason in given["reasons"].items():
         add(now[cid], "other_fare_local", reason["code"], "", "", now[cid]["fare_url"], reason.get("note"), given["checked_on"])
@@ -166,7 +169,7 @@ def counts(cities):
 
 def readme_tr(k, check):
     q = k["q"]
-    return f"""# Global Transit Fare Atlas (GTFA) | sürüm 3.1
+    return f"""# Global Transit Fare Atlas (GTFA) | sürüm {gtfa.VERSION}
 
 Kesit günü 12 Aralık 2026 • 81 Türkiye ili, {k['world']} uluslararası şehir, {k['eco']} ekonomi. Seçim küresel nüfusu temsil etmez. Veri bir araştırma kesitidir. Bilet satın almadan önce işletmedeki son fiyatı doğrulayın.
 
@@ -177,7 +180,7 @@ Kesit günü 12 Aralık 2026 • 81 Türkiye ili, {k['world']} uluslararası şe
 | Dosya / Grup | İçerik |
 |---|---|
 | `data/cities.csv` | {k['n']} şehrin seçili ana ürünü (`{k['cols']}` sütun; `{k['mode']}/{k['n']}` mod tanımlı, `{k['dated_from']}/{k['n']}` yürürlük tarihi dolu). Kök kopya `Ulasim_{k['n']}.csv`. |
-| `data/city_metadata.csv`, `translations_en.csv` | Türkçe ve İngilizce adlar, arama adları, koordinatlar ve v3.0 ve v3.1 ile eklenen metinlerin İngilizcesi. |
+| `data/city_metadata.csv`, `translations_en.csv` | Türkçe ve İngilizce adlar, arama adları, koordinatlar ve v3.0, v3.1 ve v3.2 ile eklenen metinlerin İngilizcesi. |
 | `data/dated_institutional.csv` | Ana fiyatı ve yürürlük başlangıcı kurumsal kaynağa dayanan, dönem uyarısı olmayan **{k['dated']}** satır, kök kopya `Ulasim_Tarihli_{k['dated']}.csv`. |
 | `data/review_queue.csv` | **{k['queue']}** satır: {q['secondary']} ikincil (`secondary`), {q['date_secondary']} haber tarihli (`date_secondary`), {q['undated']} tarihsiz (`undated`) ve {q['period']} dönemsel (`period`). |
 | `data/verification_log.csv` & `data/second_reviewer_audit.csv` | Doğrulama günlüğü (`{k['log']}` kayıt) ve ikinci inceleyici denetimi (`{k['audit']}` kayıt). |
@@ -203,13 +206,13 @@ CSV dosyaları UTF-8 BOM, virgül ayracı, ondalık nokta ve `YYYY-AA-GG` tarih 
 
 ## Arşiv
 
-Önceki sürümler ile eski derleme ve makine öğrenmesi kodları proje dışında, `GTFA_Eski_Surumler` arşivinde korunur. Derleme `Arsiv_v2_2/data/` tablolarından başladığı için yalnız o klasör burada kalır. v3.1 derlemesi `scripts/` altındaki betiklerle tekrarlanır. Lisans ve kaynak koşulları için `LICENSE` ve `data/attribution.csv` dosyalarına bakın.
+Önceki sürümler ile eski derleme ve makine öğrenmesi kodları proje dışında, `GTFA_Eski_Surumler` arşivinde korunur. Derleme `Arsiv_v2_2/data/` tablolarından başladığı için yalnız o klasör burada kalır. v{gtfa.VERSION} derlemesi `scripts/` altındaki betiklerle tekrarlanır. Lisans ve kaynak koşulları için `LICENSE` ve `data/attribution.csv` dosyalarına bakın.
 """
 
 
 def readme_en(k, check):
     q = k["q"]
-    return f"""# Global Transit Fare Atlas (GTFA) | version 3.1
+    return f"""# Global Transit Fare Atlas (GTFA) | version {gtfa.VERSION}
 
 Cross-section date 12 December 2026 • 81 provinces of Türkiye, {k['world']} international cities, {k['eco']} economies. The selection does not represent the world population. The data is a research snapshot; confirm the current fare with the operator before buying a ticket.
 
@@ -220,7 +223,7 @@ The {k['sheets']}-sheet workbook `Global Transit Fare Atlas (GTFA).xlsx` (publis
 | File / group | Contents |
 |---|---|
 | `data/cities.csv` | Selected main product for {k['n']} cities (`{k['cols']}` columns; mode defined for `{k['mode']}/{k['n']}`, effective date for `{k['dated_from']}/{k['n']}`). Root copy `Ulasim_{k['n']}.csv`. |
-| `data/city_metadata.csv`, `translations_en.csv` | Turkish and English names, search aliases, coordinates and English texts added in v3.0 and v3.1. |
+| `data/city_metadata.csv`, `translations_en.csv` | Turkish and English names, search aliases, coordinates and English texts added in v3.0, v3.1 and v3.2. |
 | `data/dated_institutional.csv` | **{k['dated']}** rows whose main fare and start date rest on an institutional source with no period warning; root copy `Ulasim_Tarihli_{k['dated']}.csv`. |
 | `data/review_queue.csv` | **{k['queue']}** rows: {q['secondary']} `secondary`, {q['date_secondary']} `date_secondary`, {q['undated']} `undated` and {q['period']} `period`. |
 | `data/verification_log.csv` & `data/second_reviewer_audit.csv` | Verification log (`{k['log']}` records) and second reviewer audit (`{k['audit']}` records). |
@@ -246,7 +249,7 @@ CSV files use UTF-8 with BOM, comma separators, decimal points and `YYYY-MM-DD` 
 
 ## Archive
 
-Earlier releases and the old build and machine learning code are kept outside the project, in the `GTFA_Eski_Surumler` archive. Only `Arsiv_v2_2/` stays here, because the build starts from its tables. The v3.1 build is reproduced with the scripts in `scripts/`. See `LICENSE` and `data/attribution.csv` for licence and source terms.
+Earlier releases and the old build and machine learning code are kept outside the project, in the `GTFA_Eski_Surumler` archive. Only `Arsiv_v2_2/` stays here, because the build starts from its tables. The v{gtfa.VERSION} build is reproduced with the scripts in `scripts/`. See `LICENSE` and `data/attribution.csv` for licence and source terms.
 """
 
 

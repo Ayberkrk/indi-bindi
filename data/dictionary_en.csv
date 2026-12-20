@@ -56,7 +56,7 @@ breakeven_rides,Break-even rides for unlimited pass: CEIL(pass / fare).
 first_savings_ride,First ride achieving strict savings: FLOOR(pass / fare) + 1.
 card_acquisition_local,Non-refundable transit card acquisition fee / initial extra cost.
 first_month_44_local,First-month total cost including 44-ride cost plus card acquisition fee.
-rule_availability,Rule availability class across all 300 cities in scenario_audit.csv.
+rule_availability,Rule availability class across all 482 cities in scenario_audit.csv.
 transit_modes_status,"Service availability (available vs no_service) per city for bus, metro, tram, and ferry."
 rider_class,"Concession rider category (student, teacher, senior_65, disabled, companion)."
 first_day_extra_local,First-day non-refundable card acquisition cost separate from consumed fare.
@@ -70,7 +70,7 @@ burden_44_household_pct,Monthly 44-ride transit burden as % of disposable househ
 change_ratio,Nominal percentage change between two observed fares; intermediate changes may exist.
 observation_type,Panel cell status: observed_valid_on_ref_date vs carried_forward_derived vs missing_no_archive.
 is_consecutive_verified,1 if consecutive tariff revisions with no missing intermediate hikes were verified; 0 otherwise.
-survivorship_pop_ratio,Mean population of observed cities in year divided by full 300-city mean (>1 indicates large-city survivorship bias).
+survivorship_pop_ratio,Mean population of observed cities in year divided by full 482-city mean (>1 indicates large-city survivorship bias).
 aligned_population,Population reconciled onto a matched urban-core or UN urban-area polygon.
 rail_network_km,Urban rail network length in km with explicit route/line/track/no_service basis.
 trips_per_capita_year,Annual ridership divided by matched transit service-area population.
@@ -104,3 +104,21 @@ unresolved_records,Unresolved records on this topic in the verification log.
 last_checked_on,Date of the latest check on this topic.
 last_evidence_url,Document consulted in the latest check.
 last_note,Note of the latest check.
+original_gtfa_basis,Original minimum wage basis in GTFA baseline (gross or net).
+min_wage_gross_local,Monthly gross minimum wage in local currency (2026).
+min_wage_net_local,Monthly net minimum wage after PIT and social security contributions in local currency (2026).
+pit_monthly_local,Monthly personal income tax and local tax withheld on minimum wage (local currency).
+ssc_monthly_local,Monthly employee social security contributions withheld on minimum wage (local currency).
+effective_deduction_pct,Effective total tax and social security deduction rate on gross minimum wage (%).
+conversion_method,Method used to convert between gross and net minimum wage.
+burden_44_min_wage_gross_pct,44-ride monthly transit cost as a share of gross minimum wage (%).
+burden_44_min_wage_net_pct,44-ride monthly transit cost as a share of net minimum wage (%).
+work_min_per_trip_gross,Work minutes required per single transit trip at gross minimum wage.
+work_min_per_trip_net,Work minutes required per single transit trip at net minimum wage.
+source_url_tax_ssc,Source URL for minimum wage tax and social security deductions.
+min_wage_net_conversion_method,Net/gross minimum wage harmonization method.
+tax_note,Formula note for minimum wage tax and social security deductions.
+wage_gross_local,"Economy-level monthly gross minimum wage (local currency, 2026)."
+wage_net_local,"Economy-level monthly net minimum wage (local currency, 2026)."
+wage_deduction_pct,Economy-level effective deduction rate on gross minimum wage (%).
+wage_tax_url,Source URL for economy-level minimum wage tax and SSC rules.

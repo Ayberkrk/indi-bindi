@@ -84,3 +84,4 @@ G217,Darüsselam,TZS,bus,baseline_distance,1000,1000,Kivukoni – Magomeni BRT (
 G218,Kigali,RWF,bus,distance_bracket,326,504,Downtown Kigali – Kimihurura / Remera (5 km),Nyabugogo – Kimironko / Kicukiro (10 km),"RURA Nisan 2026 tablosu: ücret = 59.28 RWF x çarpan x km; 1-2 km 237 RWF, 5 km 326 RWF, 10 km 504 RWF.",A,rura.rw
 G227,Katmandu,NPR,bus,distance_bracket,24,33,0-5 km dilimi,0-10 km dilimi,"Nisan 2026 tarifesi: 5 km'ye kadar 24, 10 km'ye kadar 33, 15 km'ye kadar 39, 20 km'ye kadar 44, üzeri 50 NPR.",C,kathmandupost.com
 G229,Dakka,BDT,bus,base_plus_per_km,13.5,27,"5 km × 2,70 BDT","10 km × 2,70 BDT","22 Eylül 2026 tarifesi: 2,70 BDT/km, en az 10 BDT. Tutarlar km ücretinden hesaplandı; araçta yuvarlama olabilir.",C,tbsnews.net
+G375,Chattogram,BDT,bus,base_plus_per_km,13.5,27,"5 km × 2,70 BDT","10 km × 2,70 BDT","22 Eylül 2026 BRTA şehir içi otobüs tarifesi: 2,70 BDT/km, en az 10 BDT.",C,tbsnews.net

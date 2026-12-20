@@ -3,19 +3,19 @@ T01,Adana,TRY,46,Student,25,2024,0.4565217391,"City centre, municipal bus and li
 T02,Adıyaman,TRY,35,Student,20,1540,0.4285714286,Full-fare card,Date missing,,Türkiye,S002,otobus.adiyaman.bel.tr
 T03,Afyonkarahisar,TRY,30,Student,20,1320,0.3333333333,Full-fare card,Date from news,2026-09-07,Türkiye,S003,afyon.bel.tr
 T04,Ağrı,TRY,23,Student,16,1012,0.3043478261,Urban service,Secondary,,Türkiye,S004,ajans04.net
-T05,Amasya,TRY,39,Student,28,1716,0.2820512821,Full-fare ride,Date missing,,Türkiye,S1265,amasya.bel.tr
+T05,Amasya,TRY,39,Student,28,1716,0.2820512821,Full-fare ride,Date missing,,Türkiye,S1573,amasya.bel.tr
 T06,Ankara,TRY,40,Reduced,20,1760,0.5,"Başkent Kart, city centre",Dated institution,2026-08-23,Türkiye,S006,ego.gov.tr
 T07,Antalya,TRY,42,Student,20,1848,0.5238095238,AntalyaKart,Date from news,2026-03-23,Türkiye,S007,antalyakart.com.tr
-T08,Artvin,TRY,40,Student,30,1760,0.25,"Dolmuş (shared minibus), full route",Secondary,,Türkiye,S008,gundemartvin.com
+T08,Artvin,TRY,40,Student,30,1760,0.25,"Dolmuş (shared minibus), full route",Date missing,,Türkiye,S1620,artvin.bel.tr
 T09,Aydın,TRY,40,Student,25,1760,0.375,Urban service,Secondary,2026-05-19,Türkiye,S009,aydinpost.com
 T10,Balıkesir,TRY,40,Student,23,1760,0.425,"BTT, city centre, sample routes K3, K4, K5, K6 and K8",Dated institution,2026-10-27,Türkiye,S010,balikesir.bel.tr
-T11,Bilecik,TRY,40,Student,27,1760,0.325,"Privately operated public bus, smart card",Date from news,2026-06-03,Türkiye,S802,bilecik.bel.tr
+T11,Bilecik,TRY,40,Student,27,1760,0.325,"Privately operated public bus, smart card",Date from news,2026-06-03,Türkiye,S798,bilecik.bel.tr
 T12,Bingöl,TRY,35,Student,24,1540,0.3142857143,Urban service,Secondary,2026-10-14,Türkiye,S012,bingolkenthaber.com
-T13,Bitlis,TRY,32,Student,19,1408,0.40625,Public bus,Secondary,2026-11-20,Türkiye,S1271,bitlispostasi.com
+T13,Bitlis,TRY,32,Student,19,1408,0.40625,Public bus,Secondary,2026-11-20,Türkiye,S1579,bitlispostasi.com
 T14,Bolu,TRY,44,Student,29,1936,0.3409090909,Card,Dated institution,2026-04-08,Türkiye,S014,bolukart.com.tr
 T15,Burdur,TRY,50,University student,40,2200,0.2,Short hop,Date missing,,Türkiye,S015,burdur.bel.tr
 T16,Bursa,TRY,40.75,Student,10.5,1793,0.7423312883,T1-T3 tram,Dated institution,2026-10-01,Türkiye,S016,burulas.com.tr
-T17,Çanakkale,TRY,42,Student,26,1848,0.380952381,"Urban service, card",Date from news,2026-11-04,Türkiye,S803,canakkale.bel.tr
+T17,Çanakkale,TRY,42,Student,26,1848,0.380952381,"Urban service, card",Date from news,2026-11-04,Türkiye,S799,canakkale.bel.tr
 T18,Çankırı,TRY,25,Student,20,1100,0.2,"City centre, municipal bus",Secondary,2026-09-05,Türkiye,S018,sozcu18.com
 T19,Çorum,TRY,35.3,Student,21.2,1553.2,0.3994334278,"Smart card, urban service",Date from news,2026-07-06,Türkiye,S019,ulasim.corum.bel.tr
 T20,Denizli,TRY,35,Student,20,1540,0.4285714286,Standard civilian ride,Dated institution,2026-11-01,Türkiye,S020,denizliulasim.com.tr
@@ -27,11 +27,11 @@ T25,Erzurum,TRY,35,Student,20,1540,0.4285714286,Erzurum Kart,Secondary,2026-09-1
 T26,Eskişehir,TRY,40,Reduced,20,1760,0.5,"ESKART, bus and tram",Dated institution,2026-03-02,Türkiye,S026,eskisehir.bel.tr
 T27,Gaziantep,TRY,45,Student,22.5,1980,0.5,"Gaziantep Kart, privately operated urban bus",Date from news,2026-10-19,Türkiye,S027,gaziulas.com.tr
 T28,Giresun,TRY,35,Student,25,1540,0.2857142857,Dolmuş (shared minibus),Dated institution,2026-04-04,Türkiye,S028,giresun.bel.tr
-T29,Gümüşhane,TRY,30,Student,25,1320,0.1666666667,"Dolmuş (shared minibus), long distance",Date from news,2026-03-19,Türkiye,S805,gumushane.bel.tr
+T29,Gümüşhane,TRY,30,Student,25,1320,0.1666666667,"Dolmuş (shared minibus), long distance",Date from news,2026-03-19,Türkiye,S801,gumushane.bel.tr
 T30,Hakkâri,TRY,20,Student,15,880,0.25,Municipal bus,Secondary,2026-12-04,Türkiye,S030,hakkariilsesigazetesi.com
-T31,Hatay,TRY,37.5,Student,17.5,1650,0.5333333333,"Antakya, short distance",Secondary,2026-09-16,Türkiye,S806,asigazetesi.com
+T31,Hatay,TRY,37.5,Student,17.5,1650,0.5333333333,"Antakya, short distance",Secondary,2026-09-16,Türkiye,S802,asigazetesi.com
 T32,Isparta,TRY,40,Student,28,1760,0.3,Full-fare ticket,Date from news,2026-08-19,Türkiye,S032,ispartahalkotobusleri.com
-T33,Mersin,TRY,43,Student,30,1892,0.3023255814,Municipal bus,Date from news,2026-10-26,Türkiye,S808,ulasim.mersin.bel.tr
+T33,Mersin,TRY,43,Student,30,1892,0.3023255814,Municipal bus,Date from news,2026-10-26,Türkiye,S804,ulasim.mersin.bel.tr
 T34,Istanbul,TRY,46.2,Reduced,22.55,2032.8,0.5119047619,"İstanbulkart, standard İETT bus",Dated institution,2026-07-20,Türkiye,S034,tuhim.ibb.gov.tr
 T35,Izmir,TRY,35,Youth,17.5,1540,0.5,"İzmirim Kart, central zone A, regular hours",Dated institution,2026-04-01,Türkiye,S035,izmirimkart.com.tr
 T36,Kars,TRY,45,Student,40,1980,0.1111111111,Dolmuş (shared minibus),Secondary,2026-12-01,Türkiye,S036,yerel-haberler.haberturk.com
@@ -41,7 +41,7 @@ T39,Kırklareli,TRY,39,Reduced,30,1716,0.2307692308,"39 Kart, short hop",Dated i
 T40,Kırşehir,TRY,32,Student,24,1408,0.25,Bus,Date missing,,Türkiye,S041,kirsehir.bel.tr
 T41,Kocaeli,TRY,42,Reduced,27.25,1848,0.3511904762,"İzmit, short hop",Date from news,2026-05-25,Türkiye,S042,kocaeli.bel.tr
 T42,Konya,TRY,35,Reduced,15,1540,0.5714285714,"Konyakart, urban service",Date from news,2026-11-01,Türkiye,S043,konyakart.konya.bel.tr
-T43,Kütahya,TRY,38,University student,31,1672,0.1842105263,"Kart 43, privately operated urban bus",Date from news,2026-09-11,Türkiye,S809,kutahya.bel.tr
+T43,Kütahya,TRY,38,University student,31,1672,0.1842105263,"Kart 43, privately operated urban bus",Date from news,2026-09-11,Türkiye,S805,kutahya.bel.tr
 T44,Malatya,TRY,35,Student,20,1540,0.4285714286,Urban service,Date from news,2026-08-01,Türkiye,S045,motas.com.tr
 T45,Manisa,TRY,30,Student / teacher,20,1320,0.3333333333,"Manisa Kart, all urban routes; first 10 km on rural routes",Date missing,,Türkiye,S046,manisa.bel.tr
 T46,Kahramanmaraş,TRY,38,Reduced,18,1672,0.5263157895,Full-fare ticket,Dated institution,2026-10-26,Türkiye,S047,kahramanmaras.bel.tr
@@ -54,22 +54,22 @@ T52,Ordu,TRY,42,Student,28.75,1848,0.3154761905,"Altınordu, dolmuş with card p
 T53,Rize,TRY,40,Student,30,1760,0.25,Dolmuş (shared minibus),Secondary,2026-11-05,Türkiye,S054,rizetakip.com.tr
 T54,Sakarya,TRY,40,Student,30,1760,0.25,Minibus,Secondary,2026-10-20,Türkiye,S055,sakaryapostasi.com
 T55,Samsun,TRY,34.5,Education,23,1518,0.3333333333,"Urban bus, excluding ring routes",Date from news,2026-08-20,Türkiye,S056,samulas.com.tr
-T56,Siirt,TRY,25,Student,17,1100,0.32,Public bus,Secondary,2026-09-15,Türkiye,S810,medyasiirt.com
+T56,Siirt,TRY,25,Student,17,1100,0.32,Public bus,Secondary,2026-09-15,Türkiye,S806,medyasiirt.com
 T57,Sinop,TRY,35,Student,25,1540,0.2857142857,Dolmuş (shared minibus),Secondary,2026-04-08,Türkiye,S059,ajanssinop.com
 T58,Sivas,TRY,40,Student,30,1760,0.25,"Urban service, excluding ring routes",Dated institution,2026-10-01,Türkiye,S060,ulasim.sivas.bel.tr
 T59,Tekirdağ,TRY,39,Reduced,20,1716,0.4871794872,"Urban service, short hop, first 3 km",Dated institution,2026-08-01,Türkiye,S061,tekirdag.bel.tr
 T60,Tokat,TRY,40,Student,30,1760,0.25,Public bus,Secondary,2026-09-15,Türkiye,S062,tokathaber.com.tr
 T61,Trabzon,TRY,35,Student,15,1540,0.5714285714,"Municipal bus, within Ortahisar",Dated institution,2026-10-19,Türkiye,S063,trabzon.bel.tr
 T62,Tunceli,TRY,20,Student,12.5,880,0.375,Municipal bus,Dated institution,2026-01-30,Türkiye,S064,tunceli.bel.tr
-T63,Şanlıurfa,TRY,30,Student,18,1320,0.4,"Urban service, UrfaKart",Dated institution,2026-08-10,Türkiye,S811,urfakart.com
+T63,Şanlıurfa,TRY,30,Student,18,1320,0.4,"Urban service, UrfaKart",Dated institution,2026-08-10,Türkiye,S807,urfakart.com
 T64,Uşak,TRY,35,Student,27,1540,0.2285714286,"Uşak Kart, urban service",Secondary,2026-05-15,Türkiye,S066,usakhabergazetesi.com.tr
-T65,Van,TRY,35,Student,20,1540,0.4285714286,Municipal bus,Secondary,2026-10-20,Türkiye,S812,bolgegazetesivan.com
+T65,Van,TRY,35,Student,20,1540,0.4285714286,Municipal bus,Date from news,2026-10-20,Türkiye,S1622,van.bel.tr
 T66,Yozgat,TRY,41,Student,33,1804,0.1951219512,Urban service,Secondary,2026-10-03,Türkiye,S069,ankahaber.net
-T67,Zonguldak,TRY,35,Student,30,1540,0.1428571429,"Public bus, excluding Kırat",Date from news,2026-07-07,Türkiye,S813,zonguldak.bel.tr
+T67,Zonguldak,TRY,35,Student,30,1540,0.1428571429,"Public bus, excluding Kırat",Date from news,2026-07-07,Türkiye,S809,zonguldak.bel.tr
 T68,Aksaray,TRY,30,Student,20,1320,0.3333333333,Kart68,Date from news,2026-10-10,Türkiye,S071,aksaray.bel.tr
 T69,Bayburt,TRY,18,Student,15,792,0.1666666667,"Dolmuş (shared minibus), news report, January 2025",Secondary,,Türkiye,S072,bayburtpostasi.com.tr
-T70,Karaman,TRY,5,Student,2.5,220,0.5,"Municipal bus, Akıllı Kart",Dated institution,2026-01-01,Türkiye,S814,karaman.bel.tr
-T71,Kırıkkale,TRY,27,Student,21,1188,0.2222222222,"Municipal bus, single-ride card",Date missing,,Türkiye,S815,kirikkale.bel.tr
+T70,Karaman,TRY,5,Student,2.5,220,0.5,"Municipal bus, Akıllı Kart",Dated institution,2026-01-01,Türkiye,S810,karaman.bel.tr
+T71,Kırıkkale,TRY,27,Student,21,1188,0.2222222222,"Municipal bus, single-ride card",Date missing,,Türkiye,S811,kirikkale.bel.tr
 T72,Batman,TRY,26,Student,17,1144,0.3461538462,Municipal bus,Secondary,2026-10-01,Türkiye,S075,batmanrehbergazetesi.com
 T73,Şırnak,TRY,25,Student,15,1100,0.4,"Şehri Nuh Kart, council agenda item 4",Dated institution,2026-02-02,Türkiye,S076,sirnak.bel.tr
 T74,Bartın,TRY,35,Student,25,1540,0.2857142857,Privately operated public bus,Secondary,2026-04-06,Türkiye,S077,bartinpostasi.net
@@ -92,22 +92,22 @@ G09,Rome,EUR,1.5,,,66,,"BIT, 100 min",Date from news,2012-05-25,Italy,S093,atac.
 G10,Milan,EUR,2.2,,,96.8,,"STIBM, Mi1–Mi3",Dated institution,2023-01-09,Italy,S094,trenord.it
 G11,Amsterdam,EUR,3.4,,,149.6,,"GVB, 60 min, 2026",Dated institution,2023-01-01,Netherlands,S095,gvb.nl
 G12,Brussels,EUR,2.4,,,105.6,,"STIB, bank card",Dated institution,2026-02-01,Belgium,S096,stib-mivb.be
-G13,Vienna,EUR,3.2,Reduced,1.6,140.8,0.5,"Wiener Linien, single trip, printed ticket",Dated institution,2026-01-01,Austria,S794,wienerlinien.at
+G13,Vienna,EUR,3.2,Reduced,1.6,140.8,0.5,"Wiener Linien, single trip, printed ticket",Dated institution,2026-01-01,Austria,S790,wienerlinien.at
 G14,Zurich,CHF,4.8,Reduced,3.4,211.2,0.2916666667,"ZVV, 1-2 zones, 2nd class",Dated institution,2026-12-13,Switzerland,S098,zvv.ch
-G15,Copenhagen,DKK,24,,,1056,,Lowest adult single ticket,Dated institution,2026-01-18,Denmark,S795,dinoffentligetransport.dk
+G15,Copenhagen,DKK,24,,,1056,,Lowest adult single ticket,Dated institution,2026-01-18,Denmark,S791,dinoffentligetransport.dk
 G16,Stockholm,SEK,43,,,1892,,"SL, 75 min",Dated institution,2025-01-08,Sweden,S100,sl.se
 G17,Oslo,NOK,46,Child (ages 6-17),19,2024,0.5869565217,"Ruter, single zone",Dated institution,2026-01-25,Norway,S101,ruter.no
 G18,Helsinki,EUR,3.3,Child (ages 7-17),1.65,145.2,0.5,"HSL, AB, mobile app",Dated institution,2026-01-01,Finland,S102,hsl.fi
 G19,Warsaw,PLN,3.4,Reduced,1.7,149.6,0.5,"20 min, zones 1+2",Dated institution,2013-01-01,Poland,S103,warszawa19115.pl
 G20,Prague,CZK,36,Senior (ages 60-64),18,1584,0.5,"PID Lítačka, 30 min",Dated institution,2026-01-01,Czechia,S104,pid.cz
 G21,Lisbon,EUR,1.9,,,83.6,,Carris/Metro,Dated institution,2026-01-01,Portugal,S105,metrolisboa.pt
-G22,Athens,EUR,1.2,Reduced,0.5,52.8,0.5833333333,"OASA, 90 min",Dated institution,2020-06-01,Greece,S796,oasa.gr
+G22,Athens,EUR,1.2,Reduced,0.5,52.8,0.5833333333,"OASA, 90 min",Dated institution,2020-06-01,Greece,S792,oasa.gr
 G23,Budapest,HUF,500,,,22000,,"BKK, single ticket bought in advance",Dated institution,2025-06-01,Hungary,S107,bkk.hu
 G24,Dublin,EUR,2,,,88,,"TFI, 90 min",Dated institution,2022-05-09,Ireland,S108,transportforireland.ie
 G25,New York,USD,3,Senior/Disabled,1.5,132,0.5,"OMNY, subway and local bus",Dated institution,2026-01-04,United States,S109,omny.info
 G26,Boston,USD,1.7,Reduced,0.85,74.8,0.5,"MBTA, local bus",Date from news,2016-07-01,United States,S110,mbta.com
 G27,Washington DC,USD,2.25,Reduced,1.1,99,0.5111111111,"Metrobus, regular route",Dated institution,2024-06-30,United States,S111,wmata.com
-G28,Chicago,USD,2.5,Reduced,1.25,110,0.5,"CTA, bus, cash",Date from news,2018-01-07,United States,S797,transitchicago.com
+G28,Chicago,USD,2.5,Reduced,1.25,110,0.5,"CTA, bus, cash",Date from news,2018-01-07,United States,S793,transitchicago.com
 G29,San Francisco,USD,2.85,Senior/Disabled,1.4,125.4,0.5087719298,"Muni, Clipper",Dated institution,2025-07-01,United States,S113,sfmta.com
 G30,Los Angeles,USD,1.75,Senior/Disabled,0.75,77,0.5714285714,"LA Metro, regular TAP",Dated institution,2014-09-15,United States,S114,metro.net
 G31,Seattle,USD,3,Senior/Disabled,1,132,0.6666666667,"King County Metro, ages 19-64",Dated institution,2025-09-01,United States,S115,kingcounty.gov
@@ -133,14 +133,14 @@ G50,Delhi,INR,5,Child (ages 5-12),3,220,0.4,"Standard bus, first 4 km",Date from
 G51,Mumbai,INR,10,,,440,,"BEST, without air conditioning, first 5 km",Dated institution,2025-05-09,India,S135,mcgm.gov.in
 G52,Bengaluru,INR,10,,,440,,"BMTC, minimum fare",Date from news,2026-11-05,India,S136,mybmtc.karnataka.gov.in
 G53,Bangkok,THB,17,,,748,,"MRT Blue Line, minimum fare",Dated institution,2026-07-03,Thailand,S137,metro.bemplc.co.th
-G54,Kuala Lumpur,MYR,1,,,44,,"LRT/MRT feeder bus, starting fare",Dated institution,2017-01-17,Malaysia,S798,myrapid.com.my
+G54,Kuala Lumpur,MYR,1,,,44,,"LRT/MRT feeder bus, starting fare",Dated institution,2017-01-17,Malaysia,S794,myrapid.com.my
 G55,Jakarta,IDR,3500,,,154000,,"Transjakarta, 07:01-04:59",Date from news,2005-10-05,Indonesia,S139,jakarta.go.id
 G56,Manila,PHP,20,,,880,,"LRT-1, Dr. Santos–Ninoy Aquino Avenue",Dated institution,2025-04-02,Philippines,S140,ppp.gov.ph
 G57,Dubai,AED,4,,,176,,"Nol Red, regular, 1 zone",Date from news,2014-11-11,United Arab Emirates,S141,rta.ae
 G58,Doha,QAR,2,,,88,,"Doha Metro, one way",Dated institution,2019-05-08,Qatar,S142,visitqatar.com
 G59,Riyadh,SAR,4,,,176,,"Standard, 2 hours",Date from news,2023-03-19,Saudi Arabia,S143,rcrc.gov.sa
 G60,Tel Aviv,ILS,8,,,352,,"Rav-Kav, urban service",Dated institution,2025-04-25,Israel,S144,ravkavonline.co.il
-G61,Tbilisi,GEL,1,,,44,,"Metro and bus, 90 min",Date from news,2022-02-01,Georgia,S799,ttc.com.ge
+G61,Tbilisi,GEL,1,,,44,,"Metro and bus, 90 min",Date from news,2022-02-01,Georgia,S795,ttc.com.ge
 G62,Baku,AZN,0.6,,,26.4,,"Metro, 60 qəpik",Dated institution,2025-10-01,Azerbaijan,S146,mincom.gov.az
 G63,Cape Town,ZAR,19.5,,,858,,"MyCiTi, Mover, peak, 0-5 km",Dated institution,2026-07-01,South Africa,S147,myciti.org.za
 G64,Johannesburg,ZAR,11.5,,,506,,"Rea Vaya, peak, under 5 km",Dated institution,2026-07-01,South Africa,S148,reavaya.org.za
@@ -158,144 +158,326 @@ G75,Lagos,NGN,450,,,19800,,"BRT, Ikorodu–Mile 12",Dated institution,2026-03-02
 G76,Addis Ababa,ETB,10,,,440,,"City bus, first 7.5 km",Secondary,2026-03-16,Ethiopia,S160,wahidbusinessnews.com
 G77,Dakar,XOF,400,,,17600,,"BRT, 1 zone",Date from news,2024-05-15,Senegal,S161,sunubrt.sn
 G78,Accra,GHS,7.1,,,312.4,,"Trotro, Circle–Madina",Secondary,2026-09-26,Ghana,S162,accra.cool
-G79,Panama City,PAB,0.35,Student,0.17,15.4,0.5142857143,"Metro, Line 1",Dated institution,2014-06-15,Panama,S800,elmetrodepanama.com
-G80,Medellín,COP,3820,Student,1600,168080,0.5811518325,"Cívica Frecuente, integration 1-4",Dated institution,2026-01-10,Colombia,S801,metrodemedellin.gov.co
-G81,Birmingham,GBP,3,Reduced,1.5,132,0.5,NXWM / TfWM • bus single ride (cap),Dated institution,2026-06-28,United Kingdom,S816,westmidlandsbus.co.uk
-G82,Edinburgh,GBP,2.4,Reduced,1.2,105.6,0.5,Lothian Buses & Edinburgh Trams • City Zone single ride,Dated institution,2026-02-22,United Kingdom,S820,lothianbuses.com
-G83,Glasgow,GBP,1.8,Reduced,0.9,79.2,0.5,SPT Glasgow Subway • Smartcard / contactless single ride,Dated institution,2026-01-05,United Kingdom,S824,spt.co.uk
-G84,Liverpool,GBP,2,Reduced,1.4,88,0.3,Merseytravel / LCR • bus single ride cap,Secondary,2022-09-18,United Kingdom,S828,eyeonsouthport.co.uk
-G85,Bristol,GBP,2.6,,,114.4,,First Bus • Bristol Zone single ride,Dated institution,2026-01-01,United Kingdom,S833,firstbus.co.uk
-G86,Leeds,GBP,2.5,,,110,,WY Metro • Mayor's Fares single ride cap,Date missing,,United Kingdom,S835,firstbus.co.uk
-G87,Lyon,EUR,2.1,,,92.4,,TCL / SYTRAL • Zone 1-2 single ticket (1 hour),Date from news,2025-01-01,France,S837,tcl.fr
-G88,Marseille,EUR,1.6,,,70.4,,RTM • 1 voyage (Lacarte card),Dated institution,2026-11-01,France,S840,rtm.fr
-G89,Toulouse,EUR,1.9,,,83.6,,"Tisséo • 1 déplacement (metro, tram, bus, Téléo)",Secondary,2026-07-01,France,S844,lejournaltoulousain.fr
-G90,Lille,EUR,1.9,,,83.6,,ilévia • single-ride ticket (Pass Pass),Secondary,2026-08-01,France,S847,mobilille.fr
-G91,Bordeaux,EUR,1.9,,,83.6,,"TBM • 1 voyage (preloaded/app, 1 hour)",Secondary,2024-07-01,France,S849,bordeaux-tourism.co.uk
-G92,Frankfurt,EUR,3.8,Reduced,1.55,167.2,0.5921052632,RMV • Tarifgebiet 5000 (Preisstufe 3) single ticket,Date missing,,Germany,S852,rmv.de
-G93,Cologne,EUR,4,Reduced,1.8,176,0.55,"VRS / KVB, Preisstufe 1b (Rheinlandtarif)",Dated institution,2026-06-01,Germany,S856,vrs.de
-G94,Stuttgart,EUR,3.7,Reduced,1.8,162.8,0.5135135135,"VVS / SSB, Zone 1 EinzelTicket (otomat/nakit)",Dated institution,2026-09-01,Germany,S857,ssb-ag.de
-G95,Düsseldorf,EUR,3.8,Reduced,2.1,167.2,0.4473684211,VRR / Rheinbahn • Preisstufe A single ticket,Date missing,,Germany,S858,vrr.de
-G96,Leipzig,EUR,3.8,Reduced,1.7,167.2,0.5526315789,MDV / LVB • Tarifzone 110 single ticket,Secondary,2026-08-01,Germany,S861,l-iz.de
-G97,Rotterdam,EUR,5.5,,,242,,"RET • 2 uur (timed multi-ride; OVpay distance-based €1,16 + €0,178/km)",Secondary,,Netherlands,S864,rotterdam.info
-G98,The Hague,EUR,4.85,,,213.4,,"HTM, 2-uurskaart (OVpay mesafeli €1,16 + €0,201/km)",Dated institution,2026-01-01,Netherlands,S867,htm.nl
-G99,Antwerp,EUR,3,,,132,,"De Lijn, Enkel ticket (60 min)",Date from news,2025-04-01,Belgium,S869,delijn.be
-G100,Geneva,CHF,3,Reduced,2,132,0.3333333333,"TPG / unireso • Tout Genève (Zone 10, 60 min)",Dated institution,2014-12-14,Switzerland,S872,unireso.com
-G101,Basel,CHF,4.5,Reduced,3.1,198,0.3111111111,"TNW / BVB • Zone 10 (1 zone, 60 min, 2nd class)",Dated institution,2026-12-13,Switzerland,S877,tnw.ch
-G102,Graz,EUR,3.3,Reduced,2.1,145.2,0.3636363636,"Verbund Linie / Holding Graz, Zone 101 Stundenkarte",Dated institution,2026-07-01,Austria,S880,holding-graz.at
-G103,Luxembourg,EUR,0,,,0,,Mobilitéit / AVL & Luxtram • nationwide 2nd class free,Dated institution,2020-03-01,Luxembourg,S883,mobiliteit.lu
-G104,Reykjavik,ISK,690,Reduced,345,30360,0.5,Strætó • Klapp capital region single ride (75 min),Dated institution,2026-01-06,Iceland,S887,straeto.is
-G105,Valencia,EUR,2,,,88,,"EMT, single ticket",Secondary,2025-01-01,Spain,S890,elperiodic.com
-G106,Seville,EUR,1.4,,,61.6,,"TUSSAM, single ticket",Secondary,,Spain,S892,sevillasecreta.co
-G107,Bilbao,EUR,1.7,,,74.8,,"Bilbobus, single ticket",Date from news,2026-02-01,Spain,S897,ctb.eus
-G110,Turin,EUR,1.9,,,83.6,,"GTT City 100, dijital, 100 min",Date missing,,Italy,S901,gtt.to.it
-G111,Florence,EUR,2,,,88,,"AT, Urbano Capoluogo, 90 min",Secondary,2026-08-01,Italy,S903,lanazione.it
-G112,Bologna,EUR,2.3,,,101.2,,"TPER, 75 min",Date missing,,Italy,S908,tper.it
-G113,Porto,EUR,1.4,,,61.6,,"Andante, Z2, 60 min",Date missing,,Portugal,S910,andante.pt
-G114,Thessaloniki,EUR,0.6,Reduced,0.3,26.4,0.5,"OASTH / Metro, single ticket",Date missing,,Greece,S912,oseth.com.gr
-G115,Kraków,PLN,6,Reduced,3,264,0.5,KMK • 30 min / single ride,Date from news,2026-03-02,Poland,S914,ztp.krakow.pl
-G116,Gdańsk,PLN,6,Reduced,3,264,0.5,"ZTM, 75 min",Dated institution,2023-04-03,Poland,S917,ztm.gda.pl
-G117,Brno,CZK,25,Reduced,12,1100,0.52,"IDS JMK, 100+101, 60 min",Date missing,,Czechia,S919,dpmb.cz
-G118,Gothenburg,SEK,38,Youth,29,1672,0.2368421053,"Västtrafik • Zone A, 90 min",Dated institution,2026-06-09,Sweden,S921,vasttrafik.se
-G119,Bergen,NOK,51,Student,30,2244,0.4117647059,"Skyss • Zone A, 60 min",Dated institution,2026-11-01,Norway,S924,skyss.no
-G120,Bucharest,RON,3,,,132,,"STB • surface (bus/tram), 90 min",Date missing,,Romania,S926,stb.ro
-G121,Sofia,EUR,0.8,,,35.2,,"CGM, 30 Plus, 30 min (EUR 2026)",Secondary,2026-01-01,Bulgaria,S928,novinite.com
-G122,Belgrade,RSD,0,,,0,,GSP / BG Voz • free public transport (2025-2026),Dated institution,2025-01-01,Serbia,S933,beograd.rs
-G123,Zagreb,EUR,0.53,,,23.32,,"ZET • Zone 1, 30 min",Date missing,,Croatia,S936,zet.hr
-G124,Bratislava,EUR,1.09,Reduced,0.55,47.96,0.495412844,"IDS BK, 100+101, elektronik, 30 min",Dated institution,2025-06-01,Slovakia,S939,idsbk.sk
-G125,Ljubljana,EUR,1.5,,,66,,"LPP • Urbana, Zone 1, 90 min",Date from news,2025-10-01,Slovenia,S943,lpp.si
-G126,Tallinn,EUR,2,,,88,,TLT • 1 hour for non-residents (free for residents),Date missing,,Estonia,S947,visittallinn.ee
-G128,Vilnius,EUR,1,Reduced,0.5,44,0.5,"JUDU, 30 min",Date missing,,Lithuania,S951,judu.lt
-G129,Philadelphia,USD,2.9,,,127.6,,"SEPTA • bus, metro, tram (includes 2 transfers within 2 hours)",Secondary,2025-09-14,United States,S954,6abc.com
-G130,Atlanta,USD,2.5,Reduced,1,110,0.6,"MARTA, Better Breeze (3 saatte 4 aktarma)",Date missing,,United States,S958,itsmarta.com
-G131,Miami,USD,2.25,Reduced,1.1,99,0.5111111111,MDT • Metrorail & Metrobus (Metromover free),Date missing,,United States,S961,miamidade.gov
-G132,Dallas,USD,3,Reduced,1.5,132,0.5,DART • 3-Hour Local Ticket (GoPass),Dated institution,2025-03-01,United States,S964,dartdaily.dart.org
-G133,Houston,USD,1.25,Reduced,0.6,55,0.52,Houston METRO • local bus and METRORail,Date missing,,United States,S969,ridemetro.org
-G134,Denver,USD,2.75,Reduced,1.35,121,0.5090909091,RTD • 3-Hour Ticket (excluding airport),Date missing,,United States,S971,rtd-denver.com
-G135,Minneapolis,USD,2,Reduced,1,88,0.5,Metro Transit • all-hours local route (2.5-hour transfer),Date from news,2025-01-01,United States,S974,metrotransit.org
-G136,Portland,USD,2.8,Reduced,1.4,123.2,0.5,TriMet • Hop 2.5-Hour Ticket (MAX & Bus),Dated institution,2024-01-01,United States,S978,trimet.org
-G137,Phoenix,USD,2,Reduced,1,88,0.5,Valley Metro • single ride local bus & light rail,Date missing,,United States,S981,valleymetro.org
-G138,San Diego,USD,3,Youth,0,132,1,MTS • PRONTO (2-hour free transfer),Dated institution,2026-10-01,United States,S984,sdmts.com
-G139,Austin,USD,1.25,Reduced,0.6,55,0.52,"CapMetro, Local Bus & Pickup (Umo)",Date missing,,United States,S988,capmetro.org
-G140,Baltimore,USD,2,Reduced,1,88,0.5,"MDOT MTA, Core Services (120 min aktarma)",Dated institution,2022-06-26,United States,S991,mta.maryland.gov
-G141,Pittsburgh,USD,2.75,Reduced,1.35,121,0.5090909091,PRT • 3-Hour Flat Fare (all modes),Date missing,,United States,S994,rideprt.org
-G142,Salt Lake City,USD,2.5,,,110,,UTA • FAREPAY Local Bus & TRAX,Date missing,,United States,S997,rideuta.com
-G143,Ottawa,CAD,4.1,Reduced,3.28,180.4,0.2,"OC Transpo, PRESTO / O-Payment (nakit 4.15)",Dated institution,2026-01-01,Canada,S1001,octranspo.com
-G144,Calgary,CAD,4,Youth,2.65,176,0.3375,Calgary Transit • single ride (90-min transfer),Dated institution,2026-01-01,Canada,S1005,calgary.ca
-G145,Edmonton,CAD,3,,,132,,ETS • Arc / Contactless (90 min; cash 3.75),Date from news,2025-02-01,Canada,S1009,edmonton.ca
-G146,Winnipeg,CAD,3.1,Youth,2.3,136.4,0.2580645161,"Winnipeg Transit, Peggo e-Cash (nakit 3.45)",Date from news,2026-01-01,Canada,S1012,winnipeg.ca
-G147,Quebec City,CAD,3.85,Reduced,2.05,169.4,0.4675324675,RTC • OPUS/Nomade single ticket (cash 4.00),Dated institution,2026-07-01,Canada,S1015,rtcquebec.ca
-G148,Guadalajara,MXN,11,Reduced,5.5,484,0.5,"SITEUR, Mi Tren, Mi Macro & Mi Transporte",Date missing,,Mexico,S1018,siteur.gob.mx
-G149,Monterrey,MXN,10.9,Reduced,9.5,479.6,0.128440367,Metrorrey • Me Muevo / Urbani (December 2026 monthly tier),Secondary,2026-12-01,Mexico,S1020,unotv.com
-G150,Puebla,MXN,8.5,,,374,,City bus and minibus • standard fare,Secondary,,Mexico,S1024,intoleranciadiario.com
-G151,Querétaro,MXN,11,Reduced,2,484,0.8181818182,Qrobús • first ride with card,Secondary,,Mexico,S1025,queretaro.quadratin.com.mx
-G152,Belo Horizonte,BRL,6.25,,,275,,SUMOB / PBH • Main bus and MOVE lines,Dated institution,2026-01-01,Brazil,S1027,prefeitura.pbh.gov.br
-G153,Curitiba,BRL,6,,,264,,URBS • RIT bus network (card/cash),Dated institution,2023-03-01,Brazil,S1030,curitiba.pr.gov.br
-G154,Porto Alegre,BRL,5.3,,,233.2,,EPTC • municipal buses,Dated institution,2026-02-19,Brazil,S1033,prefeitura.poa.br
-G155,Salvador,BRL,5.9,,,259.6,,"SEMOB • bus, BRT, STEC and 3-mode integration within 2 hours",Dated institution,2026-01-05,Brazil,S1038,salvador.ba.gov.br
-G156,Brasília,BRL,5.5,,,242,,"SEMOB-DF • long-distance/metropolitan M-2 bus, Metrô-DF and 3-hour Bilhete Único cap",Date missing,,Brazil,S1041,agenciabrasilia.df.gov.br
-G157,Recife,BRL,4.5,,,198,,"Grande Recife CTM, Bilhete Único (eski Anel A/B)",Secondary,2026-02-01,Brazil,S1043,diariodepernambuco.com.br
-G158,Córdoba,ARS,2150,,,94600,,Municipalidad de Córdoba • city bus and trolleybus,Dated institution,2026-07-18,Argentina,S1046,cordoba.gob.ar
-G159,Rosario,ARS,2150,Student,1075,94600,0.5,EMR • Transporte Urbano de Pasajeros (bus and trolleybus),Dated institution,2026-10-05,Argentina,S1048,rosario.gob.ar
-G160,Valparaíso,CLP,610,,,26840,,"EFE Valparaíso • Tren Limache-Puerto (1 zone, peak hour)",Dated institution,2026-01-03,Chile,S1050,efe.cl
-G161,Cali,COP,3500,,,154000,,"Metro Cali • MIO (trunk, pre-trunk, feeder and MIO Cable)",Dated institution,2026-01-10,Colombia,S1054,metrocali.gov.co
-G162,Barranquilla,COP,3700,,,162800,,"AMB / Transmetro, Pazartesi–Cumartesi (Pazar COP 3,800)",Dated institution,2026-01-19,Colombia,S1056,ambq.gov.co
-G163,Arequipa,PEN,1,Student,0.5,44,0.5,SIT Arequipa • authorized municipal base bus fare (2026 fare disputed),Secondary,2026-08-03,Peru,S1057,elbuho.pe
-G164,Montevideo,UYU,52,Student,28.5,2288,0.4519230769,IM / STM • Boleto Común 1 hour (Tarjeta STM),Secondary,2026-01-05,Uruguay,S1061,montevideo.com.uy
-G165,Quito,USD,0.45,Reduced,0.22,19.8,0.5111111111,Metro de Quito • Line 1 (Trolebús/Ecovía $0.35),Dated institution,2023-05-02,Ecuador,S1065,quitoinforma.gob.ec
-G166,Guayaquil,USD,0.45,Reduced,0.15,19.8,0.6666666667,ATM / Metrovía • general fare (La Guayaca social card $0.30),Secondary,2025-01-02,Ecuador,S1068,guayaquil.gob.ec
-G167,San José,CRC,330,,,14520,,ARESEP • San José short urban route (Sabana-Estadio CRC 330; San Pedro CRC 490),Secondary,2026-10-28,Costa Rica,S1070,nacion.com
-G168,Santo Domingo,DOP,20,,,880,,OPRET • Metro and Teleférico single ride (integrated DOP 35),Date missing,,Dominican Republic,S1075,opret.gob.do
-G169,La Paz,BOB,2.5,Reduced,1.8,110,0.28,City bus and microbus • daytime fare,Secondary,2025-12-24,Bolivia,S1078,vision360.bo
-G170,Asunción,PYG,2300,,,101200,,VMT / MOPC • Área Metropolitana de Asunción conventional bus,Secondary,,Paraguay,S1082,ratioparaguay.com.py
-G171,Guatemala City,GTQ,1,,,44,,"Transmetro, her durakta duran hatlar",Secondary,,Guatemala,S1085,ojoconmipisto.com
-G172,Fortaleza,BRL,5.4,Student,1.5,237.6,0.7222222222,ETUFOR • municipal bus and 2-hour Bilhete Único,Secondary,2026-01-01,Brazil,S1089,opovo.com.br
-G173,Manaus,BRL,5,Student,2.5,220,0.5,IMMU / Sinetram • city bus network (PassaFácil & cash),Dated institution,2025-04-20,Brazil,S1091,manaus.am.gov.br
-G174,Mérida,MXN,12,Reduced,5,528,0.5833333333,ATY • Va y Ven urban/peripheral routes and standard Ie-Tram,Date missing,,Mexico,S1092,transporteyucatan.org.mx
-G175,Nagoya,JPY,210,Child (ages 6-11),100,9240,0.5238095238,Nagoya Municipal Subway • Zone 1 (0-3 km) or City Bus flat fare,Date missing,,Japan,S1094,kotsu.city.nagoya.jp
-G176,Sapporo,JPY,210,Child (ages 6-11),110,9240,0.4761904762,Sapporo Municipal Subway • Zone 1 (0-3 km),Date missing,,Japan,S1098,city.sapporo.jp
-G177,Fukuoka,JPY,210,Child (ages 6-11),110,9240,0.4761904762,Fukuoka City Subway • Zone 1 (0-3 km),Dated institution,2019-10-01,Japan,S1103,subway.city.fukuoka.lg.jp
-G178,Kyoto,JPY,230,Child (ages 6-11),120,10120,0.4782608696,"Kyoto City Bus • central flat fare zone (Metro base ¥220, 2025-10-01)",Periodic,,Japan,S1108,city.kyoto.lg.jp
-G179,Busan,KRW,1600,Youth (ages 13-18),1050,70400,0.34375,"Busan Metro (Lines 1-4) • Zone 1 (≤10 km), transit card",Secondary,2024-05-03,South Korea,S1113,busan.newsinfo.kr
-G180,Incheon,KRW,1550,Youth (ages 13-18),900,68200,0.4193548387,"Incheon Metro (1–2. hatlar / Seul Metropolitan Entegre), 0–10 km, T-money",Secondary,2025-06-28,South Korea,S1116,hankyung.com
-G181,Kaohsiung,TWD,20,,,880,,Kaohsiung Metro (MRT Red/Orange) • base distance (NT$20-NT$60),Secondary,,Taiwan,S1118,todolist-taiwan.com
-G182,Taichung,TWD,20,,,880,,Taichung MRT (Green Line) • 0-5 km base fare (NT$20-NT$50),Date missing,,Taiwan,S1120,tmrt.com.tw
-G183,Guangzhou,CNY,2,Student,1,88,0.5,"Guangzhou Metro, 0–4 km taban mesafe (¥2–¥20)",Date missing,,China,S1122,cs.gzmtr.com
-G184,Shenzhen,CNY,2,"Child (ages 6-14 / 1,2-1,5 m)",1,88,0.5,"Shenzhen Metro (standart vagon), 0–4 km taban mesafe (¥2–¥15)",Date missing,,China,S1125,sz.gov.cn
-G185,Chengdu,CNY,2,Student,1,88,0.5,"Chengdu Metro, 0–4 km taban mesafe (¥2–¥10)",Secondary,,China,S1126,news.qq.com
-G186,Hangzhou,CNY,2,,,88,,"Hangzhou Metro, 0–4 km taban mesafe (¥2+)",Secondary,,China,S1127,hznews.hangzhou.com.cn
-G187,Wuhan,CNY,2,"Student (primary and secondary school, student card)",1.4,88,0.3,"Wuhan Metro, 0–4 km taban mesafe (¥2+)",Date missing,,China,S1129,wuhan.gov.cn
-G189,Chennai,INR,10,,,440,,"Chennai Metro (CMRL), 0–2 km taban mesafe (₹10–₹50)",Date missing,,India,S1132,chennaimetrorail.org
-G190,Hyderabad,INR,11,,,484,,"Hyderabad Metro • 0-2 km base distance (₹11-₹69, 10% discounted)",Secondary,2025-05-24,India,S1134,news24online.com
-G191,Pune,INR,10,,,440,,PMPML Bus (0-5 km stage 1) & Pune Metro base fare (₹10),Secondary,2025-06-01,India,S1136,english.lokshahi.com
-G192,Hanoi,VND,8595,,,378180,,"Hanoi Metro Line 2A (Cat Linh-Ha Dong) • cashless single ride, first stop (cash ₫9,000, full line ₫18,625 cashless / ₫19,000 cash)",Secondary,2025-08-01,Vietnam,S1139,tapchicongthuong.vn
-G193,Ho Chi Minh City,VND,6000,,,264000,,"HCMC Metro Line 1 • cashless/card base (₫6,000-₫19,000; cash ₫7,000-₫20,000)",Secondary,2025-01-21,Vietnam,S1144,hochiminhcitymetro.com
-G196,Adelaide,AUD,4.75,Reduced (Concession card),2.35,209,0.5052631579,"Adelaide Metro • peak single ride (2 hours unlimited transfers, fixed network)",Dated institution,2026-10-01,Australia,S1147,adelaidemetro.com.au
-G197,Christchurch,NZD,3,Youth (ages 19-24),2.5,132,0.1666666667,"Metro Christchurch • city bus flat fare (Motu Move / contactless, daily cap $6)",Dated institution,2025-07-07,New Zealand,S1151,metroinfo.co.nz
-G198,Abu Dhabi,AED,2,Senior/Disabled,0,88,1,"Abu Dhabi Mobility (ITC) • Hafilat standard bus start (2 AED + 0.05 AED/km, cap 5 AED)",Date missing,,United Arab Emirates,S1154,admobility.gov.ae
-G199,Jeddah,SAR,3.45,,,151.8,,Jeddah Buses (SAPTCO) • city bus single ride (VAT included),Secondary,,Saudi Arabia,S1157,argaam.com
-G200,Jerusalem,ILS,8,"Senior (women 62+, men 67+)",4,352,0.5,"Derech Shava • Jerusalem Light Rail & bus (≤15 km, includes 90-min free transfer)",Date missing,,Israel,S1159,pti.org.il
-G202,Rabat,MAD,7,,,308,,Tramway Rabat-Salé • single ride (includes 1-hour transfer),Date from news,2025-07-01,Morocco,S1162,tram-way.ma
-G205,Kuwait City,KWD,0.25,,,11,,KPTC • standard city bus base fare (250 fils),Date missing,,Kuwait City,S1167,kuwaitairport.gov.kw
-G206,Manama,BHD,0.275,"Senior citizen (50%, GO Card only)",0.138,12.1,0.4981818182,Bahrain Bus (BPTC) • GO Card single ride (275 fils; cash 300 fils),Date missing,,Bahrain,S1170,mtt.gov.bh
-G207,Kyiv,UAH,30,Retiree (concession passenger),0,1320,1,Kyivpastrans & Kyiv Metro • single ride (25 UAH in a 50-ride pack),Dated institution,2026-07-15,Ukraine,S1172,kyivcity.gov.ua
-G208,Moscow,RUB,75,,,3300,,Mosgortrans & Moscow Metro • Troika wallet single ride (2 January 2026),Secondary,2026-01-02,Russia,S1176,interfax.ru
-G209,Saint Petersburg,RUB,65,,,2860,,Podorozhnik / EKP • metro and surface transport single ride (1 January 2026),Secondary,2026-01-01,Russia,S1179,fontanka.ru
-G210,Almaty,KZT,120,,,5280,,"ONAY! • bus, trolleybus and Almaty Metro single ride",Secondary,,Kazakhstan,S1181,travelto.ru
-G211,Astana,KZT,110,,,4840,,CTS / Transcard • city bus cashless single ride (mid-December 2026 planned 150 KZT increase noted),Secondary,,Kazakhstan,S1183,ru.sputnik.kz
-G212,Tashkent,UZS,2500,,,110000,,ATTO • Tashkent Metro and bus electronic single ride (1 October 2026),Dated institution,2026-10-01,Uzbekistan,S1185,gov.uz
-G215,Durban,ZAR,7,"Reduced (student, senior, disabled)",6,308,0.1428571429,eThekwini People Mover • city single ride (R6.50 in the Muvo 10-ride pack),Date missing,,South Africa,S1187,durban.gov.za
-G216,Pretoria,ZAR,14,Student,12.6,616,0.1,A Re Yeng & Tshwane Bus • Zone 1 (0-8 km) Connector card (1 July 2026),Dated institution,2026-07-01,South Africa,S1188,areyeng.co.za
-G217,Dar es Salaam,TZS,1000,Student,200,44000,0.8,DART (Mwendokasi BRT) • main corridor (Trunk Route) single ride,Date from news,2025-08-29,Tanzania,S1190,dart.go.tz
-G218,Kigali,RWF,237,,,10428,,"RURA / Tap&Go • city bus (59.28 RWF/km, shortest route ~237 RWF)",Date from news,2026-04-06,Rwanda,S1194,rura.rw
-G220,Sarajevo,BAM,2.2,Child,1.1,96.8,0.5,"GRAS • single ride on tram, trolleybus, city bus and minibus",Date from news,2025-07-01,Bosnia and Herzegovina,S1198,gras.ba
-G221,Minsk,BYN,1.2,,,52.8,,"Minsktrans • single ride on bus, trolleybus and tram",Dated institution,2026-11-25,Belarus,S1201,metropoliten.by
-G222,Chișinău,MDL,7,,,308,,Bus and trolleybus • single ride,Secondary,2026-05-01,Moldova,S1203,radiomoldova.md
-G223,Bishkek,KGS,17,,,748,,Bus and electric bus • cashless single ride,Secondary,,Kyrgyzstan,S1206,kaktus.media
-G224,Tirana,ALL,40,,,1760,,City bus • single ride,Secondary,,Albania,S1208,howalbania.com
-G225,Nicosia,EUR,2,Reduced,1,88,0.5,"Cyprus Public Transport • urban route, daytime single ride with a Motion card",Dated institution,2026-08-03,Cyprus,S1210,publictransport.com.cy
-G226,Valletta,EUR,2,,,88,,"Malta Public Transport • day routes, winter fare, single journey valid for 2 hours",Periodic,2026-10-18,Malta,S1212,publictransport.com.mt
-G227,Kathmandu,NPR,24,,,1056,,Kathmandu Valley public vehicles • 0-5 km minimum fare,Secondary,2026-04-11,Nepal,S1214,kathmandupost.com
-G228,Colombo,LKR,34,,,1496,,Normal bus • minimum fare for the shortest distance,Secondary,2026-07-06,Sri Lanka,S1216,adaderana.lk
-G229,Dhaka,BDT,10,,,440,,City bus • minimum fare (BDT 2.70 per km),Secondary,,Bangladesh,S1218,tbsnews.net
-G230,Phnom Penh,KHR,1500,,,66000,,Phnom Penh City Bus • single ride,Secondary,,Cambodia,S1221,alluranest.com
-G231,Luanda,AOA,200,,,8800,,City bus • single trip,Dated institution,2025-07-07,Angola,S1224,antt.gov.ao
+G79,Panama City,PAB,0.35,Student,0.17,15.4,0.5142857143,"Metro, Line 1",Dated institution,2014-06-15,Panama,S796,elmetrodepanama.com
+G80,Medellín,COP,3820,Student,1600,168080,0.5811518325,"Cívica Frecuente, integration 1-4",Dated institution,2026-01-10,Colombia,S797,metrodemedellin.gov.co
+G81,Birmingham,GBP,3,Reduced,1.5,132,0.5,NXWM / TfWM • bus single ride (cap),Dated institution,2026-06-28,United Kingdom,S812,westmidlandsbus.co.uk
+G82,Edinburgh,GBP,2.4,Reduced,1.2,105.6,0.5,Lothian Buses & Edinburgh Trams • City Zone single ride,Dated institution,2026-02-22,United Kingdom,S816,lothianbuses.com
+G83,Glasgow,GBP,1.8,Reduced,0.9,79.2,0.5,SPT Glasgow Subway • Smartcard / contactless single ride,Dated institution,2026-01-05,United Kingdom,S820,spt.co.uk
+G84,Liverpool,GBP,2,Reduced,1.4,88,0.3,Merseytravel / LCR • bus single ride cap,Dated institution,2022-09-18,United Kingdom,S1594,merseytravel.gov.uk
+G85,Bristol,GBP,2.6,,,114.4,,First Bus • Bristol Zone single ride,Dated institution,2026-01-01,United Kingdom,S829,firstbus.co.uk
+G86,Leeds,GBP,2.5,,,110,,WY Metro • Mayor's Fares single ride cap,Date missing,,United Kingdom,S831,firstbus.co.uk
+G87,Lyon,EUR,2.1,,,92.4,,TCL / SYTRAL • Zone 1-2 single ticket (1 hour),Date from news,2025-01-01,France,S833,tcl.fr
+G88,Marseille,EUR,1.6,,,70.4,,RTM • 1 voyage (Lacarte card),Dated institution,2026-11-01,France,S836,rtm.fr
+G89,Toulouse,EUR,1.9,,,83.6,,"Tisséo • 1 déplacement (metro, tram, bus, Téléo)",Date from news,2026-07-01,France,S1595,eboutique.tisseo.fr
+G90,Lille,EUR,1.9,,,83.6,,ilévia • single-ride ticket (Pass Pass),Secondary,2026-08-01,France,S843,mobilille.fr
+G91,Bordeaux,EUR,1.9,,,83.6,,"TBM • 1 voyage (preloaded/app, 1 hour)",Secondary,2024-07-01,France,S845,bordeaux-tourism.co.uk
+G92,Frankfurt,EUR,3.8,Reduced,1.55,167.2,0.5921052632,RMV • Tarifgebiet 5000 (Preisstufe 3) single ticket,Date missing,,Germany,S848,rmv.de
+G93,Cologne,EUR,4,Reduced,1.8,176,0.55,"VRS / KVB, Preisstufe 1b (Rheinlandtarif)",Dated institution,2026-06-01,Germany,S852,vrs.de
+G94,Stuttgart,EUR,3.7,Reduced,1.8,162.8,0.5135135135,"VVS / SSB, Zone 1 EinzelTicket (otomat/nakit)",Dated institution,2026-09-01,Germany,S853,ssb-ag.de
+G95,Düsseldorf,EUR,3.8,Reduced,2.1,167.2,0.4473684211,VRR / Rheinbahn • Preisstufe A single ticket,Date missing,,Germany,S854,vrr.de
+G96,Leipzig,EUR,3.8,Reduced,1.7,167.2,0.5526315789,MDV / LVB • Tarifzone 110 single ticket,Date from news,2026-08-01,Germany,S1596,l.de
+G97,Rotterdam,EUR,5.5,,,242,,"RET • 2 uur (timed multi-ride; OVpay distance-based €1,16 + €0,178/km)",Date missing,,Netherlands,S1597,ret.nl
+G98,The Hague,EUR,4.85,,,213.4,,"HTM, 2-uurskaart (OVpay mesafeli €1,16 + €0,201/km)",Dated institution,2026-01-01,Netherlands,S863,htm.nl
+G99,Antwerp,EUR,3,,,132,,"De Lijn, Enkel ticket (60 min)",Date from news,2025-04-01,Belgium,S865,delijn.be
+G100,Geneva,CHF,3,Reduced,2,132,0.3333333333,"TPG / unireso • Tout Genève (Zone 10, 60 min)",Dated institution,2014-12-14,Switzerland,S868,unireso.com
+G101,Basel,CHF,4.5,Reduced,3.1,198,0.3111111111,"TNW / BVB • Zone 10 (1 zone, 60 min, 2nd class)",Dated institution,2026-12-13,Switzerland,S873,tnw.ch
+G102,Graz,EUR,3.3,Reduced,2.1,145.2,0.3636363636,"Verbund Linie / Holding Graz, Zone 101 Stundenkarte",Dated institution,2026-07-01,Austria,S876,holding-graz.at
+G103,Luxembourg,EUR,0,,,0,,Mobilitéit / AVL & Luxtram • nationwide 2nd class free,Dated institution,2020-03-01,Luxembourg,S879,mobiliteit.lu
+G104,Reykjavik,ISK,690,Reduced,345,30360,0.5,Strætó • Klapp capital region single ride (75 min),Dated institution,2026-01-06,Iceland,S883,straeto.is
+G105,Valencia,EUR,2,,,88,,"EMT, single ticket",Secondary,2025-01-01,Spain,S886,elperiodic.com
+G106,Seville,EUR,1.4,,,61.6,,"TUSSAM, single ticket",Secondary,,Spain,S888,sevillasecreta.co
+G107,Bilbao,EUR,1.7,,,74.8,,"Bilbobus, single ticket",Date from news,2026-02-01,Spain,S893,ctb.eus
+G110,Turin,EUR,1.9,,,83.6,,"GTT City 100, dijital, 100 min",Date missing,,Italy,S897,gtt.to.it
+G111,Florence,EUR,2,,,88,,"AT, Urbano Capoluogo, 90 min",Date from news,2026-08-01,Italy,S902,gestramvia.it
+G112,Bologna,EUR,2.3,,,101.2,,"TPER, 75 min",Date missing,,Italy,S904,tper.it
+G113,Porto,EUR,1.4,,,61.6,,"Andante, Z2, 60 min",Date missing,,Portugal,S906,andante.pt
+G114,Thessaloniki,EUR,0.6,Reduced,0.3,26.4,0.5,"OASTH / Metro, single ticket",Date missing,,Greece,S908,oseth.com.gr
+G115,Kraków,PLN,6,Reduced,3,264,0.5,KMK • 30 min / single ride,Date from news,2026-03-02,Poland,S910,ztp.krakow.pl
+G116,Gdańsk,PLN,6,Reduced,3,264,0.5,"ZTM, 75 min",Dated institution,2023-04-03,Poland,S913,ztm.gda.pl
+G117,Brno,CZK,25,Reduced,12,1100,0.52,"IDS JMK, 100+101, 60 min",Date missing,,Czechia,S915,dpmb.cz
+G118,Gothenburg,SEK,38,Youth,29,1672,0.2368421053,"Västtrafik • Zone A, 90 min",Dated institution,2026-06-09,Sweden,S917,vasttrafik.se
+G119,Bergen,NOK,51,Student,30,2244,0.4117647059,"Skyss • Zone A, 60 min",Dated institution,2026-11-01,Norway,S920,skyss.no
+G120,Bucharest,RON,3,,,132,,"STB • surface (bus/tram), 90 min",Date missing,,Romania,S922,stb.ro
+G121,Sofia,EUR,0.8,,,35.2,,"CGM, 30 Plus, 30 min (EUR 2026)",Date from news,2026-01-01,Bulgaria,S1599,sofia.bg
+G122,Belgrade,RSD,0,,,0,,GSP / BG Voz • free public transport (2025-2026),Dated institution,2025-01-01,Serbia,S929,beograd.rs
+G123,Zagreb,EUR,0.53,,,23.32,,"ZET • Zone 1, 30 min",Date missing,,Croatia,S932,zet.hr
+G124,Bratislava,EUR,1.09,Reduced,0.55,47.96,0.495412844,"IDS BK, 100+101, elektronik, 30 min",Dated institution,2025-06-01,Slovakia,S935,idsbk.sk
+G125,Ljubljana,EUR,1.5,,,66,,"LPP • Urbana, Zone 1, 90 min",Date from news,2025-10-01,Slovenia,S939,lpp.si
+G126,Tallinn,EUR,2,,,88,,TLT • 1 hour for non-residents (free for residents),Date missing,,Estonia,S943,visittallinn.ee
+G128,Vilnius,EUR,1,Reduced,0.5,44,0.5,"JUDU, 30 min",Date missing,,Lithuania,S947,judu.lt
+G129,Philadelphia,USD,2.9,,,127.6,,"SEPTA • bus, metro, tram (includes 2 transfers within 2 hours)",Date from news,2025-09-14,United States,S1600,wwww.septa.org
+G130,Atlanta,USD,2.5,Reduced,1,110,0.6,"MARTA, Better Breeze (3 saatte 4 aktarma)",Date missing,,United States,S954,itsmarta.com
+G131,Miami,USD,2.25,Reduced,1.1,99,0.5111111111,MDT • Metrorail & Metrobus (Metromover free),Date missing,,United States,S957,miamidade.gov
+G132,Dallas,USD,3,Reduced,1.5,132,0.5,DART • 3-Hour Local Ticket (GoPass),Dated institution,2025-03-01,United States,S960,dartdaily.dart.org
+G133,Houston,USD,1.25,Reduced,0.6,55,0.52,Houston METRO • local bus and METRORail,Date missing,,United States,S965,ridemetro.org
+G134,Denver,USD,2.75,Reduced,1.35,121,0.5090909091,RTD • 3-Hour Ticket (excluding airport),Date missing,,United States,S967,rtd-denver.com
+G135,Minneapolis,USD,2,Reduced,1,88,0.5,Metro Transit • all-hours local route (2.5-hour transfer),Date from news,2025-01-01,United States,S970,metrotransit.org
+G136,Portland,USD,2.8,Reduced,1.4,123.2,0.5,TriMet • Hop 2.5-Hour Ticket (MAX & Bus),Dated institution,2024-01-01,United States,S974,trimet.org
+G137,Phoenix,USD,2,Reduced,1,88,0.5,Valley Metro • single ride local bus & light rail,Date missing,,United States,S977,valleymetro.org
+G138,San Diego,USD,3,Youth,0,132,1,MTS • PRONTO (2-hour free transfer),Dated institution,2026-10-01,United States,S980,sdmts.com
+G139,Austin,USD,1.25,Reduced,0.6,55,0.52,"CapMetro, Local Bus & Pickup (Umo)",Date missing,,United States,S984,capmetro.org
+G140,Baltimore,USD,2,Reduced,1,88,0.5,"MDOT MTA, Core Services (120 min aktarma)",Dated institution,2022-06-26,United States,S987,mta.maryland.gov
+G141,Pittsburgh,USD,2.75,Reduced,1.35,121,0.5090909091,PRT • 3-Hour Flat Fare (all modes),Date missing,,United States,S990,rideprt.org
+G142,Salt Lake City,USD,2.5,,,110,,UTA • FAREPAY Local Bus & TRAX,Date missing,,United States,S993,rideuta.com
+G143,Ottawa,CAD,4.1,Reduced,3.28,180.4,0.2,"OC Transpo, PRESTO / O-Payment (nakit 4.15)",Dated institution,2026-01-01,Canada,S997,octranspo.com
+G144,Calgary,CAD,4,Youth,2.65,176,0.3375,Calgary Transit • single ride (90-min transfer),Dated institution,2026-01-01,Canada,S1001,calgary.ca
+G145,Edmonton,CAD,3,,,132,,ETS • Arc / Contactless (90 min; cash 3.75),Date from news,2025-02-01,Canada,S1005,edmonton.ca
+G146,Winnipeg,CAD,3.1,Youth,2.3,136.4,0.2580645161,"Winnipeg Transit, Peggo e-Cash (nakit 3.45)",Date from news,2026-01-01,Canada,S1008,winnipeg.ca
+G147,Quebec City,CAD,3.85,Reduced,2.05,169.4,0.4675324675,RTC • OPUS/Nomade single ticket (cash 4.00),Dated institution,2026-07-01,Canada,S1011,rtcquebec.ca
+G148,Guadalajara,MXN,11,Reduced,5.5,484,0.5,"SITEUR, Mi Tren, Mi Macro & Mi Transporte",Date missing,,Mexico,S1014,siteur.gob.mx
+G149,Monterrey,MXN,10.9,Reduced,9.5,479.6,0.128440367,Metrorrey • Me Muevo / Urbani (December 2026 monthly tier),Secondary,2026-12-01,Mexico,S1016,unotv.com
+G150,Puebla,MXN,8.5,,,374,,City bus and minibus • standard fare,Secondary,,Mexico,S1020,intoleranciadiario.com
+G151,Querétaro,MXN,11,Reduced,2,484,0.8181818182,Qrobús • first ride with card,Date missing,,Mexico,S1607,qrobus.gob.mx
+G152,Belo Horizonte,BRL,6.25,,,275,,SUMOB / PBH • Main bus and MOVE lines,Dated institution,2026-01-01,Brazil,S1023,prefeitura.pbh.gov.br
+G153,Curitiba,BRL,6,,,264,,URBS • RIT bus network (card/cash),Dated institution,2023-03-01,Brazil,S1026,curitiba.pr.gov.br
+G154,Porto Alegre,BRL,5.3,,,233.2,,EPTC • municipal buses,Dated institution,2026-02-19,Brazil,S1029,prefeitura.poa.br
+G155,Salvador,BRL,5.9,,,259.6,,"SEMOB • bus, BRT, STEC and 3-mode integration within 2 hours",Dated institution,2026-01-05,Brazil,S1034,salvador.ba.gov.br
+G156,Brasília,BRL,5.5,,,242,,"SEMOB-DF • long-distance/metropolitan M-2 bus, Metrô-DF and 3-hour Bilhete Único cap",Date missing,,Brazil,S1037,agenciabrasilia.df.gov.br
+G157,Recife,BRL,4.5,,,198,,"Grande Recife CTM, Bilhete Único (eski Anel A/B)",Secondary,2026-02-01,Brazil,S1039,diariodepernambuco.com.br
+G158,Córdoba,ARS,2150,,,94600,,Municipalidad de Córdoba • city bus and trolleybus,Dated institution,2026-07-18,Argentina,S1042,cordoba.gob.ar
+G159,Rosario,ARS,2150,Student,1075,94600,0.5,EMR • Transporte Urbano de Pasajeros (bus and trolleybus),Dated institution,2026-10-05,Argentina,S1044,rosario.gob.ar
+G160,Valparaíso,CLP,610,,,26840,,"EFE Valparaíso • Tren Limache-Puerto (1 zone, peak hour)",Dated institution,2026-01-03,Chile,S1046,efe.cl
+G161,Cali,COP,3500,,,154000,,"Metro Cali • MIO (trunk, pre-trunk, feeder and MIO Cable)",Dated institution,2026-01-10,Colombia,S1050,metrocali.gov.co
+G162,Barranquilla,COP,3700,,,162800,,"AMB / Transmetro, Pazartesi–Cumartesi (Pazar COP 3,800)",Dated institution,2026-01-19,Colombia,S1052,ambq.gov.co
+G163,Arequipa,PEN,1,Student,0.5,44,0.5,SIT Arequipa • authorized municipal base bus fare (2026 fare disputed),Secondary,2026-08-03,Peru,S1053,elbuho.pe
+G164,Montevideo,UYU,52,Student,28.5,2288,0.4519230769,IM / STM • Boleto Común 1 hour (Tarjeta STM),Date from news,2026-01-05,Uruguay,S1608,montevideo.gub.uy
+G165,Quito,USD,0.45,Reduced,0.22,19.8,0.5111111111,Metro de Quito • Line 1 (Trolebús/Ecovía $0.35),Dated institution,2023-05-02,Ecuador,S1061,quitoinforma.gob.ec
+G166,Guayaquil,USD,0.45,Reduced,0.15,19.8,0.6666666667,ATM / Metrovía • general fare (La Guayaca social card $0.30),Secondary,2025-01-02,Ecuador,S1064,guayaquil.gob.ec
+G167,San José,CRC,330,,,14520,,ARESEP • San José short urban route (Sabana-Estadio CRC 330; San Pedro CRC 490),Secondary,2026-10-28,Costa Rica,S1066,nacion.com
+G168,Santo Domingo,DOP,20,,,880,,OPRET • Metro and Teleférico single ride (integrated DOP 35),Date missing,,Dominican Republic,S1071,opret.gob.do
+G169,La Paz,BOB,2.5,Reduced,1.8,110,0.28,City bus and microbus • daytime fare,Secondary,2025-12-24,Bolivia,S1074,vision360.bo
+G170,Asunción,PYG,2300,,,101200,,VMT / MOPC • Área Metropolitana de Asunción conventional bus,Date missing,,Paraguay,S1609,mopc.gov.py
+G171,Guatemala City,GTQ,1,,,44,,"Transmetro, her durakta duran hatlar",Secondary,,Guatemala,S1081,ojoconmipisto.com
+G172,Fortaleza,BRL,5.4,Student,1.5,237.6,0.7222222222,ETUFOR • municipal bus and 2-hour Bilhete Único,Secondary,2026-01-01,Brazil,S1085,opovo.com.br
+G173,Manaus,BRL,5,Student,2.5,220,0.5,IMMU / Sinetram • city bus network (PassaFácil & cash),Dated institution,2025-04-20,Brazil,S1087,manaus.am.gov.br
+G174,Mérida,MXN,12,Reduced,5,528,0.5833333333,ATY • Va y Ven urban/peripheral routes and standard Ie-Tram,Date missing,,Mexico,S1088,transporteyucatan.org.mx
+G175,Nagoya,JPY,210,Child (ages 6-11),100,9240,0.5238095238,Nagoya Municipal Subway • Zone 1 (0-3 km) or City Bus flat fare,Date missing,,Japan,S1090,kotsu.city.nagoya.jp
+G176,Sapporo,JPY,210,Child (ages 6-11),110,9240,0.4761904762,Sapporo Municipal Subway • Zone 1 (0-3 km),Date missing,,Japan,S1094,city.sapporo.jp
+G177,Fukuoka,JPY,210,Child (ages 6-11),110,9240,0.4761904762,Fukuoka City Subway • Zone 1 (0-3 km),Dated institution,2019-10-01,Japan,S1099,subway.city.fukuoka.lg.jp
+G178,Kyoto,JPY,230,Child (ages 6-11),120,10120,0.4782608696,"Kyoto City Bus • central flat fare zone (Metro base ¥220, 2025-10-01)",Periodic,,Japan,S1104,city.kyoto.lg.jp
+G179,Busan,KRW,1600,Youth (ages 13-18),1050,70400,0.34375,"Busan Metro (Lines 1-4) • Zone 1 (≤10 km), transit card",Secondary,2024-05-03,South Korea,S1109,busan.newsinfo.kr
+G180,Incheon,KRW,1550,Youth (ages 13-18),900,68200,0.4193548387,"Incheon Metro (1–2. hatlar / Seul Metropolitan Entegre), 0–10 km, T-money",Secondary,2025-06-28,South Korea,S1112,hankyung.com
+G181,Kaohsiung,TWD,20,,,880,,Kaohsiung Metro (MRT Red/Orange) • base distance (NT$20-NT$60),Date missing,,Taiwan,S1601,krtc.com.tw
+G182,Taichung,TWD,20,,,880,,Taichung MRT (Green Line) • 0-5 km base fare (NT$20-NT$50),Date missing,,Taiwan,S1116,tmrt.com.tw
+G183,Guangzhou,CNY,2,Student,1,88,0.5,"Guangzhou Metro, 0–4 km taban mesafe (¥2–¥20)",Date missing,,China,S1118,cs.gzmtr.com
+G184,Shenzhen,CNY,2,"Child (ages 6-14 / 1,2-1,5 m)",1,88,0.5,"Shenzhen Metro (standart vagon), 0–4 km taban mesafe (¥2–¥15)",Date missing,,China,S1121,sz.gov.cn
+G185,Chengdu,CNY,2,Student,1,88,0.5,"Chengdu Metro, 0–4 km taban mesafe (¥2–¥10)",Secondary,,China,S1122,news.qq.com
+G186,Hangzhou,CNY,2,,,88,,"Hangzhou Metro, 0–4 km taban mesafe (¥2+)",Secondary,,China,S1123,hznews.hangzhou.com.cn
+G187,Wuhan,CNY,2,"Student (primary and secondary school, student card)",1.4,88,0.3,"Wuhan Metro, 0–4 km taban mesafe (¥2+)",Date missing,,China,S1125,wuhan.gov.cn
+G189,Chennai,INR,10,,,440,,"Chennai Metro (CMRL), 0–2 km taban mesafe (₹10–₹50)",Date missing,,India,S1128,chennaimetrorail.org
+G190,Hyderabad,INR,11,,,484,,"Hyderabad Metro • 0-2 km base distance (₹11-₹69, 10% discounted)",Secondary,2025-05-24,India,S1130,news24online.com
+G191,Pune,INR,10,,,440,,PMPML Bus (0-5 km stage 1) & Pune Metro base fare (₹10),Date from news,2025-06-01,India,S1602,punemetrorail.org
+G192,Hanoi,VND,8595,,,378180,,"Hanoi Metro Line 2A (Cat Linh-Ha Dong) • cashless single ride, first stop (cash ₫9,000, full line ₫18,625 cashless / ₫19,000 cash)",Secondary,2025-08-01,Vietnam,S1135,tapchicongthuong.vn
+G193,Ho Chi Minh City,VND,6000,,,264000,,"HCMC Metro Line 1 • cashless/card base (₫6,000-₫19,000; cash ₫7,000-₫20,000)",Date from news,2025-01-21,Vietnam,S1610,hcmcpv.org.vn
+G196,Adelaide,AUD,4.75,Reduced (Concession card),2.35,209,0.5052631579,"Adelaide Metro • peak single ride (2 hours unlimited transfers, fixed network)",Dated institution,2026-10-01,Australia,S1143,adelaidemetro.com.au
+G197,Christchurch,NZD,3,Youth (ages 19-24),2.5,132,0.1666666667,"Metro Christchurch • city bus flat fare (Motu Move / contactless, daily cap $6)",Dated institution,2025-07-07,New Zealand,S1147,metroinfo.co.nz
+G198,Abu Dhabi,AED,2,Senior/Disabled,0,88,1,"Abu Dhabi Mobility (ITC) • Hafilat standard bus start (2 AED + 0.05 AED/km, cap 5 AED)",Date missing,,United Arab Emirates,S1150,admobility.gov.ae
+G199,Jeddah,SAR,3.45,,,151.8,,Jeddah Buses (SAPTCO) • city bus single ride (VAT included),Secondary,,Saudi Arabia,S1153,argaam.com
+G200,Jerusalem,ILS,8,"Senior (women 62+, men 67+)",4,352,0.5,"Derech Shava • Jerusalem Light Rail & bus (≤15 km, includes 90-min free transfer)",Date missing,,Israel,S1155,pti.org.il
+G202,Rabat,MAD,7,,,308,,Tramway Rabat-Salé • single ride (includes 1-hour transfer),Date from news,2025-07-01,Morocco,S1158,tram-way.ma
+G205,Kuwait City,KWD,0.25,,,11,,KPTC • standard city bus base fare (250 fils),Date missing,,Kuwait City,S1163,kuwaitairport.gov.kw
+G206,Manama,BHD,0.275,"Senior citizen (50%, GO Card only)",0.138,12.1,0.4981818182,Bahrain Bus (BPTC) • GO Card single ride (275 fils; cash 300 fils),Date missing,,Bahrain,S1166,mtt.gov.bh
+G207,Kyiv,UAH,30,Retiree (concession passenger),0,1320,1,Kyivpastrans & Kyiv Metro • single ride (25 UAH in a 50-ride pack),Dated institution,2026-07-15,Ukraine,S1168,kyivcity.gov.ua
+G208,Moscow,RUB,75,,,3300,,Mosgortrans & Moscow Metro • Troika wallet single ride (2 January 2026),Secondary,2026-01-02,Russia,S1172,interfax.ru
+G209,Saint Petersburg,RUB,65,,,2860,,Podorozhnik / EKP • metro and surface transport single ride (1 January 2026),Date from news,2026-01-01,Russia,S1603,orgp.spb.ru
+G210,Almaty,KZT,120,,,5280,,"ONAY! • bus, trolleybus and Almaty Metro single ride",Date missing,,Kazakhstan,S1604,metroalmaty.kz
+G211,Astana,KZT,110,,,4840,,CTS / Transcard • city bus cashless single ride (mid-December 2026 planned 150 KZT increase noted),Date missing,,Kazakhstan,S1606,cts.gov.kz
+G212,Tashkent,UZS,2500,,,110000,,ATTO • Tashkent Metro and bus electronic single ride (1 October 2026),Dated institution,2026-10-01,Uzbekistan,S1181,gov.uz
+G215,Durban,ZAR,7,"Reduced (student, senior, disabled)",6,308,0.1428571429,eThekwini People Mover • city single ride (R6.50 in the Muvo 10-ride pack),Date missing,,South Africa,S1183,durban.gov.za
+G216,Pretoria,ZAR,14,Student,12.6,616,0.1,A Re Yeng & Tshwane Bus • Zone 1 (0-8 km) Connector card (1 July 2026),Dated institution,2026-07-01,South Africa,S1184,areyeng.co.za
+G217,Dar es Salaam,TZS,1000,Student,200,44000,0.8,DART (Mwendokasi BRT) • main corridor (Trunk Route) single ride,Date from news,2025-08-29,Tanzania,S1186,dart.go.tz
+G218,Kigali,RWF,237,,,10428,,"RURA / Tap&Go • city bus (59.28 RWF/km, shortest route ~237 RWF)",Date from news,2026-04-06,Rwanda,S1190,rura.rw
+G220,Sarajevo,BAM,2.2,Child,1.1,96.8,0.5,"GRAS • single ride on tram, trolleybus, city bus and minibus",Date from news,2025-07-01,Bosnia and Herzegovina,S1194,gras.ba
+G221,Minsk,BYN,1.2,,,52.8,,"Minsktrans • single ride on bus, trolleybus and tram",Dated institution,2026-11-25,Belarus,S1197,metropoliten.by
+G222,Chișinău,MDL,7,,,308,,Bus and trolleybus • single ride,Date from news,2026-05-01,Moldova,S1611,rtec.md
+G223,Bishkek,KGS,17,,,748,,Bus and electric bus • cashless single ride,Date missing,,Kyrgyzstan,S1612,bishkek.gov.kg
+G224,Tirana,ALL,40,,,1760,,City bus • single ride,Date missing,,Albania,S1613,tirana.al
+G225,Nicosia,EUR,2,Reduced,1,88,0.5,"Cyprus Public Transport • urban route, daytime single ride with a Motion card",Dated institution,2026-08-03,Cyprus,S1206,publictransport.com.cy
+G226,Valletta,EUR,2,,,88,,"Malta Public Transport • day routes, winter fare, single journey valid for 2 hours",Periodic,2026-10-18,Malta,S1208,publictransport.com.mt
+G227,Kathmandu,NPR,24,,,1056,,Kathmandu Valley public vehicles • 0-5 km minimum fare,Date from news,2026-04-11,Nepal,S1614,giwmscdnone.gov.np
+G228,Colombo,LKR,34,,,1496,,Normal bus • minimum fare for the shortest distance,Date from news,2026-07-06,Sri Lanka,S1615,ntc.gov.lk
+G229,Dhaka,BDT,10,,,440,,City bus • minimum fare (BDT 2.70 per km),Date missing,,Bangladesh,S1617,objectstorage.ap-dcc-gazipur-1.oraclecloud15.com
+G230,Phnom Penh,KHR,1500,,,66000,,Phnom Penh City Bus • single ride,Date missing,,Cambodia,S1619,citybus.phnompenh.gov.kh
+G231,Luanda,AOA,200,,,8800,,City bus • single trip,Dated institution,2025-07-07,Angola,S1220,antt.gov.ao
+G232,Las Vegas,USD,2,Reduced (Senior/Youth/Disabled),1,88,0.5,RTC • residential routes single ride,Date missing,,United States,S1222,rtcsnv.com
+G233,San Antonio,USD,1.3,Reduced (Senior/Student/Disabled),0.65,57.2,0.5,VIA • regular bus and VIA Link single ride (includes 2.5-hour transfer),Date missing,,United States,S1223,viainfo.net
+G234,Sacramento,USD,2.5,Reduced (Senior/Student/Disabled),1.25,110,0.5,SacRT • bus and light rail single ride,Dated institution,2018-10-01,United States,S1224,sacrt.com
+G235,Naples,EUR,1.9,,,83.6,,TIC Urbano Napoli • integrated 90-min ticket,Dated institution,2026-10-01,Italy,S1225,unicocampania.it
+G236,Sendai,JPY,210,Child (ages 6-11),110,9240,0.4761904762,Sendai City Subway • zone 1 (shortest distance),Date missing,,Japan,S1227,kotsu.city.sendai.jp
+G237,Hiroshima,JPY,240,Child (ages 6-11),120,10560,0.5,Hiroden • all tram lines flat single ride,Dated institution,2025-02-01,Japan,S1229,hiroden.co.jp
+G238,Naha,JPY,250,Child (ages 6-11),130,11000,0.48,Yui Rail • zone 1 (shortest distance),Dated institution,2025-02-01,Japan,S1232,yui-rail.co.jp
+G239,Daegu,KRW,1500,Youth (ages 13-18),850,66000,0.4333333333,"Daegu Metro • transit card, single ride",Dated institution,2024-01-13,South Korea,S1233,daegu.go.kr
+G240,Daejeon,KRW,1550,Youth (ages 13-18),880,68200,0.4322580645,"Daejeon Metro • section 1 (≤10 km), transit card",Dated institution,2024-01-01,South Korea,S1234,djtc.kr
+G241,Gwangju,KRW,1250,Youth (ages 13-18),900,55000,0.28,"Gwangju Metro • transit card, single ride",Date missing,,South Korea,S1235,grtc.co.kr
+G242,Dammam,SAR,3.45,,,151.8,,Eastern Region Bus (SAPTCO) • city bus single ride (VAT included),Secondary,,Saudi Arabia,S1236,saudigazette.com.sa
+G243,Mecca,SAR,4,,,176,,Makkah Bus • city bus single ride (VAT included),Date missing,,Saudi Arabia,S1238,makkahtransit.sa
+G244,Medina,SAR,3.45,,,151.8,,Madinah Bus (SAPTCO) • city bus single ride (VAT included),Secondary,,Saudi Arabia,S1239,medina.city
+G245,Kharkiv,UAH,0,,,0,,"Municipal public transport (metro, tram, trolleybus, bus) • fare-free",Dated institution,2022-05-24,Ukraine,S1241,kharkivmetro.org
+G246,Shymkent,KZT,70,School student,0,3080,1,Tolem • city bus cashless single ride (planned increase to KZT 100 on 1 January 2027),Periodic,,Kazakhstan,S1243,gov.kz
+G247,Novosibirsk,RUB,45,,,1980,,"Municipal surface transport (bus, tram, trolleybus) • single ride (metro RUB 48)",Dated institution,2025-12-24,Russia,S1245,novo-sibirsk.ru
+G248,Nizhny Novgorod,RUB,50,,,2200,,"Siticard / municipal bus, metro, tram, trolleybus and electric bus • single ride",Dated institution,2026-12-01,Russia,S1246,siticard.ru
+G249,Yekaterinburg,RUB,42,,,1848,,"Municipal transit • single ride on metro, bus, tram and trolleybus",Date from news,2025-11-01,Russia,S1249,metro-ektb.ru
+G250,Kazan,RUB,46,,,2024,,"Kazan municipal transit • single ride on metro, bus, tram and trolleybus",Dated institution,2026-01-01,Russia,S1251,kzn.ru
+G251,Rostov-on-Don,RUB,41,,,1804,,"City bus, tram and trolleybus • single ride by transport card (bank card RUB 44, cash RUB 48)",Secondary,2025-12-11,Russia,S1252,donday.ru
+G252,Goiânia,BRL,4.3,,,189.2,,RMTC • metropolitan bus network standard public fare,Date missing,,Brazil,S1254,rmtcgoiania.com.br
+G253,Belém,BRL,4.6,,,202.4,,Semob • city bus and BRT single ride,Dated institution,2025-04-14,Brazil,S1255,legisweb.com.br
+G254,Campinas,BRL,6,Student,2.4,264,0.6,EMDEC / Transurc • Bilhete Único Comum city bus (QR Code BRL 6.50),Date missing,,Brazil,S1256,emdec.com.br
+G255,São Luís,BRL,4.2,,,184.8,,SMTT • integrated city bus routes (Bands IV-V; non-integrated BRL 3.70),Date missing,,Brazil,S1257,diariooficial.saoluis.ma.gov.br
+G256,Vitória,BRL,5.1,,,224.4,,CETURB-ES • Sistema Transcol bus and Aquaviário ferry (Monday-Saturday),Dated institution,2026-01-12,Brazil,S1259,ceturb.es.gov.br
+G257,Natal,BRL,5.2,Student,2.6,228.8,0.5,STTU • conventional city bus routes,Dated institution,2026-03-29,Brazil,S1260,natal.rn.gov.br
+G258,João Pessoa,BRL,5.45,,,239.8,,Semob-JP • conventional city bus,Secondary,2026-01-25,Brazil,S1261,jornaldaparaiba.com.br
+G259,Maceió,BRL,3.49,,,153.56,,DMTT / Vamu • Cartão Vamu Cidadão city bus (cash / contactless BRL 4.00),Date missing,,Brazil,S1262,vamumobilidade.com.br
+G260,Tijuana,MXN,14,Reduced,7,616,0.5,SITT • trunk and feeder bus routes single ride,Date missing,,Mexico,S1263,sitt.tijuana.gob.mx
+G261,León,MXN,13,Reduced,6.5,572,0.5,SIT Optibús • Pagobús card single ride (cash MXN 14),Date from news,2025-01-01,Mexico,S1264,pagobus.com
+G262,Torreón,MXN,13,,,572,,City bus • standard cash fare (new tariff on 21 Dec 2026),Secondary,,Mexico,S1265,meganoticias.mx
+G263,Ciudad Juárez,MXN,12,Reduced,6,528,0.5,JuárezBus • BRT trunk and feeder routes single ride,Secondary,,Mexico,S1267,noro.mx
+G264,Santa Cruz de la Sierra,BOB,3.5,Reduced,1,154,0.7142857143,City microbus and bus • adult single ride (Municipal Law 1913),Secondary,,Bolivia,S1268,eldeber.com.bo
+G265,Cochabamba,BOB,3,Reduced,2,132,0.3333333333,"City microbus, trufi and bus • provisional adult fare",Secondary,,Bolivia,S1270,eju.tv
+G266,Bandung,IDR,4900,Student / Senior / Disabled,2000,215600,0.5918367347,Metro Jabar Trans • cashless single ride,Date missing,,Indonesia,S1271,jabarprov.go.id
+G267,Surabaya,IDR,5000,Student,2500,220000,0.5,Suroboyo Bus • single ride (includes 2-hour transfer),Date missing,,Indonesia,S1273,surabaya.go.id
+G268,Medan,IDR,5000,Student / Senior / Disabled,3000,220000,0.4,Bus Listrik Medan • cashless single ride,Secondary,2025-01-01,Indonesia,S1275,medan.kompas.com
+G269,Yogyakarta,IDR,3500,,,154000,,"Trans Jogja • regular cash single ride (cashless IDR 2,700)",Date missing,,Indonesia,S1277,dishub.jogjaprov.go.id
+G270,Semarang,IDR,3500,Student / Senior / Disabled,1000,154000,0.7142857143,"BRT Trans Semarang • cashless single ride (cash IDR 4,000)",Dated institution,2025-10-06,Indonesia,S1279,jdih.semarangkota.go.id
+G271,Makassar,IDR,4600,Student / Senior / Disabled,0,202400,1,Trans Mamminasata (Teman Bus) • single ride,Secondary,,Indonesia,S1280,detik.com
+G272,Palembang,IDR,5000,,,220000,,"LRT Sumsel • non-airport single ride (airport IDR 10,000)",Date missing,,Indonesia,S1282,jdih.dephub.go.id
+G273,Alexandria,EGP,5.5,,,242,,APTA city bus • minimum fare (tram EGP 4.50),Secondary,,Egypt,S1284,youm7.com
+G274,Cebu City,PHP,14,Student / Senior / Disabled,11.25,616,0.1964285714,Traditional Jeepney (PUJ) • minimum fare for first 4 km (modern PHP 17),Secondary,2026-09-28,Philippines,S1287,sunstar.com.ph
+G275,Davao City,PHP,14,Student / Senior / Disabled,11.25,616,0.1964285714,Traditional Jeepney (PUJ) • minimum fare for first 4 km (modern PHP 17),Secondary,2026-09-28,Philippines,S1288,sunstar.com.ph
+G276,Da Nang,VND,8000,,,352000,,DanaBus • subsidized city bus single ride,Secondary,2024-01-01,Vietnam,S1290,baodanang.vn
+G277,Marrakesh,MAD,4,,,176,,ALSA • city bus single ride,Date missing,,Morocco,S1293,alsa.ma
+G278,Suzhou,CNY,2,,,88,,Suzhou Metro • 0–6 km base distance (CNY 2+),Date missing,,China,S1294,suzhou.gov.cn
+G279,Tianjin,CNY,2,,,88,,Tianjin Metro • 1–5 stations base fare (CNY 2+),Date missing,,China,S1295,dongjiang.gov.cn
+G280,Chongqing,CNY,2,,,88,,Chongqing Rail Transit • 0–4 km base distance (CNY 2+),Secondary,2025-07-30,China,S1297,relaxinchina.com
+G281,Nanjing,CNY,2,,,88,,Nanjing Metro • 0–4 km base distance (CNY 2+),Secondary,2019-03-31,China,S1298,zh.wikipedia.org
+G282,Shenyang,CNY,2,,,88,,Shenyang Metro • 0–6 km base distance (CNY 2+),Date missing,,China,S1299,fgw.shenyang.gov.cn
+G283,Xi'an,CNY,2,,,88,,Xi'an Metro • 0–6 km base distance (CNY 2+),Date missing,,China,S1300,xaztgdjt.com
+G284,Zhengzhou,CNY,2,,,88,,Zhengzhou Metro • 0–6 km base distance (CNY 2+),Secondary,,China,S1301,en.wikipedia.org
+G285,Hefei,CNY,2,,,88,,Hefei Metro • 0–8 km base distance (CNY 2+),Secondary,,China,S1302,travelchinaguide.com
+G286,Harbin,CNY,2,,,88,,Harbin Metro • 0–6 km base distance (CNY 2+),Secondary,,China,S1303,en.wikipedia.org
+G287,Wenzhou,CNY,2,,,88,,Wenzhou Rail Transit • 0–4 km base distance (CNY 2+),Date missing,,China,S1304,zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn
+G288,Taiyuan,CNY,2,,,88,,Taiyuan Metro • 0–5 km base distance (CNY 2+),Secondary,,China,S1305,goshanxi.com.cn
+G289,Urumqi,CNY,2,Student (50% off),1,88,0.5,Urumqi Metro • 0–5 km base distance (CNY 2+),Date missing,,China,S1306,urumqimtr.com
+G290,Qingdao,CNY,2,,,88,,Qingdao Metro • 0–5 km base distance (CNY 2+),Dated institution,2015-12-16,China,S1307,ndrc.gov.cn
+G291,Jinan,CNY,2,Senior 60–64 (50% off),1,88,0.5,Jinan Metro • 0–5 km base distance (CNY 2+),Dated institution,2019-01-01,China,S1308,jinan.gov.cn
+G292,Changsha,CNY,2,,,88,,Changsha Metro • 0–6 km base distance (CNY 2+),Date missing,,China,S1309,enghunan.gov.cn
+G293,Changchun,CNY,2,,,88,,Changchun Rail Transit • 0–7 km base distance (CNY 2+),Date missing,,China,S1310,wglj.changchun.gov.cn
+G294,Nanchang,CNY,2,,,88,,Nanchang Metro • 0–6 km base distance (CNY 2+),Date missing,,China,S1311,ncmtr.com
+G295,Nanning,CNY,2,,,88,,Nanning Metro • 0–6 km base distance (CNY 2+),Secondary,,China,S1312,urbanrail.net
+G296,Kunming,CNY,2,,,88,,Kunming Metro • 0–4 km base distance (CNY 2+),Secondary,2025-04-15,China,S1313,peking.bjd.com.cn
+G297,Ningbo,CNY,2,,,88,,Ningbo Rail Transit • 0–4 km base distance (CNY 2+),Secondary,,China,S1314,travelchinaguide.com
+G298,Shijiazhuang,CNY,2,,,88,,Shijiazhuang Metro • 0–6 km base distance (CNY 2+),Date missing,,China,S1315,sjzmetro.cn
+G299,Fuzhou,CNY,2,,,88,,Fuzhou Metro • 0–5 km base distance (CNY 2+),Date missing,,China,S1316,fuzhou.gov.cn
+G300,Dalian,CNY,2,Student / Senior 60–69 (50% off),1,88,0.5,Dalian Metro • 0–6 km base distance (CNY 2+),Date missing,,China,S1317,dltransgrp.com
+G301,Guiyang,CNY,2,,,88,,Guiyang Metro • 0–4 km base distance (CNY 2+),Secondary,,China,S1318,en.wikipedia.org
+G302,Changzhou,CNY,2,,,88,,Changzhou Metro • 0–5 km base distance (CNY 2+),Date missing,,China,S1319,changzhou.gov.cn
+G303,Kolkata,INR,5,,,220,,Kolkata Metro • 0–2 km base distance (INR 5+),Secondary,,India,S1320,thestatesman.com
+G304,Ahmedabad,INR,5,,,220,,Ahmedabad Metro (GMRC) • minimum distance base fare (INR 5+),Date missing,,India,S1321,gujaratmetrorail.com
+G305,Surat,INR,5,,,220,,Surat Sitilink BRTS • minimum distance base fare (INR 5+),Date missing,,India,S1322,suratsitilink.org
+G306,Kozhikode,INR,10,,,440,,KSRTC City / Ordinary Bus • minimum base fare (INR 10),Dated institution,2022-05-01,India,S1323,keralartc.com
+G307,Kochi,INR,10,KOCHI1 Smart Card,8,440,0.2,Kochi Metro (KMRL) • 0–2 km base distance (INR 10–60),Date missing,,India,S1324,corporate.kochimetro.org
+G308,Lucknow,INR,10,,,440,,Lucknow Metro (UPMRC) • 1-station base fare (INR 10–60),Secondary,,India,S1325,hindustantimes.com
+G309,Kanpur,INR,10,,,440,,Kanpur Metro (UPMRC) • 1-station base fare (INR 10+),Secondary,,India,S1326,metrokanpur.in
+G310,Jaipur,INR,10,,,440,,Jaipur Metro (JMRC) • 0–2 stations base fare (INR 10–30),Secondary,,India,S1327,jaipur.metroroute.co.in
+G311,Indore,INR,5,,,220,,AiCTSL iBus BRTS • minimum distance base fare (INR 5–15),Secondary,,India,S1328,timesofindia.indiatimes.com
+G312,Nagpur,INR,10,,,440,,Nagpur Metro (MahaMetro) • 0–2 km base distance (INR 10+),Date missing,,India,S1329,metrorailnagpur.com
+G313,Thiruvananthapuram,INR,10,,,440,,KSRTC City Circular / Ordinary Bus • minimum base fare (INR 10),Dated institution,2022-05-01,India,S1323,keralartc.com
+G314,Agra,INR,10,,,440,,Agra Metro (UPMRC) • 1-station base fare (INR 10+),Secondary,,India,S1330,agrametro.org
+G315,Bhopal,INR,20,,,880,,Bhopal Metro (MPMRCL) • 1–2 stations base fare (INR 20–40),Secondary,,India,S1331,mybhopalmetro.com
+G316,Chandigarh,INR,10,,,440,,CTU Non-AC City Bus • 0–5 km base distance (INR 10–20),Date missing,,India,S1332,sampark.chd.nic.in
+G317,Coimbatore,INR,5,,,220,,TNSTC Ordinary Town Bus • minimum base fare (INR 5),Secondary,,India,S1333,thehindu.com
+G318,Vadodara,INR,5,,,220,,VMC / Vitcos City Bus • 0–4 km base distance (INR 5+),Secondary,,India,S1334,timesofindia.indiatimes.com
+G319,Madurai,INR,5,,,220,,TNSTC Ordinary Town Bus • minimum base fare (INR 5),Secondary,,India,S1335,newindianexpress.com
+G320,Nashik,INR,10,,,440,,Citilinc (NMPML) City Bus • 0–2 km base distance (INR 10–50),Secondary,,India,S1336,timesofindia.indiatimes.com
+G321,Visakhapatnam,INR,10,,,440,,APSRTC City Ordinary Bus • minimum base fare (INR 10),Secondary,,India,S1337,thehindu.com
+G322,Guwahati,INR,10,,,440,,ASTC City Bus • 0–5 km base distance (INR 10+),Secondary,,India,S1338,timesofindia.indiatimes.com
+G323,Lanzhou,CNY,2,,,88,,Lanzhou Metro • 0–4 km base distance (CNY 2+),Date missing,,China,S1339,lzgdjt.com
+G324,Hohhot,CNY,2,,,88,,Hohhot Metro • 0–5 km base distance (CNY 2+),Secondary,,China,S1340,inews.nmgnews.com.cn
+G325,Xiamen,CNY,2,,,88,,Xiamen Metro • 0–4 km base distance (CNY 2+),Secondary,,China,S1341,zh.wikipedia.org
+G326,Luoyang,CNY,2,,,88,,Luoyang Metro • 0–6 km base distance (CNY 2+),Date missing,,China,S1342,lysubway.com.cn
+G327,Nantong,CNY,2,,,88,,Nantong Rail Transit • 0–6 km base distance (CNY 2+),Date missing,,China,S1344,ntrailway.com
+G328,Wuhu,CNY,2,,,88,,Wuhu Rail Transit • 0–8 km base distance (CNY 2+),Date missing,,China,S1345,wuhurailtransit.com
+G329,Taizhou,CNY,2,,,88,,Taizhou Rail Transit S1 • 0–8 km base distance (CNY 2+),Date missing,,China,S1346,tz-mtr.com
+G330,Xuzhou,CNY,2,,,88,,Xuzhou Metro • 0–6 km base distance (CNY 2+),Date missing,,China,S1347,xzdtjt.com
+G331,Huai'an,CNY,2,,,88,,Huai'an Modern Tram • single ride (CNY 2),Date missing,,China,S1348,jtj.huaian.gov.cn
+G332,Quanzhou,CNY,1,,,44,,Quanzhou Bus • central urban area single ride (CNY 1),Date missing,,China,S1349,fgw.quanzhou.gov.cn
+G333,Putian,CNY,1,,,44,,Putian Bus • central urban area single ride (CNY 1),Secondary,,China,S1350,fjnews.fjsen.com
+G334,Yinchuan,CNY,1,,,44,,Yinchuan BRT & Bus • single ride (CNY 1),Secondary,,China,S1351,zh.wikipedia.org
+G335,Datong,CNY,2,,,88,,Datong Bus • AC season urban single ride (CNY 2; non-AC CNY 1),Secondary,,China,S1352,epaper.dtnews.cn
+G336,Haikou,CNY,1,,,44,,Haikou Bus • urban single ride (CNY 1),Secondary,,China,S1353,hi.chinanews.com.cn
+G337,Jilin City,CNY,1,,,44,,Jilin Bus • urban single ride (CNY 1),Date missing,,China,S1354,jtyst.jl.gov.cn
+G338,Xining,CNY,1,,,44,,Xining Bus • urban single ride (CNY 1),Date missing,,China,S1356,qinghai.gov.cn
+G339,Zhongshan,CNY,2,,,88,,Zhongshan Bus • urban base fare (CNY 2),Secondary,,China,S1357,kb.southcn.com
+G340,Yichang,CNY,2,,,88,,Yichang Bus & BRT • single ride (CNY 2),Secondary,,China,S1358,m.yichangly.com
+G341,Zhangzhou,CNY,2,,,88,,Zhangzhou Bus • urban single ride (CNY 2),Date missing,,China,S1359,tyjrswt.fujian.gov.cn
+G342,Ganzhou,CNY,1,,,44,,Ganzhou Bus • central urban area single ride (CNY 1),Date missing,,China,S1360,ganzhou.gov.cn
+G343,Huainan,CNY,2,,,88,,Huainan Bus • AC season <20 km single ride (CNY 2; non-AC CNY 1),Secondary,,China,S1361,zh.wikipedia.org
+G344,Yancheng,CNY,1,,,44,,Yancheng Bus & BRT • single ride (CNY 1),Date missing,,China,S1362,jswx.gov.cn
+G345,Kaifeng,CNY,1,,,44,,Kaifeng Bus • urban single ride (CNY 1),Secondary,,China,S1363,zh.wikipedia.org
+G346,Zunyi,CNY,1,,,44,,Zunyi Bus • urban single ride (CNY 1),Date missing,,China,S1364,zunyibus.com
+G347,Chaozhou,CNY,2,,,88,,Chaozhou Bus • urban base fare (CNY 2),Secondary,,China,S1365,chelaile.net.cn
+G348,Kollam,INR,10,,,440,,KSRTC City / Ordinary Bus • minimum base fare (INR 10),Dated institution,2022-05-01,India,S1323,keralartc.com
+G349,Ponnani,INR,10,,,440,,KSRTC City / Ordinary Bus • minimum base fare (INR 10),Dated institution,2022-05-01,India,S1323,keralartc.com
+G350,Thalassery,INR,10,,,440,,KSRTC City / Ordinary Bus • minimum base fare (INR 10),Dated institution,2022-05-01,India,S1323,keralartc.com
+G351,Bhubaneshwar,INR,5,,,220,,CRUT Ama Bus (Non-AC / AC) • base fare (INR 5),Date missing,,India,S1366,capitalregiontransport.in
+G352,Jabalpur,INR,6,,,264,,JCTSL City Bus • 0–3 km base fare (INR 6),Date missing,,India,S1367,jctsl.org
+G353,Raipur,INR,5,,,220,,Tatpar BRT City Bus • short-distance base fare (INR 5),Date missing,,India,S1368,tatparbus.in
+G354,Chhatrapati Sambhajinagar,INR,5,,,220,,Aurangabad Smart City Bus • minimum base fare (INR 5),Date missing,,India,S1369,aurangabadsmartcity.in
+G355,Ranchi,INR,5,,,220,,RMC City Bus • 0–4 km base fare (INR 5),Secondary,,India,S1370,timesofindia.indiatimes.com
+G356,Salem,INR,5,,,220,,TNSTC Salem Ordinary Town Bus • stage 1 base fare (INR 5),Date missing,,India,S1371,tnstc.in
+G357,Tiruchirappalli,INR,5,,,220,,TNSTC Ordinary Town Bus • minimum base fare (INR 5),Secondary,,India,S1372,dtnext.in
+G358,Vijayawada,INR,10,,,440,,APSRTC City Ordinary Bus • minimum base fare (INR 10),Secondary,,India,S1373,timesofindia.indiatimes.com
+G359,Mysuru,INR,8,,,352,,KSRTC City Bus • stage 1 (0–2 km) base fare (INR 8),Secondary,,India,S1374,thehindu.com
+G360,Patna,INR,6,,,264,,BSRTC CNG / Non-AC City Bus • minimum base fare (INR 6),Secondary,,India,S1375,patnapress.com
+G361,Dehradun,INR,10,,,440,,DSCL Electric City Bus • 0–4 km base fare (INR 10),Secondary,,India,S1376,timesofindia.indiatimes.com
+G362,Jammu,INR,10,,,440,,Jammu Smart City E-Bus • 0–3 km base fare (INR 10),Secondary,,India,S1377,kashmirdespatch.com
+G363,Srinagar,INR,10,,,440,,Srinagar Smart City E-Bus • 0–3 km base fare (INR 10),Secondary,,India,S1378,greaterkashmir.com
+G364,Amritsar,INR,5,,,220,,Amritsar BRTS (MetroBus) • short-distance base fare (INR 5),Secondary,,India,S1379,tribuneindia.com
+G365,Ludhiana,INR,10,,,440,,Ludhiana City Bus (LCBSL) • minimum base fare (INR 10),Secondary,,India,S1380,hindustantimes.com
+G366,Rajkot,INR,5,,,220,,RMTS / Rajkot BRTS • short-distance base fare (INR 5),Secondary,,India,S1381,indianexpress.com
+G367,Gorakhpur,INR,10,,,440,,Gorakhpur Electric City Bus • 0–3 km base fare (INR 10),Secondary,,India,S1382,prabhatkhabar.com
+G368,Varanasi,INR,10,,,440,,VCTSL Electric City Bus • short-distance base fare (INR 10),Secondary,,India,S1383,timesofindia.indiatimes.com
+G369,Prayagraj,INR,10,,,440,,Prayagraj Electric City Bus • minimum base fare (INR 10),Secondary,,India,S1384,jagran.com
+G370,Meerut,INR,20,,,880,,Meerut Metro • short-distance base fare (INR 20),Secondary,,India,S1385,republicworld.com
+G371,Bareilly,INR,5,,,220,,Bareilly Electric City Bus • 0–3 km base fare (INR 5),Secondary,2026-01-01,India,S1386,amarujala.com
+G372,Solapur,INR,10,,,440,,SMT Electric City Bus • minimum base fare (INR 10),Secondary,,India,S1387,esakal.com
+G373,Mendoza,ARS,1680,Student / Pensioner,840,73920,0.5,"Mendotran • urban bus and Metrotranvía, first 20 rides",Secondary,2026-07-13,Argentina,S1388,mariovadillo.com.ar
+G374,Cartagena,COP,3900,,,171600,,Transcaribe • single ride,Dated institution,2026-01-23,Colombia,S1389,transcaribe.gov.co
+G375,Chattogram,BDT,10,,,440,,City bus • minimum fare (BDT 2.70 per km),Secondary,,Bangladesh,S1214,tbsnews.net
+G376,Angeles,PHP,14,Student / Senior / Disabled,11.25,616,0.1964285714,Traditional Jeepney (PUJ) • minimum fare for first 4 km (modern PHP 17),Secondary,2026-09-28,Philippines,S1287,sunstar.com.ph
+G377,Haiphong,VND,7000,,,308000,,Subsidized city bus • single ride under 25 km,Date missing,,Vietnam,S1391,haiphong.gov.vn
+G378,Can Tho,VND,15000,Student,10000,660000,0.3333333333,Phương Trang (FUTA) city bus • single ride under 20 km,Date missing,,Vietnam,S1393,futabus.vn
+G379,Denpasar,IDR,4400,Student / Senior / Disabled,2000,193600,0.5454545455,Trans Metro Dewata • cashless single ride,Secondary,,Indonesia,S1396,idntimes.com
+G380,Batam City,IDR,5000,Student,2500,220000,0.5,Trans Batam • cashless single ride,Date missing,,Indonesia,S1397,mediacenter.batam.go.id
+G381,Malang,IDR,5000,Student,2500,220000,0.5,Trans Jatim Malang Raya • cashless single ride,Dated institution,2025-11-20,Indonesia,S1398,dishub.jatimprov.go.id
+G382,Tasikmalaya,IDR,5000,Student,3000,220000,0.4,Angkot Kota Tasikmalaya • single ride,Dated institution,2022-09-05,Indonesia,S1399,s3.tasikmalayakota.go.id
+G383,Purwokerto,IDR,3900,Student / Senior / Disabled,2000,171600,0.4871794872,Trans Banyumas • cashless single ride,Date missing,,Indonesia,S1401,dindik.banyumaskab.go.id
+G384,Pekanbaru,IDR,4000,Student,0,176000,1,Trans Metro Pekanbaru • single ride,Secondary,,Indonesia,S1403,traveloka.com
+G385,Padang,IDR,3500,Student,1500,154000,0.5714285714,Trans Padang • cashless single ride,Date missing,,Indonesia,S1405,infopublik.id
+G386,Lubango,AOA,200,,,8800,,City bus • single trip,Dated institution,2025-07-07,Angola,S1220,antt.gov.ao
+G387,Cabinda,AOA,200,,,8800,,City bus • single trip,Dated institution,2025-07-07,Angola,S1220,antt.gov.ao
+G388,Fez,MAD,4,,,176,,City Bus Fès • city bus single ride,Secondary,,Morocco,S1407,inwander.io
+G389,El Mansura,EGP,5.5,,,242,,City minibus (service) • single ride,Secondary,2026-12-10,Egypt,S1408,cairo24.com
+G390,Asyut,EGP,8,,,352,,City minibus (service) • single ride,Secondary,2026-12-10,Egypt,S1409,almasryalyoum.com
+G391,Kinshasa,CDF,500,,,22000,,TRANSCO • city bus single ride,Date missing,,Democratic Republic of the Congo,S1410,transco-rdc.cd
+G392,Yaoundé,XAF,350,,,15400,,"MINCOMMERCE • city shared taxi (ramassage, daytime) single ride",Date missing,,Cameroon,S1411,mincommerce.gov.cm
+G393,Douala,XAF,200,,,8800,,SOCATUR • classic city bus lines single ride,Secondary,2023-01-09,Cameroon,S1412,camerounlink.com
+G394,Maputo,MZN,20,,,880,,AMT / FEMATRO • Greater Maputo public transit (chapas/bus) minimum single ride,Secondary,2026-11-07,Mozambique,S1414,oeconomico.com
+G395,Antananarivo,MGA,600,,,26400,,City taxi-be • standard single ride,Secondary,,Madagascar,S1415,newsmada.com
+G396,Ouagadougou,XOF,200,,,8800,,SOTRACO • regular urban bus lines single ride,Date missing,,Burkina Faso,S1417,sotraco.bf
+G397,Lome,XOF,100,,,4400,,SOTRAL • city bus minimum distance fare tier (XOF 100–300),Secondary,2024-12-23,Togo,S1419,ledefenseurinfo.tg
+G398,Harare,USD,0.5,,,22,,ZUPCO • city bus and kombi (1–20 km) single ride,Secondary,,Zimbabwe,S1421,zimpricecheck.com
+G399,Abidjan,XOF,200,,,8800,,SOTRA • Monbus city bus single ride,Secondary,,Côte d'Ivoire,S1423,koaci.com
+G400,Karachi,PKR,80,,,3520,,Peoples Bus Service • 0–15 km city single ride (over 15 km PKR 120),Secondary,,Pakistan,S1425,incpak.com
+G401,Lahore,PKR,40,,,1760,,PMA Lahore Metrobus • cash/token single ride (smart card PKR 25),Secondary,2026-03-26,Pakistan,S1428,dunyanews.tv
+G402,Islamabad,PKR,50,,,2200,,CDA Islamabad • electric bus and Metrobus (Orange/Blue/Green Line) single ride,Secondary,2026-03-26,Pakistan,S1430,thenews.com.pk
+G403,Yangon,MMK,200,,,8800,,YBS (YRTC) • standard city bus single ride (long routes MMK 400),Date missing,,Myanmar,S1432,gnlm.com.mm
+G404,Ulaanbaatar,MNT,1000,Child,200,44000,0.8,Ulaanbaatar Public Transport • city bus cashless single ride,Dated institution,2025-02-01,Mongolia,S1434,tourism.ub.gov.mn
+G405,Tegucigalpa,HNL,13,Reduced (Senior/Disabled),9.75,572,0.25,IHTT • city bus and rapidito official single ride,Secondary,,Honduras,S1438,elheraldo.hn
+G406,San Salvador,USD,0.2,,,8.8,,VMT • ordinary city bus official single ride (microbus USD 0.25),Date missing,,El Salvador,S1441,elsalvador.com
+G407,Port-au-Prince,HTG,40,,,1760,,MAST • Port-au-Prince urban tap-tap/bus short routes (main corridors HTG 65),Secondary,2026-07-13,Haiti,S1444,lenational.org
+G408,Dushanbe,TJS,2.5,Trolleybus (cashless),2,110,0.2,Dushanbe City Card • municipal bus cashless single ride (cash TJS 4.00),Date missing,,Tajikistan,S1446,khovar.tj
+G409,Managua,NIO,2.5,,,110,,IRTRAMMA • Transporte Urbano Colectivo (TUC) city bus single ride,Date missing,,Nicaragua,S1448,managua.gob.ni
+G410,Brazzaville,XAF,150,,,6600,,Official regulated city bus • single ride,Date missing,,Republic of the Congo,S1449,aci.cg
+G411,Nouakchott,MRU,5,,,220,,STP • classic city bus single ride (minibus MRU 10; BHNS MRU 15),Date missing,,Mauritania,S1450,stp.mr
+G412,Vientiane,LAK,10000,,,440000,,Vientiane BRT / VCSBE • city bus flat single ride,Date missing,,Laos,S1451,kpl.gov.la
+G413,Bujumbura,BIF,650,,,28600,,OTRACO / Ministry of Transport • city bus base fare,Date missing,,Burundi,S1452,abpinfo.bi

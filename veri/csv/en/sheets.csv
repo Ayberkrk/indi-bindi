@@ -1,30 +1,30 @@
 ﻿Sheet,Rows,Columns,Description
-Cities,300,14,"Selected standard adult single fare, second rider class, scope and evidence status for 300 cities. Main table."
-Comparison,300,14,Fares compared by purchasing power (PPP) and minimum wage.
-Distance,85,12,Sample 5 km and 10 km fares with calculation traces for distance and zone tariffs.
-Modes,1200,12,"Bus, metro, tram and ferry availability, operator and transfer information per city."
-Rider concessions,508,12,"Student, teacher, senior, disabled and companion concessions."
-Payment and card,198,12,Fares by payment channel and card acquisition costs.
+Cities,482,14,"Selected standard adult single fare, second rider class, scope and evidence status for 482 cities. Main table."
+Comparison,482,14,Fares compared by purchasing power (PPP) and minimum wage.
+Distance,86,12,Sample 5 km and 10 km fares with calculation traces for distance and zone tariffs.
+Modes,1928,12,"Bus, metro, tram and ferry availability, operator and transfer information per city."
+Rider concessions,528,12,"Student, teacher, senior, disabled and companion concessions."
+Payment and card,383,12,Fares by payment channel and card acquisition costs.
 Special services,73,8,"Airport, night, peak, weekend and express fares."
 Fare change,91,11,Nominal change between two dated fare observations.
-Tariff events,523,14,Each documented tariff change 2015-2026 as a separate row.
-Tariff panel,3600,14,Annual panel 2015-2026: fare valid on a fixed reference day per city and year.
-Fare products,550,13,Every product and rider class as a separate row; main and alternative products.
-Rules,232,11,"Pass, transfer, cap and bundle rules."
-Population,300,9,"Population, area and density."
-Harmonised geography,300,20,Province totals harmonised with urban core and service area populations.
-Infrastructure,300,29,"Rail network, routes and stops, ridership, modal share and subsidies."
-Economy,95,11,"Country-level PPP factor, GDP per capita and minimum wage."
-Affordability,300,32,"Affordability by exchange rate, GDP PPP, consumption PPP, minimum wage, earnings and household income."
-Macro series,95,36,"Country-level CPI, exchange rate, consumption PPP and income series with sources."
-Verification log,574,11,Log of source checks during compilation.
-Sources,1269,4,"Source codes (S001 etc.), domains and crawl dates."
+Tariff events,572,14,Each documented tariff change 2015-2026 as a separate row.
+Tariff panel,5784,14,Annual panel 2015-2026: fare valid on a fixed reference day per city and year.
+Fare products,773,13,Every product and rider class as a separate row; main and alternative products.
+Rules,241,11,"Pass, transfer, cap and bundle rules."
+Population,482,9,"Population, area and density."
+Harmonised geography,482,20,Province totals harmonised with urban core and service area populations.
+Infrastructure,482,29,"Rail network, routes and stops, ridership, modal share and subsidies."
+Economy,115,11,"Country-level PPP factor, GDP per capita and minimum wage."
+Affordability,482,32,"Affordability by exchange rate, GDP PPP, consumption PPP, minimum wage, earnings and household income."
+Macro series,115,36,"Country-level CPI, exchange rate, consumption PPP and income series with sources."
+Verification log,930,11,Log of source checks during compilation.
+Sources,1607,4,"Source codes (S001 etc.), domains and crawl dates."
 Additional evidence,47,4,Secondary sources for dates and fares.
 Methodology,13,3,Methodology and limitations.
 Attribution,14,8,Terms of use and suggested citations for third-party sources.
 Sheets,29,6,List of sheets in this file.
 Dictionary,364,7,"Field name, unit, definition and coded values for every column."
 Open distribution,11,6,Licences and redistribution decisions for components.
-City coverage,300,13,"What data each city has: free travel, second fare, income measure, panel years and open checks."
+City coverage,482,13,"What data each city has: free travel, second fare, income measure, panel years and open checks."
 Summary statistics,20,10,"Medians and means of fare-charging cities, separately for Türkiye, the world and equally weighted economies."
 Open checks,147,8,Latest state of every check topic that was unresolved at least once. All records are in the Verification log sheet.
